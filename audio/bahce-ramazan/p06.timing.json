@@ -1,9 +1,11 @@
 {
   "pageNumber": 6,
-  "durationMs": 156960,
+  "durationMs": 156936,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Akşama doğru herkes ezanı bekliyormuş. Aleyna odasına kapanıp eteğindeki hurmayı avucuna almış. Kokusunu içine çekmiş ama ağzına götürememiş. O sırada annesi tepsileri taşımaya başlamış. Aleyna dayanamayıp mutfağa koşmuş ve hurmayı kimseye görünmeden tabağın kenarına geri bırakmış.",
       "startMs": 0,
       "endMs": 31024,
+      "sentences": [
+        {
+          "text": "Akşama doğru herkes ezanı bekliyormuş.",
+          "startMs": 0,
+          "endMs": 4440,
+          "kind": "narration"
+        },
+        {
+          "text": "Aleyna odasına kapanıp eteğindeki hurmayı avucuna almış.",
+          "startMs": 5260,
+          "endMs": 10708,
+          "kind": "narration"
+        },
+        {
+          "text": "Kokusunu içine çekmiş ama ağzına götürememiş.",
+          "startMs": 11528,
+          "endMs": 16328,
+          "kind": "narration"
+        },
+        {
+          "text": "O sırada annesi tepsileri taşımaya başlamış.",
+          "startMs": 17148,
+          "endMs": 22140,
+          "kind": "narration"
+        },
+        {
+          "text": "Aleyna dayanamayıp mutfağa koşmuş ve hurmayı kimseye görünmeden tabağın kenarına geri bırakmış.",
+          "startMs": 22960,
+          "endMs": 31024,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Akşama",
@@ -229,6 +263,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -237,6 +278,20 @@
       "text": "Geri koydum. Artık gerçekten bekleyeceğim.",
       "startMs": 31574,
       "endMs": 37832,
+      "sentences": [
+        {
+          "text": "Geri koydum.",
+          "startMs": 31574,
+          "endMs": 33699,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Artık gerçekten bekleyeceğim.",
+          "startMs": 34519,
+          "endMs": 37832,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Geri",
@@ -269,6 +324,14 @@
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -277,6 +340,44 @@
       "text": "Ezan okundu, evlâtlarım, haydi sofraya. Susuzluk gitti, damarlar ıslandı, Allah dilerse sevabı da yazıldı.",
       "startMs": 38382,
       "endMs": 59062,
+      "sentences": [
+        {
+          "text": "Ezan okundu,",
+          "startMs": 38382,
+          "endMs": 41022,
+          "kind": "dialogue"
+        },
+        {
+          "text": "evlâtlarım,",
+          "startMs": 41442,
+          "endMs": 43938,
+          "kind": "dialogue"
+        },
+        {
+          "text": "haydi sofraya.",
+          "startMs": 44358,
+          "endMs": 47118,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Susuzluk gitti,",
+          "startMs": 47938,
+          "endMs": 50674,
+          "kind": "dialogue"
+        },
+        {
+          "text": "damarlar ıslandı,",
+          "startMs": 51094,
+          "endMs": 54286,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Allah dilerse sevabı da yazıldı.",
+          "startMs": 54706,
+          "endMs": 59002,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ezan",
@@ -363,6 +464,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -371,6 +479,38 @@
       "text": "Âmin. Çocuklar, siz oruç tutmadınız. İsterseniz kısa dileğinizi söyleyin, sonra yavaş yavaş başlayın.",
       "startMs": 59612,
       "endMs": 75844,
+      "sentences": [
+        {
+          "text": "Âmin.",
+          "startMs": 59612,
+          "endMs": 61484,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Çocuklar,",
+          "startMs": 62304,
+          "endMs": 64272,
+          "kind": "dialogue"
+        },
+        {
+          "text": "siz oruç tutmadınız.",
+          "startMs": 64692,
+          "endMs": 67572,
+          "kind": "dialogue"
+        },
+        {
+          "text": "İsterseniz kısa dileğinizi söyleyin,",
+          "startMs": 68392,
+          "endMs": 72040,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sonra yavaş yavaş başlayın.",
+          "startMs": 72460,
+          "endMs": 75844,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Âmin",
@@ -451,6 +591,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -459,6 +606,26 @@
       "text": "Allah’ım, oruç tutanlara merhamet et, bizi hayırlı büyüt.",
       "startMs": 76394,
       "endMs": 84905,
+      "sentences": [
+        {
+          "text": "Allah’ım,",
+          "startMs": 76394,
+          "endMs": 78263,
+          "kind": "dialogue"
+        },
+        {
+          "text": "oruç tutanlara merhamet et,",
+          "startMs": 78743,
+          "endMs": 81834,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bizi hayırlı büyüt.",
+          "startMs": 82314,
+          "endMs": 84905,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Allah’ım",
@@ -509,6 +676,14 @@
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -516,399 +691,532 @@
       "speaker": "altan",
       "text": "Âmin. Ben de içimden aynı dileği tuttum.",
       "startMs": 85455,
-      "endMs": 92013,
+      "endMs": 92003,
+      "sentences": [
+        {
+          "text": "Âmin.",
+          "startMs": 85455,
+          "endMs": 87260,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ben de içimden aynı dileği tuttum.",
+          "startMs": 88080,
+          "endMs": 92003,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Âmin",
-          "startMs": 85560,
-          "endMs": 86101,
+          "startMs": 85559,
+          "endMs": 86098,
           "speaker": "altan"
         },
         {
           "text": "Ben",
-          "startMs": 88193,
-          "endMs": 88504,
+          "startMs": 88184,
+          "endMs": 88495,
           "speaker": "altan"
         },
         {
           "text": "de",
-          "startMs": 88716,
-          "endMs": 88773,
+          "startMs": 88707,
+          "endMs": 88764,
           "speaker": "altan"
         },
         {
           "text": "içimden",
-          "startMs": 88815,
-          "endMs": 89382,
+          "startMs": 88806,
+          "endMs": 89372,
           "speaker": "altan"
         },
         {
           "text": "aynı",
-          "startMs": 89424,
-          "endMs": 89763,
+          "startMs": 89415,
+          "endMs": 89754,
           "speaker": "altan"
         },
         {
           "text": "dileği",
-          "startMs": 89763,
-          "endMs": 90131,
+          "startMs": 89754,
+          "endMs": 90121,
           "speaker": "altan"
         },
         {
           "text": "tuttum",
-          "startMs": 90131,
-          "endMs": 90683,
+          "startMs": 90121,
+          "endMs": 90673,
           "speaker": "altan"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Aleyna tabağın kenarındaki o hurmayı almış, bu kez herkesle birlikte. Hurma tatlıymış. Ama Aleyna'nın avucu hâlâ biraz terliymiş; içinde söyleyeceği bir söz varmış.",
-      "startMs": 92563,
-      "endMs": 115235,
+      "startMs": 92553,
+      "endMs": 115225,
+      "sentences": [
+        {
+          "text": "Aleyna tabağın kenarındaki o hurmayı almış,",
+          "startMs": 92553,
+          "endMs": 97401,
+          "kind": "narration"
+        },
+        {
+          "text": "bu kez herkesle birlikte.",
+          "startMs": 97821,
+          "endMs": 101301,
+          "kind": "narration"
+        },
+        {
+          "text": "Hurma tatlıymış.",
+          "startMs": 102121,
+          "endMs": 104977,
+          "kind": "narration"
+        },
+        {
+          "text": "Ama Aleyna'nın avucu hâlâ biraz terliymiş;",
+          "startMs": 105797,
+          "endMs": 110597,
+          "kind": "narration"
+        },
+        {
+          "text": "içinde söyleyeceği bir söz varmış.",
+          "startMs": 111097,
+          "endMs": 115225,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Aleyna",
-          "startMs": 92671,
-          "endMs": 93421,
+          "startMs": 92661,
+          "endMs": 93411,
           "speaker": "narrator"
         },
         {
           "text": "tabağın",
-          "startMs": 93421,
-          "endMs": 93921,
+          "startMs": 93411,
+          "endMs": 93911,
           "speaker": "narrator"
         },
         {
           "text": "kenarındaki",
-          "startMs": 93921,
-          "endMs": 94745,
+          "startMs": 93911,
+          "endMs": 94735,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 94745,
-          "endMs": 94951,
+          "startMs": 94735,
+          "endMs": 94941,
           "speaker": "narrator"
         },
         {
           "text": "hurmayı",
-          "startMs": 94951,
-          "endMs": 95421,
+          "startMs": 94941,
+          "endMs": 95411,
           "speaker": "narrator"
         },
         {
           "text": "almış",
-          "startMs": 95421,
-          "endMs": 95965,
+          "startMs": 95411,
+          "endMs": 95955,
           "speaker": "narrator"
         },
         {
           "text": "bu",
-          "startMs": 97939,
-          "endMs": 98116,
+          "startMs": 97929,
+          "endMs": 98106,
           "speaker": "narrator"
         },
         {
           "text": "kez",
-          "startMs": 98351,
-          "endMs": 98660,
+          "startMs": 98341,
+          "endMs": 98650,
           "speaker": "narrator"
         },
         {
           "text": "herkesle",
-          "startMs": 98660,
-          "endMs": 99351,
+          "startMs": 98650,
+          "endMs": 99341,
           "speaker": "narrator"
         },
         {
           "text": "birlikte",
-          "startMs": 99351,
-          "endMs": 99954,
+          "startMs": 99341,
+          "endMs": 99944,
           "speaker": "narrator"
         },
         {
           "text": "Hurma",
-          "startMs": 102239,
-          "endMs": 102828,
+          "startMs": 102229,
+          "endMs": 102818,
           "speaker": "narrator"
         },
         {
           "text": "tatlıymış",
-          "startMs": 102842,
-          "endMs": 103651,
+          "startMs": 102832,
+          "endMs": 103641,
           "speaker": "narrator"
         },
         {
           "text": "Ama",
-          "startMs": 105915,
-          "endMs": 106239,
+          "startMs": 105905,
+          "endMs": 106229,
           "speaker": "narrator"
         },
         {
           "text": "Aleyna'nın",
-          "startMs": 106401,
-          "endMs": 107092,
+          "startMs": 106391,
+          "endMs": 107082,
           "speaker": "narrator"
         },
         {
           "text": "avucu",
-          "startMs": 107092,
-          "endMs": 107533,
+          "startMs": 107082,
+          "endMs": 107523,
           "speaker": "narrator"
         },
         {
           "text": "hâlâ",
-          "startMs": 107533,
-          "endMs": 108004,
+          "startMs": 107523,
+          "endMs": 107994,
           "speaker": "narrator"
         },
         {
           "text": "biraz",
-          "startMs": 108018,
-          "endMs": 108445,
+          "startMs": 108008,
+          "endMs": 108435,
           "speaker": "narrator"
         },
         {
           "text": "terliymiş",
-          "startMs": 108445,
-          "endMs": 109180,
+          "startMs": 108435,
+          "endMs": 109170,
           "speaker": "narrator"
         },
         {
           "text": "içinde",
-          "startMs": 111215,
-          "endMs": 111951,
+          "startMs": 111205,
+          "endMs": 111941,
           "speaker": "narrator"
         },
         {
           "text": "söyleyeceği",
-          "startMs": 111951,
-          "endMs": 112789,
+          "startMs": 111941,
+          "endMs": 112779,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 112789,
-          "endMs": 112980,
+          "startMs": 112779,
+          "endMs": 112970,
           "speaker": "narrator"
         },
         {
           "text": "söz",
-          "startMs": 112980,
-          "endMs": 113318,
+          "startMs": 112970,
+          "endMs": 113308,
           "speaker": "narrator"
         },
         {
           "text": "varmış",
-          "startMs": 113318,
-          "endMs": 113877,
+          "startMs": 113308,
+          "endMs": 113867,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Zehebe’z-zameü ve’btelleti’l-urûku ve sebete’l-ecru inşâAllah.",
-      "startMs": 116435,
-      "endMs": 122603,
+      "startMs": 116425,
+      "endMs": 122593,
+      "sentences": [
+        {
+          "text": "Zehebe’z-zameü ve’btelleti’l-urûku ve sebete’l-ecru inşâAllah.",
+          "startMs": 116425,
+          "endMs": 122593,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Zehebe’z-zameü",
-          "startMs": 116547,
-          "endMs": 118047,
+          "startMs": 116537,
+          "endMs": 118037,
           "speaker": "narrator"
         },
         {
           "text": "ve’btelleti’l-urûku",
-          "startMs": 118047,
-          "endMs": 119328,
+          "startMs": 118037,
+          "endMs": 119318,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 119344,
-          "endMs": 119500,
+          "startMs": 119334,
+          "endMs": 119490,
           "speaker": "narrator"
         },
         {
           "text": "sebete’l-ecru",
-          "startMs": 119500,
-          "endMs": 120391,
+          "startMs": 119490,
+          "endMs": 120381,
           "speaker": "narrator"
         },
         {
           "text": "inşâAllah",
-          "startMs": 120391,
-          "endMs": 121266,
+          "startMs": 120381,
+          "endMs": 121256,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
     {
       "speaker": "narrator",
       "text": "Susuzluk gitti, damarlar ıslandı; Allah dilerse sevabı da yazıldı. (Oruç tutanların iftar duası. Çocuklar, tutmadıkları günlerde “Allah’ım, oruç tutanlara merhamet et, bizi hayırlı büyüt” diyebilir.)",
-      "startMs": 123803,
-      "endMs": 156891,
+      "startMs": 123793,
+      "endMs": 156881,
+      "sentences": [
+        {
+          "text": "Susuzluk gitti,",
+          "startMs": 123793,
+          "endMs": 126601,
+          "kind": "narration"
+        },
+        {
+          "text": "damarlar ıslandı;",
+          "startMs": 127021,
+          "endMs": 130309,
+          "kind": "narration"
+        },
+        {
+          "text": "Allah dilerse sevabı da yazıldı.",
+          "startMs": 130809,
+          "endMs": 135225,
+          "kind": "narration"
+        },
+        {
+          "text": "(Oruç tutanların iftar duası.",
+          "startMs": 136105,
+          "endMs": 140209,
+          "kind": "narration"
+        },
+        {
+          "text": "Çocuklar,",
+          "startMs": 141029,
+          "endMs": 143357,
+          "kind": "narration"
+        },
+        {
+          "text": "tutmadıkları günlerde “Allah’ım,",
+          "startMs": 143777,
+          "endMs": 148073,
+          "kind": "narration"
+        },
+        {
+          "text": "oruç tutanlara merhamet et,",
+          "startMs": 148553,
+          "endMs": 152681,
+          "kind": "narration"
+        },
+        {
+          "text": "bizi hayırlı büyüt” diyebilir.)",
+          "startMs": 153161,
+          "endMs": 156881,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Susuzluk",
-          "startMs": 123915,
-          "endMs": 124743,
+          "startMs": 123905,
+          "endMs": 124733,
           "speaker": "narrator"
         },
         {
           "text": "gitti",
-          "startMs": 124743,
-          "endMs": 125290,
+          "startMs": 124733,
+          "endMs": 125280,
           "speaker": "narrator"
         },
         {
           "text": "damarlar",
-          "startMs": 127143,
-          "endMs": 128143,
+          "startMs": 127133,
+          "endMs": 128133,
           "speaker": "narrator"
         },
         {
           "text": "ıslandı",
-          "startMs": 128143,
-          "endMs": 128831,
+          "startMs": 128133,
+          "endMs": 128821,
           "speaker": "narrator"
         },
         {
           "text": "Allah",
-          "startMs": 130934,
-          "endMs": 131724,
+          "startMs": 130924,
+          "endMs": 131714,
           "speaker": "narrator"
         },
         {
           "text": "dilerse",
-          "startMs": 131724,
-          "endMs": 132349,
+          "startMs": 131714,
+          "endMs": 132339,
           "speaker": "narrator"
         },
         {
           "text": "sevabı",
-          "startMs": 132349,
-          "endMs": 132892,
+          "startMs": 132339,
+          "endMs": 132882,
           "speaker": "narrator"
         },
         {
           "text": "da",
-          "startMs": 132892,
-          "endMs": 133056,
+          "startMs": 132882,
+          "endMs": 133046,
           "speaker": "narrator"
         },
         {
           "text": "yazıldı",
-          "startMs": 133056,
-          "endMs": 133681,
+          "startMs": 133046,
+          "endMs": 133671,
           "speaker": "narrator"
         },
         {
           "text": "Oruç",
-          "startMs": 136227,
-          "endMs": 136852,
+          "startMs": 136217,
+          "endMs": 136842,
           "speaker": "narrator"
         },
         {
           "text": "tutanların",
-          "startMs": 136883,
-          "endMs": 137649,
+          "startMs": 136873,
+          "endMs": 137639,
           "speaker": "narrator"
         },
         {
           "text": "iftar",
-          "startMs": 137665,
-          "endMs": 138118,
+          "startMs": 137655,
+          "endMs": 138108,
           "speaker": "narrator"
         },
         {
           "text": "duası",
-          "startMs": 138118,
-          "endMs": 138727,
+          "startMs": 138108,
+          "endMs": 138717,
           "speaker": "narrator"
         },
         {
           "text": "Çocuklar",
-          "startMs": 141151,
-          "endMs": 141917,
+          "startMs": 141141,
+          "endMs": 141907,
           "speaker": "narrator"
         },
         {
           "text": "tutmadıkları",
-          "startMs": 143902,
-          "endMs": 145054,
+          "startMs": 143892,
+          "endMs": 145044,
           "speaker": "narrator"
         },
         {
           "text": "günlerde",
-          "startMs": 145054,
-          "endMs": 145794,
+          "startMs": 145044,
+          "endMs": 145784,
           "speaker": "narrator"
         },
         {
           "text": "Allah’ım",
-          "startMs": 145876,
-          "endMs": 146583,
+          "startMs": 145866,
+          "endMs": 146573,
           "speaker": "narrator"
         },
         {
           "text": "oruç",
-          "startMs": 148678,
-          "endMs": 149336,
+          "startMs": 148668,
+          "endMs": 149326,
           "speaker": "narrator"
         },
         {
           "text": "tutanlara",
-          "startMs": 149369,
-          "endMs": 150159,
+          "startMs": 149359,
+          "endMs": 150149,
           "speaker": "narrator"
         },
         {
           "text": "merhamet",
-          "startMs": 150159,
-          "endMs": 150833,
+          "startMs": 150149,
+          "endMs": 150823,
           "speaker": "narrator"
         },
         {
           "text": "et",
-          "startMs": 150866,
-          "endMs": 151080,
+          "startMs": 150856,
+          "endMs": 151070,
           "speaker": "narrator"
         },
         {
           "text": "bizi",
-          "startMs": 153283,
-          "endMs": 153830,
+          "startMs": 153273,
+          "endMs": 153820,
           "speaker": "narrator"
         },
         {
           "text": "hayırlı",
-          "startMs": 153861,
-          "endMs": 154377,
+          "startMs": 153851,
+          "endMs": 154367,
           "speaker": "narrator"
         },
         {
           "text": "büyüt",
-          "startMs": 154377,
-          "endMs": 154705,
+          "startMs": 154367,
+          "endMs": 154695,
           "speaker": "narrator"
         },
         {
           "text": "diyebilir",
-          "startMs": 154830,
-          "endMs": 155486,
+          "startMs": 154820,
+          "endMs": 155476,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

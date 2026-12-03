@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,56 @@
       "text": "Annesi fısıldamış: Bazen içimize kötü bir fısıltı gelirmiş. \"Kork, üzül, kız\" dermiş. O fısıltıya uymazmışız. Insanların Rabbine sığınırmışız. Nâs sûresi bunu öğretirmiş.",
       "startMs": 0,
       "endMs": 29888,
+      "sentences": [
+        {
+          "text": "Annesi fısıldamış:",
+          "startMs": 0,
+          "endMs": 3096,
+          "kind": "narration"
+        },
+        {
+          "text": "Bazen içimize kötü bir fısıltı gelirmiş.",
+          "startMs": 3616,
+          "endMs": 8056,
+          "kind": "narration"
+        },
+        {
+          "text": "\"Kork,",
+          "startMs": 8876,
+          "endMs": 10748,
+          "kind": "narration"
+        },
+        {
+          "text": "üzül,",
+          "startMs": 11168,
+          "endMs": 13136,
+          "kind": "narration"
+        },
+        {
+          "text": "kız\" dermiş.",
+          "startMs": 13556,
+          "endMs": 16004,
+          "kind": "narration"
+        },
+        {
+          "text": "O fısıltıya uymazmışız.",
+          "startMs": 16824,
+          "endMs": 20376,
+          "kind": "narration"
+        },
+        {
+          "text": "Insanların Rabbine sığınırmışız.",
+          "startMs": 21196,
+          "endMs": 25204,
+          "kind": "narration"
+        },
+        {
+          "text": "Nâs sûresi bunu öğretirmiş.",
+          "startMs": 26024,
+          "endMs": 29888,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Annesi",
@@ -145,6 +197,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -153,6 +212,20 @@
       "text": "Kul eûzü bi-rabbi’n-nâs. İnsanların Rabbine sığınırım.",
       "startMs": 30438,
       "endMs": 37738,
+      "sentences": [
+        {
+          "text": "Kul eûzü bi-rabbi’n-nâs.",
+          "startMs": 30438,
+          "endMs": 33534,
+          "kind": "dialogue"
+        },
+        {
+          "text": "İnsanların Rabbine sığınırım.",
+          "startMs": 34354,
+          "endMs": 37738,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kul",
@@ -191,6 +264,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -199,6 +279,14 @@
       "text": "Kötü fısıltı gelirse Rabbime sığınırım.",
       "startMs": 38288,
       "endMs": 42171,
+      "sentences": [
+        {
+          "text": "Kötü fısıltı gelirse Rabbime sığınırım.",
+          "startMs": 38288,
+          "endMs": 42171,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kötü",
@@ -231,6 +319,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -239,6 +335,38 @@
       "text": "Elif düşünmüş: Korku bir fısıltıysa, dua da bir fısıltıymış. Ama daha temiz, daha güçlü bir fısıltı.",
       "startMs": 42721,
       "endMs": 60297,
+      "sentences": [
+        {
+          "text": "Elif düşünmüş:",
+          "startMs": 42721,
+          "endMs": 45505,
+          "kind": "narration"
+        },
+        {
+          "text": "Korku bir fısıltıysa,",
+          "startMs": 46025,
+          "endMs": 49193,
+          "kind": "narration"
+        },
+        {
+          "text": "dua da bir fısıltıymış.",
+          "startMs": 49613,
+          "endMs": 52997,
+          "kind": "narration"
+        },
+        {
+          "text": "Ama daha temiz,",
+          "startMs": 53877,
+          "endMs": 56565,
+          "kind": "narration"
+        },
+        {
+          "text": "daha güçlü bir fısıltı.",
+          "startMs": 56985,
+          "endMs": 60297,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -337,6 +465,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -345,6 +480,14 @@
       "text": "Kul eûzü bi-rabbi’n-nâs.",
       "startMs": 61497,
       "endMs": 64737,
+      "sentences": [
+        {
+          "text": "Kul eûzü bi-rabbi’n-nâs.",
+          "startMs": 61497,
+          "endMs": 64737,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kul",
@@ -365,6 +508,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
@@ -373,6 +523,20 @@
       "text": "De ki: İnsanların Rabbine sığınırım.",
       "startMs": 65937,
       "endMs": 72361,
+      "sentences": [
+        {
+          "text": "De ki:",
+          "startMs": 65937,
+          "endMs": 67953,
+          "kind": "narration"
+        },
+        {
+          "text": "İnsanların Rabbine sığınırım.",
+          "startMs": 68473,
+          "endMs": 72361,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "De",
@@ -405,6 +569,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

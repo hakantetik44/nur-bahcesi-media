@@ -1,9 +1,11 @@
 {
   "pageNumber": 4,
-  "durationMs": 75768,
+  "durationMs": 75792,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Lamba bir an titremiş. Duvarda yuvarlak, kemerli bir gölge belirmiş. Bir mağaranın girişi gibi. İçinde kimse yokmuş, yalnızca karanlık bir kapı.",
       "startMs": 0,
       "endMs": 23124,
+      "sentences": [
+        {
+          "text": "Lamba bir an titremiş.",
+          "startMs": 0,
+          "endMs": 3192,
+          "kind": "narration"
+        },
+        {
+          "text": "Duvarda yuvarlak,",
+          "startMs": 4012,
+          "endMs": 6964,
+          "kind": "narration"
+        },
+        {
+          "text": "kemerli bir gölge belirmiş.",
+          "startMs": 7384,
+          "endMs": 10744,
+          "kind": "narration"
+        },
+        {
+          "text": "Bir mağaranın girişi gibi.",
+          "startMs": 11564,
+          "endMs": 14996,
+          "kind": "narration"
+        },
+        {
+          "text": "İçinde kimse yokmuş,",
+          "startMs": 15816,
+          "endMs": 19080,
+          "kind": "narration"
+        },
+        {
+          "text": "yalnızca karanlık bir kapı.",
+          "startMs": 19500,
+          "endMs": 23124,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Lamba",
@@ -139,6 +179,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -146,7 +193,27 @@
       "speaker": "elif",
       "text": "Ninecim, bak! Duvarda mağara var!",
       "startMs": 23674,
-      "endMs": 31219,
+      "endMs": 31230,
+      "sentences": [
+        {
+          "text": "Ninecim,",
+          "startMs": 23674,
+          "endMs": 25612,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bak!",
+          "startMs": 26032,
+          "endMs": 27873,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Duvarda mağara var!",
+          "startMs": 28593,
+          "endMs": 31230,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ninecim",
@@ -157,308 +224,425 @@
         {
           "text": "bak",
           "startMs": 26138,
-          "endMs": 26469,
+          "endMs": 26472,
           "speaker": "elif"
         },
         {
           "text": "Duvarda",
-          "startMs": 28686,
-          "endMs": 29267,
+          "startMs": 28697,
+          "endMs": 29278,
           "speaker": "elif"
         },
         {
           "text": "mağara",
-          "startMs": 29267,
-          "endMs": 29679,
+          "startMs": 29278,
+          "endMs": 29690,
           "speaker": "elif"
         },
         {
           "text": "var",
-          "startMs": 29679,
-          "endMs": 29990,
+          "startMs": 29690,
+          "endMs": 30001,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "nine",
       "text": "Lambanın oyunu bu. Ama madem kapı açıldı, kıssaya girelim mi?",
-      "startMs": 31769,
-      "endMs": 41345,
+      "startMs": 31780,
+      "endMs": 41356,
+      "sentences": [
+        {
+          "text": "Lambanın oyunu bu.",
+          "startMs": 31780,
+          "endMs": 34468,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ama madem kapı açıldı,",
+          "startMs": 35288,
+          "endMs": 38264,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kıssaya girelim mi?",
+          "startMs": 38684,
+          "endMs": 41276,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Lambanın",
-          "startMs": 31878,
-          "endMs": 32548,
+          "startMs": 31889,
+          "endMs": 32559,
           "speaker": "nine"
         },
         {
           "text": "oyunu",
-          "startMs": 32592,
-          "endMs": 32964,
+          "startMs": 32603,
+          "endMs": 32975,
           "speaker": "nine"
         },
         {
           "text": "bu",
-          "startMs": 32964,
-          "endMs": 33217,
+          "startMs": 32975,
+          "endMs": 33228,
           "speaker": "nine"
         },
         {
           "text": "Ama",
-          "startMs": 35386,
-          "endMs": 35639,
+          "startMs": 35397,
+          "endMs": 35650,
           "speaker": "nine"
         },
         {
           "text": "madem",
-          "startMs": 35639,
-          "endMs": 36115,
+          "startMs": 35650,
+          "endMs": 36126,
           "speaker": "nine"
         },
         {
           "text": "kapı",
-          "startMs": 36130,
-          "endMs": 36398,
+          "startMs": 36141,
+          "endMs": 36409,
           "speaker": "nine"
         },
         {
           "text": "açıldı",
-          "startMs": 36398,
-          "endMs": 36978,
+          "startMs": 36409,
+          "endMs": 36989,
           "speaker": "nine"
         },
         {
           "text": "kıssaya",
-          "startMs": 38782,
-          "endMs": 39303,
+          "startMs": 38793,
+          "endMs": 39314,
           "speaker": "nine"
         },
         {
           "text": "girelim",
-          "startMs": 39303,
-          "endMs": 39764,
+          "startMs": 39314,
+          "endMs": 39775,
           "speaker": "nine"
         },
         {
           "text": "mi",
-          "startMs": 39764,
-          "endMs": 40002,
+          "startMs": 39775,
+          "endMs": 40013,
           "speaker": "nine"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "elder_female",
+      "voiceSettings": {
+        "rate": "-16%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "elif",
       "text": "Nasıl gireriz ki? Ayaklarımız üşür.",
-      "startMs": 41895,
-      "endMs": 47611,
+      "startMs": 41906,
+      "endMs": 47622,
+      "sentences": [
+        {
+          "text": "Nasıl gireriz ki?",
+          "startMs": 41906,
+          "endMs": 44321,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ayaklarımız üşür.",
+          "startMs": 45161,
+          "endMs": 47622,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Nasıl",
-          "startMs": 41999,
-          "endMs": 42393,
+          "startMs": 42010,
+          "endMs": 42404,
           "speaker": "elif"
         },
         {
           "text": "gireriz",
-          "startMs": 42393,
-          "endMs": 42887,
+          "startMs": 42404,
+          "endMs": 42898,
           "speaker": "elif"
         },
         {
           "text": "ki",
-          "startMs": 42915,
-          "endMs": 43112,
+          "startMs": 42926,
+          "endMs": 43123,
           "speaker": "elif"
         },
         {
           "text": "Ayaklarımız",
-          "startMs": 45254,
-          "endMs": 46043,
+          "startMs": 45265,
+          "endMs": 46054,
           "speaker": "elif"
         },
         {
           "text": "üşür",
-          "startMs": 46071,
-          "endMs": 46451,
+          "startMs": 46082,
+          "endMs": 46462,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "nine",
       "text": "Ayakla değil, kulakla gireriz.",
-      "startMs": 48161,
-      "endMs": 53333,
+      "startMs": 48172,
+      "endMs": 53344,
+      "sentences": [
+        {
+          "text": "Ayakla değil,",
+          "startMs": 48172,
+          "endMs": 50476,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kulakla gireriz.",
+          "startMs": 50896,
+          "endMs": 53344,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ayakla",
-          "startMs": 48270,
-          "endMs": 48776,
+          "startMs": 48281,
+          "endMs": 48787,
           "speaker": "nine"
         },
         {
           "text": "değil",
-          "startMs": 48776,
-          "endMs": 49252,
+          "startMs": 48787,
+          "endMs": 49263,
           "speaker": "nine"
         },
         {
           "text": "kulakla",
-          "startMs": 50994,
-          "endMs": 51485,
+          "startMs": 51005,
+          "endMs": 51496,
           "speaker": "nine"
         },
         {
           "text": "gireriz",
-          "startMs": 51485,
-          "endMs": 52095,
+          "startMs": 51496,
+          "endMs": 52106,
           "speaker": "nine"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "elder_female",
+      "voiceSettings": {
+        "rate": "-16%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Elif kıkırdamış. Korkusu hâlâ oradaymış ama yanına küçük bir misafir oturmuş: merak. İkisi omuz omuza, Elif'in yorganının içinde ninesini dinlemeye başlamışlar.",
-      "startMs": 53883,
-      "endMs": 75711,
+      "startMs": 53894,
+      "endMs": 75722,
+      "sentences": [
+        {
+          "text": "Elif kıkırdamış.",
+          "startMs": 53894,
+          "endMs": 56726,
+          "kind": "narration"
+        },
+        {
+          "text": "Korkusu hâlâ oradaymış ama yanına küçük bir misafir oturmuş:",
+          "startMs": 57546,
+          "endMs": 63834,
+          "kind": "narration"
+        },
+        {
+          "text": "merak.",
+          "startMs": 64354,
+          "endMs": 66346,
+          "kind": "narration"
+        },
+        {
+          "text": "İkisi omuz omuza,",
+          "startMs": 67166,
+          "endMs": 69998,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif'in yorganının içinde ninesini dinlemeye başlamışlar.",
+          "startMs": 70418,
+          "endMs": 75722,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
-          "startMs": 53991,
-          "endMs": 54521,
+          "startMs": 54002,
+          "endMs": 54532,
           "speaker": "narrator"
         },
         {
           "text": "kıkırdamış",
-          "startMs": 54521,
-          "endMs": 55374,
+          "startMs": 54532,
+          "endMs": 55385,
           "speaker": "narrator"
         },
         {
           "text": "Korkusu",
-          "startMs": 57643,
-          "endMs": 58437,
+          "startMs": 57654,
+          "endMs": 58448,
           "speaker": "narrator"
         },
         {
           "text": "hâlâ",
-          "startMs": 58437,
-          "endMs": 58908,
+          "startMs": 58448,
+          "endMs": 58919,
           "speaker": "narrator"
         },
         {
           "text": "oradaymış",
-          "startMs": 58908,
-          "endMs": 59732,
+          "startMs": 58919,
+          "endMs": 59743,
           "speaker": "narrator"
         },
         {
           "text": "ama",
-          "startMs": 59849,
-          "endMs": 60099,
+          "startMs": 59860,
+          "endMs": 60110,
           "speaker": "narrator"
         },
         {
           "text": "yanına",
-          "startMs": 60099,
-          "endMs": 60467,
+          "startMs": 60110,
+          "endMs": 60478,
           "speaker": "narrator"
         },
         {
           "text": "küçük",
-          "startMs": 60467,
-          "endMs": 60879,
+          "startMs": 60478,
+          "endMs": 60890,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 60879,
-          "endMs": 61114,
+          "startMs": 60890,
+          "endMs": 61125,
           "speaker": "narrator"
         },
         {
           "text": "misafir",
-          "startMs": 61114,
-          "endMs": 61702,
+          "startMs": 61125,
+          "endMs": 61713,
           "speaker": "narrator"
         },
         {
           "text": "oturmuş",
-          "startMs": 61702,
-          "endMs": 62290,
+          "startMs": 61713,
+          "endMs": 62301,
           "speaker": "narrator"
         },
         {
           "text": "merak",
-          "startMs": 64451,
-          "endMs": 65054,
+          "startMs": 64462,
+          "endMs": 65065,
           "speaker": "narrator"
         },
         {
           "text": "İkisi",
-          "startMs": 67263,
-          "endMs": 67837,
+          "startMs": 67274,
+          "endMs": 67848,
           "speaker": "narrator"
         },
         {
           "text": "omuz",
-          "startMs": 67837,
-          "endMs": 68249,
+          "startMs": 67848,
+          "endMs": 68260,
           "speaker": "narrator"
         },
         {
           "text": "omuza",
-          "startMs": 68249,
-          "endMs": 68734,
+          "startMs": 68260,
+          "endMs": 68745,
           "speaker": "narrator"
         },
         {
           "text": "Elif'in",
-          "startMs": 70515,
-          "endMs": 71162,
+          "startMs": 70526,
+          "endMs": 71173,
           "speaker": "narrator"
         },
         {
           "text": "yorganının",
-          "startMs": 71162,
-          "endMs": 71898,
+          "startMs": 71173,
+          "endMs": 71909,
           "speaker": "narrator"
         },
         {
           "text": "içinde",
-          "startMs": 71898,
-          "endMs": 72339,
+          "startMs": 71909,
+          "endMs": 72350,
           "speaker": "narrator"
         },
         {
           "text": "ninesini",
-          "startMs": 72339,
-          "endMs": 72898,
+          "startMs": 72350,
+          "endMs": 72909,
           "speaker": "narrator"
         },
         {
           "text": "dinlemeye",
-          "startMs": 72898,
-          "endMs": 73456,
+          "startMs": 72909,
+          "endMs": 73467,
           "speaker": "narrator"
         },
         {
           "text": "başlamışlar",
-          "startMs": 73457,
-          "endMs": 74368,
+          "startMs": 73468,
+          "endMs": 74379,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

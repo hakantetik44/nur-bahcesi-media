@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Eşiğin yanında Alya'nın dedesi onları görmüş, sözü yavaş söylemiş, kasketinin kenarı bahçe toprağına bulanmış. Alya ve Aras dinlemek için yaklaşmış, incire dokunmadan. Dedesi kasketini masanın ucuna kaydırmış.",
       "startMs": 0,
       "endMs": 27260,
+      "sentences": [
+        {
+          "text": "Eşiğin yanında Alya'nın dedesi onları görmüş,",
+          "startMs": 0,
+          "endMs": 4680,
+          "kind": "narration"
+        },
+        {
+          "text": "sözü yavaş söylemiş,",
+          "startMs": 5100,
+          "endMs": 8196,
+          "kind": "narration"
+        },
+        {
+          "text": "kasketinin kenarı bahçe toprağına bulanmış.",
+          "startMs": 8616,
+          "endMs": 13152,
+          "kind": "narration"
+        },
+        {
+          "text": "Alya ve Aras dinlemek için yaklaşmış,",
+          "startMs": 13972,
+          "endMs": 18484,
+          "kind": "narration"
+        },
+        {
+          "text": "incire dokunmadan.",
+          "startMs": 18904,
+          "endMs": 21784,
+          "kind": "narration"
+        },
+        {
+          "text": "Dedesi kasketini masanın ucuna kaydırmış.",
+          "startMs": 22604,
+          "endMs": 27260,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Eşiğin",
@@ -175,6 +215,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -183,6 +230,26 @@
       "text": "Size selâm verilince, aynıyla veya daha güzeliyle karşılık verin. Kur’an böyle buyurur.",
       "startMs": 27810,
       "endMs": 40018,
+      "sentences": [
+        {
+          "text": "Size selâm verilince,",
+          "startMs": 27810,
+          "endMs": 30954,
+          "kind": "dialogue"
+        },
+        {
+          "text": "aynıyla veya daha güzeliyle karşılık verin.",
+          "startMs": 31374,
+          "endMs": 36102,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Kur’an böyle buyurur.",
+          "startMs": 36922,
+          "endMs": 40018,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Size",
@@ -257,6 +324,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -265,6 +339,26 @@
       "text": "Daha güzeli… rahmet de katmak mı, Dedeciğim?",
       "startMs": 40568,
       "endMs": 49324,
+      "sentences": [
+        {
+          "text": "Daha güzeli…",
+          "startMs": 40568,
+          "endMs": 42820,
+          "kind": "dialogue"
+        },
+        {
+          "text": "rahmet de katmak mı,",
+          "startMs": 44120,
+          "endMs": 46873,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Dedeciğim?",
+          "startMs": 47353,
+          "endMs": 49244,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Daha",
@@ -309,6 +403,14 @@
           "speaker": "alya"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -317,6 +419,26 @@
       "text": "Katabilirsin, kuzum. Yoksa aynı söz yeter.",
       "startMs": 49874,
       "endMs": 59082,
+      "sentences": [
+        {
+          "text": "Katabilirsin,",
+          "startMs": 49874,
+          "endMs": 52418,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 52838,
+          "endMs": 54806,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yoksa aynı söz yeter.",
+          "startMs": 55626,
+          "endMs": 59082,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Katabilirsin",
@@ -355,6 +477,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -363,6 +492,32 @@
       "text": "Alya bu sözü aklında tutmuş. Masadaki incir henüz kesilmemiş. Alya karnının sesini duymuş ama beklemiş. Aras sessizce dinlemiş.",
       "startMs": 59632,
       "endMs": 77644,
+      "sentences": [
+        {
+          "text": "Alya bu sözü aklında tutmuş.",
+          "startMs": 59632,
+          "endMs": 63232,
+          "kind": "narration"
+        },
+        {
+          "text": "Masadaki incir henüz kesilmemiş.",
+          "startMs": 64052,
+          "endMs": 67988,
+          "kind": "narration"
+        },
+        {
+          "text": "Alya karnının sesini duymuş ama beklemiş.",
+          "startMs": 68808,
+          "endMs": 73368,
+          "kind": "narration"
+        },
+        {
+          "text": "Aras sessizce dinlemiş.",
+          "startMs": 74188,
+          "endMs": 77644,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya",
@@ -473,6 +628,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -481,6 +643,20 @@
       "text": "Size bir selâm verildiği zaman, ondan daha güzeliyle veya aynıyla karşılık verin.",
       "startMs": 78844,
       "endMs": 88456,
+      "sentences": [
+        {
+          "text": "Size bir selâm verildiği zaman,",
+          "startMs": 78844,
+          "endMs": 82612,
+          "kind": "narration"
+        },
+        {
+          "text": "ondan daha güzeliyle veya aynıyla karşılık verin.",
+          "startMs": 83032,
+          "endMs": 88456,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Size",
@@ -555,6 +731,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

@@ -1,9 +1,11 @@
 {
   "pageNumber": 30,
-  "durationMs": 15024,
+  "durationMs": 15000,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Eve yürürken yağmur durmuştu. Rüzgâr elini boş cebine soktu, sonra elini çıkardı.",
       "startMs": 0,
       "endMs": 11320,
+      "sentences": [
+        {
+          "text": "Eve yürürken yağmur durmuştu.",
+          "startMs": 0,
+          "endMs": 3504,
+          "kind": "narration"
+        },
+        {
+          "text": "Rüzgâr elini boş cebine soktu,",
+          "startMs": 4324,
+          "endMs": 7900,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra elini çıkardı.",
+          "startMs": 8320,
+          "endMs": 11320,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Eve",
@@ -85,6 +107,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -92,33 +121,49 @@
       "speaker": "ruzgar",
       "text": "Boş cep de güzelmiş.",
       "startMs": 11870,
-      "endMs": 14953,
+      "endMs": 14943,
+      "sentences": [
+        {
+          "text": "Boş cep de güzelmiş.",
+          "startMs": 11870,
+          "endMs": 14943,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Boş",
           "startMs": 11974,
-          "endMs": 12400,
+          "endMs": 12399,
           "speaker": "ruzgar"
         },
         {
           "text": "cep",
-          "startMs": 12543,
-          "endMs": 12785,
+          "startMs": 12541,
+          "endMs": 12782,
           "speaker": "ruzgar"
         },
         {
           "text": "de",
-          "startMs": 12813,
-          "endMs": 12940,
+          "startMs": 12810,
+          "endMs": 12937,
           "speaker": "ruzgar"
         },
         {
           "text": "güzelmiş",
-          "startMs": 12940,
-          "endMs": 13707,
+          "startMs": 12937,
+          "endMs": 13701,
           "speaker": "ruzgar"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 13.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

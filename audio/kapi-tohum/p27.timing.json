@@ -1,9 +1,11 @@
 {
   "pageNumber": 27,
-  "durationMs": 68424,
+  "durationMs": 68256,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,56 @@
       "text": "Yaz gelince bir cuma günü bahçede piknik yaptılar. Annesi börek açmış, babası hurma getirmişti. Sofra bezini kütüğün yanına, filizin gölgesine serdiler. Gölge mi? Evet! Filiz artık avuç içi kadar bir gölge veriyordu.",
       "startMs": 0,
       "endMs": 30564,
+      "sentences": [
+        {
+          "text": "Yaz gelince bir cuma günü bahçede piknik yaptılar.",
+          "startMs": 0,
+          "endMs": 4704,
+          "kind": "narration"
+        },
+        {
+          "text": "Annesi börek açmış,",
+          "startMs": 5524,
+          "endMs": 8308,
+          "kind": "narration"
+        },
+        {
+          "text": "babası hurma getirmişti.",
+          "startMs": 8728,
+          "endMs": 11800,
+          "kind": "narration"
+        },
+        {
+          "text": "Sofra bezini kütüğün yanına,",
+          "startMs": 12620,
+          "endMs": 15860,
+          "kind": "narration"
+        },
+        {
+          "text": "filizin gölgesine serdiler.",
+          "startMs": 16280,
+          "endMs": 19712,
+          "kind": "narration"
+        },
+        {
+          "text": "Gölge mi?",
+          "startMs": 20532,
+          "endMs": 22620,
+          "kind": "narration"
+        },
+        {
+          "text": "Evet!",
+          "startMs": 23460,
+          "endMs": 25332,
+          "kind": "narration"
+        },
+        {
+          "text": "Filiz artık avuç içi kadar bir gölge veriyordu.",
+          "startMs": 26052,
+          "endMs": 30564,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yaz",
@@ -205,6 +257,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -213,6 +272,20 @@
       "text": "Yemekten önce ellerini açtılar. Yusuf duayı kısa tuttu ama kalpten söyledi.",
       "startMs": 30804,
       "endMs": 39640,
+      "sentences": [
+        {
+          "text": "Yemekten önce ellerini açtılar.",
+          "startMs": 30804,
+          "endMs": 34356,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf duayı kısa tuttu ama kalpten söyledi.",
+          "startMs": 35176,
+          "endMs": 39640,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yemekten",
@@ -281,6 +354,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -288,139 +368,212 @@
       "speaker": "yusuf",
       "text": "Allah’ım, bu gölgeyi, bu aileyi, bu sabrı çoğalt.",
       "startMs": 40190,
-      "endMs": 51003,
+      "endMs": 50819,
+      "sentences": [
+        {
+          "text": "Allah’ım,",
+          "startMs": 40190,
+          "endMs": 42236,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bu gölgeyi,",
+          "startMs": 42716,
+          "endMs": 44996,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bu aileyi,",
+          "startMs": 45416,
+          "endMs": 47780,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bu sabrı çoğalt.",
+          "startMs": 48200,
+          "endMs": 50819,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Allah’ım",
-          "startMs": 40292,
-          "endMs": 41073,
+          "startMs": 40290,
+          "endMs": 41054,
           "speaker": "yusuf"
         },
         {
           "text": "bu",
-          "startMs": 42865,
-          "endMs": 43075,
+          "startMs": 42817,
+          "endMs": 43022,
           "speaker": "yusuf"
         },
         {
           "text": "gölgeyi",
-          "startMs": 43285,
-          "endMs": 43900,
+          "startMs": 43228,
+          "endMs": 43831,
           "speaker": "yusuf"
         },
         {
           "text": "bu",
-          "startMs": 45613,
-          "endMs": 45852,
+          "startMs": 45517,
+          "endMs": 45752,
           "speaker": "yusuf"
         },
         {
           "text": "aileyi",
-          "startMs": 46063,
-          "endMs": 46695,
+          "startMs": 45959,
+          "endMs": 46580,
           "speaker": "yusuf"
         },
         {
           "text": "bu",
-          "startMs": 48440,
-          "endMs": 48709,
+          "startMs": 48302,
+          "endMs": 48565,
           "speaker": "yusuf"
         },
         {
           "text": "sabrı",
-          "startMs": 48807,
-          "endMs": 49257,
+          "startMs": 48662,
+          "endMs": 49104,
           "speaker": "yusuf"
         },
         {
           "text": "çoğalt",
-          "startMs": 49257,
-          "endMs": 49708,
+          "startMs": 49104,
+          "endMs": 49547,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Uzakta, mahalle camisinde ezan okunuyordu. Yusuf hurmasını ısırdı. Tatlılık dilinde, şükür kalbindeydi.",
-      "startMs": 51553,
-      "endMs": 68373,
+      "startMs": 51369,
+      "endMs": 68189,
+      "sentences": [
+        {
+          "text": "Uzakta,",
+          "startMs": 51369,
+          "endMs": 53337,
+          "kind": "narration"
+        },
+        {
+          "text": "mahalle camisinde ezan okunuyordu.",
+          "startMs": 53757,
+          "endMs": 57765,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf hurmasını ısırdı.",
+          "startMs": 58585,
+          "endMs": 61561,
+          "kind": "narration"
+        },
+        {
+          "text": "Tatlılık dilinde,",
+          "startMs": 62381,
+          "endMs": 64805,
+          "kind": "narration"
+        },
+        {
+          "text": "şükür kalbindeydi.",
+          "startMs": 65225,
+          "endMs": 68129,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Uzakta",
-          "startMs": 51661,
-          "endMs": 52308,
+          "startMs": 51477,
+          "endMs": 52124,
           "speaker": "narrator"
         },
         {
           "text": "mahalle",
-          "startMs": 54049,
-          "endMs": 54593,
+          "startMs": 53865,
+          "endMs": 54409,
           "speaker": "narrator"
         },
         {
           "text": "camisinde",
-          "startMs": 54593,
-          "endMs": 55417,
+          "startMs": 54409,
+          "endMs": 55233,
           "speaker": "narrator"
         },
         {
           "text": "ezan",
-          "startMs": 55417,
-          "endMs": 55858,
+          "startMs": 55233,
+          "endMs": 55674,
           "speaker": "narrator"
         },
         {
           "text": "okunuyordu",
-          "startMs": 55873,
-          "endMs": 56696,
+          "startMs": 55689,
+          "endMs": 56512,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf",
-          "startMs": 58877,
-          "endMs": 59289,
+          "startMs": 58693,
+          "endMs": 59105,
           "speaker": "narrator"
         },
         {
           "text": "hurmasını",
-          "startMs": 59289,
-          "endMs": 59921,
+          "startMs": 59105,
+          "endMs": 59737,
           "speaker": "narrator"
         },
         {
           "text": "ısırdı",
-          "startMs": 59921,
-          "endMs": 60510,
+          "startMs": 59737,
+          "endMs": 60326,
           "speaker": "narrator"
         },
         {
           "text": "Tatlılık",
-          "startMs": 62673,
-          "endMs": 63232,
+          "startMs": 62489,
+          "endMs": 63048,
           "speaker": "narrator"
         },
         {
           "text": "dilinde",
-          "startMs": 63247,
-          "endMs": 63835,
+          "startMs": 63063,
+          "endMs": 63651,
           "speaker": "narrator"
         },
         {
           "text": "şükür",
-          "startMs": 65519,
-          "endMs": 65992,
+          "startMs": 65335,
+          "endMs": 65808,
           "speaker": "narrator"
         },
         {
           "text": "kalbindeydi",
-          "startMs": 65992,
-          "endMs": 67029,
+          "startMs": 65808,
+          "endMs": 66845,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

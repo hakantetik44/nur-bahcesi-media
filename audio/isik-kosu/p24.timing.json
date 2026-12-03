@@ -1,9 +1,11 @@
 {
   "pageNumber": 24,
-  "durationMs": 56352,
+  "durationMs": 56304,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Hafta sonu mahallede bir koşu düzenlendi. Yusuf çizginin gerisinde durup niyetini baştan, sessizce söyledi.",
       "startMs": 0,
       "endMs": 12304,
+      "sentences": [
+        {
+          "text": "Hafta sonu mahallede bir koşu düzenlendi.",
+          "startMs": 0,
+          "endMs": 4080,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf çizginin gerisinde durup niyetini baştan,",
+          "startMs": 4900,
+          "endMs": 9172,
+          "kind": "narration"
+        },
+        {
+          "text": "sessizce söyledi.",
+          "startMs": 9592,
+          "endMs": 12304,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Hafta",
@@ -97,6 +119,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -104,303 +133,406 @@
       "speaker": "yusuf",
       "text": "Allah rızası için temiz koşacağım.",
       "startMs": 12854,
-      "endMs": 17094,
+      "endMs": 17048,
+      "sentences": [
+        {
+          "text": "Allah rızası için temiz koşacağım.",
+          "startMs": 12854,
+          "endMs": 16988,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Allah",
-          "startMs": 12959,
-          "endMs": 13689,
+          "startMs": 12958,
+          "endMs": 13680,
           "speaker": "yusuf"
         },
         {
           "text": "rızası",
-          "startMs": 13689,
-          "endMs": 14262,
+          "startMs": 13680,
+          "endMs": 14246,
           "speaker": "yusuf"
         },
         {
           "text": "için",
-          "startMs": 14262,
-          "endMs": 14576,
+          "startMs": 14246,
+          "endMs": 14557,
           "speaker": "yusuf"
         },
         {
           "text": "temiz",
-          "startMs": 14591,
-          "endMs": 14962,
+          "startMs": 14572,
+          "endMs": 14939,
           "speaker": "yusuf"
         },
         {
           "text": "koşacağım",
-          "startMs": 14962,
-          "endMs": 15721,
+          "startMs": 14939,
+          "endMs": 15690,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Yarış başlayınca Yusuf temposunu tuttu. Birini geçerken yine dirseklerini içeride tuttu, boşluk bekledi. Bitiş çizgisini ikinci geçti.",
-      "startMs": 17644,
-      "endMs": 34080,
+      "startMs": 17598,
+      "endMs": 34034,
+      "sentences": [
+        {
+          "text": "Yarış başlayınca Yusuf temposunu tuttu.",
+          "startMs": 17598,
+          "endMs": 21582,
+          "kind": "narration"
+        },
+        {
+          "text": "Birini geçerken yine dirseklerini içeride tuttu,",
+          "startMs": 22402,
+          "endMs": 26938,
+          "kind": "narration"
+        },
+        {
+          "text": "boşluk bekledi.",
+          "startMs": 27358,
+          "endMs": 29758,
+          "kind": "narration"
+        },
+        {
+          "text": "Bitiş çizgisini ikinci geçti.",
+          "startMs": 30578,
+          "endMs": 34034,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yarış",
-          "startMs": 17752,
-          "endMs": 18179,
+          "startMs": 17706,
+          "endMs": 18133,
           "speaker": "narrator"
         },
         {
           "text": "başlayınca",
-          "startMs": 18179,
-          "endMs": 18885,
+          "startMs": 18133,
+          "endMs": 18839,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf",
-          "startMs": 18885,
-          "endMs": 19282,
+          "startMs": 18839,
+          "endMs": 19236,
           "speaker": "narrator"
         },
         {
           "text": "temposunu",
-          "startMs": 19282,
-          "endMs": 19944,
+          "startMs": 19236,
+          "endMs": 19898,
           "speaker": "narrator"
         },
         {
           "text": "tuttu",
-          "startMs": 19944,
-          "endMs": 20414,
+          "startMs": 19898,
+          "endMs": 20368,
           "speaker": "narrator"
         },
         {
           "text": "Birini",
-          "startMs": 22556,
-          "endMs": 22939,
+          "startMs": 22510,
+          "endMs": 22893,
           "speaker": "narrator"
         },
         {
           "text": "geçerken",
-          "startMs": 22939,
-          "endMs": 23645,
+          "startMs": 22893,
+          "endMs": 23599,
           "speaker": "narrator"
         },
         {
           "text": "yine",
-          "startMs": 23645,
-          "endMs": 23953,
+          "startMs": 23599,
+          "endMs": 23907,
           "speaker": "narrator"
         },
         {
           "text": "dirseklerini",
-          "startMs": 23953,
-          "endMs": 24689,
+          "startMs": 23907,
+          "endMs": 24643,
           "speaker": "narrator"
         },
         {
           "text": "içeride",
-          "startMs": 24689,
-          "endMs": 25159,
+          "startMs": 24643,
+          "endMs": 25113,
           "speaker": "narrator"
         },
         {
           "text": "tuttu",
-          "startMs": 25159,
-          "endMs": 25645,
+          "startMs": 25113,
+          "endMs": 25599,
           "speaker": "narrator"
         },
         {
           "text": "boşluk",
-          "startMs": 27512,
-          "endMs": 27968,
+          "startMs": 27466,
+          "endMs": 27922,
           "speaker": "narrator"
         },
         {
           "text": "bekledi",
-          "startMs": 27968,
-          "endMs": 28586,
+          "startMs": 27922,
+          "endMs": 28540,
           "speaker": "narrator"
         },
         {
           "text": "Bitiş",
-          "startMs": 30732,
-          "endMs": 31129,
+          "startMs": 30686,
+          "endMs": 31083,
           "speaker": "narrator"
         },
         {
           "text": "çizgisini",
-          "startMs": 31129,
-          "endMs": 31835,
+          "startMs": 31083,
+          "endMs": 31789,
           "speaker": "narrator"
         },
         {
           "text": "ikinci",
-          "startMs": 31835,
-          "endMs": 32306,
+          "startMs": 31789,
+          "endMs": 32260,
           "speaker": "narrator"
         },
         {
           "text": "geçti",
-          "startMs": 32306,
-          "endMs": 32850,
+          "startMs": 32260,
+          "endMs": 32804,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Ve bu sefer içi boş değildi! İkinciliği kimsenin hakkından çalmadan gelmişti.",
-      "startMs": 34320,
-      "endMs": 42936,
+      "startMs": 34274,
+      "endMs": 42890,
+      "sentences": [
+        {
+          "text": "Ve bu sefer içi boş değildi!",
+          "startMs": 34274,
+          "endMs": 37514,
+          "kind": "narration"
+        },
+        {
+          "text": "İkinciliği kimsenin hakkından çalmadan gelmişti.",
+          "startMs": 38234,
+          "endMs": 42890,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ve",
-          "startMs": 34428,
-          "endMs": 34619,
+          "startMs": 34382,
+          "endMs": 34573,
           "speaker": "narrator"
         },
         {
           "text": "bu",
-          "startMs": 34620,
-          "endMs": 34781,
+          "startMs": 34574,
+          "endMs": 34735,
           "speaker": "narrator"
         },
         {
           "text": "sefer",
-          "startMs": 34781,
-          "endMs": 35222,
+          "startMs": 34735,
+          "endMs": 35176,
           "speaker": "narrator"
         },
         {
           "text": "içi",
-          "startMs": 35222,
-          "endMs": 35458,
+          "startMs": 35176,
+          "endMs": 35412,
           "speaker": "narrator"
         },
         {
           "text": "boş",
-          "startMs": 35458,
-          "endMs": 35767,
+          "startMs": 35412,
+          "endMs": 35721,
           "speaker": "narrator"
         },
         {
           "text": "değildi",
-          "startMs": 35767,
-          "endMs": 36325,
+          "startMs": 35721,
+          "endMs": 36279,
           "speaker": "narrator"
         },
         {
           "text": "İkinciliği",
-          "startMs": 38388,
-          "endMs": 38991,
+          "startMs": 38342,
+          "endMs": 38945,
           "speaker": "narrator"
         },
         {
           "text": "kimsenin",
-          "startMs": 39021,
-          "endMs": 39638,
+          "startMs": 38975,
+          "endMs": 39592,
           "speaker": "narrator"
         },
         {
           "text": "hakkından",
-          "startMs": 39638,
-          "endMs": 40315,
+          "startMs": 39592,
+          "endMs": 40269,
           "speaker": "narrator"
         },
         {
           "text": "çalmadan",
-          "startMs": 40315,
-          "endMs": 40932,
+          "startMs": 40269,
+          "endMs": 40886,
           "speaker": "narrator"
         },
         {
           "text": "gelmişti",
-          "startMs": 40932,
-          "endMs": 41697,
+          "startMs": 40886,
+          "endMs": 41651,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Dedi, terden sırılsıklam olmuşken. Şükür, alnındaki teri serinleten bir rüzgâr gibiydi.",
-      "startMs": 43176,
-      "endMs": 56296,
+      "startMs": 43130,
+      "endMs": 56250,
+      "sentences": [
+        {
+          "text": "Dedi,",
+          "startMs": 43130,
+          "endMs": 45002,
+          "kind": "narration"
+        },
+        {
+          "text": "terden sırılsıklam olmuşken.",
+          "startMs": 45422,
+          "endMs": 48830,
+          "kind": "narration"
+        },
+        {
+          "text": "Şükür,",
+          "startMs": 49650,
+          "endMs": 51546,
+          "kind": "narration"
+        },
+        {
+          "text": "alnındaki teri serinleten bir rüzgâr gibiydi.",
+          "startMs": 52026,
+          "endMs": 56250,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dedi",
-          "startMs": 43284,
-          "endMs": 43696,
+          "startMs": 43238,
+          "endMs": 43650,
           "speaker": "narrator"
         },
         {
           "text": "terden",
-          "startMs": 45576,
-          "endMs": 46135,
+          "startMs": 45530,
+          "endMs": 46089,
           "speaker": "narrator"
         },
         {
           "text": "sırılsıklam",
-          "startMs": 46135,
-          "endMs": 46915,
+          "startMs": 46089,
+          "endMs": 46869,
           "speaker": "narrator"
         },
         {
           "text": "olmuşken",
-          "startMs": 46929,
-          "endMs": 47665,
+          "startMs": 46883,
+          "endMs": 47619,
           "speaker": "narrator"
         },
         {
           "text": "Şükür",
-          "startMs": 49806,
-          "endMs": 50370,
+          "startMs": 49760,
+          "endMs": 50324,
           "speaker": "narrator"
         },
         {
           "text": "alnındaki",
-          "startMs": 52180,
-          "endMs": 52783,
+          "startMs": 52134,
+          "endMs": 52737,
           "speaker": "narrator"
         },
         {
           "text": "teri",
-          "startMs": 52783,
-          "endMs": 53077,
+          "startMs": 52737,
+          "endMs": 53031,
           "speaker": "narrator"
         },
         {
           "text": "serinleten",
-          "startMs": 53077,
-          "endMs": 53842,
+          "startMs": 53031,
+          "endMs": 53796,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 53842,
-          "endMs": 53989,
+          "startMs": 53796,
+          "endMs": 53943,
           "speaker": "narrator"
         },
         {
           "text": "rüzgâr",
-          "startMs": 53989,
-          "endMs": 54504,
+          "startMs": 53943,
+          "endMs": 54458,
           "speaker": "narrator"
         },
         {
           "text": "gibiydi",
-          "startMs": 54504,
-          "endMs": 55063,
+          "startMs": 54458,
+          "endMs": 55017,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

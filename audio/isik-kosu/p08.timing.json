@@ -1,9 +1,11 @@
 {
   "pageNumber": 8,
-  "durationMs": 84192,
+  "durationMs": 84096,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Koşu gününden bir gece önce dedesi onu yanına çağırdı. Sesini alçaltmıştı. Önemli bir şey söyleyeceği belliydi.",
       "startMs": 0,
       "endMs": 13016,
+      "sentences": [
+        {
+          "text": "Koşu gününden bir gece önce dedesi onu yanına çağırdı.",
+          "startMs": 0,
+          "endMs": 4968,
+          "kind": "narration"
+        },
+        {
+          "text": "Sesini alçaltmıştı.",
+          "startMs": 5788,
+          "endMs": 8620,
+          "kind": "narration"
+        },
+        {
+          "text": "Önemli bir şey söyleyeceği belliydi.",
+          "startMs": 9440,
+          "endMs": 13016,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Koşu",
@@ -109,6 +131,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -117,6 +146,38 @@
       "text": "Peygamberimiz buyurur: Ameller niyetlere göredir. Yarın birincilik niyetin bir kardeşini ezme niyetine dönüşmesin. Niyetini temizle, sonra koş.",
       "startMs": 13566,
       "endMs": 34506,
+      "sentences": [
+        {
+          "text": "Peygamberimiz buyurur:",
+          "startMs": 13566,
+          "endMs": 16830,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ameller niyetlere göredir.",
+          "startMs": 17350,
+          "endMs": 21022,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yarın birincilik niyetin bir kardeşini ezme niyetine dönüşmesin.",
+          "startMs": 21842,
+          "endMs": 27938,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Niyetini temizle,",
+          "startMs": 28758,
+          "endMs": 31614,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sonra koş.",
+          "startMs": 32034,
+          "endMs": 34506,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Peygamberimiz",
@@ -221,6 +282,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -228,349 +296,461 @@
       "speaker": "yusuf",
       "text": "Niyetim: bütün gücümü vermek ama kimseyi ezmemek.",
       "startMs": 35056,
-      "endMs": 42278,
+      "endMs": 42188,
+      "sentences": [
+        {
+          "text": "Niyetim:",
+          "startMs": 35056,
+          "endMs": 37102,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bütün gücümü vermek ama kimseyi ezmemek.",
+          "startMs": 37622,
+          "endMs": 42188,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Niyetim",
-          "startMs": 35158,
-          "endMs": 35841,
+          "startMs": 35156,
+          "endMs": 35824,
           "speaker": "yusuf"
         },
         {
           "text": "bütün",
-          "startMs": 37773,
-          "endMs": 38404,
+          "startMs": 37726,
+          "endMs": 38351,
           "speaker": "yusuf"
         },
         {
           "text": "gücümü",
-          "startMs": 38419,
-          "endMs": 38878,
+          "startMs": 38366,
+          "endMs": 38820,
           "speaker": "yusuf"
         },
         {
           "text": "vermek",
-          "startMs": 38878,
-          "endMs": 39408,
+          "startMs": 38820,
+          "endMs": 39346,
           "speaker": "yusuf"
         },
         {
           "text": "ama",
-          "startMs": 39494,
-          "endMs": 39766,
+          "startMs": 39431,
+          "endMs": 39700,
           "speaker": "yusuf"
         },
         {
           "text": "kimseyi",
-          "startMs": 39766,
-          "endMs": 40311,
+          "startMs": 39700,
+          "endMs": 40240,
           "speaker": "yusuf"
         },
         {
           "text": "ezmemek",
-          "startMs": 40311,
-          "endMs": 40929,
+          "startMs": 40240,
+          "endMs": 40851,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Dedesi memnun bir şekilde başını salladı. Sonra ikisi birlikte, gösterişsiz ve saygıyla, kısa bir salavat getirdiler.",
-      "startMs": 42828,
-      "endMs": 57976,
+      "startMs": 42738,
+      "endMs": 57886,
+      "sentences": [
+        {
+          "text": "Dedesi memnun bir şekilde başını salladı.",
+          "startMs": 42738,
+          "endMs": 46794,
+          "kind": "narration"
+        },
+        {
+          "text": "Sonra ikisi birlikte,",
+          "startMs": 47614,
+          "endMs": 50566,
+          "kind": "narration"
+        },
+        {
+          "text": "gösterişsiz ve saygıyla,",
+          "startMs": 50986,
+          "endMs": 54226,
+          "kind": "narration"
+        },
+        {
+          "text": "kısa bir salavat getirdiler.",
+          "startMs": 54646,
+          "endMs": 57886,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dedesi",
-          "startMs": 42936,
-          "endMs": 43436,
+          "startMs": 42846,
+          "endMs": 43346,
           "speaker": "narrator"
         },
         {
           "text": "memnun",
-          "startMs": 43436,
-          "endMs": 43877,
+          "startMs": 43346,
+          "endMs": 43787,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 43878,
-          "endMs": 44010,
+          "startMs": 43788,
+          "endMs": 43920,
           "speaker": "narrator"
         },
         {
           "text": "şekilde",
-          "startMs": 44010,
-          "endMs": 44554,
+          "startMs": 43920,
+          "endMs": 44464,
           "speaker": "narrator"
         },
         {
           "text": "başını",
-          "startMs": 44554,
-          "endMs": 44966,
+          "startMs": 44464,
+          "endMs": 44876,
           "speaker": "narrator"
         },
         {
           "text": "salladı",
-          "startMs": 44966,
-          "endMs": 45613,
+          "startMs": 44876,
+          "endMs": 45523,
           "speaker": "narrator"
         },
         {
           "text": "Sonra",
-          "startMs": 47812,
-          "endMs": 48312,
+          "startMs": 47722,
+          "endMs": 48222,
           "speaker": "narrator"
         },
         {
           "text": "ikisi",
-          "startMs": 48327,
-          "endMs": 48798,
+          "startMs": 48237,
+          "endMs": 48708,
           "speaker": "narrator"
         },
         {
           "text": "birlikte",
-          "startMs": 48798,
-          "endMs": 49401,
+          "startMs": 48708,
+          "endMs": 49311,
           "speaker": "narrator"
         },
         {
           "text": "gösterişsiz",
-          "startMs": 51184,
-          "endMs": 52140,
+          "startMs": 51094,
+          "endMs": 52050,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 52140,
-          "endMs": 52302,
+          "startMs": 52050,
+          "endMs": 52212,
           "speaker": "narrator"
         },
         {
           "text": "saygıyla",
-          "startMs": 52302,
-          "endMs": 53037,
+          "startMs": 52212,
+          "endMs": 52947,
           "speaker": "narrator"
         },
         {
           "text": "kısa",
-          "startMs": 54844,
-          "endMs": 55153,
+          "startMs": 54754,
+          "endMs": 55063,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 55168,
-          "endMs": 55388,
+          "startMs": 55078,
+          "endMs": 55298,
           "speaker": "narrator"
         },
         {
           "text": "salavat",
-          "startMs": 55388,
-          "endMs": 55933,
+          "startMs": 55298,
+          "endMs": 55843,
           "speaker": "narrator"
         },
         {
           "text": "getirdiler",
-          "startMs": 55933,
-          "endMs": 56741,
+          "startMs": 55843,
+          "endMs": 56651,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Yusuf salavatı söylerken içinin yumuşadığını hissetti. Hırsın sivri uçları sanki biraz yontulmuştu.",
-      "startMs": 58216,
-      "endMs": 68348,
+      "startMs": 58126,
+      "endMs": 68258,
+      "sentences": [
+        {
+          "text": "Yusuf salavatı söylerken içinin yumuşadığını hissetti.",
+          "startMs": 58126,
+          "endMs": 62926,
+          "kind": "narration"
+        },
+        {
+          "text": "Hırsın sivri uçları sanki biraz yontulmuştu.",
+          "startMs": 63746,
+          "endMs": 68258,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
-          "startMs": 58324,
-          "endMs": 58692,
+          "startMs": 58234,
+          "endMs": 58602,
           "speaker": "narrator"
         },
         {
           "text": "salavatı",
-          "startMs": 58692,
-          "endMs": 59221,
+          "startMs": 58602,
+          "endMs": 59131,
           "speaker": "narrator"
         },
         {
           "text": "söylerken",
-          "startMs": 59221,
-          "endMs": 59957,
+          "startMs": 59131,
+          "endMs": 59867,
           "speaker": "narrator"
         },
         {
           "text": "içinin",
-          "startMs": 59957,
-          "endMs": 60354,
+          "startMs": 59867,
+          "endMs": 60264,
           "speaker": "narrator"
         },
         {
           "text": "yumuşadığını",
-          "startMs": 60354,
-          "endMs": 61074,
+          "startMs": 60264,
+          "endMs": 60984,
           "speaker": "narrator"
         },
         {
           "text": "hissetti",
-          "startMs": 61074,
-          "endMs": 61765,
+          "startMs": 60984,
+          "endMs": 61675,
           "speaker": "narrator"
         },
         {
           "text": "Hırsın",
-          "startMs": 63944,
-          "endMs": 64415,
+          "startMs": 63854,
+          "endMs": 64325,
           "speaker": "narrator"
         },
         {
           "text": "sivri",
-          "startMs": 64415,
-          "endMs": 64827,
+          "startMs": 64325,
+          "endMs": 64737,
           "speaker": "narrator"
         },
         {
           "text": "uçları",
-          "startMs": 64827,
-          "endMs": 65341,
+          "startMs": 64737,
+          "endMs": 65251,
           "speaker": "narrator"
         },
         {
           "text": "sanki",
-          "startMs": 65341,
-          "endMs": 65827,
+          "startMs": 65251,
+          "endMs": 65737,
           "speaker": "narrator"
         },
         {
           "text": "biraz",
-          "startMs": 65827,
-          "endMs": 66253,
+          "startMs": 65737,
+          "endMs": 66163,
           "speaker": "narrator"
         },
         {
           "text": "yontulmuştu",
-          "startMs": 66253,
-          "endMs": 67150,
+          "startMs": 66163,
+          "endMs": 67060,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Allahümme salli alâ Muhammedin ve alâ âli Muhammed.",
-      "startMs": 69548,
-      "endMs": 75500,
+      "startMs": 69458,
+      "endMs": 75410,
+      "sentences": [
+        {
+          "text": "Allahümme salli alâ Muhammedin ve alâ âli Muhammed.",
+          "startMs": 69458,
+          "endMs": 75410,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Allahümme",
-          "startMs": 69660,
-          "endMs": 70301,
+          "startMs": 69570,
+          "endMs": 70211,
           "speaker": "narrator"
         },
         {
           "text": "salli",
-          "startMs": 70301,
-          "endMs": 70754,
+          "startMs": 70211,
+          "endMs": 70664,
           "speaker": "narrator"
         },
         {
           "text": "alâ",
-          "startMs": 70769,
-          "endMs": 71363,
+          "startMs": 70679,
+          "endMs": 71273,
           "speaker": "narrator"
         },
         {
           "text": "Muhammedin",
-          "startMs": 71379,
-          "endMs": 72191,
+          "startMs": 71289,
+          "endMs": 72101,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 72207,
-          "endMs": 72410,
+          "startMs": 72117,
+          "endMs": 72320,
           "speaker": "narrator"
         },
         {
           "text": "alâ",
-          "startMs": 72441,
-          "endMs": 73082,
+          "startMs": 72351,
+          "endMs": 72992,
           "speaker": "narrator"
         },
         {
           "text": "âli",
-          "startMs": 73113,
-          "endMs": 73348,
+          "startMs": 73023,
+          "endMs": 73258,
           "speaker": "narrator"
         },
         {
           "text": "Muhammed",
-          "startMs": 73348,
-          "endMs": 74051,
+          "startMs": 73258,
+          "endMs": 73961,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
     {
       "speaker": "narrator",
       "text": "Allah’ım! Muhammed’e ve Muhammed’in âline salât eyle.",
-      "startMs": 76700,
-      "endMs": 84128,
+      "startMs": 76610,
+      "endMs": 84038,
+      "sentences": [
+        {
+          "text": "Allah’ım!",
+          "startMs": 76610,
+          "endMs": 78770,
+          "kind": "narration"
+        },
+        {
+          "text": "Muhammed’e ve Muhammed’in âline salât eyle.",
+          "startMs": 79550,
+          "endMs": 84038,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Allah’ım",
-          "startMs": 76815,
-          "endMs": 77457,
+          "startMs": 76725,
+          "endMs": 77367,
           "speaker": "narrator"
         },
         {
           "text": "Muhammed’e",
-          "startMs": 79752,
-          "endMs": 80533,
+          "startMs": 79662,
+          "endMs": 80443,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 80533,
-          "endMs": 80736,
+          "startMs": 80443,
+          "endMs": 80646,
           "speaker": "narrator"
         },
         {
           "text": "Muhammed’in",
-          "startMs": 80736,
-          "endMs": 81518,
+          "startMs": 80646,
+          "endMs": 81428,
           "speaker": "narrator"
         },
         {
           "text": "âline",
-          "startMs": 81533,
-          "endMs": 81908,
+          "startMs": 81443,
+          "endMs": 81818,
           "speaker": "narrator"
         },
         {
           "text": "salât",
-          "startMs": 81908,
-          "endMs": 82330,
+          "startMs": 81818,
+          "endMs": 82240,
           "speaker": "narrator"
         },
         {
           "text": "eyle",
-          "startMs": 82346,
-          "endMs": 82799,
+          "startMs": 82256,
+          "endMs": 82709,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

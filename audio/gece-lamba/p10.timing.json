@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Elif tam gözlerini kapatacakken koridordan bir ses gelmiş: \"Tıp… tıp… tıp…\" Elif yerinden sıçramış.",
       "startMs": 0,
       "endMs": 17592,
+      "sentences": [
+        {
+          "text": "Elif tam gözlerini kapatacakken koridordan bir ses gelmiş:",
+          "startMs": 0,
+          "endMs": 5784,
+          "kind": "narration"
+        },
+        {
+          "text": "\"Tıp…",
+          "startMs": 6304,
+          "endMs": 8176,
+          "kind": "narration"
+        },
+        {
+          "text": "tıp…",
+          "startMs": 9476,
+          "endMs": 11348,
+          "kind": "narration"
+        },
+        {
+          "text": "tıp…\" Elif yerinden sıçramış.",
+          "startMs": 12648,
+          "endMs": 17592,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -97,6 +125,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -104,7 +139,21 @@
       "speaker": "elif",
       "text": "Ninecim! Bu ne?",
       "startMs": 18142,
-      "endMs": 22640,
+      "endMs": 22641,
+      "sentences": [
+        {
+          "text": "Ninecim!",
+          "startMs": 18142,
+          "endMs": 20011,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bu ne?",
+          "startMs": 20731,
+          "endMs": 22561,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ninecim",
@@ -121,350 +170,485 @@
         {
           "text": "ne",
           "startMs": 21024,
-          "endMs": 21268,
+          "endMs": 21269,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "nine",
       "text": "Gel, bu sesin de adını koyalım. Bu Dolap Amca değil. Bu… Musluk Hanım. Contası yorulmuş da ağlıyor. Yarın baban ona bakar.",
-      "startMs": 23190,
-      "endMs": 46742,
+      "startMs": 23191,
+      "endMs": 46743,
+      "sentences": [
+        {
+          "text": "Gel,",
+          "startMs": 23191,
+          "endMs": 25063,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bu sesin de adını koyalım.",
+          "startMs": 25483,
+          "endMs": 28675,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bu Dolap Amca değil.",
+          "startMs": 29495,
+          "endMs": 32375,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bu…",
+          "startMs": 33195,
+          "endMs": 35067,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Musluk Hanım.",
+          "startMs": 36367,
+          "endMs": 38671,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Contası yorulmuş da ağlıyor.",
+          "startMs": 39491,
+          "endMs": 42875,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yarın baban ona bakar.",
+          "startMs": 43695,
+          "endMs": 46743,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Gel",
-          "startMs": 23299,
-          "endMs": 23745,
+          "startMs": 23300,
+          "endMs": 23746,
           "speaker": "nine"
         },
         {
           "text": "bu",
-          "startMs": 25591,
-          "endMs": 25784,
+          "startMs": 25592,
+          "endMs": 25785,
           "speaker": "nine"
         },
         {
           "text": "sesin",
-          "startMs": 25784,
-          "endMs": 26216,
+          "startMs": 25785,
+          "endMs": 26217,
           "speaker": "nine"
         },
         {
           "text": "de",
-          "startMs": 26216,
-          "endMs": 26380,
+          "startMs": 26217,
+          "endMs": 26381,
           "speaker": "nine"
         },
         {
           "text": "adını",
-          "startMs": 26395,
-          "endMs": 26796,
+          "startMs": 26396,
+          "endMs": 26797,
           "speaker": "nine"
         },
         {
           "text": "koyalım",
-          "startMs": 26796,
-          "endMs": 27347,
+          "startMs": 26797,
+          "endMs": 27348,
           "speaker": "nine"
         },
         {
           "text": "Bu",
-          "startMs": 29603,
-          "endMs": 29796,
+          "startMs": 29604,
+          "endMs": 29797,
           "speaker": "nine"
         },
         {
           "text": "Dolap",
-          "startMs": 29796,
-          "endMs": 30183,
+          "startMs": 29797,
+          "endMs": 30184,
           "speaker": "nine"
         },
         {
           "text": "Amca",
-          "startMs": 30258,
-          "endMs": 30674,
+          "startMs": 30259,
+          "endMs": 30675,
           "speaker": "nine"
         },
         {
           "text": "değil",
-          "startMs": 30674,
-          "endMs": 31151,
+          "startMs": 30675,
+          "endMs": 31152,
           "speaker": "nine"
         },
         {
           "text": "Bu",
-          "startMs": 33308,
-          "endMs": 33580,
+          "startMs": 33309,
+          "endMs": 33581,
           "speaker": "nine"
         },
         {
           "text": "Musluk",
-          "startMs": 36475,
-          "endMs": 36936,
+          "startMs": 36476,
+          "endMs": 36937,
           "speaker": "nine"
         },
         {
           "text": "Hanım",
-          "startMs": 36951,
-          "endMs": 37368,
+          "startMs": 36952,
+          "endMs": 37369,
           "speaker": "nine"
         },
         {
           "text": "Contası",
-          "startMs": 39599,
-          "endMs": 40194,
+          "startMs": 39600,
+          "endMs": 40195,
           "speaker": "nine"
         },
         {
           "text": "yorulmuş",
-          "startMs": 40194,
-          "endMs": 40790,
+          "startMs": 40195,
+          "endMs": 40791,
           "speaker": "nine"
         },
         {
           "text": "da",
-          "startMs": 40790,
-          "endMs": 40923,
+          "startMs": 40791,
+          "endMs": 40924,
           "speaker": "nine"
         },
         {
           "text": "ağlıyor",
-          "startMs": 40923,
-          "endMs": 41593,
+          "startMs": 40924,
+          "endMs": 41594,
           "speaker": "nine"
         },
         {
           "text": "Yarın",
-          "startMs": 43803,
-          "endMs": 44175,
+          "startMs": 43804,
+          "endMs": 44176,
           "speaker": "nine"
         },
         {
           "text": "baban",
-          "startMs": 44175,
-          "endMs": 44621,
+          "startMs": 44176,
+          "endMs": 44622,
           "speaker": "nine"
         },
         {
           "text": "ona",
-          "startMs": 44651,
-          "endMs": 44904,
+          "startMs": 44652,
+          "endMs": 44905,
           "speaker": "nine"
         },
         {
           "text": "bakar",
-          "startMs": 44904,
-          "endMs": 45395,
+          "startMs": 44905,
+          "endMs": 45396,
           "speaker": "nine"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "elder_female",
+      "voiceSettings": {
+        "rate": "-16%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Elif kahkahayı basmış. Yarı korku, yarı gülme karışık bir kahkahaymış bu.",
-      "startMs": 47292,
-      "endMs": 58660,
+      "startMs": 47293,
+      "endMs": 58661,
+      "sentences": [
+        {
+          "text": "Elif kahkahayı basmış.",
+          "startMs": 47293,
+          "endMs": 50653,
+          "kind": "narration"
+        },
+        {
+          "text": "Yarı korku,",
+          "startMs": 51473,
+          "endMs": 53993,
+          "kind": "narration"
+        },
+        {
+          "text": "yarı gülme karışık bir kahkahaymış bu.",
+          "startMs": 54413,
+          "endMs": 58661,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
-          "startMs": 47400,
-          "endMs": 47944,
+          "startMs": 47401,
+          "endMs": 47945,
           "speaker": "narrator"
         },
         {
           "text": "kahkahayı",
-          "startMs": 47944,
-          "endMs": 48621,
+          "startMs": 47945,
+          "endMs": 48622,
           "speaker": "narrator"
         },
         {
           "text": "basmış",
-          "startMs": 48621,
-          "endMs": 49312,
+          "startMs": 48622,
+          "endMs": 49313,
           "speaker": "narrator"
         },
         {
           "text": "Yarı",
-          "startMs": 51580,
-          "endMs": 52036,
+          "startMs": 51581,
+          "endMs": 52037,
           "speaker": "narrator"
         },
         {
           "text": "korku",
-          "startMs": 52036,
-          "endMs": 52580,
+          "startMs": 52037,
+          "endMs": 52581,
           "speaker": "narrator"
         },
         {
           "text": "yarı",
-          "startMs": 54520,
-          "endMs": 55006,
+          "startMs": 54521,
+          "endMs": 55007,
           "speaker": "narrator"
         },
         {
           "text": "gülme",
-          "startMs": 55006,
-          "endMs": 55388,
+          "startMs": 55007,
+          "endMs": 55389,
           "speaker": "narrator"
         },
         {
           "text": "karışık",
-          "startMs": 55388,
-          "endMs": 55888,
+          "startMs": 55389,
+          "endMs": 55889,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 55888,
-          "endMs": 56094,
+          "startMs": 55889,
+          "endMs": 56095,
           "speaker": "narrator"
         },
         {
           "text": "kahkahaymış",
-          "startMs": 56094,
-          "endMs": 57020,
+          "startMs": 56095,
+          "endMs": 57021,
           "speaker": "narrator"
         },
         {
           "text": "bu",
-          "startMs": 57020,
-          "endMs": 57241,
+          "startMs": 57021,
+          "endMs": 57242,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "elif",
       "text": "Musluk Hanım ağlamasın!",
-      "startMs": 59210,
-      "endMs": 61939,
+      "startMs": 59211,
+      "endMs": 61940,
+      "sentences": [
+        {
+          "text": "Musluk Hanım ağlamasın!",
+          "startMs": 59211,
+          "endMs": 61940,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Musluk",
-          "startMs": 59314,
-          "endMs": 59739,
+          "startMs": 59315,
+          "endMs": 59740,
           "speaker": "elif"
         },
         {
           "text": "Hanım",
-          "startMs": 59740,
-          "endMs": 60066,
+          "startMs": 59741,
+          "endMs": 60067,
           "speaker": "elif"
         },
         {
           "text": "ağlamasın",
-          "startMs": 60079,
-          "endMs": 60774,
+          "startMs": 60080,
+          "endMs": 60775,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "nine",
       "text": "İşte kıssa böyle işler, kuzum. Karanlığı yok etmez ama okunur hâle getirir. Okuduğun şeyden korkmazsın.",
-      "startMs": 62489,
-      "endMs": 77317,
+      "startMs": 62490,
+      "endMs": 77318,
+      "sentences": [
+        {
+          "text": "İşte kıssa böyle işler,",
+          "startMs": 62490,
+          "endMs": 65658,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 66078,
+          "endMs": 67974,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Karanlığı yok etmez ama okunur hâle getirir.",
+          "startMs": 68794,
+          "endMs": 73138,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Okuduğun şeyden korkmazsın.",
+          "startMs": 73958,
+          "endMs": 77318,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İşte",
-          "startMs": 62598,
-          "endMs": 62985,
+          "startMs": 62599,
+          "endMs": 62986,
           "speaker": "nine"
         },
         {
           "text": "kıssa",
-          "startMs": 63000,
-          "endMs": 63431,
+          "startMs": 63001,
+          "endMs": 63432,
           "speaker": "nine"
         },
         {
           "text": "böyle",
-          "startMs": 63431,
-          "endMs": 63818,
+          "startMs": 63432,
+          "endMs": 63819,
           "speaker": "nine"
         },
         {
           "text": "işler",
-          "startMs": 63818,
-          "endMs": 64384,
+          "startMs": 63819,
+          "endMs": 64385,
           "speaker": "nine"
         },
         {
           "text": "kuzum",
-          "startMs": 66186,
-          "endMs": 66692,
+          "startMs": 66187,
+          "endMs": 66693,
           "speaker": "nine"
         },
         {
           "text": "Karanlığı",
-          "startMs": 68902,
-          "endMs": 69512,
+          "startMs": 68903,
+          "endMs": 69513,
           "speaker": "nine"
         },
         {
           "text": "yok",
-          "startMs": 69527,
-          "endMs": 69780,
+          "startMs": 69528,
+          "endMs": 69781,
           "speaker": "nine"
         },
         {
           "text": "etmez",
-          "startMs": 69780,
-          "endMs": 70256,
+          "startMs": 69781,
+          "endMs": 70257,
           "speaker": "nine"
         },
         {
           "text": "ama",
-          "startMs": 70331,
-          "endMs": 70569,
+          "startMs": 70332,
+          "endMs": 70570,
           "speaker": "nine"
         },
         {
           "text": "okunur",
-          "startMs": 70569,
-          "endMs": 70985,
+          "startMs": 70570,
+          "endMs": 70986,
           "speaker": "nine"
         },
         {
           "text": "hâle",
-          "startMs": 70985,
-          "endMs": 71298,
+          "startMs": 70986,
+          "endMs": 71299,
           "speaker": "nine"
         },
         {
           "text": "getirir",
-          "startMs": 71298,
-          "endMs": 71878,
+          "startMs": 71299,
+          "endMs": 71879,
           "speaker": "nine"
         },
         {
           "text": "Okuduğun",
-          "startMs": 74066,
-          "endMs": 74617,
+          "startMs": 74067,
+          "endMs": 74618,
           "speaker": "nine"
         },
         {
           "text": "şeyden",
-          "startMs": 74617,
-          "endMs": 75182,
+          "startMs": 74618,
+          "endMs": 75183,
           "speaker": "nine"
         },
         {
           "text": "korkmazsın",
-          "startMs": 75182,
-          "endMs": 76045,
+          "startMs": 75183,
+          "endMs": 76046,
           "speaker": "nine"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "elder_female",
+      "voiceSettings": {
+        "rate": "-16%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     }

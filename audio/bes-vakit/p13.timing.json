@@ -1,9 +1,11 @@
 {
   "pageNumber": 13,
-  "durationMs": 72864,
+  "durationMs": 72672,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Namazdan sonra kimse kalkmak istemedi. Babası sırtını ağacın gövdesine yasladı. Yusuf da başını onun dizine koydu, babası seccadeyi katlamak yerine bir ayet anlatmaya başladı.",
       "startMs": 0,
       "endMs": 19628,
+      "sentences": [
+        {
+          "text": "Namazdan sonra kimse kalkmak istemedi.",
+          "startMs": 0,
+          "endMs": 4080,
+          "kind": "narration"
+        },
+        {
+          "text": "Babası sırtını ağacın gövdesine yasladı.",
+          "startMs": 4900,
+          "endMs": 9172,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf da başını onun dizine koydu,",
+          "startMs": 9992,
+          "endMs": 13736,
+          "kind": "narration"
+        },
+        {
+          "text": "babası seccadeyi katlamak yerine bir ayet anlatmaya başladı.",
+          "startMs": 14156,
+          "endMs": 19628,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Namazdan",
@@ -157,6 +185,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -165,6 +200,14 @@
       "text": "Rabbimiz Tâhâ sûresinde Mûsâ aleyhisselâma şöyle buyuruyor:",
       "startMs": 20178,
       "endMs": 26082,
+      "sentences": [
+        {
+          "text": "Rabbimiz Tâhâ sûresinde Mûsâ aleyhisselâma şöyle buyuruyor:",
+          "startMs": 20178,
+          "endMs": 26082,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Rabbimiz",
@@ -209,6 +252,13 @@
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -217,6 +267,14 @@
       "text": "Beni anmak için namaz kıl.",
       "startMs": 26632,
       "endMs": 29848,
+      "sentences": [
+        {
+          "text": "Beni anmak için namaz kıl.",
+          "startMs": 26632,
+          "endMs": 29848,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Beni",
@@ -249,6 +307,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -257,6 +322,20 @@
       "text": "Yani namaz aceleyle bitirilecek bir iş değil. Allah'ı anmak için bir duruştur.",
       "startMs": 30398,
       "endMs": 39894,
+      "sentences": [
+        {
+          "text": "Yani namaz aceleyle bitirilecek bir iş değil.",
+          "startMs": 30398,
+          "endMs": 35150,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Allah'ı anmak için bir duruştur.",
+          "startMs": 35970,
+          "endMs": 39834,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yani",
@@ -331,6 +410,13 @@
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -338,241 +424,336 @@
       "speaker": "yusuf",
       "text": "Yani öğle, yemekten önce Allah'ı anma durağı mı?",
       "startMs": 40444,
-      "endMs": 47368,
+      "endMs": 47273,
+      "sentences": [
+        {
+          "text": "Yani öğle,",
+          "startMs": 40444,
+          "endMs": 42724,
+          "kind": "dialogue"
+        },
+        {
+          "text": "yemekten önce Allah'ı anma durağı mı?",
+          "startMs": 43144,
+          "endMs": 47133,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yani",
-          "startMs": 40547,
-          "endMs": 41218,
+          "startMs": 40545,
+          "endMs": 41202,
           "speaker": "yusuf"
         },
         {
           "text": "öğle",
-          "startMs": 41218,
-          "endMs": 41568,
+          "startMs": 41202,
+          "endMs": 41545,
           "speaker": "yusuf"
         },
         {
           "text": "yemekten",
-          "startMs": 43297,
-          "endMs": 44113,
+          "startMs": 43248,
+          "endMs": 44054,
           "speaker": "yusuf"
         },
         {
           "text": "önce",
-          "startMs": 44113,
-          "endMs": 44412,
+          "startMs": 44054,
+          "endMs": 44350,
           "speaker": "yusuf"
         },
         {
           "text": "Allah'ı",
-          "startMs": 44412,
-          "endMs": 44942,
+          "startMs": 44350,
+          "endMs": 44873,
           "speaker": "yusuf"
         },
         {
           "text": "anma",
-          "startMs": 44942,
-          "endMs": 45313,
+          "startMs": 44873,
+          "endMs": 45240,
           "speaker": "yusuf"
         },
         {
           "text": "durağı",
-          "startMs": 45313,
-          "endMs": 45727,
+          "startMs": 45240,
+          "endMs": 45650,
           "speaker": "yusuf"
         },
         {
           "text": "mı",
-          "startMs": 45727,
-          "endMs": 45927,
+          "startMs": 45650,
+          "endMs": 45848,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Bir ceviz yaprağı süzülüp Yusuf'un defterinin üstüne kondu. Yusuf onu kitap ayracı yaptı ve yanına yazdı:",
-      "startMs": 47918,
-      "endMs": 58746,
+      "startMs": 47823,
+      "endMs": 58651,
+      "sentences": [
+        {
+          "text": "Bir ceviz yaprağı süzülüp Yusuf'un defterinin üstüne kondu.",
+          "startMs": 47823,
+          "endMs": 53199,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf onu kitap ayracı yaptı ve yanına yazdı:",
+          "startMs": 54019,
+          "endMs": 58651,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
-          "startMs": 48026,
-          "endMs": 48247,
+          "startMs": 47931,
+          "endMs": 48152,
           "speaker": "narrator"
         },
         {
           "text": "ceviz",
-          "startMs": 48247,
-          "endMs": 48659,
+          "startMs": 48152,
+          "endMs": 48564,
           "speaker": "narrator"
         },
         {
           "text": "yaprağı",
-          "startMs": 48659,
-          "endMs": 49188,
+          "startMs": 48564,
+          "endMs": 49093,
           "speaker": "narrator"
         },
         {
           "text": "süzülüp",
-          "startMs": 49188,
-          "endMs": 49673,
+          "startMs": 49093,
+          "endMs": 49578,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf'un",
-          "startMs": 49688,
-          "endMs": 50173,
+          "startMs": 49593,
+          "endMs": 50078,
           "speaker": "narrator"
         },
         {
           "text": "defterinin",
-          "startMs": 50173,
-          "endMs": 50806,
+          "startMs": 50078,
+          "endMs": 50711,
           "speaker": "narrator"
         },
         {
           "text": "üstüne",
-          "startMs": 50835,
-          "endMs": 51262,
+          "startMs": 50740,
+          "endMs": 51167,
           "speaker": "narrator"
         },
         {
           "text": "kondu",
-          "startMs": 51262,
-          "endMs": 51791,
+          "startMs": 51167,
+          "endMs": 51696,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf",
-          "startMs": 54222,
-          "endMs": 54663,
+          "startMs": 54127,
+          "endMs": 54568,
           "speaker": "narrator"
         },
         {
           "text": "onu",
-          "startMs": 54678,
-          "endMs": 54899,
+          "startMs": 54583,
+          "endMs": 54804,
           "speaker": "narrator"
         },
         {
           "text": "kitap",
-          "startMs": 54899,
-          "endMs": 55311,
+          "startMs": 54804,
+          "endMs": 55216,
           "speaker": "narrator"
         },
         {
           "text": "ayracı",
-          "startMs": 55340,
-          "endMs": 55855,
+          "startMs": 55245,
+          "endMs": 55760,
           "speaker": "narrator"
         },
         {
           "text": "yaptı",
-          "startMs": 55855,
-          "endMs": 56325,
+          "startMs": 55760,
+          "endMs": 56230,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 56355,
-          "endMs": 56546,
+          "startMs": 56260,
+          "endMs": 56451,
           "speaker": "narrator"
         },
         {
           "text": "yanına",
-          "startMs": 56546,
-          "endMs": 56958,
+          "startMs": 56451,
+          "endMs": 56863,
           "speaker": "narrator"
         },
         {
           "text": "yazdı",
-          "startMs": 56958,
-          "endMs": 57516,
+          "startMs": 56863,
+          "endMs": 57421,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "yusuf",
       "text": "Öğle: yükü bırakma yeri.",
-      "startMs": 59296,
-      "endMs": 64298,
+      "startMs": 59201,
+      "endMs": 64126,
+      "sentences": [
+        {
+          "text": "Öğle:",
+          "startMs": 59201,
+          "endMs": 61007,
+          "kind": "dialogue"
+        },
+        {
+          "text": "yükü bırakma yeri.",
+          "startMs": 61527,
+          "endMs": 64126,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Öğle",
-          "startMs": 59399,
-          "endMs": 59865,
+          "startMs": 59303,
+          "endMs": 59760,
           "speaker": "yusuf"
         },
         {
           "text": "yükü",
-          "startMs": 61758,
-          "endMs": 62195,
+          "startMs": 61629,
+          "endMs": 62058,
           "speaker": "yusuf"
         },
         {
           "text": "bırakma",
-          "startMs": 62195,
-          "endMs": 62688,
+          "startMs": 62058,
+          "endMs": 62543,
           "speaker": "yusuf"
         },
         {
           "text": "yeri",
-          "startMs": 62688,
-          "endMs": 63012,
+          "startMs": 62543,
+          "endMs": 62861,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Elhamdülillah.",
-      "startMs": 65498,
-      "endMs": 68246,
+      "startMs": 65326,
+      "endMs": 68074,
+      "sentences": [
+        {
+          "text": "Elhamdülillah.",
+          "startMs": 65326,
+          "endMs": 68014,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elhamdülillah",
-          "startMs": 65613,
-          "endMs": 66814,
+          "startMs": 65441,
+          "endMs": 66642,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
     {
       "speaker": "narrator",
       "text": "Hamd Allah’a mahsustur.",
-      "startMs": 69446,
-      "endMs": 72794,
+      "startMs": 69274,
+      "endMs": 72622,
+      "sentences": [
+        {
+          "text": "Hamd Allah’a mahsustur.",
+          "startMs": 69274,
+          "endMs": 72562,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Hamd",
-          "startMs": 69561,
-          "endMs": 69956,
+          "startMs": 69389,
+          "endMs": 69784,
           "speaker": "narrator"
         },
         {
           "text": "Allah’a",
-          "startMs": 69956,
-          "endMs": 70515,
+          "startMs": 69784,
+          "endMs": 70343,
           "speaker": "narrator"
         },
         {
           "text": "mahsustur",
-          "startMs": 70515,
-          "endMs": 71354,
+          "startMs": 70343,
+          "endMs": 71182,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

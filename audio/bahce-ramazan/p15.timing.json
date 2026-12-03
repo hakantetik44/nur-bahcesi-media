@@ -1,9 +1,11 @@
 {
   "pageNumber": 15,
-  "durationMs": 87936,
+  "durationMs": 87960,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "İftar yaklaşınca Aleyna dedesinin yanına gitmiş. Mutfaktan mis gibi çorba kokusu geliyormuş.",
       "startMs": 0,
       "endMs": 10588,
+      "sentences": [
+        {
+          "text": "İftar yaklaşınca Aleyna dedesinin yanına gitmiş.",
+          "startMs": 0,
+          "endMs": 5016,
+          "kind": "narration"
+        },
+        {
+          "text": "Mutfaktan mis gibi çorba kokusu geliyormuş.",
+          "startMs": 5836,
+          "endMs": 10588,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İftar",
@@ -85,6 +101,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -92,481 +115,648 @@
       "speaker": "aleyna",
       "text": "Dede, öğlene kadar oruç tutamadım. Başka bir oruç denesem? Mesela iftara kadar kimseye kırıcı söz söylememek.",
       "startMs": 11138,
-      "endMs": 26083,
+      "endMs": 26089,
+      "sentences": [
+        {
+          "text": "Dede,",
+          "startMs": 11138,
+          "endMs": 12965,
+          "kind": "dialogue"
+        },
+        {
+          "text": "öğlene kadar oruç tutamadım.",
+          "startMs": 13385,
+          "endMs": 16406,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Başka bir oruç denesem?",
+          "startMs": 17226,
+          "endMs": 20027,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Mesela iftara kadar kimseye kırıcı söz söylememek.",
+          "startMs": 20867,
+          "endMs": 26089,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Dede",
           "startMs": 11243,
-          "endMs": 11658,
+          "endMs": 11660,
           "speaker": "aleyna"
         },
         {
           "text": "öğlene",
-          "startMs": 13484,
-          "endMs": 13854,
+          "startMs": 13490,
+          "endMs": 13860,
           "speaker": "aleyna"
         },
         {
           "text": "kadar",
-          "startMs": 13854,
-          "endMs": 14224,
+          "startMs": 13860,
+          "endMs": 14230,
           "speaker": "aleyna"
         },
         {
           "text": "oruç",
-          "startMs": 14224,
-          "endMs": 14523,
+          "startMs": 14230,
+          "endMs": 14529,
           "speaker": "aleyna"
         },
         {
           "text": "tutamadım",
-          "startMs": 14566,
-          "endMs": 15164,
+          "startMs": 14572,
+          "endMs": 15170,
           "speaker": "aleyna"
         },
         {
           "text": "Başka",
-          "startMs": 17324,
-          "endMs": 17736,
+          "startMs": 17330,
+          "endMs": 17742,
           "speaker": "aleyna"
         },
         {
           "text": "bir",
-          "startMs": 17750,
-          "endMs": 17920,
+          "startMs": 17756,
+          "endMs": 17926,
           "speaker": "aleyna"
         },
         {
           "text": "oruç",
-          "startMs": 17920,
-          "endMs": 18189,
+          "startMs": 17926,
+          "endMs": 18195,
           "speaker": "aleyna"
         },
         {
           "text": "denesem",
-          "startMs": 18246,
-          "endMs": 18828,
+          "startMs": 18252,
+          "endMs": 18834,
           "speaker": "aleyna"
         },
         {
           "text": "Mesela",
-          "startMs": 20967,
-          "endMs": 21428,
+          "startMs": 20973,
+          "endMs": 21434,
           "speaker": "aleyna"
         },
         {
           "text": "iftara",
-          "startMs": 21443,
-          "endMs": 21875,
+          "startMs": 21449,
+          "endMs": 21881,
           "speaker": "aleyna"
         },
         {
           "text": "kadar",
-          "startMs": 21875,
-          "endMs": 22250,
+          "startMs": 21881,
+          "endMs": 22256,
           "speaker": "aleyna"
         },
         {
           "text": "kimseye",
-          "startMs": 22265,
-          "endMs": 22798,
+          "startMs": 22271,
+          "endMs": 22804,
           "speaker": "aleyna"
         },
         {
           "text": "kırıcı",
-          "startMs": 22812,
-          "endMs": 23215,
+          "startMs": 22818,
+          "endMs": 23221,
           "speaker": "aleyna"
         },
         {
           "text": "söz",
-          "startMs": 23215,
-          "endMs": 23490,
+          "startMs": 23221,
+          "endMs": 23496,
           "speaker": "aleyna"
         },
         {
           "text": "söylememek",
-          "startMs": 23490,
-          "endMs": 24182,
+          "startMs": 23496,
+          "endMs": 24188,
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "dede",
       "text": "Bu da bir oruçtur, evlâdım. Sahih haberde vardır: yalan sözü bırakmayanın yemeyi içmeyi bırakmasına Allah’ın ihtiyacı yoktur. Oruç dili de tutar. Sen dilini dene.",
-      "startMs": 26633,
-      "endMs": 51957,
+      "startMs": 26639,
+      "endMs": 51963,
+      "sentences": [
+        {
+          "text": "Bu da bir oruçtur,",
+          "startMs": 26639,
+          "endMs": 29639,
+          "kind": "dialogue"
+        },
+        {
+          "text": "evlâdım.",
+          "startMs": 30059,
+          "endMs": 32435,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sahih haberde vardır:",
+          "startMs": 33255,
+          "endMs": 36687,
+          "kind": "dialogue"
+        },
+        {
+          "text": "yalan sözü bırakmayanın yemeyi içmeyi bırakmasına Allah’ın ihtiyacı yoktur.",
+          "startMs": 37207,
+          "endMs": 44407,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Oruç dili de tutar.",
+          "startMs": 45287,
+          "endMs": 48407,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sen dilini dene.",
+          "startMs": 49227,
+          "endMs": 51963,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
-          "startMs": 26743,
-          "endMs": 27064,
+          "startMs": 26749,
+          "endMs": 27070,
           "speaker": "dede"
         },
         {
           "text": "da",
-          "startMs": 27109,
-          "endMs": 27247,
+          "startMs": 27115,
+          "endMs": 27253,
           "speaker": "dede"
         },
         {
           "text": "bir",
-          "startMs": 27323,
-          "endMs": 27536,
+          "startMs": 27329,
+          "endMs": 27542,
           "speaker": "dede"
         },
         {
           "text": "oruçtur",
-          "startMs": 27536,
-          "endMs": 28192,
+          "startMs": 27542,
+          "endMs": 28198,
           "speaker": "dede"
         },
         {
           "text": "evlâdım",
-          "startMs": 30163,
-          "endMs": 31093,
+          "startMs": 30169,
+          "endMs": 31099,
           "speaker": "dede"
         },
         {
           "text": "Sahih",
-          "startMs": 33359,
-          "endMs": 34091,
+          "startMs": 33365,
+          "endMs": 34097,
           "speaker": "dede"
         },
         {
           "text": "haberde",
-          "startMs": 34091,
-          "endMs": 34670,
+          "startMs": 34097,
+          "endMs": 34676,
           "speaker": "dede"
         },
         {
           "text": "vardır",
-          "startMs": 34670,
-          "endMs": 35265,
+          "startMs": 34676,
+          "endMs": 35271,
           "speaker": "dede"
         },
         {
           "text": "yalan",
-          "startMs": 37315,
-          "endMs": 38132,
+          "startMs": 37321,
+          "endMs": 38138,
           "speaker": "dede"
         },
         {
           "text": "sözü",
-          "startMs": 38132,
-          "endMs": 38517,
+          "startMs": 38138,
+          "endMs": 38523,
           "speaker": "dede"
         },
         {
           "text": "bırakmayanın",
-          "startMs": 38517,
-          "endMs": 39366,
+          "startMs": 38523,
+          "endMs": 39372,
           "speaker": "dede"
         },
         {
           "text": "yemeyi",
-          "startMs": 39366,
-          "endMs": 39815,
+          "startMs": 39372,
+          "endMs": 39821,
           "speaker": "dede"
         },
         {
           "text": "içmeyi",
-          "startMs": 39815,
-          "endMs": 40327,
+          "startMs": 39821,
+          "endMs": 40333,
           "speaker": "dede"
         },
         {
           "text": "bırakmasına",
-          "startMs": 40327,
-          "endMs": 41113,
+          "startMs": 40333,
+          "endMs": 41119,
           "speaker": "dede"
         },
         {
           "text": "Allah’ın",
-          "startMs": 41113,
-          "endMs": 41641,
+          "startMs": 41119,
+          "endMs": 41647,
           "speaker": "dede"
         },
         {
           "text": "ihtiyacı",
-          "startMs": 41658,
-          "endMs": 42347,
+          "startMs": 41664,
+          "endMs": 42353,
           "speaker": "dede"
         },
         {
           "text": "yoktur",
-          "startMs": 42347,
-          "endMs": 42892,
+          "startMs": 42353,
+          "endMs": 42898,
           "speaker": "dede"
         },
         {
           "text": "Oruç",
-          "startMs": 45391,
-          "endMs": 46001,
+          "startMs": 45397,
+          "endMs": 46007,
           "speaker": "dede"
         },
         {
           "text": "dili",
-          "startMs": 46047,
-          "endMs": 46306,
+          "startMs": 46053,
+          "endMs": 46312,
           "speaker": "dede"
         },
         {
           "text": "de",
-          "startMs": 46306,
-          "endMs": 46459,
+          "startMs": 46312,
+          "endMs": 46465,
           "speaker": "dede"
         },
         {
           "text": "tutar",
-          "startMs": 46459,
-          "endMs": 46977,
+          "startMs": 46465,
+          "endMs": 46983,
           "speaker": "dede"
         },
         {
           "text": "Sen",
-          "startMs": 49331,
-          "endMs": 49728,
+          "startMs": 49337,
+          "endMs": 49734,
           "speaker": "dede"
         },
         {
           "text": "dilini",
-          "startMs": 49880,
-          "endMs": 50200,
+          "startMs": 49886,
+          "endMs": 50206,
           "speaker": "dede"
         },
         {
           "text": "dene",
-          "startMs": 50200,
-          "endMs": 50612,
+          "startMs": 50206,
+          "endMs": 50618,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "anne",
       "text": "Sözüne dikkat et, kuzum. Karnını doyurmak bir şey, dilini tutmak başka bir şey.",
-      "startMs": 52507,
-      "endMs": 64703,
+      "startMs": 52513,
+      "endMs": 64709,
+      "sentences": [
+        {
+          "text": "Sözüne dikkat et,",
+          "startMs": 52513,
+          "endMs": 55177,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 55597,
+          "endMs": 57469,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Karnını doyurmak bir şey,",
+          "startMs": 58289,
+          "endMs": 61193,
+          "kind": "dialogue"
+        },
+        {
+          "text": "dilini tutmak başka bir şey.",
+          "startMs": 61613,
+          "endMs": 64709,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Sözüne",
-          "startMs": 52615,
-          "endMs": 53145,
+          "startMs": 52621,
+          "endMs": 53151,
           "speaker": "anne"
         },
         {
           "text": "dikkat",
-          "startMs": 53145,
-          "endMs": 53601,
+          "startMs": 53151,
+          "endMs": 53607,
           "speaker": "anne"
         },
         {
           "text": "et",
-          "startMs": 53615,
-          "endMs": 53880,
+          "startMs": 53621,
+          "endMs": 53886,
           "speaker": "anne"
         },
         {
           "text": "kuzum",
-          "startMs": 55699,
-          "endMs": 56199,
+          "startMs": 55705,
+          "endMs": 56205,
           "speaker": "anne"
         },
         {
           "text": "Karnını",
-          "startMs": 58391,
-          "endMs": 58921,
+          "startMs": 58397,
+          "endMs": 58927,
           "speaker": "anne"
         },
         {
           "text": "doyurmak",
-          "startMs": 58921,
-          "endMs": 59435,
+          "startMs": 58927,
+          "endMs": 59441,
           "speaker": "anne"
         },
         {
           "text": "bir",
-          "startMs": 59450,
-          "endMs": 59597,
+          "startMs": 59456,
+          "endMs": 59603,
           "speaker": "anne"
         },
         {
           "text": "şey",
-          "startMs": 59597,
-          "endMs": 59965,
+          "startMs": 59603,
+          "endMs": 59971,
           "speaker": "anne"
         },
         {
           "text": "dilini",
-          "startMs": 61715,
-          "endMs": 62156,
+          "startMs": 61721,
+          "endMs": 62162,
           "speaker": "anne"
         },
         {
           "text": "tutmak",
-          "startMs": 62157,
-          "endMs": 62583,
+          "startMs": 62163,
+          "endMs": 62589,
           "speaker": "anne"
         },
         {
           "text": "başka",
-          "startMs": 62598,
-          "endMs": 63009,
+          "startMs": 62604,
+          "endMs": 63015,
           "speaker": "anne"
         },
         {
           "text": "bir",
-          "startMs": 63009,
-          "endMs": 63127,
+          "startMs": 63015,
+          "endMs": 63133,
           "speaker": "anne"
         },
         {
           "text": "şey",
-          "startMs": 63127,
-          "endMs": 63495,
+          "startMs": 63133,
+          "endMs": 63501,
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "aleyna",
       "text": "Tutacağım. İftara kadar kimseye sert konuşmayacağım.",
-      "startMs": 65253,
-      "endMs": 72162,
+      "startMs": 65259,
+      "endMs": 72168,
+      "sentences": [
+        {
+          "text": "Tutacağım.",
+          "startMs": 65259,
+          "endMs": 67245,
+          "kind": "dialogue"
+        },
+        {
+          "text": "İftara kadar kimseye sert konuşmayacağım.",
+          "startMs": 68065,
+          "endMs": 72168,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Tutacağım",
-          "startMs": 65356,
-          "endMs": 66042,
+          "startMs": 65362,
+          "endMs": 66048,
           "speaker": "aleyna"
         },
         {
           "text": "İftara",
-          "startMs": 68165,
-          "endMs": 68595,
+          "startMs": 68171,
+          "endMs": 68601,
           "speaker": "aleyna"
         },
         {
           "text": "kadar",
-          "startMs": 68596,
-          "endMs": 68998,
+          "startMs": 68602,
+          "endMs": 69004,
           "speaker": "aleyna"
         },
         {
           "text": "kimseye",
-          "startMs": 69012,
-          "endMs": 69559,
+          "startMs": 69018,
+          "endMs": 69565,
           "speaker": "aleyna"
         },
         {
           "text": "sert",
-          "startMs": 69559,
-          "endMs": 69889,
+          "startMs": 69565,
+          "endMs": 69895,
           "speaker": "aleyna"
         },
         {
           "text": "konuşmayacağım",
-          "startMs": 69903,
-          "endMs": 70880,
+          "startMs": 69909,
+          "endMs": 70886,
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Aleyna dizindeki ellerini çözmüş. Mutfaktan gelen çorba kokusu, her akşamki gibi, içini ısıtmış.",
-      "startMs": 72712,
-      "endMs": 87884,
+      "startMs": 72718,
+      "endMs": 87890,
+      "sentences": [
+        {
+          "text": "Aleyna dizindeki ellerini çözmüş.",
+          "startMs": 72718,
+          "endMs": 76774,
+          "kind": "narration"
+        },
+        {
+          "text": "Mutfaktan gelen çorba kokusu,",
+          "startMs": 77594,
+          "endMs": 81530,
+          "kind": "narration"
+        },
+        {
+          "text": "her akşamki gibi,",
+          "startMs": 81950,
+          "endMs": 84782,
+          "kind": "narration"
+        },
+        {
+          "text": "içini ısıtmış.",
+          "startMs": 85202,
+          "endMs": 87890,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Aleyna",
-          "startMs": 72820,
-          "endMs": 73570,
+          "startMs": 72826,
+          "endMs": 73576,
           "speaker": "narrator"
         },
         {
           "text": "dizindeki",
-          "startMs": 73570,
-          "endMs": 74217,
+          "startMs": 73576,
+          "endMs": 74223,
           "speaker": "narrator"
         },
         {
           "text": "ellerini",
-          "startMs": 74217,
-          "endMs": 74732,
+          "startMs": 74223,
+          "endMs": 74738,
           "speaker": "narrator"
         },
         {
           "text": "çözmüş",
-          "startMs": 74732,
-          "endMs": 75409,
+          "startMs": 74738,
+          "endMs": 75415,
           "speaker": "narrator"
         },
         {
           "text": "Mutfaktan",
-          "startMs": 77696,
-          "endMs": 78740,
+          "startMs": 77702,
+          "endMs": 78746,
           "speaker": "narrator"
         },
         {
           "text": "gelen",
-          "startMs": 78740,
-          "endMs": 79167,
+          "startMs": 78746,
+          "endMs": 79173,
           "speaker": "narrator"
         },
         {
           "text": "çorba",
-          "startMs": 79167,
-          "endMs": 79564,
+          "startMs": 79173,
+          "endMs": 79570,
           "speaker": "narrator"
         },
         {
           "text": "kokusu",
-          "startMs": 79564,
-          "endMs": 80152,
+          "startMs": 79570,
+          "endMs": 80158,
           "speaker": "narrator"
         },
         {
           "text": "her",
-          "startMs": 82052,
-          "endMs": 82449,
+          "startMs": 82058,
+          "endMs": 82455,
           "speaker": "narrator"
         },
         {
           "text": "akşamki",
-          "startMs": 82449,
-          "endMs": 83082,
+          "startMs": 82455,
+          "endMs": 83088,
           "speaker": "narrator"
         },
         {
           "text": "gibi",
-          "startMs": 83082,
-          "endMs": 83449,
+          "startMs": 83088,
+          "endMs": 83455,
           "speaker": "narrator"
         },
         {
           "text": "içini",
-          "startMs": 85304,
-          "endMs": 85893,
+          "startMs": 85310,
+          "endMs": 85899,
           "speaker": "narrator"
         },
         {
           "text": "ısıtmış",
-          "startMs": 85893,
-          "endMs": 86613,
+          "startMs": 85899,
+          "endMs": 86619,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

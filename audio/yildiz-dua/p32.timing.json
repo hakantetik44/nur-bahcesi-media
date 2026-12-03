@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Elif'in sesini duyan annesi odaya gelmiş. Elif onun elini tutup duayı söylemeye başlamış. Bir kelimeyi annesi söylemiş, bir kelimeyi Elif. Böylece dua tamamlanmış.",
       "startMs": 0,
       "endMs": 23124,
+      "sentences": [
+        {
+          "text": "Elif'in sesini duyan annesi odaya gelmiş.",
+          "startMs": 0,
+          "endMs": 4512,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif onun elini tutup duayı söylemeye başlamış.",
+          "startMs": 5332,
+          "endMs": 10300,
+          "kind": "narration"
+        },
+        {
+          "text": "Bir kelimeyi annesi söylemiş,",
+          "startMs": 11120,
+          "endMs": 15104,
+          "kind": "narration"
+        },
+        {
+          "text": "bir kelimeyi Elif.",
+          "startMs": 15524,
+          "endMs": 18500,
+          "kind": "narration"
+        },
+        {
+          "text": "Böylece dua tamamlanmış.",
+          "startMs": 19320,
+          "endMs": 23064,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif'in",
@@ -151,6 +185,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -159,6 +200,14 @@
       "text": "Cik-cik.",
       "startMs": 23674,
       "endMs": 25666,
+      "sentences": [
+        {
+          "text": "Cik-cik.",
+          "startMs": 23674,
+          "endMs": 25666,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Cik-cik",
@@ -167,6 +216,13 @@
           "speaker": "kus"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "bird",
+      "voiceSettings": {
+        "rate": "+5%",
+        "pitch": "+34Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -175,6 +231,20 @@
       "text": "Bizi uyandıran Allah’a hamdolsun. Dönüş O’nadır.",
       "startMs": 26216,
       "endMs": 33192,
+      "sentences": [
+        {
+          "text": "Bizi uyandıran Allah’a hamdolsun.",
+          "startMs": 26216,
+          "endMs": 30008,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Dönüş O’nadır.",
+          "startMs": 30888,
+          "endMs": 33192,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bizi",
@@ -213,6 +283,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -221,6 +298,26 @@
       "text": "Elif annesine sarılmış. Korku gece kapıyı çalmış ama sabah küçülmüş. Annesi kulağına fısıldamış:",
       "startMs": 33742,
       "endMs": 47262,
+      "sentences": [
+        {
+          "text": "Elif annesine sarılmış.",
+          "startMs": 33742,
+          "endMs": 37102,
+          "kind": "narration"
+        },
+        {
+          "text": "Korku gece kapıyı çalmış ama sabah küçülmüş.",
+          "startMs": 37922,
+          "endMs": 42770,
+          "kind": "narration"
+        },
+        {
+          "text": "Annesi kulağına fısıldamış:",
+          "startMs": 43590,
+          "endMs": 47262,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -301,6 +398,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -309,6 +413,20 @@
       "text": "Ve Allah buradaydı. En başta O.",
       "startMs": 47812,
       "endMs": 54068,
+      "sentences": [
+        {
+          "text": "Ve Allah buradaydı.",
+          "startMs": 47812,
+          "endMs": 50716,
+          "kind": "dialogue"
+        },
+        {
+          "text": "En başta O.",
+          "startMs": 51596,
+          "endMs": 54068,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ve",
@@ -347,6 +465,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -355,6 +480,14 @@
       "text": "Elhamdülillahillezî ahyânâ ba’de mâ emâtenâ ve ileyhi’n-nüşûr.",
       "startMs": 55268,
       "endMs": 61604,
+      "sentences": [
+        {
+          "text": "Elhamdülillahillezî ahyânâ ba’de mâ emâtenâ ve ileyhi’n-nüşûr.",
+          "startMs": 55268,
+          "endMs": 61604,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elhamdülillahillezî",
@@ -399,6 +532,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
@@ -407,6 +547,20 @@
       "text": "Bizi uyandıran Allah’a hamdolsun. Dönüş O’nadır.",
       "startMs": 62804,
       "endMs": 70956,
+      "sentences": [
+        {
+          "text": "Bizi uyandıran Allah’a hamdolsun.",
+          "startMs": 62804,
+          "endMs": 67244,
+          "kind": "narration"
+        },
+        {
+          "text": "Dönüş O’nadır.",
+          "startMs": 68124,
+          "endMs": 70956,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bizi",
@@ -445,6 +599,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

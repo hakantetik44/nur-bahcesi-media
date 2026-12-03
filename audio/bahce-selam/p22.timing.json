@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Alya avucunu açmış, mandalın izi pembe kalmış. Tahtanın kaba yeri avucunu yakmış gibi duruyormuş, parmaklarının içi de çizgili kalmış. Aras kapıyı dikkatle kapatmış, tokmak yerine oturmuş.",
       "startMs": 0,
       "endMs": 25868,
+      "sentences": [
+        {
+          "text": "Alya avucunu açmış,",
+          "startMs": 0,
+          "endMs": 3216,
+          "kind": "narration"
+        },
+        {
+          "text": "mandalın izi pembe kalmış.",
+          "startMs": 3636,
+          "endMs": 7260,
+          "kind": "narration"
+        },
+        {
+          "text": "Tahtanın kaba yeri avucunu yakmış gibi duruyormuş,",
+          "startMs": 8080,
+          "endMs": 13072,
+          "kind": "narration"
+        },
+        {
+          "text": "parmaklarının içi de çizgili kalmış.",
+          "startMs": 13492,
+          "endMs": 17548,
+          "kind": "narration"
+        },
+        {
+          "text": "Aras kapıyı dikkatle kapatmış,",
+          "startMs": 18368,
+          "endMs": 22304,
+          "kind": "narration"
+        },
+        {
+          "text": "tokmak yerine oturmuş.",
+          "startMs": 22724,
+          "endMs": 25868,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya",
@@ -169,6 +209,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -177,6 +224,20 @@
       "text": "Mandal takılı, Abiciğim.",
       "startMs": 26418,
       "endMs": 31098,
+      "sentences": [
+        {
+          "text": "Mandal takılı,",
+          "startMs": 26418,
+          "endMs": 28740,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Abiciğim.",
+          "startMs": 29160,
+          "endMs": 31098,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Mandal",
@@ -197,6 +258,14 @@
           "speaker": "alya"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -205,6 +274,14 @@
       "text": "Gördüm.",
       "startMs": 31648,
       "endMs": 33690,
+      "sentences": [
+        {
+          "text": "Gördüm.",
+          "startMs": 31648,
+          "endMs": 33690,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Gördüm",
@@ -213,6 +290,14 @@
           "speaker": "aras"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 12.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -221,6 +306,38 @@
       "text": "Dedesi eşiğin kenarından bahçe kapısına bakmış, kasketinin kenarı rüzgârda kımıldamış. Kapının mandalı takılı kalmış, kanat artık salınmıyormuş. Alya avucunu soğuk suya tutmak istemiş.",
       "startMs": 34240,
       "endMs": 57288,
+      "sentences": [
+        {
+          "text": "Dedesi eşiğin kenarından bahçe kapısına bakmış,",
+          "startMs": 34240,
+          "endMs": 39208,
+          "kind": "narration"
+        },
+        {
+          "text": "kasketinin kenarı rüzgârda kımıldamış.",
+          "startMs": 39628,
+          "endMs": 43828,
+          "kind": "narration"
+        },
+        {
+          "text": "Kapının mandalı takılı kalmış,",
+          "startMs": 44648,
+          "endMs": 48272,
+          "kind": "narration"
+        },
+        {
+          "text": "kanat artık salınmıyormuş.",
+          "startMs": 48692,
+          "endMs": 52052,
+          "kind": "narration"
+        },
+        {
+          "text": "Alya avucunu soğuk suya tutmak istemiş.",
+          "startMs": 52872,
+          "endMs": 57288,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dedesi",
@@ -361,6 +478,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

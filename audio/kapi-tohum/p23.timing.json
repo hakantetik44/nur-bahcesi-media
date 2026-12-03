@@ -1,9 +1,11 @@
 {
   "pageNumber": 23,
-  "durationMs": 71184,
+  "durationMs": 71064,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Bir hafta sonra mahalle bakkalının camına renkli bir duyuru asıldı: \"En hızlı büyüyen saksı bitkisi yarışması!\" Ödül, kocaman bir bahçe seti!",
       "startMs": 0,
       "endMs": 15292,
+      "sentences": [
+        {
+          "text": "Bir hafta sonra mahalle bakkalının camına renkli bir duyuru asıldı:",
+          "startMs": 0,
+          "endMs": 5496,
+          "kind": "narration"
+        },
+        {
+          "text": "\"En hızlı büyüyen saksı bitkisi yarışması!\" Ödül,",
+          "startMs": 6016,
+          "endMs": 11800,
+          "kind": "narration"
+        },
+        {
+          "text": "kocaman bir bahçe seti!",
+          "startMs": 12220,
+          "endMs": 15292,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -139,6 +161,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -147,6 +176,38 @@
       "text": "Yusuf'un içi kıpır kıpır oldu. Ama sonra filizini düşündü: Çok yavaştı. Hem saksıda da değildi. Toprağa kök salmıştı.",
       "startMs": 15532,
       "endMs": 33104,
+      "sentences": [
+        {
+          "text": "Yusuf'un içi kıpır kıpır oldu.",
+          "startMs": 15532,
+          "endMs": 18724,
+          "kind": "narration"
+        },
+        {
+          "text": "Ama sonra filizini düşündü:",
+          "startMs": 19544,
+          "endMs": 22736,
+          "kind": "narration"
+        },
+        {
+          "text": "Çok yavaştı.",
+          "startMs": 23256,
+          "endMs": 25536,
+          "kind": "narration"
+        },
+        {
+          "text": "Hem saksıda da değildi.",
+          "startMs": 26356,
+          "endMs": 29380,
+          "kind": "narration"
+        },
+        {
+          "text": "Toprağa kök salmıştı.",
+          "startMs": 30200,
+          "endMs": 33104,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf'un",
@@ -257,6 +318,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -265,6 +333,26 @@
       "text": "Kerem yanından koşarak geçerken \"Benim fasulyem şimdiden şu kadar!\" diye ellerini açıp gösterdi. Yusuf'un yüzü bir utançla, bir öfkeyle ısındı.",
       "startMs": 33344,
       "endMs": 48840,
+      "sentences": [
+        {
+          "text": "Kerem yanından koşarak geçerken \"Benim fasulyem şimdiden şu kadar!\" diye ellerini açıp gösterdi.",
+          "startMs": 33344,
+          "endMs": 41600,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf'un yüzü bir utançla,",
+          "startMs": 42420,
+          "endMs": 45588,
+          "kind": "narration"
+        },
+        {
+          "text": "bir öfkeyle ısındı.",
+          "startMs": 46008,
+          "endMs": 48840,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kerem",
@@ -387,6 +475,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -394,7 +489,27 @@
       "speaker": "elif",
       "text": "Bizimki yarış için değil, abi. Gölge için.",
       "startMs": 49390,
-      "endMs": 57515,
+      "endMs": 57518,
+      "sentences": [
+        {
+          "text": "Bizimki yarış için değil,",
+          "startMs": 49390,
+          "endMs": 52316,
+          "kind": "dialogue"
+        },
+        {
+          "text": "abi.",
+          "startMs": 52736,
+          "endMs": 54572,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Gölge için.",
+          "startMs": 55392,
+          "endMs": 57518,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bizimki",
@@ -423,110 +538,146 @@
         {
           "text": "abi",
           "startMs": 52842,
-          "endMs": 53217,
+          "endMs": 53218,
           "speaker": "elif"
         },
         {
           "text": "Gölge",
-          "startMs": 55492,
-          "endMs": 55955,
+          "startMs": 55495,
+          "endMs": 55958,
           "speaker": "elif"
         },
         {
           "text": "için",
-          "startMs": 55955,
-          "endMs": 56389,
+          "startMs": 55958,
+          "endMs": 56392,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "yusuf",
       "text": "O zaman biz \"en sabırlı büyüyen\" kategorisindeyiz. O kategori yoksa… biz icat ederiz.",
-      "startMs": 58065,
-      "endMs": 71123,
+      "startMs": 58068,
+      "endMs": 70993,
+      "sentences": [
+        {
+          "text": "O zaman biz \"en sabırlı büyüyen\" kategorisindeyiz.",
+          "startMs": 58068,
+          "endMs": 63212,
+          "kind": "dialogue"
+        },
+        {
+          "text": "O kategori yoksa…",
+          "startMs": 64032,
+          "endMs": 66945,
+          "kind": "dialogue"
+        },
+        {
+          "text": "biz icat ederiz.",
+          "startMs": 68245,
+          "endMs": 70993,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "O",
-          "startMs": 58171,
-          "endMs": 58301,
+          "startMs": 58173,
+          "endMs": 58302,
           "speaker": "yusuf"
         },
         {
           "text": "zaman",
-          "startMs": 58473,
-          "endMs": 59091,
+          "startMs": 58472,
+          "endMs": 59085,
           "speaker": "yusuf"
         },
         {
           "text": "biz",
-          "startMs": 59106,
-          "endMs": 59380,
+          "startMs": 59100,
+          "endMs": 59371,
           "speaker": "yusuf"
         },
         {
           "text": "en",
-          "startMs": 59494,
-          "endMs": 59696,
+          "startMs": 59485,
+          "endMs": 59685,
           "speaker": "yusuf"
         },
         {
           "text": "sabırlı",
-          "startMs": 59710,
-          "endMs": 60242,
+          "startMs": 59699,
+          "endMs": 60227,
           "speaker": "yusuf"
         },
         {
           "text": "büyüyen",
-          "startMs": 60242,
-          "endMs": 60731,
+          "startMs": 60227,
+          "endMs": 60712,
           "speaker": "yusuf"
         },
         {
           "text": "kategorisindeyiz",
-          "startMs": 60789,
-          "endMs": 61954,
+          "startMs": 60769,
+          "endMs": 61924,
           "speaker": "yusuf"
         },
         {
           "text": "O",
-          "startMs": 64177,
-          "endMs": 64276,
+          "startMs": 64134,
+          "endMs": 64232,
           "speaker": "yusuf"
         },
         {
           "text": "kategori",
-          "startMs": 64588,
-          "endMs": 65211,
+          "startMs": 64539,
+          "endMs": 65153,
           "speaker": "yusuf"
         },
         {
           "text": "yoksa",
-          "startMs": 65211,
-          "endMs": 65721,
+          "startMs": 65153,
+          "endMs": 65654,
           "speaker": "yusuf"
         },
         {
           "text": "biz",
-          "startMs": 68435,
-          "endMs": 68888,
+          "startMs": 68347,
+          "endMs": 68793,
           "speaker": "yusuf"
         },
         {
           "text": "icat",
-          "startMs": 69029,
-          "endMs": 69368,
+          "startMs": 68932,
+          "endMs": 69266,
           "speaker": "yusuf"
         },
         {
           "text": "ederiz",
-          "startMs": 69368,
-          "endMs": 69906,
+          "startMs": 69266,
+          "endMs": 69795,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

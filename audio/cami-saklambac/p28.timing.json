@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Teyzesinin kurabiyelerinden birer tane alıp bir tur daha oynamışlar. Bu kez herkes daha dikkatliymiş: Ne çiçek ezilmiş, ne ses yükselmiş, ne ayakkabılar karışmış.",
       "startMs": 0,
       "endMs": 21788,
+      "sentences": [
+        {
+          "text": "Teyzesinin kurabiyelerinden birer tane alıp bir tur daha oynamışlar.",
+          "startMs": 0,
+          "endMs": 6168,
+          "kind": "narration"
+        },
+        {
+          "text": "Bu kez herkes daha dikkatliymiş:",
+          "startMs": 6988,
+          "endMs": 11092,
+          "kind": "narration"
+        },
+        {
+          "text": "Ne çiçek ezilmiş,",
+          "startMs": 11612,
+          "endMs": 14564,
+          "kind": "narration"
+        },
+        {
+          "text": "ne ses yükselmiş,",
+          "startMs": 14984,
+          "endMs": 17936,
+          "kind": "narration"
+        },
+        {
+          "text": "ne ayakkabılar karışmış.",
+          "startMs": 18356,
+          "endMs": 21788,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Teyzesinin",
@@ -151,6 +185,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -159,6 +200,26 @@
       "text": "Derken avlunun ortasından tekir bir kedi süzülerek geçmiş. Elif'in aklına hemen evdeki Mırmır gelmiş. Bu kedi Mırmır'ın kuzeni olabilir miymiş acaba?",
       "startMs": 22028,
       "endMs": 38724,
+      "sentences": [
+        {
+          "text": "Derken avlunun ortasından tekir bir kedi süzülerek geçmiş.",
+          "startMs": 22028,
+          "endMs": 27812,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif'in aklına hemen evdeki Mırmır gelmiş.",
+          "startMs": 28632,
+          "endMs": 33168,
+          "kind": "narration"
+        },
+        {
+          "text": "Bu kedi Mırmır'ın kuzeni olabilir miymiş acaba?",
+          "startMs": 33988,
+          "endMs": 38644,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Derken",
@@ -287,6 +348,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -295,6 +363,32 @@
       "text": "Kimse kediyi korkutmamış, kimse peşinden koşmamış. Kedi de çeşmenin dibinde güneşe uzanıp kestirmiş. Bahçe herkese yer açıyormuş.",
       "startMs": 38964,
       "endMs": 56528,
+      "sentences": [
+        {
+          "text": "Kimse kediyi korkutmamış,",
+          "startMs": 38964,
+          "endMs": 42372,
+          "kind": "narration"
+        },
+        {
+          "text": "kimse peşinden koşmamış.",
+          "startMs": 42792,
+          "endMs": 46200,
+          "kind": "narration"
+        },
+        {
+          "text": "Kedi de çeşmenin dibinde güneşe uzanıp kestirmiş.",
+          "startMs": 47020,
+          "endMs": 51844,
+          "kind": "narration"
+        },
+        {
+          "text": "Bahçe herkese yer açıyormuş.",
+          "startMs": 52664,
+          "endMs": 56528,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kimse",
@@ -399,6 +493,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -407,6 +508,20 @@
       "text": "İşte. Oyun da insana saygıyı öğretebilir.",
       "startMs": 57078,
       "endMs": 63874,
+      "sentences": [
+        {
+          "text": "İşte.",
+          "startMs": 57078,
+          "endMs": 58950,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Oyun da insana saygıyı öğretebilir.",
+          "startMs": 59770,
+          "endMs": 63874,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İşte",
@@ -445,6 +560,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     }

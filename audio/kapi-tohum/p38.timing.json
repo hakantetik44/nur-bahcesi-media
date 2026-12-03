@@ -1,9 +1,11 @@
 {
   "pageNumber": 38,
-  "durationMs": 40680,
+  "durationMs": 40704,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Yusuf o gün iki ağacı birden suladı: kendi fidanını ve kütüğün yeni sürgününü. Suyu yavaş yavaş, ölçülü verdi.",
       "startMs": 0,
       "endMs": 14840,
+      "sentences": [
+        {
+          "text": "Yusuf o gün iki ağacı birden suladı:",
+          "startMs": 0,
+          "endMs": 3912,
+          "kind": "narration"
+        },
+        {
+          "text": "kendi fidanını ve kütüğün yeni sürgününü.",
+          "startMs": 4432,
+          "endMs": 8416,
+          "kind": "narration"
+        },
+        {
+          "text": "Suyu yavaş yavaş,",
+          "startMs": 9236,
+          "endMs": 12020,
+          "kind": "narration"
+        },
+        {
+          "text": "ölçülü verdi.",
+          "startMs": 12440,
+          "endMs": 14840,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
@@ -121,6 +149,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -129,6 +164,32 @@
       "text": "Elif yanında dönüp duruyor, sürgünü resim defterine çiziyordu. Dilini dişlerinin arasına sıkıştırmış, öyle dikkat kesilmişti ki Yusuf gülmeden edemedi.",
       "startMs": 15080,
       "endMs": 31884,
+      "sentences": [
+        {
+          "text": "Elif yanında dönüp duruyor,",
+          "startMs": 15080,
+          "endMs": 18152,
+          "kind": "narration"
+        },
+        {
+          "text": "sürgünü resim defterine çiziyordu.",
+          "startMs": 18572,
+          "endMs": 22388,
+          "kind": "narration"
+        },
+        {
+          "text": "Dilini dişlerinin arasına sıkıştırmış,",
+          "startMs": 23208,
+          "endMs": 26880,
+          "kind": "narration"
+        },
+        {
+          "text": "öyle dikkat kesilmişti ki Yusuf gülmeden edemedi.",
+          "startMs": 27300,
+          "endMs": 31884,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -245,6 +306,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -252,7 +320,27 @@
       "speaker": "elif",
       "text": "Kapı artık bir sır değil, abi. Bir davet.",
       "startMs": 32434,
-      "endMs": 40632,
+      "endMs": 40634,
+      "sentences": [
+        {
+          "text": "Kapı artık bir sır değil,",
+          "startMs": 32434,
+          "endMs": 35385,
+          "kind": "dialogue"
+        },
+        {
+          "text": "abi.",
+          "startMs": 35865,
+          "endMs": 37688,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bir davet.",
+          "startMs": 38508,
+          "endMs": 40634,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kapı",
@@ -292,17 +380,25 @@
         },
         {
           "text": "Bir",
-          "startMs": 38609,
-          "endMs": 38861,
+          "startMs": 38611,
+          "endMs": 38863,
           "speaker": "elif"
         },
         {
           "text": "davet",
-          "startMs": 38861,
-          "endMs": 39394,
+          "startMs": 38863,
+          "endMs": 39396,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

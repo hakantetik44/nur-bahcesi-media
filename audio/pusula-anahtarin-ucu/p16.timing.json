@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Eve vardığında babası kapıda şemsiyeyi silkeliyordu. Rüzgâr anahtarı avucunda gösterdi.",
       "startMs": 0,
       "endMs": 9628,
+      "sentences": [
+        {
+          "text": "Eve vardığında babası kapıda şemsiyeyi silkeliyordu.",
+          "startMs": 0,
+          "endMs": 4848,
+          "kind": "narration"
+        },
+        {
+          "text": "Rüzgâr anahtarı avucunda gösterdi.",
+          "startMs": 5668,
+          "endMs": 9628,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Eve",
@@ -73,6 +89,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -81,6 +104,14 @@
       "text": "Bu küçük şey bugün seni meşgul etmiş belli.",
       "startMs": 10178,
       "endMs": 14834,
+      "sentences": [
+        {
+          "text": "Bu küçük şey bugün seni meşgul etmiş belli.",
+          "startMs": 10178,
+          "endMs": 14834,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
@@ -131,6 +162,13 @@
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     }

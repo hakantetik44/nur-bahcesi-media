@@ -1,9 +1,11 @@
 {
   "pageNumber": 17,
-  "durationMs": 10296,
+  "durationMs": 10368,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,14 @@
       "text": "Yusuf oyuncak mutfağın yanından geçerken Ada ona en büyük fincanı uzattı.",
       "startMs": 0,
       "endMs": 6888,
+      "sentences": [
+        {
+          "text": "Yusuf oyuncak mutfağın yanından geçerken Ada ona en büyük fincanı uzattı.",
+          "startMs": 0,
+          "endMs": 6888,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
@@ -79,6 +89,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -86,33 +103,49 @@
       "speaker": "ada",
       "text": "Bunu sen tutar mısın?",
       "startMs": 7438,
-      "endMs": 10248,
+      "endMs": 10303,
+      "sentences": [
+        {
+          "text": "Bunu sen tutar mısın?",
+          "startMs": 7438,
+          "endMs": 10223,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bunu",
-          "startMs": 7542,
-          "endMs": 7869,
+          "startMs": 7544,
+          "endMs": 7878,
           "speaker": "ada"
         },
         {
           "text": "sen",
-          "startMs": 7869,
-          "endMs": 8180,
+          "startMs": 7878,
+          "endMs": 8195,
           "speaker": "ada"
         },
         {
           "text": "tutar",
-          "startMs": 8180,
-          "endMs": 8563,
+          "startMs": 8195,
+          "endMs": 8586,
           "speaker": "ada"
         },
         {
           "text": "mısın",
-          "startMs": 8563,
-          "endMs": 9003,
+          "startMs": 8586,
+          "endMs": 9034,
           "speaker": "ada"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

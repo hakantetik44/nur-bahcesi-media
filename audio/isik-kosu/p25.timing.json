@@ -1,9 +1,11 @@
 {
   "pageNumber": 25,
-  "durationMs": 65064,
+  "durationMs": 64800,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Eve dönerken yolun kenarında küçük bir çocuğun hıçkıra hıçkıra ağladığını gördü. Çocuğun dondurması yere düşmüş, kaldırımda eriyordu.",
       "startMs": 0,
       "endMs": 14008,
+      "sentences": [
+        {
+          "text": "Eve dönerken yolun kenarında küçük bir çocuğun hıçkıra hıçkıra ağladığını gördü.",
+          "startMs": 0,
+          "endMs": 6528,
+          "kind": "narration"
+        },
+        {
+          "text": "Çocuğun dondurması yere düşmüş,",
+          "startMs": 7348,
+          "endMs": 10708,
+          "kind": "narration"
+        },
+        {
+          "text": "kaldırımda eriyordu.",
+          "startMs": 11128,
+          "endMs": 14008,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Eve",
@@ -115,6 +137,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -123,6 +152,32 @@
       "text": "Yusuf cebindeki harçlığı yokladı. Biraz düşündü. O parayla yeni bir futbol topu alacaktı. Sonra bakkala girip bir dondurma aldı.",
       "startMs": 14248,
       "endMs": 30556,
+      "sentences": [
+        {
+          "text": "Yusuf cebindeki harçlığı yokladı.",
+          "startMs": 14248,
+          "endMs": 17848,
+          "kind": "narration"
+        },
+        {
+          "text": "Biraz düşündü.",
+          "startMs": 18668,
+          "endMs": 21092,
+          "kind": "narration"
+        },
+        {
+          "text": "O parayla yeni bir futbol topu alacaktı.",
+          "startMs": 21912,
+          "endMs": 25920,
+          "kind": "narration"
+        },
+        {
+          "text": "Sonra bakkala girip bir dondurma aldı.",
+          "startMs": 26740,
+          "endMs": 30556,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
@@ -239,6 +294,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -246,247 +308,355 @@
       "speaker": "yusuf",
       "text": "Al bakalım. Koşu bitti ama iyilik bitmedi.",
       "startMs": 31106,
-      "endMs": 37734,
+      "endMs": 37642,
+      "sentences": [
+        {
+          "text": "Al bakalım.",
+          "startMs": 31106,
+          "endMs": 33366,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Koşu bitti ama iyilik bitmedi.",
+          "startMs": 34186,
+          "endMs": 37642,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Al",
-          "startMs": 31209,
-          "endMs": 31461,
+          "startMs": 31207,
+          "endMs": 31454,
           "speaker": "yusuf"
         },
         {
           "text": "bakalım",
-          "startMs": 31629,
-          "endMs": 32188,
+          "startMs": 31619,
+          "endMs": 32167,
           "speaker": "yusuf"
         },
         {
           "text": "Koşu",
-          "startMs": 34335,
-          "endMs": 34748,
+          "startMs": 34289,
+          "endMs": 34696,
           "speaker": "yusuf"
         },
         {
           "text": "bitti",
-          "startMs": 34748,
-          "endMs": 35174,
+          "startMs": 34696,
+          "endMs": 35117,
           "speaker": "yusuf"
         },
         {
           "text": "ama",
-          "startMs": 35174,
-          "endMs": 35487,
+          "startMs": 35117,
+          "endMs": 35425,
           "speaker": "yusuf"
         },
         {
           "text": "iyilik",
-          "startMs": 35488,
-          "endMs": 35842,
+          "startMs": 35426,
+          "endMs": 35776,
           "speaker": "yusuf"
         },
         {
           "text": "bitmedi",
-          "startMs": 35857,
-          "endMs": 36440,
+          "startMs": 35790,
+          "endMs": 36365,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Çocuğun yaşlı gözleri bir anda parladı. Yanındaki Selim gülerek.",
-      "startMs": 38284,
-      "endMs": 46088,
+      "startMs": 38192,
+      "endMs": 45996,
+      "sentences": [
+        {
+          "text": "Çocuğun yaşlı gözleri bir anda parladı.",
+          "startMs": 38192,
+          "endMs": 42152,
+          "kind": "narration"
+        },
+        {
+          "text": "Yanındaki Selim gülerek.",
+          "startMs": 42972,
+          "endMs": 45996,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Çocuğun",
-          "startMs": 38392,
-          "endMs": 38863,
+          "startMs": 38300,
+          "endMs": 38771,
           "speaker": "narrator"
         },
         {
           "text": "yaşlı",
-          "startMs": 38878,
-          "endMs": 39304,
+          "startMs": 38786,
+          "endMs": 39212,
           "speaker": "narrator"
         },
         {
           "text": "gözleri",
-          "startMs": 39304,
-          "endMs": 39848,
+          "startMs": 39212,
+          "endMs": 39756,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 39848,
-          "endMs": 40010,
+          "startMs": 39756,
+          "endMs": 39918,
           "speaker": "narrator"
         },
         {
           "text": "anda",
-          "startMs": 40010,
-          "endMs": 40333,
+          "startMs": 39918,
+          "endMs": 40241,
           "speaker": "narrator"
         },
         {
           "text": "parladı",
-          "startMs": 40334,
-          "endMs": 40966,
+          "startMs": 40242,
+          "endMs": 40874,
           "speaker": "narrator"
         },
         {
           "text": "Yanındaki",
-          "startMs": 43172,
-          "endMs": 43746,
+          "startMs": 43080,
+          "endMs": 43654,
           "speaker": "narrator"
         },
         {
           "text": "Selim",
-          "startMs": 43746,
-          "endMs": 44099,
+          "startMs": 43654,
+          "endMs": 44007,
           "speaker": "narrator"
         },
         {
           "text": "gülerek",
-          "startMs": 44114,
-          "endMs": 44658,
+          "startMs": 44022,
+          "endMs": 44566,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "selim",
       "text": "Sen bugün iki kez bitiş çizgisi geçtin,.",
-      "startMs": 46638,
-      "endMs": 50865,
+      "startMs": 46546,
+      "endMs": 50770,
+      "sentences": [
+        {
+          "text": "Sen bugün iki kez bitiş çizgisi geçtin,.",
+          "startMs": 46546,
+          "endMs": 50770,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Sen",
-          "startMs": 46742,
-          "endMs": 47068,
+          "startMs": 46650,
+          "endMs": 46976,
           "speaker": "selim"
         },
         {
           "text": "bugün",
-          "startMs": 47266,
-          "endMs": 47691,
+          "startMs": 47173,
+          "endMs": 47598,
           "speaker": "selim"
         },
         {
           "text": "iki",
-          "startMs": 47747,
-          "endMs": 47974,
+          "startMs": 47654,
+          "endMs": 47881,
           "speaker": "selim"
         },
         {
           "text": "kez",
-          "startMs": 47974,
-          "endMs": 48242,
+          "startMs": 47881,
+          "endMs": 48149,
           "speaker": "selim"
         },
         {
           "text": "bitiş",
-          "startMs": 48242,
-          "endMs": 48568,
+          "startMs": 48149,
+          "endMs": 48474,
           "speaker": "selim"
         },
         {
           "text": "çizgisi",
-          "startMs": 48568,
-          "endMs": 49063,
+          "startMs": 48474,
+          "endMs": 48970,
           "speaker": "selim"
         },
         {
           "text": "geçtin",
-          "startMs": 49063,
-          "endMs": 49629,
+          "startMs": 48970,
+          "endMs": 49535,
           "speaker": "selim"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 16.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Dedi.",
-      "startMs": 51415,
-      "endMs": 53287,
+      "startMs": 51320,
+      "endMs": 53192,
+      "sentences": [
+        {
+          "text": "Dedi.",
+          "startMs": 51320,
+          "endMs": 53192,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dedi",
-          "startMs": 51523,
-          "endMs": 51950,
+          "startMs": 51428,
+          "endMs": 51855,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "yusuf",
       "text": "Üç! Biri pistte, biri kalpte, biri de bu dondurmada.",
-      "startMs": 53837,
-      "endMs": 64997,
+      "startMs": 53742,
+      "endMs": 64736,
+      "sentences": [
+        {
+          "text": "Üç!",
+          "startMs": 53742,
+          "endMs": 55540,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Biri pistte,",
+          "startMs": 56260,
+          "endMs": 58575,
+          "kind": "dialogue"
+        },
+        {
+          "text": "biri kalpte,",
+          "startMs": 58995,
+          "endMs": 61334,
+          "kind": "dialogue"
+        },
+        {
+          "text": "biri de bu dondurmada.",
+          "startMs": 61754,
+          "endMs": 64736,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Üç",
-          "startMs": 53942,
-          "endMs": 54244,
+          "startMs": 53846,
+          "endMs": 54143,
           "speaker": "yusuf"
         },
         {
           "text": "Biri",
-          "startMs": 56488,
-          "endMs": 56924,
+          "startMs": 56361,
+          "endMs": 56788,
           "speaker": "yusuf"
         },
         {
           "text": "pistte",
-          "startMs": 56938,
-          "endMs": 57500,
+          "startMs": 56802,
+          "endMs": 57353,
           "speaker": "yusuf"
         },
         {
           "text": "biri",
-          "startMs": 59269,
-          "endMs": 59690,
+          "startMs": 59096,
+          "endMs": 59509,
           "speaker": "yusuf"
         },
         {
           "text": "kalpte",
-          "startMs": 59691,
-          "endMs": 60281,
+          "startMs": 59510,
+          "endMs": 60089,
           "speaker": "yusuf"
         },
         {
           "text": "biri",
-          "startMs": 62074,
-          "endMs": 62527,
+          "startMs": 61856,
+          "endMs": 62303,
           "speaker": "yusuf"
         },
         {
           "text": "de",
-          "startMs": 62555,
-          "endMs": 62726,
+          "startMs": 62331,
+          "endMs": 62499,
           "speaker": "yusuf"
         },
         {
           "text": "bu",
-          "startMs": 62726,
-          "endMs": 62895,
+          "startMs": 62499,
+          "endMs": 62665,
           "speaker": "yusuf"
         },
         {
           "text": "dondurmada",
-          "startMs": 62895,
-          "endMs": 63674,
+          "startMs": 62665,
+          "endMs": 63433,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

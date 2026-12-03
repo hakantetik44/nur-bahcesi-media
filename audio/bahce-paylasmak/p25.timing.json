@@ -1,9 +1,11 @@
 {
   "pageNumber": 25,
-  "durationMs": 78192,
+  "durationMs": 78168,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,56 @@
       "text": "Akif çitteymiş, çitin tahtasına yaslanmış, tahta elinin altında kaba duruyormuş. Elinde bir şey yokmuş, bakışı Ahu'nun kapalı avucundaymış. Ahu'nun ağabeyi Akın da eşiğin kenarına kadar gelmiş, tozlu ayakkabısı taşın kenarında kalmış, susmuş.",
       "startMs": 0,
       "endMs": 33524,
+      "sentences": [
+        {
+          "text": "Akif çitteymiş,",
+          "startMs": 0,
+          "endMs": 2928,
+          "kind": "narration"
+        },
+        {
+          "text": "çitin tahtasına yaslanmış,",
+          "startMs": 3348,
+          "endMs": 6756,
+          "kind": "narration"
+        },
+        {
+          "text": "tahta elinin altında kaba duruyormuş.",
+          "startMs": 7176,
+          "endMs": 11256,
+          "kind": "narration"
+        },
+        {
+          "text": "Elinde bir şey yokmuş,",
+          "startMs": 12076,
+          "endMs": 15436,
+          "kind": "narration"
+        },
+        {
+          "text": "bakışı Ahu'nun kapalı avucundaymış.",
+          "startMs": 15856,
+          "endMs": 20128,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu'nun ağabeyi Akın da eşiğin kenarına kadar gelmiş,",
+          "startMs": 20948,
+          "endMs": 26180,
+          "kind": "narration"
+        },
+        {
+          "text": "tozlu ayakkabısı taşın kenarında kalmış,",
+          "startMs": 26600,
+          "endMs": 30992,
+          "kind": "narration"
+        },
+        {
+          "text": "susmuş.",
+          "startMs": 31412,
+          "endMs": 33524,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Akif",
@@ -205,6 +257,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -212,7 +271,27 @@
       "speaker": "ahu",
       "text": "Akif! Gel. Sende de var.",
       "startMs": 34074,
-      "endMs": 41643,
+      "endMs": 41641,
+      "sentences": [
+        {
+          "text": "Akif!",
+          "startMs": 34074,
+          "endMs": 35906,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Gel.",
+          "startMs": 36626,
+          "endMs": 38453,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sende de var.",
+          "startMs": 39273,
+          "endMs": 41641,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Akif",
@@ -222,227 +301,324 @@
         },
         {
           "text": "Gel",
-          "startMs": 36732,
-          "endMs": 37149,
+          "startMs": 36731,
+          "endMs": 37148,
           "speaker": "ahu"
         },
         {
           "text": "Sende",
-          "startMs": 39378,
-          "endMs": 39857,
+          "startMs": 39376,
+          "endMs": 39855,
           "speaker": "ahu"
         },
         {
           "text": "de",
-          "startMs": 39857,
-          "endMs": 40040,
+          "startMs": 39855,
+          "endMs": 40038,
           "speaker": "ahu"
         },
         {
           "text": "var",
-          "startMs": 40041,
-          "endMs": 40379,
+          "startMs": 40039,
+          "endMs": 40377,
           "speaker": "ahu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.3
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "akif",
       "text": "Demin bitti demiştin.",
-      "startMs": 42193,
-      "endMs": 45130,
+      "startMs": 42191,
+      "endMs": 45127,
+      "sentences": [
+        {
+          "text": "Demin bitti demiştin.",
+          "startMs": 42191,
+          "endMs": 45127,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Demin",
-          "startMs": 42295,
-          "endMs": 42951,
+          "startMs": 42293,
+          "endMs": 42949,
           "speaker": "akif"
         },
         {
           "text": "bitti",
-          "startMs": 42979,
-          "endMs": 43273,
+          "startMs": 42977,
+          "endMs": 43270,
           "speaker": "akif"
         },
         {
           "text": "demiştin",
-          "startMs": 43273,
-          "endMs": 43901,
+          "startMs": 43270,
+          "endMs": 43898,
           "speaker": "akif"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-3%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "ahu",
       "text": "Cebimde saklamıştım. Onlar bozuldu. Bunlar temiz.",
-      "startMs": 45680,
-      "endMs": 54697,
+      "startMs": 45677,
+      "endMs": 54694,
+      "sentences": [
+        {
+          "text": "Cebimde saklamıştım.",
+          "startMs": 45677,
+          "endMs": 48454,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Onlar bozuldu.",
+          "startMs": 49274,
+          "endMs": 51551,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bunlar temiz.",
+          "startMs": 52371,
+          "endMs": 54694,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Cebimde",
-          "startMs": 45784,
-          "endMs": 46309,
+          "startMs": 45781,
+          "endMs": 46306,
           "speaker": "ahu"
         },
         {
           "text": "saklamıştım",
-          "startMs": 46309,
-          "endMs": 47188,
+          "startMs": 46306,
+          "endMs": 47185,
           "speaker": "ahu"
         },
         {
           "text": "Onlar",
-          "startMs": 49381,
-          "endMs": 49832,
+          "startMs": 49378,
+          "endMs": 49829,
           "speaker": "ahu"
         },
         {
           "text": "bozuldu",
-          "startMs": 49832,
-          "endMs": 50410,
+          "startMs": 49829,
+          "endMs": 50407,
           "speaker": "ahu"
         },
         {
           "text": "Bunlar",
-          "startMs": 52478,
-          "endMs": 52985,
+          "startMs": 52475,
+          "endMs": 52982,
           "speaker": "ahu"
         },
         {
           "text": "temiz",
-          "startMs": 52999,
-          "endMs": 53507,
+          "startMs": 52996,
+          "endMs": 53504,
           "speaker": "ahu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.3
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Akif çitten inmiş, avucunu açmış, avucunun içi tozluymuş. Ahu üç leblebiyi görünce duraklamış, taneleri parmaklarının arasında saymış, sonra eğilmiş.",
-      "startMs": 55247,
-      "endMs": 78123,
+      "startMs": 55244,
+      "endMs": 78120,
+      "sentences": [
+        {
+          "text": "Akif çitten inmiş,",
+          "startMs": 55244,
+          "endMs": 58340,
+          "kind": "narration"
+        },
+        {
+          "text": "avucunu açmış,",
+          "startMs": 58760,
+          "endMs": 61520,
+          "kind": "narration"
+        },
+        {
+          "text": "avucunun içi tozluymuş.",
+          "startMs": 61940,
+          "endMs": 65276,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu üç leblebiyi görünce duraklamış,",
+          "startMs": 66096,
+          "endMs": 70344,
+          "kind": "narration"
+        },
+        {
+          "text": "taneleri parmaklarının arasında saymış,",
+          "startMs": 70764,
+          "endMs": 75012,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra eğilmiş.",
+          "startMs": 75432,
+          "endMs": 78120,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Akif",
-          "startMs": 55355,
-          "endMs": 56002,
+          "startMs": 55352,
+          "endMs": 55999,
           "speaker": "narrator"
         },
         {
           "text": "çitten",
-          "startMs": 56017,
-          "endMs": 56532,
+          "startMs": 56014,
+          "endMs": 56529,
           "speaker": "narrator"
         },
         {
           "text": "inmiş",
-          "startMs": 56532,
-          "endMs": 57046,
+          "startMs": 56529,
+          "endMs": 57043,
           "speaker": "narrator"
         },
         {
           "text": "avucunu",
-          "startMs": 58871,
-          "endMs": 59621,
+          "startMs": 58868,
+          "endMs": 59618,
           "speaker": "narrator"
         },
         {
           "text": "açmış",
-          "startMs": 59621,
-          "endMs": 60239,
+          "startMs": 59618,
+          "endMs": 60236,
           "speaker": "narrator"
         },
         {
           "text": "avucunun",
-          "startMs": 62051,
-          "endMs": 62860,
+          "startMs": 62048,
+          "endMs": 62857,
           "speaker": "narrator"
         },
         {
           "text": "içi",
-          "startMs": 62875,
-          "endMs": 63110,
+          "startMs": 62872,
+          "endMs": 63107,
           "speaker": "narrator"
         },
         {
           "text": "tozluymuş",
-          "startMs": 63110,
-          "endMs": 63890,
+          "startMs": 63107,
+          "endMs": 63887,
           "speaker": "narrator"
         },
         {
           "text": "Ahu",
-          "startMs": 66207,
-          "endMs": 66707,
+          "startMs": 66204,
+          "endMs": 66704,
           "speaker": "narrator"
         },
         {
           "text": "üç",
-          "startMs": 66737,
-          "endMs": 66928,
+          "startMs": 66734,
+          "endMs": 66925,
           "speaker": "narrator"
         },
         {
           "text": "leblebiyi",
-          "startMs": 67016,
-          "endMs": 67575,
+          "startMs": 67013,
+          "endMs": 67572,
           "speaker": "narrator"
         },
         {
           "text": "görünce",
-          "startMs": 67575,
-          "endMs": 68060,
+          "startMs": 67572,
+          "endMs": 68057,
           "speaker": "narrator"
         },
         {
           "text": "duraklamış",
-          "startMs": 68060,
-          "endMs": 68884,
+          "startMs": 68057,
+          "endMs": 68881,
           "speaker": "narrator"
         },
         {
           "text": "taneleri",
-          "startMs": 70875,
-          "endMs": 71537,
+          "startMs": 70872,
+          "endMs": 71534,
           "speaker": "narrator"
         },
         {
           "text": "parmaklarının",
-          "startMs": 71537,
-          "endMs": 72419,
+          "startMs": 71534,
+          "endMs": 72416,
           "speaker": "narrator"
         },
         {
           "text": "arasında",
-          "startMs": 72419,
-          "endMs": 72949,
+          "startMs": 72416,
+          "endMs": 72946,
           "speaker": "narrator"
         },
         {
           "text": "saymış",
-          "startMs": 72949,
-          "endMs": 73596,
+          "startMs": 72946,
+          "endMs": 73593,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 75543,
-          "endMs": 76146,
+          "startMs": 75540,
+          "endMs": 76143,
           "speaker": "narrator"
         },
         {
           "text": "eğilmiş",
-          "startMs": 76146,
-          "endMs": 76808,
+          "startMs": 76143,
+          "endMs": 76805,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

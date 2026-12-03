@@ -1,9 +1,11 @@
 {
   "pageNumber": 6,
-  "durationMs": 77208,
+  "durationMs": 76944,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Eve döndüğünde dedesini bahçede, erik ağacının altında buldu. Dedesi onun yüzüne bir baktı ve hemen anladı.",
       "startMs": 0,
       "endMs": 12568,
+      "sentences": [
+        {
+          "text": "Eve döndüğünde dedesini bahçede,",
+          "startMs": 0,
+          "endMs": 3528,
+          "kind": "narration"
+        },
+        {
+          "text": "erik ağacının altında buldu.",
+          "startMs": 3948,
+          "endMs": 7308,
+          "kind": "narration"
+        },
+        {
+          "text": "Dedesi onun yüzüne bir baktı ve hemen anladı.",
+          "startMs": 8128,
+          "endMs": 12568,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Eve",
@@ -109,6 +131,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -117,6 +146,20 @@
       "text": "Bu yüz birincilik yüzü değil, torunum.",
       "startMs": 13118,
       "endMs": 19602,
+      "sentences": [
+        {
+          "text": "Bu yüz birincilik yüzü değil,",
+          "startMs": 13118,
+          "endMs": 16814,
+          "kind": "dialogue"
+        },
+        {
+          "text": "torunum.",
+          "startMs": 17314,
+          "endMs": 19522,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
@@ -155,6 +198,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": "explain",
       "kind": "dialogue"
     },
@@ -163,6 +213,14 @@
       "text": "Yusuf yanına oturup her şeyi anlattı:",
       "startMs": 20152,
       "endMs": 24192,
+      "sentences": [
+        {
+          "text": "Yusuf yanına oturup her şeyi anlattı:",
+          "startMs": 20152,
+          "endMs": 24112,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
@@ -201,6 +259,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "explain",
       "kind": "tag"
     },
@@ -208,299 +273,411 @@
       "speaker": "yusuf",
       "text": "Can'ın düşüşünü, kendi duraksamasını, o boş zaferi. Anlatırken boğazı düğümlendi. Utancı, yanaklarına ateş gibi yayıldı.",
       "startMs": 24742,
-      "endMs": 45245,
+      "endMs": 44978,
+      "sentences": [
+        {
+          "text": "Can'ın düşüşünü,",
+          "startMs": 24742,
+          "endMs": 27196,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kendi duraksamasını,",
+          "startMs": 27696,
+          "endMs": 30444,
+          "kind": "dialogue"
+        },
+        {
+          "text": "o boş zaferi.",
+          "startMs": 30944,
+          "endMs": 33398,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Anlatırken boğazı düğümlendi.",
+          "startMs": 34298,
+          "endMs": 37838,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Utancı,",
+          "startMs": 38738,
+          "endMs": 40838,
+          "kind": "dialogue"
+        },
+        {
+          "text": "yanaklarına ateş gibi yayıldı.",
+          "startMs": 41338,
+          "endMs": 44898,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Can'ın",
-          "startMs": 24845,
-          "endMs": 25323,
+          "startMs": 24843,
+          "endMs": 25312,
           "speaker": "yusuf"
         },
         {
           "text": "düşüşünü",
-          "startMs": 25323,
-          "endMs": 25970,
+          "startMs": 25312,
+          "endMs": 25947,
           "speaker": "yusuf"
         },
         {
           "text": "kendi",
-          "startMs": 27845,
-          "endMs": 28213,
+          "startMs": 27798,
+          "endMs": 28161,
           "speaker": "yusuf"
         },
         {
           "text": "duraksamasını",
-          "startMs": 28227,
-          "endMs": 29217,
+          "startMs": 28174,
+          "endMs": 29149,
           "speaker": "yusuf"
         },
         {
           "text": "o",
-          "startMs": 31136,
-          "endMs": 31277,
+          "startMs": 31045,
+          "endMs": 31183,
           "speaker": "yusuf"
         },
         {
           "text": "boş",
-          "startMs": 31431,
-          "endMs": 31727,
+          "startMs": 31335,
+          "endMs": 31625,
           "speaker": "yusuf"
         },
         {
           "text": "zaferi",
-          "startMs": 31727,
-          "endMs": 32261,
+          "startMs": 31625,
+          "endMs": 32149,
           "speaker": "yusuf"
         },
         {
           "text": "Anlatırken",
-          "startMs": 34537,
-          "endMs": 35592,
+          "startMs": 34401,
+          "endMs": 35444,
           "speaker": "yusuf"
         },
         {
           "text": "boğazı",
-          "startMs": 35592,
-          "endMs": 35991,
+          "startMs": 35444,
+          "endMs": 35838,
           "speaker": "yusuf"
         },
         {
           "text": "düğümlendi",
-          "startMs": 35991,
-          "endMs": 36704,
+          "startMs": 35838,
+          "endMs": 36543,
           "speaker": "yusuf"
         },
         {
           "text": "Utancı",
-          "startMs": 39018,
-          "endMs": 39884,
+          "startMs": 38839,
+          "endMs": 39687,
           "speaker": "yusuf"
         },
         {
           "text": "yanaklarına",
-          "startMs": 41664,
-          "endMs": 42662,
+          "startMs": 41441,
+          "endMs": 42427,
           "speaker": "yusuf"
         },
         {
           "text": "ateş",
-          "startMs": 42662,
-          "endMs": 43104,
+          "startMs": 42427,
+          "endMs": 42863,
           "speaker": "yusuf"
         },
         {
           "text": "gibi",
-          "startMs": 43104,
-          "endMs": 43332,
+          "startMs": 42863,
+          "endMs": 43088,
           "speaker": "yusuf"
         },
         {
           "text": "yayıldı",
-          "startMs": 43332,
-          "endMs": 43802,
+          "startMs": 43088,
+          "endMs": 43552,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": "explain",
       "kind": "dialogue"
     },
     {
       "speaker": "dede",
       "text": "Güzel ahlâk ayaklardan önce niyette koşar. Söyle bakalım, sen neyi kazanmak istiyorsun? Madalyayı mı, insanı mı?",
-      "startMs": 45795,
-      "endMs": 64743,
+      "startMs": 45528,
+      "endMs": 64476,
+      "sentences": [
+        {
+          "text": "Güzel ahlâk ayaklardan önce niyette koşar.",
+          "startMs": 45528,
+          "endMs": 50352,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Söyle bakalım,",
+          "startMs": 51172,
+          "endMs": 53860,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sen neyi kazanmak istiyorsun?",
+          "startMs": 54280,
+          "endMs": 58144,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Madalyayı mı,",
+          "startMs": 58984,
+          "endMs": 61648,
+          "kind": "dialogue"
+        },
+        {
+          "text": "insanı mı?",
+          "startMs": 62068,
+          "endMs": 64396,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Güzel",
-          "startMs": 45905,
-          "endMs": 46591,
+          "startMs": 45638,
+          "endMs": 46324,
           "speaker": "dede"
         },
         {
           "text": "ahlâk",
-          "startMs": 46591,
-          "endMs": 47034,
+          "startMs": 46324,
+          "endMs": 46767,
           "speaker": "dede"
         },
         {
           "text": "ayaklardan",
-          "startMs": 47034,
-          "endMs": 47841,
+          "startMs": 46767,
+          "endMs": 47574,
           "speaker": "dede"
         },
         {
           "text": "önce",
-          "startMs": 47841,
-          "endMs": 48192,
+          "startMs": 47574,
+          "endMs": 47925,
           "speaker": "dede"
         },
         {
           "text": "niyette",
-          "startMs": 48192,
-          "endMs": 48649,
+          "startMs": 47925,
+          "endMs": 48382,
           "speaker": "dede"
         },
         {
           "text": "koşar",
-          "startMs": 48649,
-          "endMs": 49198,
+          "startMs": 48382,
+          "endMs": 48931,
           "speaker": "dede"
         },
         {
           "text": "Söyle",
-          "startMs": 51549,
-          "endMs": 52144,
+          "startMs": 51282,
+          "endMs": 51877,
           "speaker": "dede"
         },
         {
           "text": "bakalım",
-          "startMs": 52144,
-          "endMs": 52784,
+          "startMs": 51877,
+          "endMs": 52517,
           "speaker": "dede"
         },
         {
           "text": "sen",
-          "startMs": 54657,
-          "endMs": 54993,
+          "startMs": 54390,
+          "endMs": 54726,
           "speaker": "dede"
         },
         {
           "text": "neyi",
-          "startMs": 55206,
-          "endMs": 55465,
+          "startMs": 54939,
+          "endMs": 55198,
           "speaker": "dede"
         },
         {
           "text": "kazanmak",
-          "startMs": 55465,
-          "endMs": 56121,
+          "startMs": 55198,
+          "endMs": 55854,
           "speaker": "dede"
         },
         {
           "text": "istiyorsun",
-          "startMs": 56136,
-          "endMs": 57051,
+          "startMs": 55869,
+          "endMs": 56784,
           "speaker": "dede"
         },
         {
           "text": "Madalyayı",
-          "startMs": 59361,
-          "endMs": 60215,
+          "startMs": 59094,
+          "endMs": 59948,
           "speaker": "dede"
         },
         {
           "text": "mı",
-          "startMs": 60215,
-          "endMs": 60459,
+          "startMs": 59948,
+          "endMs": 60192,
           "speaker": "dede"
         },
         {
           "text": "insanı",
-          "startMs": 62445,
-          "endMs": 63070,
+          "startMs": 62178,
+          "endMs": 62803,
           "speaker": "dede"
         },
         {
           "text": "mı",
-          "startMs": 63070,
-          "endMs": 63299,
+          "startMs": 62803,
+          "endMs": 63032,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Yusuf sustu. Erik ağacının dalında bir serçe öttü. Sanki o da aynı soruyu tekrarladı.",
-      "startMs": 65293,
-      "endMs": 77157,
+      "startMs": 65026,
+      "endMs": 76890,
+      "sentences": [
+        {
+          "text": "Yusuf sustu.",
+          "startMs": 65026,
+          "endMs": 67306,
+          "kind": "narration"
+        },
+        {
+          "text": "Erik ağacının dalında bir serçe öttü.",
+          "startMs": 68126,
+          "endMs": 71942,
+          "kind": "narration"
+        },
+        {
+          "text": "Sanki o da aynı soruyu tekrarladı.",
+          "startMs": 72762,
+          "endMs": 76890,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
-          "startMs": 65401,
-          "endMs": 65828,
+          "startMs": 65134,
+          "endMs": 65561,
           "speaker": "narrator"
         },
         {
           "text": "sustu",
-          "startMs": 65828,
-          "endMs": 66357,
+          "startMs": 65561,
+          "endMs": 66090,
           "speaker": "narrator"
         },
         {
           "text": "Erik",
-          "startMs": 68501,
-          "endMs": 68795,
+          "startMs": 68234,
+          "endMs": 68528,
           "speaker": "narrator"
         },
         {
           "text": "ağacının",
-          "startMs": 68810,
-          "endMs": 69354,
+          "startMs": 68543,
+          "endMs": 69087,
           "speaker": "narrator"
         },
         {
           "text": "dalında",
-          "startMs": 69354,
-          "endMs": 69825,
+          "startMs": 69087,
+          "endMs": 69558,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 69825,
-          "endMs": 69972,
+          "startMs": 69558,
+          "endMs": 69705,
           "speaker": "narrator"
         },
         {
           "text": "serçe",
-          "startMs": 69972,
-          "endMs": 70487,
+          "startMs": 69705,
+          "endMs": 70220,
           "speaker": "narrator"
         },
         {
           "text": "öttü",
-          "startMs": 70487,
-          "endMs": 70972,
+          "startMs": 70220,
+          "endMs": 70705,
           "speaker": "narrator"
         },
         {
           "text": "Sanki",
-          "startMs": 73137,
-          "endMs": 73711,
+          "startMs": 72870,
+          "endMs": 73444,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 73784,
-          "endMs": 73990,
+          "startMs": 73517,
+          "endMs": 73723,
           "speaker": "narrator"
         },
         {
           "text": "da",
-          "startMs": 74005,
-          "endMs": 74167,
+          "startMs": 73738,
+          "endMs": 73900,
           "speaker": "narrator"
         },
         {
           "text": "aynı",
-          "startMs": 74181,
-          "endMs": 74578,
+          "startMs": 73914,
+          "endMs": 74311,
           "speaker": "narrator"
         },
         {
           "text": "soruyu",
-          "startMs": 74579,
-          "endMs": 74990,
+          "startMs": 74312,
+          "endMs": 74723,
           "speaker": "narrator"
         },
         {
           "text": "tekrarladı",
-          "startMs": 74990,
-          "endMs": 75887,
+          "startMs": 74723,
+          "endMs": 75620,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

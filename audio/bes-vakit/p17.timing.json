@@ -1,9 +1,11 @@
 {
   "pageNumber": 17,
-  "durationMs": 76392,
+  "durationMs": 76272,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "İkindi ezanı okununca taşın yanında namaza durdular. Selam verdikten sonra Yusuf tekbir getirdi. Sesini fazla yükseltmedi ama kelimeleri tane tane söyledi.",
       "startMs": 0,
       "endMs": 16448,
+      "sentences": [
+        {
+          "text": "İkindi ezanı okununca taşın yanında namaza durdular.",
+          "startMs": 0,
+          "endMs": 4944,
+          "kind": "narration"
+        },
+        {
+          "text": "Selam verdikten sonra Yusuf tekbir getirdi.",
+          "startMs": 5764,
+          "endMs": 10084,
+          "kind": "narration"
+        },
+        {
+          "text": "Sesini fazla yükseltmedi ama kelimeleri tane tane söyledi.",
+          "startMs": 10904,
+          "endMs": 16448,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İkindi",
@@ -139,6 +161,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -147,6 +176,26 @@
       "text": "O an gökyüzü sanki biraz daha genişledi. Yusuf pazartesi günkü okuma sınavını düşündü. Bütün hafta içini kemiren o kaygıyı.",
       "startMs": 16688,
       "endMs": 30808,
+      "sentences": [
+        {
+          "text": "O an gökyüzü sanki biraz daha genişledi.",
+          "startMs": 16688,
+          "endMs": 20960,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf pazartesi günkü okuma sınavını düşündü.",
+          "startMs": 21780,
+          "endMs": 26124,
+          "kind": "narration"
+        },
+        {
+          "text": "Bütün hafta içini kemiren o kaygıyı.",
+          "startMs": 26944,
+          "endMs": 30808,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "O",
@@ -263,6 +312,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -271,6 +327,20 @@
       "text": "Allah en büyük olunca dertler küçülür. Söyledikçe daha da küçülür.",
       "startMs": 31358,
       "endMs": 40134,
+      "sentences": [
+        {
+          "text": "Allah en büyük olunca dertler küçülür.",
+          "startMs": 31358,
+          "endMs": 35822,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Söyledikçe daha da küçülür.",
+          "startMs": 36702,
+          "endMs": 40134,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Allah",
@@ -333,6 +403,13 @@
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -340,237 +417,328 @@
       "speaker": "yusuf",
       "text": "Gerçekten küçüldü biraz. Hâlâ orada ama artık dağ gibi değil, çakıl taşı gibi.",
       "startMs": 40684,
-      "endMs": 52060,
+      "endMs": 51927,
+      "sentences": [
+        {
+          "text": "Gerçekten küçüldü biraz.",
+          "startMs": 40684,
+          "endMs": 44075,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Hâlâ orada ama artık dağ gibi değil,",
+          "startMs": 44895,
+          "endMs": 49053,
+          "kind": "dialogue"
+        },
+        {
+          "text": "çakıl taşı gibi.",
+          "startMs": 49473,
+          "endMs": 51927,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Gerçekten",
-          "startMs": 40788,
-          "endMs": 41827,
+          "startMs": 40787,
+          "endMs": 41812,
           "speaker": "yusuf"
         },
         {
           "text": "küçüldü",
-          "startMs": 41827,
-          "endMs": 42353,
+          "startMs": 41812,
+          "endMs": 42332,
           "speaker": "yusuf"
         },
         {
           "text": "biraz",
-          "startMs": 42353,
-          "endMs": 42893,
+          "startMs": 42332,
+          "endMs": 42865,
           "speaker": "yusuf"
         },
         {
           "text": "Hâlâ",
-          "startMs": 45043,
-          "endMs": 45659,
+          "startMs": 44999,
+          "endMs": 45608,
           "speaker": "yusuf"
         },
         {
           "text": "orada",
-          "startMs": 45659,
-          "endMs": 46088,
+          "startMs": 45608,
+          "endMs": 46033,
           "speaker": "yusuf"
         },
         {
           "text": "ama",
-          "startMs": 46116,
-          "endMs": 46402,
+          "startMs": 46061,
+          "endMs": 46344,
           "speaker": "yusuf"
         },
         {
           "text": "artık",
-          "startMs": 46417,
-          "endMs": 46846,
+          "startMs": 46358,
+          "endMs": 46782,
           "speaker": "yusuf"
         },
         {
           "text": "dağ",
-          "startMs": 46860,
-          "endMs": 47089,
+          "startMs": 46797,
+          "endMs": 47023,
           "speaker": "yusuf"
         },
         {
           "text": "gibi",
-          "startMs": 47118,
-          "endMs": 47362,
+          "startMs": 47052,
+          "endMs": 47293,
           "speaker": "yusuf"
         },
         {
           "text": "değil",
-          "startMs": 47362,
-          "endMs": 47819,
+          "startMs": 47293,
+          "endMs": 47745,
           "speaker": "yusuf"
         },
         {
           "text": "çakıl",
-          "startMs": 49664,
-          "endMs": 50085,
+          "startMs": 49574,
+          "endMs": 49988,
           "speaker": "yusuf"
         },
         {
           "text": "taşı",
-          "startMs": 50100,
-          "endMs": 50423,
+          "startMs": 50002,
+          "endMs": 50319,
           "speaker": "yusuf"
         },
         {
           "text": "gibi",
-          "startMs": 50423,
-          "endMs": 50760,
+          "startMs": 50319,
+          "endMs": 50650,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Babası güldü, Yusuf'un saçlarını karıştırdı. Yusuf saçlarını düzeltmeye uğraşmadı bile. Içi o kadar hafiflemişti ki.",
-      "startMs": 52610,
-      "endMs": 67846,
+      "startMs": 52477,
+      "endMs": 67713,
+      "sentences": [
+        {
+          "text": "Babası güldü,",
+          "startMs": 52477,
+          "endMs": 54805,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf'un saçlarını karıştırdı.",
+          "startMs": 55225,
+          "endMs": 58585,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf saçlarını düzeltmeye uğraşmadı bile.",
+          "startMs": 59405,
+          "endMs": 63533,
+          "kind": "narration"
+        },
+        {
+          "text": "Içi o kadar hafiflemişti ki.",
+          "startMs": 64353,
+          "endMs": 67713,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Babası",
-          "startMs": 52718,
-          "endMs": 53204,
+          "startMs": 52585,
+          "endMs": 53071,
           "speaker": "narrator"
         },
         {
           "text": "güldü",
-          "startMs": 53204,
-          "endMs": 53704,
+          "startMs": 53071,
+          "endMs": 53571,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf'un",
-          "startMs": 55466,
-          "endMs": 55981,
+          "startMs": 55333,
+          "endMs": 55848,
           "speaker": "narrator"
         },
         {
           "text": "saçlarını",
-          "startMs": 55981,
-          "endMs": 56657,
+          "startMs": 55848,
+          "endMs": 56524,
           "speaker": "narrator"
         },
         {
           "text": "karıştırdı",
-          "startMs": 56658,
-          "endMs": 57481,
+          "startMs": 56525,
+          "endMs": 57348,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf",
-          "startMs": 59646,
-          "endMs": 60014,
+          "startMs": 59513,
+          "endMs": 59881,
           "speaker": "narrator"
         },
         {
           "text": "saçlarını",
-          "startMs": 60014,
-          "endMs": 60676,
+          "startMs": 59881,
+          "endMs": 60543,
           "speaker": "narrator"
         },
         {
           "text": "düzeltmeye",
-          "startMs": 60676,
-          "endMs": 61426,
+          "startMs": 60543,
+          "endMs": 61293,
           "speaker": "narrator"
         },
         {
           "text": "uğraşmadı",
-          "startMs": 61440,
-          "endMs": 62102,
+          "startMs": 61307,
+          "endMs": 61969,
           "speaker": "narrator"
         },
         {
           "text": "bile",
-          "startMs": 62102,
-          "endMs": 62426,
+          "startMs": 61969,
+          "endMs": 62293,
           "speaker": "narrator"
         },
         {
           "text": "Içi",
-          "startMs": 64594,
-          "endMs": 64933,
+          "startMs": 64461,
+          "endMs": 64800,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 64962,
-          "endMs": 65109,
+          "startMs": 64829,
+          "endMs": 64976,
           "speaker": "narrator"
         },
         {
           "text": "kadar",
-          "startMs": 65124,
-          "endMs": 65536,
+          "startMs": 64991,
+          "endMs": 65403,
           "speaker": "narrator"
         },
         {
           "text": "hafiflemişti",
-          "startMs": 65536,
-          "endMs": 66403,
+          "startMs": 65403,
+          "endMs": 66270,
           "speaker": "narrator"
         },
         {
           "text": "ki",
-          "startMs": 66418,
-          "endMs": 66653,
+          "startMs": 66285,
+          "endMs": 66520,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "happy",
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Allahu ekber",
-      "startMs": 69046,
-      "endMs": 72010,
+      "startMs": 68913,
+      "endMs": 71877,
+      "sentences": [
+        {
+          "text": "Allahu ekber",
+          "startMs": 68913,
+          "endMs": 71817,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Allahu",
-          "startMs": 69161,
-          "endMs": 69901,
+          "startMs": 69028,
+          "endMs": 69768,
           "speaker": "narrator"
         },
         {
           "text": "ekber",
-          "startMs": 69901,
-          "endMs": 70576,
+          "startMs": 69768,
+          "endMs": 70443,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
     {
       "speaker": "narrator",
       "text": "Allah en büyüktür.",
-      "startMs": 73210,
-      "endMs": 76342,
+      "startMs": 73077,
+      "endMs": 76209,
+      "sentences": [
+        {
+          "text": "Allah en büyüktür.",
+          "startMs": 73077,
+          "endMs": 76149,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Allah",
-          "startMs": 73325,
-          "endMs": 73868,
+          "startMs": 73192,
+          "endMs": 73735,
           "speaker": "narrator"
         },
         {
           "text": "en",
-          "startMs": 73901,
-          "endMs": 74164,
+          "startMs": 73768,
+          "endMs": 74031,
           "speaker": "narrator"
         },
         {
           "text": "büyüktür",
-          "startMs": 74181,
-          "endMs": 74888,
+          "startMs": 74048,
+          "endMs": 74755,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

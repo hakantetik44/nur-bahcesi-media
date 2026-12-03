@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "İftar sofrası kalkınca Aleyna bu kez dedesinin yanına oturmuş. Parmaklarını dizinde kenetlemiş, aklındakini nasıl söyleyeceğini düşünüyormuş.",
       "startMs": 0,
       "endMs": 15880,
+      "sentences": [
+        {
+          "text": "İftar sofrası kalkınca Aleyna bu kez dedesinin yanına oturmuş.",
+          "startMs": 0,
+          "endMs": 6072,
+          "kind": "narration"
+        },
+        {
+          "text": "Parmaklarını dizinde kenetlemiş,",
+          "startMs": 6892,
+          "endMs": 10804,
+          "kind": "narration"
+        },
+        {
+          "text": "aklındakini nasıl söyleyeceğini düşünüyormuş.",
+          "startMs": 11224,
+          "endMs": 15880,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İftar",
@@ -109,6 +131,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -116,7 +145,39 @@
       "speaker": "aleyna",
       "text": "Dede, ben de oruç tutmak istiyorum. Büyükler gibi. Öğlene kadar, olur mu?",
       "startMs": 16430,
-      "endMs": 30402,
+      "endMs": 30401,
+      "sentences": [
+        {
+          "text": "Dede,",
+          "startMs": 16430,
+          "endMs": 18258,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ben de oruç tutmak istiyorum.",
+          "startMs": 18678,
+          "endMs": 22013,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Büyükler gibi.",
+          "startMs": 22833,
+          "endMs": 25085,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Öğlene kadar,",
+          "startMs": 25905,
+          "endMs": 28008,
+          "kind": "dialogue"
+        },
+        {
+          "text": "olur mu?",
+          "startMs": 28428,
+          "endMs": 30321,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Dede",
@@ -186,423 +247,576 @@
         },
         {
           "text": "mu",
-          "startMs": 28901,
-          "endMs": 29155,
+          "startMs": 28900,
+          "endMs": 29154,
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "dede",
       "text": "Evlâdım, çocuklara oruç farz değildir. Kimse sizi tutmaya serbest bırakır. Bazı evlerde çocuklar öğlene kadar dener, buna tekne orucu derler. Gücün yetmezse yersin, bu da çok doğaldır.",
-      "startMs": 30952,
-      "endMs": 59872,
+      "startMs": 30951,
+      "endMs": 59871,
+      "sentences": [
+        {
+          "text": "Evlâdım,",
+          "startMs": 30951,
+          "endMs": 33351,
+          "kind": "dialogue"
+        },
+        {
+          "text": "çocuklara oruç farz değildir.",
+          "startMs": 33771,
+          "endMs": 37419,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Kimse sizi tutmaya serbest bırakır.",
+          "startMs": 38239,
+          "endMs": 42343,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bazı evlerde çocuklar öğlene kadar dener,",
+          "startMs": 43163,
+          "endMs": 48035,
+          "kind": "dialogue"
+        },
+        {
+          "text": "buna tekne orucu derler.",
+          "startMs": 48455,
+          "endMs": 51959,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Gücün yetmezse yersin,",
+          "startMs": 52779,
+          "endMs": 56307,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bu da çok doğaldır.",
+          "startMs": 56727,
+          "endMs": 59871,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Evlâdım",
-          "startMs": 31062,
-          "endMs": 32038,
+          "startMs": 31061,
+          "endMs": 32037,
           "speaker": "dede"
         },
         {
           "text": "çocuklara",
-          "startMs": 33882,
-          "endMs": 34584,
+          "startMs": 33881,
+          "endMs": 34583,
           "speaker": "dede"
         },
         {
           "text": "oruç",
-          "startMs": 34584,
-          "endMs": 34950,
+          "startMs": 34583,
+          "endMs": 34949,
           "speaker": "dede"
         },
         {
           "text": "farz",
-          "startMs": 34950,
-          "endMs": 35346,
+          "startMs": 34949,
+          "endMs": 35345,
           "speaker": "dede"
         },
         {
           "text": "değildir",
-          "startMs": 35346,
-          "endMs": 36001,
+          "startMs": 35345,
+          "endMs": 36000,
           "speaker": "dede"
         },
         {
           "text": "Kimse",
-          "startMs": 38350,
-          "endMs": 38869,
+          "startMs": 38349,
+          "endMs": 38868,
           "speaker": "dede"
         },
         {
           "text": "sizi",
-          "startMs": 38869,
-          "endMs": 39235,
+          "startMs": 38868,
+          "endMs": 39234,
           "speaker": "dede"
         },
         {
           "text": "tutmaya",
-          "startMs": 39235,
-          "endMs": 39753,
+          "startMs": 39234,
+          "endMs": 39752,
           "speaker": "dede"
         },
         {
           "text": "serbest",
-          "startMs": 39753,
-          "endMs": 40363,
+          "startMs": 39752,
+          "endMs": 40362,
           "speaker": "dede"
         },
         {
           "text": "bırakır",
-          "startMs": 40363,
-          "endMs": 40927,
+          "startMs": 40362,
+          "endMs": 40926,
           "speaker": "dede"
         },
         {
           "text": "Bazı",
-          "startMs": 43274,
-          "endMs": 44037,
+          "startMs": 43273,
+          "endMs": 44036,
           "speaker": "dede"
         },
         {
           "text": "evlerde",
-          "startMs": 44052,
-          "endMs": 44662,
+          "startMs": 44051,
+          "endMs": 44661,
           "speaker": "dede"
         },
         {
           "text": "çocuklar",
-          "startMs": 44662,
-          "endMs": 45271,
+          "startMs": 44661,
+          "endMs": 45270,
           "speaker": "dede"
         },
         {
           "text": "öğlene",
-          "startMs": 45271,
-          "endMs": 45637,
+          "startMs": 45270,
+          "endMs": 45636,
           "speaker": "dede"
         },
         {
           "text": "kadar",
-          "startMs": 45637,
-          "endMs": 46064,
+          "startMs": 45636,
+          "endMs": 46063,
           "speaker": "dede"
         },
         {
           "text": "dener",
-          "startMs": 46064,
-          "endMs": 46537,
+          "startMs": 46063,
+          "endMs": 46536,
           "speaker": "dede"
         },
         {
           "text": "buna",
-          "startMs": 48566,
-          "endMs": 49085,
+          "startMs": 48565,
+          "endMs": 49084,
           "speaker": "dede"
         },
         {
           "text": "tekne",
-          "startMs": 49161,
-          "endMs": 49573,
+          "startMs": 49160,
+          "endMs": 49572,
           "speaker": "dede"
         },
         {
           "text": "orucu",
-          "startMs": 49573,
-          "endMs": 49999,
+          "startMs": 49572,
+          "endMs": 49998,
           "speaker": "dede"
         },
         {
           "text": "derler",
-          "startMs": 49999,
-          "endMs": 50579,
+          "startMs": 49998,
+          "endMs": 50578,
           "speaker": "dede"
         },
         {
           "text": "Gücün",
-          "startMs": 52890,
-          "endMs": 53592,
+          "startMs": 52889,
+          "endMs": 53591,
           "speaker": "dede"
         },
         {
           "text": "yetmezse",
-          "startMs": 53592,
-          "endMs": 54339,
+          "startMs": 53591,
+          "endMs": 54338,
           "speaker": "dede"
         },
         {
           "text": "yersin",
-          "startMs": 54339,
-          "endMs": 54964,
+          "startMs": 54338,
+          "endMs": 54963,
           "speaker": "dede"
         },
         {
           "text": "bu",
-          "startMs": 56838,
-          "endMs": 57159,
+          "startMs": 56837,
+          "endMs": 57158,
           "speaker": "dede"
         },
         {
           "text": "da",
-          "startMs": 57189,
-          "endMs": 57326,
+          "startMs": 57188,
+          "endMs": 57325,
           "speaker": "dede"
         },
         {
           "text": "çok",
-          "startMs": 57479,
-          "endMs": 57784,
+          "startMs": 57478,
+          "endMs": 57783,
           "speaker": "dede"
         },
         {
           "text": "doğaldır",
-          "startMs": 57784,
-          "endMs": 58439,
+          "startMs": 57783,
+          "endMs": 58438,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "anne",
       "text": "İstersen deneriz, kuzum. Sahura kalkarsın, süt içersin. Öğleyi geçemezsen ekmek hazırdır.",
-      "startMs": 60422,
-      "endMs": 76174,
+      "startMs": 60421,
+      "endMs": 76173,
+      "sentences": [
+        {
+          "text": "İstersen deneriz,",
+          "startMs": 60421,
+          "endMs": 63109,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 63529,
+          "endMs": 65401,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sahura kalkarsın,",
+          "startMs": 66221,
+          "endMs": 68933,
+          "kind": "dialogue"
+        },
+        {
+          "text": "süt içersin.",
+          "startMs": 69353,
+          "endMs": 71705,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Öğleyi geçemezsen ekmek hazırdır.",
+          "startMs": 72525,
+          "endMs": 76173,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İstersen",
-          "startMs": 60530,
-          "endMs": 61266,
+          "startMs": 60529,
+          "endMs": 61265,
           "speaker": "anne"
         },
         {
           "text": "deneriz",
-          "startMs": 61266,
-          "endMs": 61824,
+          "startMs": 61265,
+          "endMs": 61823,
           "speaker": "anne"
         },
         {
           "text": "kuzum",
-          "startMs": 63638,
-          "endMs": 64138,
+          "startMs": 63637,
+          "endMs": 64137,
           "speaker": "anne"
         },
         {
           "text": "Sahura",
-          "startMs": 66330,
-          "endMs": 66845,
+          "startMs": 66329,
+          "endMs": 66844,
           "speaker": "anne"
         },
         {
           "text": "kalkarsın",
-          "startMs": 66845,
-          "endMs": 67713,
+          "startMs": 66844,
+          "endMs": 67712,
           "speaker": "anne"
         },
         {
           "text": "süt",
-          "startMs": 69462,
-          "endMs": 69756,
+          "startMs": 69461,
+          "endMs": 69755,
           "speaker": "anne"
         },
         {
           "text": "içersin",
-          "startMs": 69771,
-          "endMs": 70521,
+          "startMs": 69770,
+          "endMs": 70520,
           "speaker": "anne"
         },
         {
           "text": "Öğleyi",
-          "startMs": 72634,
-          "endMs": 73017,
+          "startMs": 72633,
+          "endMs": 73016,
           "speaker": "anne"
         },
         {
           "text": "geçemezsen",
-          "startMs": 73017,
-          "endMs": 73855,
+          "startMs": 73016,
+          "endMs": 73854,
           "speaker": "anne"
         },
         {
           "text": "ekmek",
-          "startMs": 73870,
-          "endMs": 74237,
+          "startMs": 73869,
+          "endMs": 74236,
           "speaker": "anne"
         },
         {
           "text": "hazırdır",
-          "startMs": 74237,
-          "endMs": 74899,
+          "startMs": 74236,
+          "endMs": 74898,
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "aleyna",
       "text": "Denemek istiyorum. Öğleye kadar.",
-      "startMs": 76724,
-      "endMs": 82215,
+      "startMs": 76723,
+      "endMs": 82214,
+      "sentences": [
+        {
+          "text": "Denemek istiyorum.",
+          "startMs": 76723,
+          "endMs": 79234,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Öğleye kadar.",
+          "startMs": 80054,
+          "endMs": 82214,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Denemek",
-          "startMs": 76828,
-          "endMs": 77294,
+          "startMs": 76827,
+          "endMs": 77293,
           "speaker": "aleyna"
         },
         {
           "text": "istiyorum",
-          "startMs": 77308,
-          "endMs": 78000,
+          "startMs": 77307,
+          "endMs": 77999,
           "speaker": "aleyna"
         },
         {
           "text": "Öğleye",
-          "startMs": 80158,
-          "endMs": 80539,
+          "startMs": 80157,
+          "endMs": 80538,
           "speaker": "aleyna"
         },
         {
           "text": "kadar",
-          "startMs": 80539,
-          "endMs": 81032,
+          "startMs": 80538,
+          "endMs": 81031,
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Bunu duyunca Aleyna'nın parmakları gevşemiş. Pencerenin önünde lâmba yanıyormuş, ev yavaş yavaş uykuya hazırlanıyormuş. Aleyna ise sabahı iple çekmeye başlamış.",
-      "startMs": 82765,
-      "endMs": 102657,
+      "startMs": 82764,
+      "endMs": 102656,
+      "sentences": [
+        {
+          "text": "Bunu duyunca Aleyna'nın parmakları gevşemiş.",
+          "startMs": 82764,
+          "endMs": 87420,
+          "kind": "narration"
+        },
+        {
+          "text": "Pencerenin önünde lâmba yanıyormuş,",
+          "startMs": 88240,
+          "endMs": 92320,
+          "kind": "narration"
+        },
+        {
+          "text": "ev yavaş yavaş uykuya hazırlanıyormuş.",
+          "startMs": 92740,
+          "endMs": 97132,
+          "kind": "narration"
+        },
+        {
+          "text": "Aleyna ise sabahı iple çekmeye başlamış.",
+          "startMs": 97952,
+          "endMs": 102656,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bunu",
-          "startMs": 82873,
-          "endMs": 83432,
+          "startMs": 82872,
+          "endMs": 83431,
           "speaker": "narrator"
         },
         {
           "text": "duyunca",
-          "startMs": 83462,
-          "endMs": 83917,
+          "startMs": 83461,
+          "endMs": 83916,
           "speaker": "narrator"
         },
         {
           "text": "Aleyna'nın",
-          "startMs": 83917,
-          "endMs": 84609,
+          "startMs": 83916,
+          "endMs": 84608,
           "speaker": "narrator"
         },
         {
           "text": "parmakları",
-          "startMs": 84609,
-          "endMs": 85329,
+          "startMs": 84608,
+          "endMs": 85328,
           "speaker": "narrator"
         },
         {
           "text": "gevşemiş",
-          "startMs": 85329,
-          "endMs": 86079,
+          "startMs": 85328,
+          "endMs": 86078,
           "speaker": "narrator"
         },
         {
           "text": "Pencerenin",
-          "startMs": 88349,
-          "endMs": 89261,
+          "startMs": 88348,
+          "endMs": 89260,
           "speaker": "narrator"
         },
         {
           "text": "önünde",
-          "startMs": 89261,
-          "endMs": 89688,
+          "startMs": 89260,
+          "endMs": 89687,
           "speaker": "narrator"
         },
         {
           "text": "lâmba",
-          "startMs": 89688,
-          "endMs": 90099,
+          "startMs": 89687,
+          "endMs": 90098,
           "speaker": "narrator"
         },
         {
           "text": "yanıyormuş",
-          "startMs": 90099,
-          "endMs": 90849,
+          "startMs": 90098,
+          "endMs": 90848,
           "speaker": "narrator"
         },
         {
           "text": "ev",
-          "startMs": 92849,
-          "endMs": 93055,
+          "startMs": 92848,
+          "endMs": 93054,
           "speaker": "narrator"
         },
         {
           "text": "yavaş",
-          "startMs": 93364,
-          "endMs": 93849,
+          "startMs": 93363,
+          "endMs": 93848,
           "speaker": "narrator"
         },
         {
           "text": "yavaş",
-          "startMs": 93849,
-          "endMs": 94246,
+          "startMs": 93848,
+          "endMs": 94245,
           "speaker": "narrator"
         },
         {
           "text": "uykuya",
-          "startMs": 94246,
-          "endMs": 94673,
+          "startMs": 94245,
+          "endMs": 94672,
           "speaker": "narrator"
         },
         {
           "text": "hazırlanıyormuş",
-          "startMs": 94673,
-          "endMs": 95732,
+          "startMs": 94672,
+          "endMs": 95731,
           "speaker": "narrator"
         },
         {
           "text": "Aleyna",
-          "startMs": 98061,
-          "endMs": 98811,
+          "startMs": 98060,
+          "endMs": 98810,
           "speaker": "narrator"
         },
         {
           "text": "ise",
-          "startMs": 98811,
-          "endMs": 99194,
+          "startMs": 98810,
+          "endMs": 99193,
           "speaker": "narrator"
         },
         {
           "text": "sabahı",
-          "startMs": 99223,
-          "endMs": 99738,
+          "startMs": 99222,
+          "endMs": 99737,
           "speaker": "narrator"
         },
         {
           "text": "iple",
-          "startMs": 99738,
-          "endMs": 100032,
+          "startMs": 99737,
+          "endMs": 100031,
           "speaker": "narrator"
         },
         {
           "text": "çekmeye",
-          "startMs": 100032,
-          "endMs": 100547,
+          "startMs": 100031,
+          "endMs": 100546,
           "speaker": "narrator"
         },
         {
           "text": "başlamış",
-          "startMs": 100547,
-          "endMs": 101282,
+          "startMs": 100546,
+          "endMs": 101281,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

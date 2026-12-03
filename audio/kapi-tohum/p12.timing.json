@@ -1,9 +1,11 @@
 {
   "pageNumber": 12,
-  "durationMs": 76320,
+  "durationMs": 76200,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Sonra dedesi onlara, Peygamberimizin sevgili sahabîsi Muâz'a öğrettiği bir duayı öğretti. Peygamberimiz Muâz'ı çok sevdiğini söyleyip bu duayı her namazın ardından okumasını tavsiye etmişti.",
       "startMs": 0,
       "endMs": 17848,
+      "sentences": [
+        {
+          "text": "Sonra dedesi onlara,",
+          "startMs": 0,
+          "endMs": 3048,
+          "kind": "narration"
+        },
+        {
+          "text": "Peygamberimizin sevgili sahabîsi Muâz'a öğrettiği bir duayı öğretti.",
+          "startMs": 3468,
+          "endMs": 9180,
+          "kind": "narration"
+        },
+        {
+          "text": "Peygamberimiz Muâz'ı çok sevdiğini söyleyip bu duayı her namazın ardından okumasını tavsiye etmişti.",
+          "startMs": 10000,
+          "endMs": 17848,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Sonra",
@@ -157,6 +179,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -165,6 +194,38 @@
       "text": "Kelimeler tohum kadar kısa, kök kadar derindi: anmak, şükretmek, güzel kulluk etmek.",
       "startMs": 18088,
       "endMs": 32492,
+      "sentences": [
+        {
+          "text": "Kelimeler tohum kadar kısa,",
+          "startMs": 18088,
+          "endMs": 21352,
+          "kind": "narration"
+        },
+        {
+          "text": "kök kadar derindi:",
+          "startMs": 21772,
+          "endMs": 24460,
+          "kind": "narration"
+        },
+        {
+          "text": "anmak,",
+          "startMs": 24980,
+          "endMs": 26852,
+          "kind": "narration"
+        },
+        {
+          "text": "şükretmek,",
+          "startMs": 27272,
+          "endMs": 29432,
+          "kind": "narration"
+        },
+        {
+          "text": "güzel kulluk etmek.",
+          "startMs": 29852,
+          "endMs": 32492,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kelimeler",
@@ -239,6 +300,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -247,6 +315,14 @@
       "text": "Allahümme e‘innî alâ zikrike ve şükrike ve husni ibâdetik.",
       "startMs": 33042,
       "endMs": 39378,
+      "sentences": [
+        {
+          "text": "Allahümme e‘innî alâ zikrike ve şükrike ve husni ibâdetik.",
+          "startMs": 33042,
+          "endMs": 39378,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Allahümme",
@@ -303,6 +379,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -310,261 +393,353 @@
       "speaker": "yusuf",
       "text": "Allah’ım! Seni anmama, Sana şükretmeme ve Sana güzel kulluk etmeme yardım et.",
       "startMs": 39928,
-      "endMs": 50677,
+      "endMs": 50543,
+      "sentences": [
+        {
+          "text": "Allah’ım!",
+          "startMs": 39928,
+          "endMs": 41929,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Seni anmama,",
+          "startMs": 42709,
+          "endMs": 45024,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sana şükretmeme ve Sana güzel kulluk etmeme yardım et.",
+          "startMs": 45444,
+          "endMs": 50543,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Allah’ım",
-          "startMs": 40030,
-          "endMs": 40797,
+          "startMs": 40028,
+          "endMs": 40777,
           "speaker": "yusuf"
         },
         {
           "text": "Seni",
-          "startMs": 42857,
-          "endMs": 43278,
+          "startMs": 42810,
+          "endMs": 43223,
           "speaker": "yusuf"
         },
         {
           "text": "anmama",
-          "startMs": 43279,
-          "endMs": 43854,
+          "startMs": 43224,
+          "endMs": 43788,
           "speaker": "yusuf"
         },
         {
           "text": "Sana",
-          "startMs": 45641,
-          "endMs": 46058,
+          "startMs": 45549,
+          "endMs": 45963,
           "speaker": "yusuf"
         },
         {
           "text": "şükretmeme",
-          "startMs": 46144,
-          "endMs": 46936,
+          "startMs": 46048,
+          "endMs": 46833,
           "speaker": "yusuf"
         },
         {
           "text": "ve",
-          "startMs": 46936,
-          "endMs": 47080,
+          "startMs": 46833,
+          "endMs": 46976,
           "speaker": "yusuf"
         },
         {
           "text": "Sana",
-          "startMs": 47080,
-          "endMs": 47396,
+          "startMs": 46976,
+          "endMs": 47289,
           "speaker": "yusuf"
         },
         {
           "text": "güzel",
-          "startMs": 47396,
-          "endMs": 47842,
+          "startMs": 47289,
+          "endMs": 47732,
           "speaker": "yusuf"
         },
         {
           "text": "kulluk",
-          "startMs": 47842,
-          "endMs": 48187,
+          "startMs": 47732,
+          "endMs": 48074,
           "speaker": "yusuf"
         },
         {
           "text": "etmeme",
-          "startMs": 48187,
-          "endMs": 48676,
+          "startMs": 48074,
+          "endMs": 48559,
           "speaker": "yusuf"
         },
         {
           "text": "yardım",
-          "startMs": 48676,
-          "endMs": 49122,
+          "startMs": 48559,
+          "endMs": 49001,
           "speaker": "yusuf"
         },
         {
           "text": "et",
-          "startMs": 49122,
-          "endMs": 49324,
+          "startMs": 49001,
+          "endMs": 49201,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "elif",
       "text": "Âmin. Acelemi de yumuşat.",
-      "startMs": 51227,
-      "endMs": 56536,
+      "startMs": 51093,
+      "endMs": 56403,
+      "sentences": [
+        {
+          "text": "Âmin.",
+          "startMs": 51093,
+          "endMs": 52922,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Acelemi de yumuşat.",
+          "startMs": 53742,
+          "endMs": 56403,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Âmin",
-          "startMs": 51332,
-          "endMs": 51821,
+          "startMs": 51199,
+          "endMs": 51687,
           "speaker": "elif"
         },
         {
           "text": "Acelemi",
-          "startMs": 53979,
-          "endMs": 54504,
+          "startMs": 53846,
+          "endMs": 54371,
           "speaker": "elif"
         },
         {
           "text": "de",
-          "startMs": 54504,
-          "endMs": 54660,
+          "startMs": 54371,
+          "endMs": 54527,
           "speaker": "elif"
         },
         {
           "text": "yumuşat",
-          "startMs": 54660,
-          "endMs": 55270,
+          "startMs": 54527,
+          "endMs": 55137,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Allahümme e‘innî alâ zikrike ve şükrike ve husni ibâdetik.",
-      "startMs": 57736,
-      "endMs": 64024,
+      "startMs": 57603,
+      "endMs": 63891,
+      "sentences": [
+        {
+          "text": "Allahümme e‘innî alâ zikrike ve şükrike ve husni ibâdetik.",
+          "startMs": 57603,
+          "endMs": 63891,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Allahümme",
-          "startMs": 57848,
-          "endMs": 58536,
+          "startMs": 57715,
+          "endMs": 58403,
           "speaker": "narrator"
         },
         {
           "text": "e‘innî",
-          "startMs": 58536,
-          "endMs": 59004,
+          "startMs": 58403,
+          "endMs": 58871,
           "speaker": "narrator"
         },
         {
           "text": "alâ",
-          "startMs": 59020,
-          "endMs": 59614,
+          "startMs": 58887,
+          "endMs": 59481,
           "speaker": "narrator"
         },
         {
           "text": "zikrike",
-          "startMs": 59629,
-          "endMs": 60223,
+          "startMs": 59496,
+          "endMs": 60090,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 60239,
-          "endMs": 60426,
+          "startMs": 60106,
+          "endMs": 60293,
           "speaker": "narrator"
         },
         {
           "text": "şükrike",
-          "startMs": 60426,
-          "endMs": 61036,
+          "startMs": 60293,
+          "endMs": 60903,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 61036,
-          "endMs": 61223,
+          "startMs": 60903,
+          "endMs": 61090,
           "speaker": "narrator"
         },
         {
           "text": "husni",
-          "startMs": 61223,
-          "endMs": 61676,
+          "startMs": 61090,
+          "endMs": 61543,
           "speaker": "narrator"
         },
         {
           "text": "ibâdetik",
-          "startMs": 61676,
-          "endMs": 62426,
+          "startMs": 61543,
+          "endMs": 62293,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
     {
       "speaker": "narrator",
       "text": "Allah’ım! Seni anmama, Sana şükretmeme ve Sana güzel kulluk etmeme yardım et.",
-      "startMs": 65224,
-      "endMs": 76264,
+      "startMs": 65091,
+      "endMs": 76131,
+      "sentences": [
+        {
+          "text": "Allah’ım!",
+          "startMs": 65091,
+          "endMs": 67251,
+          "kind": "narration"
+        },
+        {
+          "text": "Seni anmama,",
+          "startMs": 68031,
+          "endMs": 70551,
+          "kind": "narration"
+        },
+        {
+          "text": "Sana şükretmeme ve Sana güzel kulluk etmeme yardım et.",
+          "startMs": 70971,
+          "endMs": 76131,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Allah’ım",
-          "startMs": 65339,
-          "endMs": 65981,
+          "startMs": 65206,
+          "endMs": 65848,
           "speaker": "narrator"
         },
         {
           "text": "Seni",
-          "startMs": 68276,
-          "endMs": 68667,
+          "startMs": 68143,
+          "endMs": 68534,
           "speaker": "narrator"
         },
         {
           "text": "anmama",
-          "startMs": 68667,
-          "endMs": 69323,
+          "startMs": 68534,
+          "endMs": 69190,
           "speaker": "narrator"
         },
         {
           "text": "Sana",
-          "startMs": 71216,
-          "endMs": 71544,
+          "startMs": 71083,
+          "endMs": 71411,
           "speaker": "narrator"
         },
         {
           "text": "şükretmeme",
-          "startMs": 71544,
-          "endMs": 72372,
+          "startMs": 71411,
+          "endMs": 72239,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 72404,
-          "endMs": 72591,
+          "startMs": 72271,
+          "endMs": 72458,
           "speaker": "narrator"
         },
         {
           "text": "Sana",
-          "startMs": 72591,
-          "endMs": 72919,
+          "startMs": 72458,
+          "endMs": 72786,
           "speaker": "narrator"
         },
         {
           "text": "güzel",
-          "startMs": 72919,
-          "endMs": 73357,
+          "startMs": 72786,
+          "endMs": 73224,
           "speaker": "narrator"
         },
         {
           "text": "kulluk",
-          "startMs": 73372,
-          "endMs": 73747,
+          "startMs": 73239,
+          "endMs": 73614,
           "speaker": "narrator"
         },
         {
           "text": "etmeme",
-          "startMs": 73747,
-          "endMs": 74200,
+          "startMs": 73614,
+          "endMs": 74067,
           "speaker": "narrator"
         },
         {
           "text": "yardım",
-          "startMs": 74200,
-          "endMs": 74685,
+          "startMs": 74067,
+          "endMs": 74552,
           "speaker": "narrator"
         },
         {
           "text": "et",
-          "startMs": 74685,
-          "endMs": 74904,
+          "startMs": 74552,
+          "endMs": 74771,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

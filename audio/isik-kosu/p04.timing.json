@@ -1,9 +1,11 @@
 {
   "pageNumber": 4,
-  "durationMs": 79488,
+  "durationMs": 79416,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Isınma bitince Yusuf yedek bağcığını boynuna dolayıp tribüne baktı. Dedesi elini sallayıp onu yanına çağırdı.",
       "startMs": 0,
       "endMs": 10612,
+      "sentences": [
+        {
+          "text": "Isınma bitince Yusuf yedek bağcığını boynuna dolayıp tribüne baktı.",
+          "startMs": 0,
+          "endMs": 5616,
+          "kind": "narration"
+        },
+        {
+          "text": "Dedesi elini sallayıp onu yanına çağırdı.",
+          "startMs": 6436,
+          "endMs": 10612,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Isınma",
@@ -103,6 +119,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -111,6 +134,56 @@
       "text": "Dinle torunum. Koşu da bir yol gibidir. Bazı çocuklar kestirmeden, kuralları ezip geçerek öne çıkmak ister. Bazıları ise ışık direklerini takip eder: niyet temiz, adım dürüst, nefes Rabbine emanet.",
       "startMs": 11162,
       "endMs": 43338,
+      "sentences": [
+        {
+          "text": "Dinle torunum.",
+          "startMs": 11162,
+          "endMs": 13730,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Koşu da bir yol gibidir.",
+          "startMs": 14550,
+          "endMs": 17766,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bazı çocuklar kestirmeden,",
+          "startMs": 18586,
+          "endMs": 22402,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuralları ezip geçerek öne çıkmak ister.",
+          "startMs": 22822,
+          "endMs": 27334,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bazıları ise ışık direklerini takip eder:",
+          "startMs": 28154,
+          "endMs": 33266,
+          "kind": "dialogue"
+        },
+        {
+          "text": "niyet temiz,",
+          "startMs": 33786,
+          "endMs": 36330,
+          "kind": "dialogue"
+        },
+        {
+          "text": "adım dürüst,",
+          "startMs": 36750,
+          "endMs": 39390,
+          "kind": "dialogue"
+        },
+        {
+          "text": "nefes Rabbine emanet.",
+          "startMs": 39810,
+          "endMs": 43338,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Dinle",
@@ -287,6 +360,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -294,239 +374,321 @@
       "speaker": "yusuf",
       "text": "Hangisi ışık izinde kalır, dedeciğim?",
       "startMs": 43888,
-      "endMs": 49725,
+      "endMs": 49635,
+      "sentences": [
+        {
+          "text": "Hangisi ışık izinde kalır,",
+          "startMs": 43888,
+          "endMs": 47110,
+          "kind": "dialogue"
+        },
+        {
+          "text": "dedeciğim?",
+          "startMs": 47530,
+          "endMs": 49555,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Hangisi",
-          "startMs": 43992,
-          "endMs": 44703,
+          "startMs": 43991,
+          "endMs": 44692,
           "speaker": "yusuf"
         },
         {
           "text": "ışık",
-          "startMs": 44703,
-          "endMs": 45044,
+          "startMs": 44692,
+          "endMs": 45028,
           "speaker": "yusuf"
         },
         {
           "text": "izinde",
-          "startMs": 45044,
-          "endMs": 45427,
+          "startMs": 45028,
+          "endMs": 45406,
           "speaker": "yusuf"
         },
         {
           "text": "kalır",
-          "startMs": 45427,
-          "endMs": 45853,
+          "startMs": 45406,
+          "endMs": 45826,
           "speaker": "yusuf"
         },
         {
           "text": "dedeciğim",
-          "startMs": 47678,
-          "endMs": 48486,
+          "startMs": 47630,
+          "endMs": 48421,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "dede",
       "text": "Direkleri takip eden. Tevekkül eden, düzene uyan. Sen de bugün o yola bir adım atabilirsin.",
-      "startMs": 50275,
-      "endMs": 65367,
+      "startMs": 50185,
+      "endMs": 65277,
+      "sentences": [
+        {
+          "text": "Direkleri takip eden.",
+          "startMs": 50185,
+          "endMs": 53473,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Tevekkül eden,",
+          "startMs": 54293,
+          "endMs": 56813,
+          "kind": "dialogue"
+        },
+        {
+          "text": "düzene uyan.",
+          "startMs": 57233,
+          "endMs": 59849,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sen de bugün o yola bir adım atabilirsin.",
+          "startMs": 60669,
+          "endMs": 65277,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Direkleri",
-          "startMs": 50385,
-          "endMs": 51285,
+          "startMs": 50295,
+          "endMs": 51195,
           "speaker": "dede"
         },
         {
           "text": "takip",
-          "startMs": 51285,
-          "endMs": 51773,
+          "startMs": 51195,
+          "endMs": 51683,
           "speaker": "dede"
         },
         {
           "text": "eden",
-          "startMs": 51773,
-          "endMs": 52199,
+          "startMs": 51683,
+          "endMs": 52109,
           "speaker": "dede"
         },
         {
           "text": "Tevekkül",
-          "startMs": 54493,
-          "endMs": 55134,
+          "startMs": 54403,
+          "endMs": 55044,
           "speaker": "dede"
         },
         {
           "text": "eden",
-          "startMs": 55134,
-          "endMs": 55637,
+          "startMs": 55044,
+          "endMs": 55547,
           "speaker": "dede"
         },
         {
           "text": "düzene",
-          "startMs": 57433,
-          "endMs": 58135,
+          "startMs": 57343,
+          "endMs": 58045,
           "speaker": "dede"
         },
         {
           "text": "uyan",
-          "startMs": 58135,
-          "endMs": 58592,
+          "startMs": 58045,
+          "endMs": 58502,
           "speaker": "dede"
         },
         {
           "text": "Sen",
-          "startMs": 60869,
-          "endMs": 61190,
+          "startMs": 60779,
+          "endMs": 61100,
           "speaker": "dede"
         },
         {
           "text": "de",
-          "startMs": 61342,
-          "endMs": 61449,
+          "startMs": 61252,
+          "endMs": 61359,
           "speaker": "dede"
         },
         {
           "text": "bugün",
-          "startMs": 61632,
-          "endMs": 62058,
+          "startMs": 61542,
+          "endMs": 61968,
           "speaker": "dede"
         },
         {
           "text": "o",
-          "startMs": 62059,
-          "endMs": 62287,
+          "startMs": 61969,
+          "endMs": 62197,
           "speaker": "dede"
         },
         {
           "text": "yola",
-          "startMs": 62287,
-          "endMs": 62577,
+          "startMs": 62197,
+          "endMs": 62487,
           "speaker": "dede"
         },
         {
           "text": "bir",
-          "startMs": 62577,
-          "endMs": 62775,
+          "startMs": 62487,
+          "endMs": 62685,
           "speaker": "dede"
         },
         {
           "text": "adım",
-          "startMs": 62775,
-          "endMs": 63065,
+          "startMs": 62685,
+          "endMs": 62975,
           "speaker": "dede"
         },
         {
           "text": "atabilirsin",
-          "startMs": 63065,
-          "endMs": 63994,
+          "startMs": 62975,
+          "endMs": 63904,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Yusuf sözü ezberlemedi. İçine koydu. Düdük henüz çalmamıştı ama içinde bir heyecan çoktan kıpırdamaya başlamıştı.",
-      "startMs": 65917,
-      "endMs": 79437,
+      "startMs": 65827,
+      "endMs": 79347,
+      "sentences": [
+        {
+          "text": "Yusuf sözü ezberlemedi.",
+          "startMs": 65827,
+          "endMs": 68971,
+          "kind": "narration"
+        },
+        {
+          "text": "İçine koydu.",
+          "startMs": 69791,
+          "endMs": 72119,
+          "kind": "narration"
+        },
+        {
+          "text": "Düdük henüz çalmamıştı ama içinde bir heyecan çoktan kıpırdamaya başlamıştı.",
+          "startMs": 72939,
+          "endMs": 79347,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
-          "startMs": 66025,
-          "endMs": 66437,
+          "startMs": 65935,
+          "endMs": 66347,
           "speaker": "narrator"
         },
         {
           "text": "sözü",
-          "startMs": 66437,
-          "endMs": 66819,
+          "startMs": 66347,
+          "endMs": 66729,
           "speaker": "narrator"
         },
         {
           "text": "ezberlemedi",
-          "startMs": 66819,
-          "endMs": 67819,
+          "startMs": 66729,
+          "endMs": 67729,
           "speaker": "narrator"
         },
         {
           "text": "İçine",
-          "startMs": 69989,
-          "endMs": 70416,
+          "startMs": 69899,
+          "endMs": 70326,
           "speaker": "narrator"
         },
         {
           "text": "koydu",
-          "startMs": 70431,
-          "endMs": 70960,
+          "startMs": 70341,
+          "endMs": 70870,
           "speaker": "narrator"
         },
         {
           "text": "Düdük",
-          "startMs": 73137,
-          "endMs": 73476,
+          "startMs": 73047,
+          "endMs": 73386,
           "speaker": "narrator"
         },
         {
           "text": "henüz",
-          "startMs": 73476,
-          "endMs": 73873,
+          "startMs": 73386,
+          "endMs": 73783,
           "speaker": "narrator"
         },
         {
           "text": "çalmamıştı",
-          "startMs": 73873,
-          "endMs": 74681,
+          "startMs": 73783,
+          "endMs": 74591,
           "speaker": "narrator"
         },
         {
           "text": "ama",
-          "startMs": 74784,
-          "endMs": 75049,
+          "startMs": 74694,
+          "endMs": 74959,
           "speaker": "narrator"
         },
         {
           "text": "içinde",
-          "startMs": 75049,
-          "endMs": 75505,
+          "startMs": 74959,
+          "endMs": 75415,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 75505,
-          "endMs": 75667,
+          "startMs": 75415,
+          "endMs": 75577,
           "speaker": "narrator"
         },
         {
           "text": "heyecan",
-          "startMs": 75667,
-          "endMs": 76181,
+          "startMs": 75577,
+          "endMs": 76091,
           "speaker": "narrator"
         },
         {
           "text": "çoktan",
-          "startMs": 76181,
-          "endMs": 76667,
+          "startMs": 76091,
+          "endMs": 76577,
           "speaker": "narrator"
         },
         {
           "text": "kıpırdamaya",
-          "startMs": 76667,
-          "endMs": 77343,
+          "startMs": 76577,
+          "endMs": 77253,
           "speaker": "narrator"
         },
         {
           "text": "başlamıştı",
-          "startMs": 77343,
-          "endMs": 78196,
+          "startMs": 77253,
+          "endMs": 78106,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

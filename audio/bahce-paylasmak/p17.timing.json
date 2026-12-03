@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,56 @@
       "text": "Ahu ayağa kalkmış, ezik leblebileri avucunda tutmuş, mutfak kapısına bakmış. İçeride Akın'ın bardağı tahtaya değmiş, kısa bir ses gelmiş. Ahu bir adım atmış, eşiğin kenarında duraklamış, avucunu açıp eziklere bir kez daha bakmış.",
       "startMs": 0,
       "endMs": 32780,
+      "sentences": [
+        {
+          "text": "Ahu ayağa kalkmış,",
+          "startMs": 0,
+          "endMs": 2976,
+          "kind": "narration"
+        },
+        {
+          "text": "ezik leblebileri avucunda tutmuş,",
+          "startMs": 3396,
+          "endMs": 7548,
+          "kind": "narration"
+        },
+        {
+          "text": "mutfak kapısına bakmış.",
+          "startMs": 7968,
+          "endMs": 11376,
+          "kind": "narration"
+        },
+        {
+          "text": "İçeride Akın'ın bardağı tahtaya değmiş,",
+          "startMs": 12196,
+          "endMs": 16588,
+          "kind": "narration"
+        },
+        {
+          "text": "kısa bir ses gelmiş.",
+          "startMs": 17008,
+          "endMs": 20032,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu bir adım atmış,",
+          "startMs": 20852,
+          "endMs": 23828,
+          "kind": "narration"
+        },
+        {
+          "text": "eşiğin kenarında duraklamış,",
+          "startMs": 24248,
+          "endMs": 27800,
+          "kind": "narration"
+        },
+        {
+          "text": "avucunu açıp eziklere bir kez daha bakmış.",
+          "startMs": 28220,
+          "endMs": 32780,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ahu",
@@ -211,6 +263,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -219,6 +278,14 @@
       "text": "Bunları verirsem…",
       "startMs": 33330,
       "endMs": 35990,
+      "sentences": [
+        {
+          "text": "Bunları verirsem…",
+          "startMs": 33330,
+          "endMs": 35790,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bunları",
@@ -233,6 +300,14 @@
           "speaker": "ahu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.3
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -241,6 +316,44 @@
       "text": "Taneler kumaş havına bulanmış, tuz avucuna yapışmış. Ahu parmaklarını kapatmış, içeri girmiş. Taşın soğuğu ayağının altından gitmiş, mutfağın un kokusu burnuna gelmiş.",
       "startMs": 36540,
       "endMs": 60536,
+      "sentences": [
+        {
+          "text": "Taneler kumaş havına bulanmış,",
+          "startMs": 36540,
+          "endMs": 40236,
+          "kind": "narration"
+        },
+        {
+          "text": "tuz avucuna yapışmış.",
+          "startMs": 40656,
+          "endMs": 43656,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu parmaklarını kapatmış,",
+          "startMs": 44476,
+          "endMs": 48052,
+          "kind": "narration"
+        },
+        {
+          "text": "içeri girmiş.",
+          "startMs": 48472,
+          "endMs": 51112,
+          "kind": "narration"
+        },
+        {
+          "text": "Taşın soğuğu ayağının altından gitmiş,",
+          "startMs": 51932,
+          "endMs": 56036,
+          "kind": "narration"
+        },
+        {
+          "text": "mutfağın un kokusu burnuna gelmiş.",
+          "startMs": 56456,
+          "endMs": 60536,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Taneler",
@@ -375,6 +488,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

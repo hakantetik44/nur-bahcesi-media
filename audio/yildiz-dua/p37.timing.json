@@ -1,9 +1,11 @@
 {
   "pageNumber": 37,
-  "durationMs": 52872,
+  "durationMs": 52848,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Hafta sonu dedesi gelmiş. Akşam namazından sonra Elif dedesinin elinden tutup onu odasına götürmüş. Ona bir şey öğretecekmiş!",
       "startMs": 0,
       "endMs": 15416,
+      "sentences": [
+        {
+          "text": "Hafta sonu dedesi gelmiş.",
+          "startMs": 0,
+          "endMs": 3408,
+          "kind": "narration"
+        },
+        {
+          "text": "Akşam namazından sonra Elif dedesinin elinden tutup onu odasına götürmüş.",
+          "startMs": 4228,
+          "endMs": 11164,
+          "kind": "narration"
+        },
+        {
+          "text": "Ona bir şey öğretecekmiş!",
+          "startMs": 11984,
+          "endMs": 15416,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Hafta",
@@ -121,6 +143,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -128,7 +157,27 @@
       "speaker": "elif",
       "text": "Bismike Allahümme emûtü ve ahyâ. Dedeciğim, böyle.",
       "startMs": 15966,
-      "endMs": 24789,
+      "endMs": 24777,
+      "sentences": [
+        {
+          "text": "Bismike Allahümme emûtü ve ahyâ.",
+          "startMs": 15966,
+          "endMs": 19824,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Dedeciğim,",
+          "startMs": 20644,
+          "endMs": 22529,
+          "kind": "dialogue"
+        },
+        {
+          "text": "böyle.",
+          "startMs": 22949,
+          "endMs": 24777,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bismike",
@@ -162,213 +211,300 @@
         },
         {
           "text": "Dedeciğim",
-          "startMs": 20746,
-          "endMs": 21395,
+          "startMs": 20745,
+          "endMs": 21391,
           "speaker": "elif"
         },
         {
           "text": "böyle",
-          "startMs": 23066,
-          "endMs": 23569,
+          "startMs": 23054,
+          "endMs": 23557,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "dede",
       "text": "Bismike Allahümme emûtü ve ahyâ. Sen bana öğrettin, evlâdım. Küçük öğretmenim.",
-      "startMs": 25339,
-      "endMs": 39759,
+      "startMs": 25327,
+      "endMs": 39747,
+      "sentences": [
+        {
+          "text": "Bismike Allahümme emûtü ve ahyâ.",
+          "startMs": 25327,
+          "endMs": 29551,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sen bana öğrettin,",
+          "startMs": 30371,
+          "endMs": 33323,
+          "kind": "dialogue"
+        },
+        {
+          "text": "evlâdım.",
+          "startMs": 33743,
+          "endMs": 36119,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Küçük öğretmenim.",
+          "startMs": 36939,
+          "endMs": 39747,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bismike",
-          "startMs": 25449,
-          "endMs": 26379,
+          "startMs": 25437,
+          "endMs": 26367,
           "speaker": "dede"
         },
         {
           "text": "Allahümme",
-          "startMs": 26379,
-          "endMs": 27035,
+          "startMs": 26367,
+          "endMs": 27023,
           "speaker": "dede"
         },
         {
           "text": "emûtü",
-          "startMs": 27035,
-          "endMs": 27477,
+          "startMs": 27023,
+          "endMs": 27465,
           "speaker": "dede"
         },
         {
           "text": "ve",
-          "startMs": 27477,
-          "endMs": 27629,
+          "startMs": 27465,
+          "endMs": 27617,
           "speaker": "dede"
         },
         {
           "text": "ahyâ",
-          "startMs": 27629,
-          "endMs": 28178,
+          "startMs": 27617,
+          "endMs": 28166,
           "speaker": "dede"
         },
         {
           "text": "Sen",
-          "startMs": 30493,
-          "endMs": 30875,
+          "startMs": 30481,
+          "endMs": 30863,
           "speaker": "dede"
         },
         {
           "text": "bana",
-          "startMs": 30981,
-          "endMs": 31286,
+          "startMs": 30969,
+          "endMs": 31274,
           "speaker": "dede"
         },
         {
           "text": "öğrettin",
-          "startMs": 31286,
-          "endMs": 31972,
+          "startMs": 31274,
+          "endMs": 31960,
           "speaker": "dede"
         },
         {
           "text": "evlâdım",
-          "startMs": 33865,
-          "endMs": 34795,
+          "startMs": 33853,
+          "endMs": 34783,
           "speaker": "dede"
         },
         {
           "text": "Küçük",
-          "startMs": 37061,
-          "endMs": 37595,
+          "startMs": 37049,
+          "endMs": 37583,
           "speaker": "dede"
         },
         {
           "text": "öğretmenim",
-          "startMs": 37595,
-          "endMs": 38372,
+          "startMs": 37583,
+          "endMs": 38360,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Elif gururla ayıcığını göstermiş:",
-      "startMs": 40309,
-      "endMs": 44341,
+      "startMs": 40297,
+      "endMs": 44329,
+      "sentences": [
+        {
+          "text": "Elif gururla ayıcığını göstermiş:",
+          "startMs": 40297,
+          "endMs": 44329,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
-          "startMs": 40417,
-          "endMs": 41006,
+          "startMs": 40405,
+          "endMs": 40994,
           "speaker": "narrator"
         },
         {
           "text": "gururla",
-          "startMs": 41006,
-          "endMs": 41447,
+          "startMs": 40994,
+          "endMs": 41435,
           "speaker": "narrator"
         },
         {
           "text": "ayıcığını",
-          "startMs": 41447,
-          "endMs": 42035,
+          "startMs": 41435,
+          "endMs": 42023,
           "speaker": "narrator"
         },
         {
           "text": "göstermiş",
-          "startMs": 42035,
-          "endMs": 42903,
+          "startMs": 42023,
+          "endMs": 42891,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "elif",
       "text": "O da öğrencim.",
-      "startMs": 44891,
-      "endMs": 47284,
+      "startMs": 44879,
+      "endMs": 47272,
+      "sentences": [
+        {
+          "text": "O da öğrencim.",
+          "startMs": 44879,
+          "endMs": 47272,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "O",
-          "startMs": 44995,
-          "endMs": 45065,
+          "startMs": 44983,
+          "endMs": 45053,
           "speaker": "elif"
         },
         {
           "text": "da",
-          "startMs": 45164,
-          "endMs": 45320,
+          "startMs": 45152,
+          "endMs": 45308,
           "speaker": "elif"
         },
         {
           "text": "öğrencim",
-          "startMs": 45320,
-          "endMs": 46066,
+          "startMs": 45308,
+          "endMs": 46054,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Dedesi öyle bir gülmüş ki beyaz sakalı titremiş.",
-      "startMs": 47834,
-      "endMs": 52802,
+      "startMs": 47822,
+      "endMs": 52790,
+      "sentences": [
+        {
+          "text": "Dedesi öyle bir gülmüş ki beyaz sakalı titremiş.",
+          "startMs": 47822,
+          "endMs": 52790,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dedesi",
-          "startMs": 47942,
-          "endMs": 48781,
+          "startMs": 47930,
+          "endMs": 48769,
           "speaker": "narrator"
         },
         {
           "text": "öyle",
-          "startMs": 48781,
-          "endMs": 49163,
+          "startMs": 48769,
+          "endMs": 49151,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 49163,
-          "endMs": 49369,
+          "startMs": 49151,
+          "endMs": 49357,
           "speaker": "narrator"
         },
         {
           "text": "gülmüş",
-          "startMs": 49369,
-          "endMs": 49825,
+          "startMs": 49357,
+          "endMs": 49813,
           "speaker": "narrator"
         },
         {
           "text": "ki",
-          "startMs": 49825,
-          "endMs": 49957,
+          "startMs": 49813,
+          "endMs": 49945,
           "speaker": "narrator"
         },
         {
           "text": "beyaz",
-          "startMs": 49957,
-          "endMs": 50325,
+          "startMs": 49945,
+          "endMs": 50313,
           "speaker": "narrator"
         },
         {
           "text": "sakalı",
-          "startMs": 50325,
-          "endMs": 50751,
+          "startMs": 50313,
+          "endMs": 50739,
           "speaker": "narrator"
         },
         {
           "text": "titremiş",
-          "startMs": 50751,
-          "endMs": 51457,
+          "startMs": 50739,
+          "endMs": 51445,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

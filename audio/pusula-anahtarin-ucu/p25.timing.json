@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Kulüp çalışmasında Rüzgâr kartonu düz tuttu. Bora ipi ölçtü.",
       "startMs": 0,
       "endMs": 7660,
+      "sentences": [
+        {
+          "text": "Kulüp çalışmasında Rüzgâr kartonu düz tuttu.",
+          "startMs": 0,
+          "endMs": 4224,
+          "kind": "narration"
+        },
+        {
+          "text": "Bora ipi ölçtü.",
+          "startMs": 5044,
+          "endMs": 7660,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kulüp",
@@ -67,6 +83,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -74,27 +97,43 @@
       "speaker": "bora",
       "text": "Bugün birlikte yapalım.",
       "startMs": 8210,
-      "endMs": 11286,
+      "endMs": 11285,
+      "sentences": [
+        {
+          "text": "Bugün birlikte yapalım.",
+          "startMs": 8210,
+          "endMs": 11285,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bugün",
-          "startMs": 8313,
+          "startMs": 8312,
           "endMs": 8983,
           "speaker": "bora"
         },
         {
           "text": "birlikte",
-          "startMs": 9025,
-          "endMs": 9514,
+          "startMs": 9024,
+          "endMs": 9513,
           "speaker": "bora"
         },
         {
           "text": "yapalım",
-          "startMs": 9514,
-          "endMs": 10030,
+          "startMs": 9513,
+          "endMs": 10029,
           "speaker": "bora"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     }

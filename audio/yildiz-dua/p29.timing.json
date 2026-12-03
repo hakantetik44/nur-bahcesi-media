@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Sabah kuş sesleriyle gelmiş. Güneşin ilk ışığı Elif'in yastığına düşmüş. Elif gözlerini açar açmaz pencereye koşmuş: Mavi dalda oturuyormuş!",
       "startMs": 0,
       "endMs": 18768,
+      "sentences": [
+        {
+          "text": "Sabah kuş sesleriyle gelmiş.",
+          "startMs": 0,
+          "endMs": 3624,
+          "kind": "narration"
+        },
+        {
+          "text": "Güneşin ilk ışığı Elif'in yastığına düşmüş.",
+          "startMs": 4444,
+          "endMs": 9028,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif gözlerini açar açmaz pencereye koşmuş:",
+          "startMs": 9848,
+          "endMs": 14888,
+          "kind": "narration"
+        },
+        {
+          "text": "Mavi dalda oturuyormuş!",
+          "startMs": 15408,
+          "endMs": 18768,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Sabah",
@@ -127,6 +155,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -135,6 +170,20 @@
       "text": "Allah’ım, yeniden uyandım.",
       "startMs": 19318,
       "endMs": 24130,
+      "sentences": [
+        {
+          "text": "Allah’ım,",
+          "startMs": 19318,
+          "endMs": 21189,
+          "kind": "dialogue"
+        },
+        {
+          "text": "yeniden uyandım.",
+          "startMs": 21669,
+          "endMs": 24130,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Allah’ım",
@@ -155,6 +204,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -163,6 +220,20 @@
       "text": "Elif’in kalbi tüy gibi hafifmiş. Ayıcığını havaya kaldırıp.",
       "startMs": 24680,
       "endMs": 32652,
+      "sentences": [
+        {
+          "text": "Elif’in kalbi tüy gibi hafifmiş.",
+          "startMs": 24680,
+          "endMs": 28496,
+          "kind": "narration"
+        },
+        {
+          "text": "Ayıcığını havaya kaldırıp.",
+          "startMs": 29316,
+          "endMs": 32652,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif’in",
@@ -213,6 +284,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -221,6 +299,14 @@
       "text": "Sen de uyandın!",
       "startMs": 33202,
       "endMs": 35663,
+      "sentences": [
+        {
+          "text": "Sen de uyandın!",
+          "startMs": 33202,
+          "endMs": 35663,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Sen",
@@ -241,6 +327,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -249,6 +343,44 @@
       "text": "Demiş. Önce korku, sonra dua, en sonunda sabah… Elif bunları parmaklarıyla tek tek saymış. Küçük bir zaferdi bu!",
       "startMs": 36213,
       "endMs": 57621,
+      "sentences": [
+        {
+          "text": "Demiş.",
+          "startMs": 36213,
+          "endMs": 38229,
+          "kind": "narration"
+        },
+        {
+          "text": "Önce korku,",
+          "startMs": 39049,
+          "endMs": 41569,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra dua,",
+          "startMs": 41989,
+          "endMs": 44437,
+          "kind": "narration"
+        },
+        {
+          "text": "en sonunda sabah…",
+          "startMs": 44917,
+          "endMs": 47845,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif bunları parmaklarıyla tek tek saymış.",
+          "startMs": 49145,
+          "endMs": 53705,
+          "kind": "narration"
+        },
+        {
+          "text": "Küçük bir zaferdi bu!",
+          "startMs": 54525,
+          "endMs": 57621,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Demiş",
@@ -359,6 +491,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

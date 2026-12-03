@@ -1,9 +1,11 @@
 {
   "pageNumber": 13,
-  "durationMs": 14400,
+  "durationMs": 14376,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Anahtar bir yaprağın altında yatıyordu. Rüzgâr onu iki parmağıyla aldı; üstünde çamur vardı.",
       "startMs": 0,
       "endMs": 11856,
+      "sentences": [
+        {
+          "text": "Anahtar bir yaprağın altında yatıyordu.",
+          "startMs": 0,
+          "endMs": 3984,
+          "kind": "narration"
+        },
+        {
+          "text": "Rüzgâr onu iki parmağıyla aldı;",
+          "startMs": 4804,
+          "endMs": 8452,
+          "kind": "narration"
+        },
+        {
+          "text": "üstünde çamur vardı.",
+          "startMs": 8952,
+          "endMs": 11856,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Anahtar",
@@ -91,6 +113,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -98,15 +127,31 @@
       "speaker": "ruzgar",
       "text": "Bulduk.",
       "startMs": 12406,
-      "endMs": 14335,
+      "endMs": 14316,
+      "sentences": [
+        {
+          "text": "Bulduk.",
+          "startMs": 12406,
+          "endMs": 14316,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bulduk",
-          "startMs": 12508,
-          "endMs": 13162,
+          "startMs": 12507,
+          "endMs": 13154,
           "speaker": "ruzgar"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 13.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

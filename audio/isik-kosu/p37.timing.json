@@ -1,9 +1,11 @@
 {
   "pageNumber": 37,
-  "durationMs": 48120,
+  "durationMs": 48000,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Sabah Yusuf bahçede bağcıklarını bağlarken dedesi kapı eşiğinde çayını yudumluyordu. Can'ın hatıra bağcığı hâlâ ayakkabısındaydı.",
       "startMs": 0,
       "endMs": 13204,
+      "sentences": [
+        {
+          "text": "Sabah Yusuf bahçede bağcıklarını bağlarken dedesi kapı eşiğinde çayını yudumluyordu.",
+          "startMs": 0,
+          "endMs": 7776,
+          "kind": "narration"
+        },
+        {
+          "text": "Can'ın hatıra bağcığı hâlâ ayakkabısındaydı.",
+          "startMs": 8596,
+          "endMs": 13204,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Sabah",
@@ -103,6 +119,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -110,245 +133,327 @@
       "speaker": "yusuf",
       "text": "Işık izi. Yarın yine koşarım. Niyetim temiz kalsın.",
       "startMs": 13754,
-      "endMs": 23236,
+      "endMs": 23101,
+      "sentences": [
+        {
+          "text": "Işık izi.",
+          "startMs": 13754,
+          "endMs": 15800,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yarın yine koşarım.",
+          "startMs": 16620,
+          "endMs": 19368,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Niyetim temiz kalsın.",
+          "startMs": 20188,
+          "endMs": 23101,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Işık",
-          "startMs": 13856,
-          "endMs": 14358,
+          "startMs": 13854,
+          "endMs": 14345,
           "speaker": "yusuf"
         },
         {
           "text": "izi",
-          "startMs": 14358,
-          "endMs": 14706,
+          "startMs": 14345,
+          "endMs": 14685,
           "speaker": "yusuf"
         },
         {
           "text": "Yarın",
-          "startMs": 16770,
-          "endMs": 17307,
+          "startMs": 16722,
+          "endMs": 17251,
           "speaker": "yusuf"
         },
         {
           "text": "yine",
-          "startMs": 17307,
-          "endMs": 17576,
+          "startMs": 17251,
+          "endMs": 17516,
           "speaker": "yusuf"
         },
         {
           "text": "koşarım",
-          "startMs": 17576,
-          "endMs": 18184,
+          "startMs": 17516,
+          "endMs": 18114,
           "speaker": "yusuf"
         },
         {
           "text": "Niyetim",
-          "startMs": 20382,
-          "endMs": 20992,
+          "startMs": 20290,
+          "endMs": 20891,
           "speaker": "yusuf"
         },
         {
           "text": "temiz",
-          "startMs": 21005,
-          "endMs": 21387,
+          "startMs": 20904,
+          "endMs": 21280,
           "speaker": "yusuf"
         },
         {
           "text": "kalsın",
-          "startMs": 21387,
-          "endMs": 21940,
+          "startMs": 21280,
+          "endMs": 21825,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "dede",
       "text": "Koş, torunum. Ve kalbin de koşsun.",
-      "startMs": 23786,
-      "endMs": 32154,
+      "startMs": 23651,
+      "endMs": 32019,
+      "sentences": [
+        {
+          "text": "Koş,",
+          "startMs": 23651,
+          "endMs": 25523,
+          "kind": "dialogue"
+        },
+        {
+          "text": "torunum.",
+          "startMs": 25943,
+          "endMs": 28055,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ve kalbin de koşsun.",
+          "startMs": 28875,
+          "endMs": 32019,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Koş",
-          "startMs": 23896,
-          "endMs": 24354,
+          "startMs": 23761,
+          "endMs": 24219,
           "speaker": "dede"
         },
         {
           "text": "torunum",
-          "startMs": 26188,
-          "endMs": 26859,
+          "startMs": 26053,
+          "endMs": 26724,
           "speaker": "dede"
         },
         {
           "text": "Ve",
-          "startMs": 29120,
-          "endMs": 29364,
+          "startMs": 28985,
+          "endMs": 29229,
           "speaker": "dede"
         },
         {
           "text": "kalbin",
-          "startMs": 29486,
-          "endMs": 30020,
+          "startMs": 29351,
+          "endMs": 29885,
           "speaker": "dede"
         },
         {
           "text": "de",
-          "startMs": 30035,
-          "endMs": 30127,
+          "startMs": 29900,
+          "endMs": 29992,
           "speaker": "dede"
         },
         {
           "text": "koşsun",
-          "startMs": 30127,
-          "endMs": 30782,
+          "startMs": 29992,
+          "endMs": 30647,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Yusuf ayağa kalkıp dedesine sarıldı. Dedesinin hırkası çay ve tütsü kokuyordu. Bu cümleyi ilk koşu sabahı da duymuştu ama ancak şimdi anladı.",
-      "startMs": 32704,
-      "endMs": 48072,
+      "startMs": 32569,
+      "endMs": 47937,
+      "sentences": [
+        {
+          "text": "Yusuf ayağa kalkıp dedesine sarıldı.",
+          "startMs": 32569,
+          "endMs": 36241,
+          "kind": "narration"
+        },
+        {
+          "text": "Dedesinin hırkası çay ve tütsü kokuyordu.",
+          "startMs": 37061,
+          "endMs": 41333,
+          "kind": "narration"
+        },
+        {
+          "text": "Bu cümleyi ilk koşu sabahı da duymuştu ama ancak şimdi anladı.",
+          "startMs": 42153,
+          "endMs": 47937,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
-          "startMs": 32812,
-          "endMs": 33239,
+          "startMs": 32677,
+          "endMs": 33104,
           "speaker": "narrator"
         },
         {
           "text": "ayağa",
-          "startMs": 33239,
-          "endMs": 33489,
+          "startMs": 33104,
+          "endMs": 33354,
           "speaker": "narrator"
         },
         {
           "text": "kalkıp",
-          "startMs": 33533,
-          "endMs": 33989,
+          "startMs": 33398,
+          "endMs": 33854,
           "speaker": "narrator"
         },
         {
           "text": "dedesine",
-          "startMs": 34004,
-          "endMs": 34533,
+          "startMs": 33869,
+          "endMs": 34398,
           "speaker": "narrator"
         },
         {
           "text": "sarıldı",
-          "startMs": 34533,
-          "endMs": 35136,
+          "startMs": 34398,
+          "endMs": 35001,
           "speaker": "narrator"
         },
         {
           "text": "Dedesinin",
-          "startMs": 37304,
-          "endMs": 37951,
+          "startMs": 37169,
+          "endMs": 37816,
           "speaker": "narrator"
         },
         {
           "text": "hırkası",
-          "startMs": 37951,
-          "endMs": 38510,
+          "startMs": 37816,
+          "endMs": 38375,
           "speaker": "narrator"
         },
         {
           "text": "çay",
-          "startMs": 38510,
-          "endMs": 38863,
+          "startMs": 38375,
+          "endMs": 38728,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 38863,
-          "endMs": 39025,
+          "startMs": 38728,
+          "endMs": 38890,
           "speaker": "narrator"
         },
         {
           "text": "tütsü",
-          "startMs": 39040,
-          "endMs": 39422,
+          "startMs": 38905,
+          "endMs": 39287,
           "speaker": "narrator"
         },
         {
           "text": "kokuyordu",
-          "startMs": 39422,
-          "endMs": 40231,
+          "startMs": 39287,
+          "endMs": 40096,
           "speaker": "narrator"
         },
         {
           "text": "Bu",
-          "startMs": 42396,
-          "endMs": 42558,
+          "startMs": 42261,
+          "endMs": 42423,
           "speaker": "narrator"
         },
         {
           "text": "cümleyi",
-          "startMs": 42573,
-          "endMs": 43073,
+          "startMs": 42438,
+          "endMs": 42938,
           "speaker": "narrator"
         },
         {
           "text": "ilk",
-          "startMs": 43088,
-          "endMs": 43338,
+          "startMs": 42953,
+          "endMs": 43203,
           "speaker": "narrator"
         },
         {
           "text": "koşu",
-          "startMs": 43352,
-          "endMs": 43646,
+          "startMs": 43217,
+          "endMs": 43511,
           "speaker": "narrator"
         },
         {
           "text": "sabahı",
-          "startMs": 43646,
-          "endMs": 44058,
+          "startMs": 43511,
+          "endMs": 43923,
           "speaker": "narrator"
         },
         {
           "text": "da",
-          "startMs": 44058,
-          "endMs": 44205,
+          "startMs": 43923,
+          "endMs": 44070,
           "speaker": "narrator"
         },
         {
           "text": "duymuştu",
-          "startMs": 44205,
-          "endMs": 44926,
+          "startMs": 44070,
+          "endMs": 44791,
           "speaker": "narrator"
         },
         {
           "text": "ama",
-          "startMs": 45102,
-          "endMs": 45367,
+          "startMs": 44967,
+          "endMs": 45232,
           "speaker": "narrator"
         },
         {
           "text": "ancak",
-          "startMs": 45367,
-          "endMs": 45793,
+          "startMs": 45232,
+          "endMs": 45658,
           "speaker": "narrator"
         },
         {
           "text": "şimdi",
-          "startMs": 45793,
-          "endMs": 46190,
+          "startMs": 45658,
+          "endMs": 46055,
           "speaker": "narrator"
         },
         {
           "text": "anladı",
-          "startMs": 46190,
-          "endMs": 46749,
+          "startMs": 46055,
+          "endMs": 46614,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

@@ -1,9 +1,11 @@
 {
   "pageNumber": 17,
-  "durationMs": 59040,
+  "durationMs": 58944,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Ama macera bitmemişti. O gece sert bir rüzgâr çıktı. Panjurlar çarpıyor, ağaçların dalları pencerelere vuruyordu.",
       "startMs": 0,
       "endMs": 15260,
+      "sentences": [
+        {
+          "text": "Ama macera bitmemişti.",
+          "startMs": 0,
+          "endMs": 3120,
+          "kind": "narration"
+        },
+        {
+          "text": "O gece sert bir rüzgâr çıktı.",
+          "startMs": 3940,
+          "endMs": 7348,
+          "kind": "narration"
+        },
+        {
+          "text": "Panjurlar çarpıyor,",
+          "startMs": 8168,
+          "endMs": 10904,
+          "kind": "narration"
+        },
+        {
+          "text": "ağaçların dalları pencerelere vuruyordu.",
+          "startMs": 11324,
+          "endMs": 15260,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ama",
@@ -103,6 +131,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -111,6 +146,38 @@
       "text": "Yusuf yorganın altında gözlerini tavana dikmiş, uyuyamıyordu. Filizi düşündükçe midesi kasılıyordu. O kadar küçüktü ki! Ya rüzgâr onu koparıp götürürse?",
       "startMs": 15500,
       "endMs": 35112,
+      "sentences": [
+        {
+          "text": "Yusuf yorganın altında gözlerini tavana dikmiş,",
+          "startMs": 15500,
+          "endMs": 19916,
+          "kind": "narration"
+        },
+        {
+          "text": "uyuyamıyordu.",
+          "startMs": 20336,
+          "endMs": 22640,
+          "kind": "narration"
+        },
+        {
+          "text": "Filizi düşündükçe midesi kasılıyordu.",
+          "startMs": 23460,
+          "endMs": 27396,
+          "kind": "narration"
+        },
+        {
+          "text": "O kadar küçüktü ki!",
+          "startMs": 28216,
+          "endMs": 30856,
+          "kind": "narration"
+        },
+        {
+          "text": "Ya rüzgâr onu koparıp götürürse?",
+          "startMs": 31576,
+          "endMs": 35032,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
@@ -233,6 +300,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -241,6 +315,26 @@
       "text": "Kalkıp pencereye gitti. Karanlıkta bahçe görünmüyordu. Ellerini açıp fısıldadı.",
       "startMs": 35352,
       "endMs": 47852,
+      "sentences": [
+        {
+          "text": "Kalkıp pencereye gitti.",
+          "startMs": 35352,
+          "endMs": 38544,
+          "kind": "narration"
+        },
+        {
+          "text": "Karanlıkta bahçe görünmüyordu.",
+          "startMs": 39584,
+          "endMs": 43352,
+          "kind": "narration"
+        },
+        {
+          "text": "Ellerini açıp fısıldadı.",
+          "startMs": 44392,
+          "endMs": 47632,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kalkıp",
@@ -297,6 +391,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "whisper",
       "kind": null
     },
@@ -304,79 +405,116 @@
       "speaker": "yusuf",
       "text": "Allah'ım, onu Sana emanet ediyorum.",
       "startMs": 48402,
-      "endMs": 54293,
+      "endMs": 54204,
+      "sentences": [
+        {
+          "text": "Allah'ım,",
+          "startMs": 48402,
+          "endMs": 50448,
+          "kind": "dialogue"
+        },
+        {
+          "text": "onu Sana emanet ediyorum.",
+          "startMs": 50928,
+          "endMs": 54204,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Allah'ım",
-          "startMs": 48504,
-          "endMs": 49285,
+          "startMs": 48502,
+          "endMs": 49266,
           "speaker": "yusuf"
         },
         {
           "text": "onu",
-          "startMs": 51078,
-          "endMs": 51406,
+          "startMs": 51031,
+          "endMs": 51355,
           "speaker": "yusuf"
         },
         {
           "text": "Sana",
-          "startMs": 51534,
-          "endMs": 51875,
+          "startMs": 51481,
+          "endMs": 51818,
           "speaker": "yusuf"
         },
         {
           "text": "emanet",
-          "startMs": 51875,
-          "endMs": 52458,
+          "startMs": 51818,
+          "endMs": 52393,
           "speaker": "yusuf"
         },
         {
           "text": "ediyorum",
-          "startMs": 52458,
-          "endMs": 53027,
+          "startMs": 52393,
+          "endMs": 52954,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Yatağa döndüğünde kalbi biraz hafiflemişti.",
-      "startMs": 54843,
-      "endMs": 58971,
+      "startMs": 54754,
+      "endMs": 58882,
+      "sentences": [
+        {
+          "text": "Yatağa döndüğünde kalbi biraz hafiflemişti.",
+          "startMs": 54754,
+          "endMs": 58882,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yatağa",
-          "startMs": 54951,
-          "endMs": 55334,
+          "startMs": 54862,
+          "endMs": 55245,
           "speaker": "narrator"
         },
         {
           "text": "döndüğünde",
-          "startMs": 55378,
-          "endMs": 56010,
+          "startMs": 55289,
+          "endMs": 55921,
           "speaker": "narrator"
         },
         {
           "text": "kalbi",
-          "startMs": 56025,
-          "endMs": 56437,
+          "startMs": 55936,
+          "endMs": 56348,
           "speaker": "narrator"
         },
         {
           "text": "biraz",
-          "startMs": 56437,
-          "endMs": 56834,
+          "startMs": 56348,
+          "endMs": 56745,
           "speaker": "narrator"
         },
         {
           "text": "hafiflemişti",
-          "startMs": 56834,
-          "endMs": 57760,
+          "startMs": 56745,
+          "endMs": 57671,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

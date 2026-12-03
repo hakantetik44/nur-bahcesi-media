@@ -1,9 +1,11 @@
 {
   "pageNumber": 26,
-  "durationMs": 14136,
+  "durationMs": 14208,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Ada bu sözü kepçenin sesiyle birlikte duydu. Metalin tencereye değen sesi artık onu korkutmuyordu.",
       "startMs": 0,
       "endMs": 10684,
+      "sentences": [
+        {
+          "text": "Ada bu sözü kepçenin sesiyle birlikte duydu.",
+          "startMs": 0,
+          "endMs": 4536,
+          "kind": "narration"
+        },
+        {
+          "text": "Metalin tencereye değen sesi artık onu korkutmuyordu.",
+          "startMs": 5356,
+          "endMs": 10684,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ada",
@@ -97,6 +113,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -104,33 +127,49 @@
       "speaker": "ada",
       "text": "Kepçe de sırayı biliyor.",
       "startMs": 11234,
-      "endMs": 14080,
+      "endMs": 14140,
+      "sentences": [
+        {
+          "text": "Kepçe de sırayı biliyor.",
+          "startMs": 11234,
+          "endMs": 14140,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kepçe",
-          "startMs": 11338,
-          "endMs": 11735,
+          "startMs": 11340,
+          "endMs": 11746,
           "speaker": "ada"
         },
         {
           "text": "de",
-          "startMs": 11735,
-          "endMs": 11906,
+          "startMs": 11746,
+          "endMs": 11920,
           "speaker": "ada"
         },
         {
           "text": "sırayı",
-          "startMs": 11906,
-          "endMs": 12331,
+          "startMs": 11920,
+          "endMs": 12354,
           "speaker": "ada"
         },
         {
           "text": "biliyor",
-          "startMs": 12331,
-          "endMs": 12827,
+          "startMs": 12354,
+          "endMs": 12860,
           "speaker": "ada"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

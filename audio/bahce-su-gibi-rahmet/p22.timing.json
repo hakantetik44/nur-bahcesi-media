@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Kuru çoraplarını giyince ayakları ısındı. Nehir bahçeye dönmüş, leğenin başına çömelmiş.",
       "startMs": 0,
       "endMs": 12160,
+      "sentences": [
+        {
+          "text": "Kuru çoraplarını giyince ayakları ısındı.",
+          "startMs": 0,
+          "endMs": 4272,
+          "kind": "narration"
+        },
+        {
+          "text": "Nehir bahçeye dönmüş,",
+          "startMs": 5092,
+          "endMs": 8332,
+          "kind": "narration"
+        },
+        {
+          "text": "leğenin başına çömelmiş.",
+          "startMs": 8752,
+          "endMs": 12160,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kuru",
@@ -79,6 +101,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -86,7 +115,21 @@
       "speaker": "nehir",
       "text": "Hâlâ duruyorsun, tekne.",
       "startMs": 12710,
-      "endMs": 17583,
+      "endMs": 17579,
+      "sentences": [
+        {
+          "text": "Hâlâ duruyorsun,",
+          "startMs": 12710,
+          "endMs": 15324,
+          "kind": "dialogue"
+        },
+        {
+          "text": "tekne.",
+          "startMs": 15744,
+          "endMs": 17579,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Hâlâ",
@@ -103,86 +146,121 @@
         {
           "text": "tekne",
           "startMs": 15850,
-          "endMs": 16371,
+          "endMs": 16369,
           "speaker": "nehir"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.18
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Kabuk suyun ortasında yavaşça dönmüş. Musluk kapalıymış, yoldaki ıslaklık da çekiliyormuş.",
-      "startMs": 18133,
-      "endMs": 30485,
+      "startMs": 18129,
+      "endMs": 30481,
+      "sentences": [
+        {
+          "text": "Kabuk suyun ortasında yavaşça dönmüş.",
+          "startMs": 18129,
+          "endMs": 22281,
+          "kind": "narration"
+        },
+        {
+          "text": "Musluk kapalıymış,",
+          "startMs": 23101,
+          "endMs": 26125,
+          "kind": "narration"
+        },
+        {
+          "text": "yoldaki ıslaklık da çekiliyormuş.",
+          "startMs": 26545,
+          "endMs": 30481,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kabuk",
-          "startMs": 18241,
-          "endMs": 18771,
+          "startMs": 18237,
+          "endMs": 18767,
           "speaker": "narrator"
         },
         {
           "text": "suyun",
-          "startMs": 18771,
-          "endMs": 19138,
+          "startMs": 18767,
+          "endMs": 19134,
           "speaker": "narrator"
         },
         {
           "text": "ortasında",
-          "startMs": 19138,
-          "endMs": 19815,
+          "startMs": 19134,
+          "endMs": 19811,
           "speaker": "narrator"
         },
         {
           "text": "yavaşça",
-          "startMs": 19815,
-          "endMs": 20388,
+          "startMs": 19811,
+          "endMs": 20384,
           "speaker": "narrator"
         },
         {
           "text": "dönmüş",
-          "startMs": 20388,
-          "endMs": 20947,
+          "startMs": 20384,
+          "endMs": 20943,
           "speaker": "narrator"
         },
         {
           "text": "Musluk",
-          "startMs": 23213,
-          "endMs": 23816,
+          "startMs": 23209,
+          "endMs": 23812,
           "speaker": "narrator"
         },
         {
           "text": "kapalıymış",
-          "startMs": 23816,
-          "endMs": 24728,
+          "startMs": 23812,
+          "endMs": 24724,
           "speaker": "narrator"
         },
         {
           "text": "yoldaki",
-          "startMs": 26657,
-          "endMs": 27437,
+          "startMs": 26653,
+          "endMs": 27433,
           "speaker": "narrator"
         },
         {
           "text": "ıslaklık",
-          "startMs": 27437,
-          "endMs": 28040,
+          "startMs": 27433,
+          "endMs": 28036,
           "speaker": "narrator"
         },
         {
           "text": "da",
-          "startMs": 28040,
-          "endMs": 28187,
+          "startMs": 28036,
+          "endMs": 28183,
           "speaker": "narrator"
         },
         {
           "text": "çekiliyormuş",
-          "startMs": 28187,
-          "endMs": 29099,
+          "startMs": 28183,
+          "endMs": 29095,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

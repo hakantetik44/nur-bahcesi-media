@@ -1,9 +1,11 @@
 {
   "pageNumber": 22,
-  "durationMs": 63408,
+  "durationMs": 63384,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,56 @@
       "text": "Ahu kendi az payını da yemiş, bir tanesini avucunda tutmuş, sonra o da bitirmiş. İki kardeş masanın kenarında, kavanoz açık, yan yana kalmış. Akın'ın karnı biraz yatışmış, Ahu'nun cebi boş kalmış.",
       "startMs": 0,
       "endMs": 30764,
+      "sentences": [
+        {
+          "text": "Ahu kendi az payını da yemiş,",
+          "startMs": 0,
+          "endMs": 3624,
+          "kind": "narration"
+        },
+        {
+          "text": "bir tanesini avucunda tutmuş,",
+          "startMs": 4044,
+          "endMs": 8100,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra o da bitirmiş.",
+          "startMs": 8520,
+          "endMs": 11616,
+          "kind": "narration"
+        },
+        {
+          "text": "İki kardeş masanın kenarında,",
+          "startMs": 12436,
+          "endMs": 16156,
+          "kind": "narration"
+        },
+        {
+          "text": "kavanoz açık,",
+          "startMs": 16576,
+          "endMs": 18976,
+          "kind": "narration"
+        },
+        {
+          "text": "yan yana kalmış.",
+          "startMs": 19396,
+          "endMs": 22276,
+          "kind": "narration"
+        },
+        {
+          "text": "Akın'ın karnı biraz yatışmış,",
+          "startMs": 23096,
+          "endMs": 26960,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu'nun cebi boş kalmış.",
+          "startMs": 27380,
+          "endMs": 30764,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ahu",
@@ -199,6 +251,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -207,6 +266,14 @@
       "text": "Şimdi iyi.",
       "startMs": 31314,
       "endMs": 33495,
+      "sentences": [
+        {
+          "text": "Şimdi iyi.",
+          "startMs": 31314,
+          "endMs": 33495,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Şimdi",
@@ -221,6 +288,14 @@
           "speaker": "ahu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.3
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -228,175 +303,242 @@
       "speaker": "akin",
       "text": "İyi.",
       "startMs": 34045,
-      "endMs": 35872,
+      "endMs": 35841,
+      "sentences": [
+        {
+          "text": "İyi.",
+          "startMs": 34045,
+          "endMs": 35841,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İyi",
-          "startMs": 34150,
-          "endMs": 34553,
+          "startMs": 34149,
+          "endMs": 34544,
           "speaker": "akin"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Ahu kapağı kavanoza oturtmuş, cız diye kapatmış, tıkırtı kesilmiş. Masanın tahtasında bir iki tuz tanesi kalmış, Ahu onları avucuna süpürmüş. Çöpe atmış, avucunu eteğine silmiş.",
-      "startMs": 36422,
-      "endMs": 63358,
+      "startMs": 36391,
+      "endMs": 63327,
+      "sentences": [
+        {
+          "text": "Ahu kapağı kavanoza oturtmuş,",
+          "startMs": 36391,
+          "endMs": 40207,
+          "kind": "narration"
+        },
+        {
+          "text": "cız diye kapatmış,",
+          "startMs": 40627,
+          "endMs": 43579,
+          "kind": "narration"
+        },
+        {
+          "text": "tıkırtı kesilmiş.",
+          "startMs": 43999,
+          "endMs": 46759,
+          "kind": "narration"
+        },
+        {
+          "text": "Masanın tahtasında bir iki tuz tanesi kalmış,",
+          "startMs": 47579,
+          "endMs": 52259,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu onları avucuna süpürmüş.",
+          "startMs": 52679,
+          "endMs": 56423,
+          "kind": "narration"
+        },
+        {
+          "text": "Çöpe atmış,",
+          "startMs": 57243,
+          "endMs": 59547,
+          "kind": "narration"
+        },
+        {
+          "text": "avucunu eteğine silmiş.",
+          "startMs": 59967,
+          "endMs": 63327,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ahu",
-          "startMs": 36530,
-          "endMs": 36971,
+          "startMs": 36499,
+          "endMs": 36940,
           "speaker": "narrator"
         },
         {
           "text": "kapağı",
-          "startMs": 36972,
-          "endMs": 37457,
+          "startMs": 36941,
+          "endMs": 37426,
           "speaker": "narrator"
         },
         {
           "text": "kavanoza",
-          "startMs": 37457,
-          "endMs": 38074,
+          "startMs": 37426,
+          "endMs": 38043,
           "speaker": "narrator"
         },
         {
           "text": "oturtmuş",
-          "startMs": 38074,
-          "endMs": 38780,
+          "startMs": 38043,
+          "endMs": 38749,
           "speaker": "narrator"
         },
         {
           "text": "cız",
-          "startMs": 40766,
-          "endMs": 41163,
+          "startMs": 40735,
+          "endMs": 41132,
           "speaker": "narrator"
         },
         {
           "text": "diye",
-          "startMs": 41193,
-          "endMs": 41443,
+          "startMs": 41162,
+          "endMs": 41412,
           "speaker": "narrator"
         },
         {
           "text": "kapatmış",
-          "startMs": 41443,
-          "endMs": 42252,
+          "startMs": 41412,
+          "endMs": 42221,
           "speaker": "narrator"
         },
         {
           "text": "tıkırtı",
-          "startMs": 44138,
-          "endMs": 44727,
+          "startMs": 44107,
+          "endMs": 44696,
           "speaker": "narrator"
         },
         {
           "text": "kesilmiş",
-          "startMs": 44727,
-          "endMs": 45491,
+          "startMs": 44696,
+          "endMs": 45460,
           "speaker": "narrator"
         },
         {
           "text": "Masanın",
-          "startMs": 47718,
-          "endMs": 48365,
+          "startMs": 47687,
+          "endMs": 48334,
           "speaker": "narrator"
         },
         {
           "text": "tahtasında",
-          "startMs": 48365,
-          "endMs": 49130,
+          "startMs": 48334,
+          "endMs": 49099,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 49130,
-          "endMs": 49336,
+          "startMs": 49099,
+          "endMs": 49305,
           "speaker": "narrator"
         },
         {
           "text": "iki",
-          "startMs": 49336,
-          "endMs": 49527,
+          "startMs": 49305,
+          "endMs": 49496,
           "speaker": "narrator"
         },
         {
           "text": "tuz",
-          "startMs": 49527,
-          "endMs": 49777,
+          "startMs": 49496,
+          "endMs": 49746,
           "speaker": "narrator"
         },
         {
           "text": "tanesi",
-          "startMs": 49777,
-          "endMs": 50277,
+          "startMs": 49746,
+          "endMs": 50246,
           "speaker": "narrator"
         },
         {
           "text": "kalmış",
-          "startMs": 50277,
-          "endMs": 50865,
+          "startMs": 50246,
+          "endMs": 50834,
           "speaker": "narrator"
         },
         {
           "text": "Ahu",
-          "startMs": 52818,
-          "endMs": 53289,
+          "startMs": 52787,
+          "endMs": 53258,
           "speaker": "narrator"
         },
         {
           "text": "onları",
-          "startMs": 53289,
-          "endMs": 53774,
+          "startMs": 53258,
+          "endMs": 53743,
           "speaker": "narrator"
         },
         {
           "text": "avucuna",
-          "startMs": 53774,
-          "endMs": 54348,
+          "startMs": 53743,
+          "endMs": 54317,
           "speaker": "narrator"
         },
         {
           "text": "süpürmüş",
-          "startMs": 54348,
-          "endMs": 55098,
+          "startMs": 54317,
+          "endMs": 55067,
           "speaker": "narrator"
         },
         {
           "text": "Çöpe",
-          "startMs": 57382,
-          "endMs": 57750,
+          "startMs": 57351,
+          "endMs": 57719,
           "speaker": "narrator"
         },
         {
           "text": "atmış",
-          "startMs": 57750,
-          "endMs": 58338,
+          "startMs": 57719,
+          "endMs": 58307,
           "speaker": "narrator"
         },
         {
           "text": "avucunu",
-          "startMs": 60106,
-          "endMs": 60856,
+          "startMs": 60075,
+          "endMs": 60825,
           "speaker": "narrator"
         },
         {
           "text": "eteğine",
-          "startMs": 60856,
-          "endMs": 61415,
+          "startMs": 60825,
+          "endMs": 61384,
           "speaker": "narrator"
         },
         {
           "text": "silmiş",
-          "startMs": 61415,
-          "endMs": 62033,
+          "startMs": 61384,
+          "endMs": 62002,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

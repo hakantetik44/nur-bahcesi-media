@@ -1,9 +1,11 @@
 {
   "pageNumber": 33,
-  "durationMs": 49200,
+  "durationMs": 49056,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Yusuf defterinin son sayfasına bu maceranın özetini yazmak istedi. Kalemi uzun uzun dişledi, sonra yazdı:",
       "startMs": 0,
       "endMs": 12904,
+      "sentences": [
+        {
+          "text": "Yusuf defterinin son sayfasına bu maceranın özetini yazmak istedi.",
+          "startMs": 0,
+          "endMs": 5952,
+          "kind": "narration"
+        },
+        {
+          "text": "Kalemi uzun uzun dişledi,",
+          "startMs": 6772,
+          "endMs": 9988,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra yazdı:",
+          "startMs": 10408,
+          "endMs": 12904,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
@@ -103,6 +125,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -110,289 +139,356 @@
       "speaker": "yusuf",
       "text": "Bu macerada bitiş çizgisi bir kupa ya da bir numara değildi. Bitiş çizgisi, niyetin yenilenmesiydi.",
       "startMs": 13454,
-      "endMs": 26114,
+      "endMs": 25985,
+      "sentences": [
+        {
+          "text": "Bu macerada bitiş çizgisi bir kupa ya da bir numara değildi.",
+          "startMs": 13454,
+          "endMs": 19264,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bitiş çizgisi,",
+          "startMs": 20084,
+          "endMs": 22538,
+          "kind": "dialogue"
+        },
+        {
+          "text": "niyetin yenilenmesiydi.",
+          "startMs": 22958,
+          "endMs": 25985,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
-          "startMs": 13561,
-          "endMs": 13765,
+          "startMs": 13560,
+          "endMs": 13763,
           "speaker": "yusuf"
         },
         {
           "text": "macerada",
-          "startMs": 14071,
-          "endMs": 14872,
+          "startMs": 14067,
+          "endMs": 14863,
           "speaker": "yusuf"
         },
         {
           "text": "bitiş",
-          "startMs": 14872,
-          "endMs": 15251,
+          "startMs": 14863,
+          "endMs": 15239,
           "speaker": "yusuf"
         },
         {
           "text": "çizgisi",
-          "startMs": 15251,
-          "endMs": 15892,
+          "startMs": 15239,
+          "endMs": 15876,
           "speaker": "yusuf"
         },
         {
           "text": "bir",
-          "startMs": 15921,
-          "endMs": 16125,
+          "startMs": 15905,
+          "endMs": 16108,
           "speaker": "yusuf"
         },
         {
           "text": "kupa",
-          "startMs": 16125,
-          "endMs": 16474,
+          "startMs": 16108,
+          "endMs": 16454,
           "speaker": "yusuf"
         },
         {
           "text": "ya",
-          "startMs": 16475,
-          "endMs": 16606,
+          "startMs": 16455,
+          "endMs": 16585,
           "speaker": "yusuf"
         },
         {
           "text": "da",
-          "startMs": 16606,
-          "endMs": 16766,
+          "startMs": 16585,
+          "endMs": 16745,
           "speaker": "yusuf"
         },
         {
           "text": "bir",
-          "startMs": 16766,
-          "endMs": 16984,
+          "startMs": 16745,
+          "endMs": 16961,
           "speaker": "yusuf"
         },
         {
           "text": "numara",
-          "startMs": 16984,
-          "endMs": 17407,
+          "startMs": 16961,
+          "endMs": 17381,
           "speaker": "yusuf"
         },
         {
           "text": "değildi",
-          "startMs": 17407,
-          "endMs": 17960,
+          "startMs": 17381,
+          "endMs": 17931,
           "speaker": "yusuf"
         },
         {
           "text": "Bitiş",
-          "startMs": 20225,
-          "endMs": 20801,
+          "startMs": 20185,
+          "endMs": 20751,
           "speaker": "yusuf"
         },
         {
           "text": "çizgisi",
-          "startMs": 20801,
-          "endMs": 21476,
+          "startMs": 20751,
+          "endMs": 21413,
           "speaker": "yusuf"
         },
         {
           "text": "niyetin",
-          "startMs": 23145,
-          "endMs": 23797,
+          "startMs": 23060,
+          "endMs": 23702,
           "speaker": "yusuf"
         },
         {
           "text": "yenilenmesiydi",
-          "startMs": 23797,
-          "endMs": 24816,
+          "startMs": 23702,
+          "endMs": 24707,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Altına bir fener, bir ayakkabı ve birini yerden kaldıran bir el çizdi. Sonra kalemi bırakıp kendi kendine güldü. Pusula bazen şortun cebindeki bir karttı. Bazen de durup birini ayağa kaldırmaktı.",
-      "startMs": 26664,
-      "endMs": 49128,
+      "startMs": 26535,
+      "endMs": 48999,
+      "sentences": [
+        {
+          "text": "Altına bir fener,",
+          "startMs": 26535,
+          "endMs": 29103,
+          "kind": "narration"
+        },
+        {
+          "text": "bir ayakkabı ve birini yerden kaldıran bir el çizdi.",
+          "startMs": 29523,
+          "endMs": 34419,
+          "kind": "narration"
+        },
+        {
+          "text": "Sonra kalemi bırakıp kendi kendine güldü.",
+          "startMs": 35239,
+          "endMs": 39223,
+          "kind": "narration"
+        },
+        {
+          "text": "Pusula bazen şortun cebindeki bir karttı.",
+          "startMs": 40043,
+          "endMs": 44147,
+          "kind": "narration"
+        },
+        {
+          "text": "Bazen de durup birini ayağa kaldırmaktı.",
+          "startMs": 44967,
+          "endMs": 48999,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Altına",
-          "startMs": 26772,
-          "endMs": 27272,
+          "startMs": 26643,
+          "endMs": 27143,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 27272,
-          "endMs": 27419,
+          "startMs": 27143,
+          "endMs": 27290,
           "speaker": "narrator"
         },
         {
           "text": "fener",
-          "startMs": 27419,
-          "endMs": 27919,
+          "startMs": 27290,
+          "endMs": 27790,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 29760,
-          "endMs": 29996,
+          "startMs": 29631,
+          "endMs": 29867,
           "speaker": "narrator"
         },
         {
           "text": "ayakkabı",
-          "startMs": 29996,
-          "endMs": 30628,
+          "startMs": 29867,
+          "endMs": 30499,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 30657,
-          "endMs": 30834,
+          "startMs": 30528,
+          "endMs": 30705,
           "speaker": "narrator"
         },
         {
           "text": "birini",
-          "startMs": 30834,
-          "endMs": 31246,
+          "startMs": 30705,
+          "endMs": 31117,
           "speaker": "narrator"
         },
         {
           "text": "yerden",
-          "startMs": 31246,
-          "endMs": 31760,
+          "startMs": 31117,
+          "endMs": 31631,
           "speaker": "narrator"
         },
         {
           "text": "kaldıran",
-          "startMs": 31760,
-          "endMs": 32378,
+          "startMs": 31631,
+          "endMs": 32249,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 32378,
-          "endMs": 32525,
+          "startMs": 32249,
+          "endMs": 32396,
           "speaker": "narrator"
         },
         {
           "text": "el",
-          "startMs": 32525,
-          "endMs": 32760,
+          "startMs": 32396,
+          "endMs": 32631,
           "speaker": "narrator"
         },
         {
           "text": "çizdi",
-          "startMs": 32760,
-          "endMs": 33290,
+          "startMs": 32631,
+          "endMs": 33161,
           "speaker": "narrator"
         },
         {
           "text": "Sonra",
-          "startMs": 35476,
-          "endMs": 35903,
+          "startMs": 35347,
+          "endMs": 35774,
           "speaker": "narrator"
         },
         {
           "text": "kalemi",
-          "startMs": 35903,
-          "endMs": 36315,
+          "startMs": 35774,
+          "endMs": 36186,
           "speaker": "narrator"
         },
         {
           "text": "bırakıp",
-          "startMs": 36315,
-          "endMs": 36785,
+          "startMs": 36186,
+          "endMs": 36656,
           "speaker": "narrator"
         },
         {
           "text": "kendi",
-          "startMs": 36815,
-          "endMs": 37197,
+          "startMs": 36686,
+          "endMs": 37068,
           "speaker": "narrator"
         },
         {
           "text": "kendine",
-          "startMs": 37197,
-          "endMs": 37653,
+          "startMs": 37068,
+          "endMs": 37524,
           "speaker": "narrator"
         },
         {
           "text": "güldü",
-          "startMs": 37653,
-          "endMs": 38123,
+          "startMs": 37524,
+          "endMs": 37994,
           "speaker": "narrator"
         },
         {
           "text": "Pusula",
-          "startMs": 40280,
-          "endMs": 40692,
+          "startMs": 40151,
+          "endMs": 40563,
           "speaker": "narrator"
         },
         {
           "text": "bazen",
-          "startMs": 40692,
-          "endMs": 41251,
+          "startMs": 40563,
+          "endMs": 41122,
           "speaker": "narrator"
         },
         {
           "text": "şortun",
-          "startMs": 41251,
-          "endMs": 41721,
+          "startMs": 41122,
+          "endMs": 41592,
           "speaker": "narrator"
         },
         {
           "text": "cebindeki",
-          "startMs": 41722,
-          "endMs": 42324,
+          "startMs": 41593,
+          "endMs": 42195,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 42324,
-          "endMs": 42427,
+          "startMs": 42195,
+          "endMs": 42298,
           "speaker": "narrator"
         },
         {
           "text": "karttı",
-          "startMs": 42427,
-          "endMs": 43016,
+          "startMs": 42298,
+          "endMs": 42887,
           "speaker": "narrator"
         },
         {
           "text": "Bazen",
-          "startMs": 45204,
-          "endMs": 45778,
+          "startMs": 45075,
+          "endMs": 45649,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 45778,
-          "endMs": 45925,
+          "startMs": 45649,
+          "endMs": 45796,
           "speaker": "narrator"
         },
         {
           "text": "durup",
-          "startMs": 45925,
-          "endMs": 46248,
+          "startMs": 45796,
+          "endMs": 46119,
           "speaker": "narrator"
         },
         {
           "text": "birini",
-          "startMs": 46263,
-          "endMs": 46675,
+          "startMs": 46134,
+          "endMs": 46546,
           "speaker": "narrator"
         },
         {
           "text": "ayağa",
-          "startMs": 46675,
-          "endMs": 46940,
+          "startMs": 46546,
+          "endMs": 46811,
           "speaker": "narrator"
         },
         {
           "text": "kaldırmaktı",
-          "startMs": 46969,
-          "endMs": 47866,
+          "startMs": 46840,
+          "endMs": 47737,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "happy",
       "kind": null
     }

@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Koridordan terlik sesleri gelmiş: şıp, şıp, şıp. Elif bu sesi dünyanın bütün seslerinden ayırt edebilirmiş. Annesi geliyormuş!",
       "startMs": 0,
       "endMs": 21072,
+      "sentences": [
+        {
+          "text": "Koridordan terlik sesleri gelmiş:",
+          "startMs": 0,
+          "endMs": 3960,
+          "kind": "narration"
+        },
+        {
+          "text": "şıp,",
+          "startMs": 4480,
+          "endMs": 6352,
+          "kind": "narration"
+        },
+        {
+          "text": "şıp,",
+          "startMs": 6772,
+          "endMs": 8644,
+          "kind": "narration"
+        },
+        {
+          "text": "şıp.",
+          "startMs": 9064,
+          "endMs": 10936,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif bu sesi dünyanın bütün seslerinden ayırt edebilirmiş.",
+          "startMs": 11756,
+          "endMs": 17276,
+          "kind": "narration"
+        },
+        {
+          "text": "Annesi geliyormuş!",
+          "startMs": 18096,
+          "endMs": 21072,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Koridordan",
@@ -115,6 +155,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -123,6 +170,32 @@
       "text": "Annesi ışığı yakmamış. Yatağın kenarına oturmuş. Yatak hafifçe çökmüş, annesinin eli Elif'in kıvırcık saçlarına gitmiş.",
       "startMs": 21312,
       "endMs": 38228,
+      "sentences": [
+        {
+          "text": "Annesi ışığı yakmamış.",
+          "startMs": 21312,
+          "endMs": 24600,
+          "kind": "narration"
+        },
+        {
+          "text": "Yatağın kenarına oturmuş.",
+          "startMs": 25420,
+          "endMs": 28828,
+          "kind": "narration"
+        },
+        {
+          "text": "Yatak hafifçe çökmüş,",
+          "startMs": 29648,
+          "endMs": 32936,
+          "kind": "narration"
+        },
+        {
+          "text": "annesinin eli Elif'in kıvırcık saçlarına gitmiş.",
+          "startMs": 33356,
+          "endMs": 38228,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Annesi",
@@ -215,6 +288,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -223,6 +303,26 @@
       "text": "Anneciğim… bir ses duydum. Korktum.",
       "startMs": 38778,
       "endMs": 47193,
+      "sentences": [
+        {
+          "text": "Anneciğim…",
+          "startMs": 38778,
+          "endMs": 40762,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bir ses duydum.",
+          "startMs": 42062,
+          "endMs": 44502,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Korktum.",
+          "startMs": 45322,
+          "endMs": 47193,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Anneciğim",
@@ -255,6 +355,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -263,6 +371,32 @@
       "text": "Buradayım, kuzum. Korku gelebilir. Ama sen yalnız değilsin.",
       "startMs": 47743,
       "endMs": 59211,
+      "sentences": [
+        {
+          "text": "Buradayım,",
+          "startMs": 47743,
+          "endMs": 49831,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 50251,
+          "endMs": 52123,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Korku gelebilir.",
+          "startMs": 52943,
+          "endMs": 55367,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ama sen yalnız değilsin.",
+          "startMs": 56187,
+          "endMs": 59211,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Buradayım",
@@ -313,6 +447,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -321,6 +462,14 @@
       "text": "Ve odadaki karanlık bir anda o kadar büyük görünmemiş.",
       "startMs": 59761,
       "endMs": 64969,
+      "sentences": [
+        {
+          "text": "Ve odadaki karanlık bir anda o kadar büyük görünmemiş.",
+          "startMs": 59761,
+          "endMs": 64969,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ve",
@@ -377,6 +526,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

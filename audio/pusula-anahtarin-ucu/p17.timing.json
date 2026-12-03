@@ -1,9 +1,11 @@
 {
   "pageNumber": 17,
-  "durationMs": 14592,
+  "durationMs": 14568,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Rüzgâr olayı olduğu gibi anlattı. Babası onu kesmeden dinledi.",
       "startMs": 0,
       "endMs": 8252,
+      "sentences": [
+        {
+          "text": "Rüzgâr olayı olduğu gibi anlattı.",
+          "startMs": 0,
+          "endMs": 3744,
+          "kind": "narration"
+        },
+        {
+          "text": "Babası onu kesmeden dinledi.",
+          "startMs": 4644,
+          "endMs": 8172,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Rüzgâr",
@@ -67,6 +83,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "explain",
       "kind": null
     },
@@ -74,39 +97,61 @@
       "speaker": "ruzgar",
       "text": "Maça gittim, sonra anahtar düştü.",
       "startMs": 8802,
-      "endMs": 14527,
+      "endMs": 14508,
+      "sentences": [
+        {
+          "text": "Maça gittim,",
+          "startMs": 8802,
+          "endMs": 11061,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sonra anahtar düştü.",
+          "startMs": 11481,
+          "endMs": 14508,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Maça",
           "startMs": 8905,
-          "endMs": 9341,
+          "endMs": 9338,
           "speaker": "ruzgar"
         },
         {
           "text": "gittim",
-          "startMs": 9341,
-          "endMs": 9889,
+          "startMs": 9338,
+          "endMs": 9884,
           "speaker": "ruzgar"
         },
         {
           "text": "sonra",
-          "startMs": 11596,
-          "endMs": 12150,
+          "startMs": 11585,
+          "endMs": 12138,
           "speaker": "ruzgar"
         },
         {
           "text": "anahtar",
-          "startMs": 12150,
-          "endMs": 12775,
+          "startMs": 12138,
+          "endMs": 12761,
           "speaker": "ruzgar"
         },
         {
           "text": "düştü",
-          "startMs": 12775,
-          "endMs": 13215,
+          "startMs": 12761,
+          "endMs": 13200,
           "speaker": "ruzgar"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 13.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

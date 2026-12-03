@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Mutfağın kapısında Ahu'nun dedesi duruyormuş, kasketi elinde, kasketin kenarı bahçe toprağına bulanmış. Kavanozu ile boş külahı görmüş, Ahu'nun yüzüne bakmış. Yalnızca kaşını bir kez kaldırmış.",
       "startMs": 0,
       "endMs": 26108,
+      "sentences": [
+        {
+          "text": "Mutfağın kapısında Ahu'nun dedesi duruyormuş,",
+          "startMs": 0,
+          "endMs": 4800,
+          "kind": "narration"
+        },
+        {
+          "text": "kasketi elinde,",
+          "startMs": 5220,
+          "endMs": 7836,
+          "kind": "narration"
+        },
+        {
+          "text": "kasketin kenarı bahçe toprağına bulanmış.",
+          "startMs": 8256,
+          "endMs": 12696,
+          "kind": "narration"
+        },
+        {
+          "text": "Kavanozu ile boş külahı görmüş,",
+          "startMs": 13516,
+          "endMs": 17380,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu'nun yüzüne bakmış.",
+          "startMs": 17800,
+          "endMs": 21040,
+          "kind": "narration"
+        },
+        {
+          "text": "Yalnızca kaşını bir kez kaldırmış.",
+          "startMs": 21860,
+          "endMs": 26108,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Mutfağın",
@@ -163,6 +203,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -171,6 +218,26 @@
       "text": "Dedeciğim, güzelini ben yemiştim. Sonra Akın’a temizinden verdim.",
       "startMs": 26658,
       "endMs": 36199,
+      "sentences": [
+        {
+          "text": "Dedeciğim,",
+          "startMs": 26658,
+          "endMs": 28548,
+          "kind": "dialogue"
+        },
+        {
+          "text": "güzelini ben yemiştim.",
+          "startMs": 28968,
+          "endMs": 31812,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sonra Akın’a temizinden verdim.",
+          "startMs": 32632,
+          "endMs": 36199,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Dedeciğim",
@@ -221,6 +288,14 @@
           "speaker": "ahu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.3
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -229,6 +304,26 @@
       "text": "Gördüm, kuzum. Özür de güzel.",
       "startMs": 36749,
       "endMs": 44949,
+      "sentences": [
+        {
+          "text": "Gördüm,",
+          "startMs": 36749,
+          "endMs": 38957,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 39377,
+          "endMs": 41345,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Özür de güzel.",
+          "startMs": 42165,
+          "endMs": 44949,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Gördüm",
@@ -261,6 +356,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -269,6 +371,56 @@
       "text": "Dedesi kasketini masanın ucuna bırakmış, sandalyeye oturmuş, sandalye tahtası hafifçe gıcırdamış. Ahu yanına çekilmiş, ezik leblebileri bir kâğıda süpürüp atmış, kâğıt tuzdan buruşmuş. Kavanozda iki üç tane kalmış, camı sallayınca tıkırdamış.",
       "startMs": 45499,
       "endMs": 79287,
+      "sentences": [
+        {
+          "text": "Dedesi kasketini masanın ucuna bırakmış,",
+          "startMs": 45499,
+          "endMs": 50011,
+          "kind": "narration"
+        },
+        {
+          "text": "sandalyeye oturmuş,",
+          "startMs": 50431,
+          "endMs": 53527,
+          "kind": "narration"
+        },
+        {
+          "text": "sandalye tahtası hafifçe gıcırdamış.",
+          "startMs": 53947,
+          "endMs": 58315,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu yanına çekilmiş,",
+          "startMs": 59135,
+          "endMs": 62279,
+          "kind": "narration"
+        },
+        {
+          "text": "ezik leblebileri bir kâğıda süpürüp atmış,",
+          "startMs": 62699,
+          "endMs": 67259,
+          "kind": "narration"
+        },
+        {
+          "text": "kâğıt tuzdan buruşmuş.",
+          "startMs": 67679,
+          "endMs": 70775,
+          "kind": "narration"
+        },
+        {
+          "text": "Kavanozda iki üç tane kalmış,",
+          "startMs": 71595,
+          "endMs": 75387,
+          "kind": "narration"
+        },
+        {
+          "text": "camı sallayınca tıkırdamış.",
+          "startMs": 75807,
+          "endMs": 79287,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dedesi",
@@ -457,6 +609,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

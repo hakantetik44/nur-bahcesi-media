@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Ertesi gece Elif, ninesinin lambasıyla gelmesini kapının önünde beklemiş. Kıssanın devamını o kadar merak ediyormuş ki korkmaya vakti bile kalmamış.",
       "startMs": 0,
       "endMs": 16336,
+      "sentences": [
+        {
+          "text": "Ertesi gece Elif,",
+          "startMs": 0,
+          "endMs": 2976,
+          "kind": "narration"
+        },
+        {
+          "text": "ninesinin lambasıyla gelmesini kapının önünde beklemiş.",
+          "startMs": 3396,
+          "endMs": 8844,
+          "kind": "narration"
+        },
+        {
+          "text": "Kıssanın devamını o kadar merak ediyormuş ki korkmaya vakti bile kalmamış.",
+          "startMs": 9664,
+          "endMs": 16336,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ertesi",
@@ -133,6 +155,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -141,6 +170,44 @@
       "text": "Gençler uyandıklarında bir gün ya da yarım gün uyuduklarını sanmışlar. İçlerinden birine biraz gümüş para verip yiyecek almaya göndermişler. Ama şehir değişmiş, insanlar değişmiş! Allah onları uzun yıllar korumuş, sözünün doğru olduğunu herkese göstermiş.",
       "startMs": 16886,
       "endMs": 46138,
+      "sentences": [
+        {
+          "text": "Gençler uyandıklarında bir gün ya da yarım gün uyuduklarını sanmışlar.",
+          "startMs": 16886,
+          "endMs": 22790,
+          "kind": "dialogue"
+        },
+        {
+          "text": "İçlerinden birine biraz gümüş para verip yiyecek almaya göndermişler.",
+          "startMs": 23610,
+          "endMs": 29898,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ama şehir değişmiş,",
+          "startMs": 30718,
+          "endMs": 33526,
+          "kind": "dialogue"
+        },
+        {
+          "text": "insanlar değişmiş!",
+          "startMs": 33946,
+          "endMs": 36730,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Allah onları uzun yıllar korumuş,",
+          "startMs": 37450,
+          "endMs": 41362,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sözünün doğru olduğunu herkese göstermiş.",
+          "startMs": 41842,
+          "endMs": 46138,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Gençler",
@@ -347,6 +414,13 @@
           "speaker": "nine"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "elder_female",
+      "voiceSettings": {
+        "rate": "-16%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -355,6 +429,14 @@
       "text": "Ben de uyanınca ev aynı mı olacak?",
       "startMs": 46688,
       "endMs": 50605,
+      "sentences": [
+        {
+          "text": "Ben de uyanınca ev aynı mı olacak?",
+          "startMs": 46688,
+          "endMs": 50525,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ben",
@@ -399,6 +481,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -407,6 +497,32 @@
       "text": "Ev aynı olacak, kuzum. Sen biraz daha büyümüş olacaksın. Sabırla.",
       "startMs": 51155,
       "endMs": 63583,
+      "sentences": [
+        {
+          "text": "Ev aynı olacak,",
+          "startMs": 51155,
+          "endMs": 53795,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 54215,
+          "endMs": 56111,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sen biraz daha büyümüş olacaksın.",
+          "startMs": 56931,
+          "endMs": 60699,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sabırla.",
+          "startMs": 61519,
+          "endMs": 63583,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ev",
@@ -469,6 +585,13 @@
           "speaker": "nine"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "elder_female",
+      "voiceSettings": {
+        "rate": "-16%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -477,6 +600,20 @@
       "text": "Büyümekten korkmuyorum. Korkunun içinde kaybolmaktan korkuyorum.",
       "startMs": 64133,
       "endMs": 71777,
+      "sentences": [
+        {
+          "text": "Büyümekten korkmuyorum.",
+          "startMs": 64133,
+          "endMs": 66957,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Korkunun içinde kaybolmaktan korkuyorum.",
+          "startMs": 67777,
+          "endMs": 71777,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Büyümekten",
@@ -515,6 +652,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -523,6 +668,26 @@
       "text": "O zaman kendine bir yer yap: Sabır Mağaran. Orada kaybolmazsın.",
       "startMs": 72327,
       "endMs": 82319,
+      "sentences": [
+        {
+          "text": "O zaman kendine bir yer yap:",
+          "startMs": 72327,
+          "endMs": 75543,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sabır Mağaran.",
+          "startMs": 76063,
+          "endMs": 78583,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Orada kaybolmazsın.",
+          "startMs": 79463,
+          "endMs": 82319,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "O",
@@ -585,6 +750,13 @@
           "speaker": "nine"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "elder_female",
+      "voiceSettings": {
+        "rate": "-16%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     }

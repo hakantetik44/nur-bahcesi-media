@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "O gece Elif defterinin son sayfasını açıp uzun uzun düşünmüş. Sonra yazmış, yazdığını da yüksek sesle okumuş:",
       "startMs": 0,
       "endMs": 14032,
+      "sentences": [
+        {
+          "text": "O gece Elif defterinin son sayfasını açıp uzun uzun düşünmüş.",
+          "startMs": 0,
+          "endMs": 6024,
+          "kind": "narration"
+        },
+        {
+          "text": "Sonra yazmış,",
+          "startMs": 6844,
+          "endMs": 9532,
+          "kind": "narration"
+        },
+        {
+          "text": "yazdığını da yüksek sesle okumuş:",
+          "startMs": 9952,
+          "endMs": 14032,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "O",
@@ -115,6 +137,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -123,6 +152,50 @@
       "text": "Karanlık büyüdü sanmıştım. Meğer yalnızlık büyütüyormuş. Kıssa geldi, dua geldi, lamba geldi, ninem geldi. Sonra ben de geldim.",
       "startMs": 14582,
       "endMs": 36682,
+      "sentences": [
+        {
+          "text": "Karanlık büyüdü sanmıştım.",
+          "startMs": 14582,
+          "endMs": 17720,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Meğer yalnızlık büyütüyormuş.",
+          "startMs": 18540,
+          "endMs": 21724,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Kıssa geldi,",
+          "startMs": 22544,
+          "endMs": 24867,
+          "kind": "dialogue"
+        },
+        {
+          "text": "dua geldi,",
+          "startMs": 25287,
+          "endMs": 27564,
+          "kind": "dialogue"
+        },
+        {
+          "text": "lamba geldi,",
+          "startMs": 28044,
+          "endMs": 30437,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ninem geldi.",
+          "startMs": 30857,
+          "endMs": 33109,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sonra ben de geldim.",
+          "startMs": 33929,
+          "endMs": 36682,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Karanlık",
@@ -233,6 +306,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -241,6 +322,14 @@
       "text": "Ninesi kapıyı aralayıp bakmış:",
       "startMs": 37232,
       "endMs": 41120,
+      "sentences": [
+        {
+          "text": "Ninesi kapıyı aralayıp bakmış:",
+          "startMs": 37232,
+          "endMs": 41120,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ninesi",
@@ -267,6 +356,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -275,6 +371,14 @@
       "text": "İyi misin kuzum?",
       "startMs": 41670,
       "endMs": 44342,
+      "sentences": [
+        {
+          "text": "İyi misin kuzum?",
+          "startMs": 41670,
+          "endMs": 44262,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İyi",
@@ -295,6 +399,13 @@
           "speaker": "nine"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "elder_female",
+      "voiceSettings": {
+        "rate": "-16%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -303,6 +414,14 @@
       "text": "Elif gülümsemiş:",
       "startMs": 44892,
       "endMs": 47844,
+      "sentences": [
+        {
+          "text": "Elif gülümsemiş:",
+          "startMs": 44892,
+          "endMs": 47844,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -317,6 +436,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -325,6 +451,26 @@
       "text": "İyiyim, Ninecim. Mağaram sakin.",
       "startMs": 48394,
       "endMs": 55812,
+      "sentences": [
+        {
+          "text": "İyiyim,",
+          "startMs": 48394,
+          "endMs": 50265,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ninecim.",
+          "startMs": 50685,
+          "endMs": 52577,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Mağaram sakin.",
+          "startMs": 53397,
+          "endMs": 55812,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İyiyim",
@@ -351,6 +497,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -359,6 +513,14 @@
       "text": "Allah seni korusun.",
       "startMs": 56362,
       "endMs": 59422,
+      "sentences": [
+        {
+          "text": "Allah seni korusun.",
+          "startMs": 56362,
+          "endMs": 59362,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Allah",
@@ -379,6 +541,13 @@
           "speaker": "nine"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "elder_female",
+      "voiceSettings": {
+        "rate": "-16%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -387,6 +556,26 @@
       "text": "Lamba sönmüş. Pencereden ay içeri bakmış. Elif fısıldamış:",
       "startMs": 59972,
       "endMs": 70876,
+      "sentences": [
+        {
+          "text": "Lamba sönmüş.",
+          "startMs": 59972,
+          "endMs": 62588,
+          "kind": "narration"
+        },
+        {
+          "text": "Pencereden ay içeri bakmış.",
+          "startMs": 63408,
+          "endMs": 67104,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif fısıldamış:",
+          "startMs": 67924,
+          "endMs": 70876,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Lamba",
@@ -437,6 +626,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -445,6 +641,14 @@
       "text": "HasbünAllah.",
       "startMs": 71426,
       "endMs": 73653,
+      "sentences": [
+        {
+          "text": "HasbünAllah.",
+          "startMs": 71426,
+          "endMs": 73653,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "HasbünAllah",
@@ -453,6 +657,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -461,6 +673,20 @@
       "text": "Uyku, sabırlı bir gölge gibi yanına uzanmış.",
       "startMs": 74203,
       "endMs": 80791,
+      "sentences": [
+        {
+          "text": "Uyku,",
+          "startMs": 74203,
+          "endMs": 76195,
+          "kind": "narration"
+        },
+        {
+          "text": "sabırlı bir gölge gibi yanına uzanmış.",
+          "startMs": 76615,
+          "endMs": 80791,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Uyku",
@@ -505,6 +731,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

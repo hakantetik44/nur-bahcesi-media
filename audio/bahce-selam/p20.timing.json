@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,50 @@
       "text": "Alya bahçe kapısının mandalını takmış, evin yoluna dönmüş, içeri dalacakmış gibi eşiğe basmış. Sözü unuttuğunu eşiğin taşında fark etmiş, bir adım geri almış. Avucu mandaldan kızarmış, taşın serinliği ayağının altındaymış.",
       "startMs": 0,
       "endMs": 29984,
+      "sentences": [
+        {
+          "text": "Alya bahçe kapısının mandalını takmış,",
+          "startMs": 0,
+          "endMs": 4272,
+          "kind": "narration"
+        },
+        {
+          "text": "evin yoluna dönmüş,",
+          "startMs": 4692,
+          "endMs": 7788,
+          "kind": "narration"
+        },
+        {
+          "text": "içeri dalacakmış gibi eşiğe basmış.",
+          "startMs": 8208,
+          "endMs": 12408,
+          "kind": "narration"
+        },
+        {
+          "text": "Sözü unuttuğunu eşiğin taşında fark etmiş,",
+          "startMs": 13228,
+          "endMs": 17572,
+          "kind": "narration"
+        },
+        {
+          "text": "bir adım geri almış.",
+          "startMs": 17992,
+          "endMs": 21064,
+          "kind": "narration"
+        },
+        {
+          "text": "Avucu mandaldan kızarmış,",
+          "startMs": 21884,
+          "endMs": 25556,
+          "kind": "narration"
+        },
+        {
+          "text": "taşın serinliği ayağının altındaymış.",
+          "startMs": 25976,
+          "endMs": 29984,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya",
@@ -193,6 +239,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -200,7 +253,21 @@
       "speaker": "alya",
       "text": "Unuttum. Dur.",
       "startMs": 30534,
-      "endMs": 35082,
+      "endMs": 35083,
+      "sentences": [
+        {
+          "text": "Unuttum.",
+          "startMs": 30534,
+          "endMs": 32425,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Dur.",
+          "startMs": 33245,
+          "endMs": 35083,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Unuttum",
@@ -215,160 +282,213 @@
           "speaker": "alya"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Alya eşiğin taşında kalmış, kapının aralığından evin serinliği sızmış. İçeride Aras ev kapısını tutuyormuş, kanat eşiğe yumuşak değmiş. Alya bakışını eşikte tutmuş, sözünü hazırlamış.",
-      "startMs": 35632,
-      "endMs": 60876,
+      "startMs": 35633,
+      "endMs": 60877,
+      "sentences": [
+        {
+          "text": "Alya eşiğin taşında kalmış,",
+          "startMs": 35633,
+          "endMs": 39233,
+          "kind": "narration"
+        },
+        {
+          "text": "kapının aralığından evin serinliği sızmış.",
+          "startMs": 39653,
+          "endMs": 43829,
+          "kind": "narration"
+        },
+        {
+          "text": "İçeride Aras ev kapısını tutuyormuş,",
+          "startMs": 44649,
+          "endMs": 49113,
+          "kind": "narration"
+        },
+        {
+          "text": "kanat eşiğe yumuşak değmiş.",
+          "startMs": 49533,
+          "endMs": 53013,
+          "kind": "narration"
+        },
+        {
+          "text": "Alya bakışını eşikte tutmuş,",
+          "startMs": 53833,
+          "endMs": 57601,
+          "kind": "narration"
+        },
+        {
+          "text": "sözünü hazırlamış.",
+          "startMs": 58021,
+          "endMs": 60877,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya",
-          "startMs": 35740,
-          "endMs": 36284,
+          "startMs": 35741,
+          "endMs": 36285,
           "speaker": "narrator"
         },
         {
           "text": "eşiğin",
-          "startMs": 36299,
-          "endMs": 36711,
+          "startMs": 36300,
+          "endMs": 36712,
           "speaker": "narrator"
         },
         {
           "text": "taşında",
-          "startMs": 36726,
-          "endMs": 37211,
+          "startMs": 36727,
+          "endMs": 37212,
           "speaker": "narrator"
         },
         {
           "text": "kalmış",
-          "startMs": 37211,
-          "endMs": 37843,
+          "startMs": 37212,
+          "endMs": 37844,
           "speaker": "narrator"
         },
         {
           "text": "kapının",
-          "startMs": 39760,
-          "endMs": 40378,
+          "startMs": 39761,
+          "endMs": 40379,
           "speaker": "narrator"
         },
         {
           "text": "aralığından",
-          "startMs": 40378,
-          "endMs": 41054,
+          "startMs": 40379,
+          "endMs": 41055,
           "speaker": "narrator"
         },
         {
           "text": "evin",
-          "startMs": 41054,
-          "endMs": 41334,
+          "startMs": 41055,
+          "endMs": 41335,
           "speaker": "narrator"
         },
         {
           "text": "serinliği",
-          "startMs": 41334,
-          "endMs": 41834,
+          "startMs": 41335,
+          "endMs": 41835,
           "speaker": "narrator"
         },
         {
           "text": "sızmış",
-          "startMs": 41834,
-          "endMs": 42481,
+          "startMs": 41835,
+          "endMs": 42482,
           "speaker": "narrator"
         },
         {
           "text": "İçeride",
-          "startMs": 44756,
-          "endMs": 45550,
+          "startMs": 44757,
+          "endMs": 45551,
           "speaker": "narrator"
         },
         {
           "text": "Aras",
-          "startMs": 45550,
-          "endMs": 46006,
+          "startMs": 45551,
+          "endMs": 46007,
           "speaker": "narrator"
         },
         {
           "text": "ev",
-          "startMs": 46050,
-          "endMs": 46242,
+          "startMs": 46051,
+          "endMs": 46243,
           "speaker": "narrator"
         },
         {
           "text": "kapısını",
-          "startMs": 46242,
-          "endMs": 46830,
+          "startMs": 46243,
+          "endMs": 46831,
           "speaker": "narrator"
         },
         {
           "text": "tutuyormuş",
-          "startMs": 46830,
-          "endMs": 47624,
+          "startMs": 46831,
+          "endMs": 47625,
           "speaker": "narrator"
         },
         {
           "text": "kanat",
-          "startMs": 49640,
-          "endMs": 50126,
+          "startMs": 49641,
+          "endMs": 50127,
           "speaker": "narrator"
         },
         {
           "text": "eşiğe",
-          "startMs": 50155,
-          "endMs": 50581,
+          "startMs": 50156,
+          "endMs": 50582,
           "speaker": "narrator"
         },
         {
           "text": "yumuşak",
-          "startMs": 50582,
-          "endMs": 51126,
+          "startMs": 50583,
+          "endMs": 51127,
           "speaker": "narrator"
         },
         {
           "text": "değmiş",
-          "startMs": 51126,
-          "endMs": 51655,
+          "startMs": 51127,
+          "endMs": 51656,
           "speaker": "narrator"
         },
         {
           "text": "Alya",
-          "startMs": 53940,
-          "endMs": 54381,
+          "startMs": 53941,
+          "endMs": 54382,
           "speaker": "narrator"
         },
         {
           "text": "bakışını",
-          "startMs": 54484,
-          "endMs": 55058,
+          "startMs": 54485,
+          "endMs": 55059,
           "speaker": "narrator"
         },
         {
           "text": "eşikte",
-          "startMs": 55058,
-          "endMs": 55558,
+          "startMs": 55059,
+          "endMs": 55559,
           "speaker": "narrator"
         },
         {
           "text": "tutmuş",
-          "startMs": 55558,
-          "endMs": 56131,
+          "startMs": 55559,
+          "endMs": 56132,
           "speaker": "narrator"
         },
         {
           "text": "sözünü",
-          "startMs": 58128,
-          "endMs": 58717,
+          "startMs": 58129,
+          "endMs": 58718,
           "speaker": "narrator"
         },
         {
           "text": "hazırlamış",
-          "startMs": 58717,
-          "endMs": 59555,
+          "startMs": 58718,
+          "endMs": 59556,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

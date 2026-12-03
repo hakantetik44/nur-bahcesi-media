@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,116 @@
       "text": "Evde ekmek az kalmıştı. Koray merdiven sahanlığında Kerim’in kapısına baktı, kapı açıldı. Koray bakkala inmelerini söyledi. Kerim başını salladı, merdiveni indiler. Sahanın kenarından geçtiler. Emre’nin grubu sahadaydı, ısınma koşusu vardı. Biri Koray’a el salladı, sonra Kerim’e bakıp elini indirdi. Koray o inen elde dünkü şartı gördü: Kerim yanındaysa çağrı kesiliyordu. İçindeki burkulma büyüdü, adımı bir an sahanın kenarına sapacak gibi oldu, sonra bakkalın yolunu tuttu. Kerim bir şey söylemedi. Yalnızca yanına yaklaştı.",
       "startMs": 0,
       "endMs": 71648,
+      "sentences": [
+        {
+          "text": "Evde ekmek az kalmıştı.",
+          "startMs": 0,
+          "endMs": 3168,
+          "kind": "narration"
+        },
+        {
+          "text": "Koray merdiven sahanlığında Kerim’in kapısına baktı,",
+          "startMs": 3988,
+          "endMs": 8596,
+          "kind": "narration"
+        },
+        {
+          "text": "kapı açıldı.",
+          "startMs": 9016,
+          "endMs": 11224,
+          "kind": "narration"
+        },
+        {
+          "text": "Koray bakkala inmelerini söyledi.",
+          "startMs": 12044,
+          "endMs": 15596,
+          "kind": "narration"
+        },
+        {
+          "text": "Kerim başını salladı,",
+          "startMs": 16416,
+          "endMs": 19248,
+          "kind": "narration"
+        },
+        {
+          "text": "merdiveni indiler.",
+          "startMs": 19668,
+          "endMs": 22380,
+          "kind": "narration"
+        },
+        {
+          "text": "Sahanın kenarından geçtiler.",
+          "startMs": 23200,
+          "endMs": 26728,
+          "kind": "narration"
+        },
+        {
+          "text": "Emre’nin grubu sahadaydı,",
+          "startMs": 27548,
+          "endMs": 30788,
+          "kind": "narration"
+        },
+        {
+          "text": "ısınma koşusu vardı.",
+          "startMs": 31208,
+          "endMs": 34112,
+          "kind": "narration"
+        },
+        {
+          "text": "Biri Koray’a el salladı,",
+          "startMs": 34932,
+          "endMs": 38028,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra Kerim’e bakıp elini indirdi.",
+          "startMs": 38448,
+          "endMs": 42120,
+          "kind": "narration"
+        },
+        {
+          "text": "Koray o inen elde dünkü şartı gördü:",
+          "startMs": 42940,
+          "endMs": 47044,
+          "kind": "narration"
+        },
+        {
+          "text": "Kerim yanındaysa çağrı kesiliyordu.",
+          "startMs": 47564,
+          "endMs": 51404,
+          "kind": "narration"
+        },
+        {
+          "text": "İçindeki burkulma büyüdü,",
+          "startMs": 52224,
+          "endMs": 55272,
+          "kind": "narration"
+        },
+        {
+          "text": "adımı bir an sahanın kenarına sapacak gibi oldu,",
+          "startMs": 55692,
+          "endMs": 60252,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra bakkalın yolunu tuttu.",
+          "startMs": 60672,
+          "endMs": 63864,
+          "kind": "narration"
+        },
+        {
+          "text": "Kerim bir şey söylemedi.",
+          "startMs": 64684,
+          "endMs": 67588,
+          "kind": "narration"
+        },
+        {
+          "text": "Yalnızca yanına yaklaştı.",
+          "startMs": 68408,
+          "endMs": 71648,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Evde",
@@ -445,6 +557,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -452,229 +571,320 @@
       "speaker": "koray",
       "text": "Ekmek alıp çıkarız. Burada durmayalım.",
       "startMs": 72198,
-      "endMs": 78695,
+      "endMs": 78699,
+      "sentences": [
+        {
+          "text": "Ekmek alıp çıkarız.",
+          "startMs": 72198,
+          "endMs": 75133,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Burada durmayalım.",
+          "startMs": 75953,
+          "endMs": 78699,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ekmek",
           "startMs": 72302,
-          "endMs": 72968,
+          "endMs": 72967,
           "speaker": "koray"
         },
         {
           "text": "alıp",
-          "startMs": 72969,
-          "endMs": 73253,
+          "startMs": 72968,
+          "endMs": 73251,
           "speaker": "koray"
         },
         {
           "text": "çıkarız",
-          "startMs": 73280,
-          "endMs": 73890,
+          "startMs": 73279,
+          "endMs": 73888,
           "speaker": "koray"
         },
         {
           "text": "Burada",
-          "startMs": 76060,
-          "endMs": 76694,
+          "startMs": 76057,
+          "endMs": 76693,
           "speaker": "koray"
         },
         {
           "text": "durmayalım",
-          "startMs": 76694,
+          "startMs": 76693,
           "endMs": 77442,
           "speaker": "koray"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 13.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Bakkalın tezgâhı sıcaktı, ekmek tazesindi. Koray iki somun istedi, birini Kerim’in eline verdi. Parasını saydı, çıktılar. Sahanın sesi arkalarından geldi. Koray başını çevirmeden evin yoluna girdi. Merdivenleri tırmandılar, evlere ayrıldılar.",
-      "startMs": 79245,
-      "endMs": 115625,
+      "startMs": 79249,
+      "endMs": 115629,
+      "sentences": [
+        {
+          "text": "Bakkalın tezgâhı sıcaktı,",
+          "startMs": 79249,
+          "endMs": 82441,
+          "kind": "narration"
+        },
+        {
+          "text": "ekmek tazesindi.",
+          "startMs": 82861,
+          "endMs": 85549,
+          "kind": "narration"
+        },
+        {
+          "text": "Koray iki somun istedi,",
+          "startMs": 86369,
+          "endMs": 89369,
+          "kind": "narration"
+        },
+        {
+          "text": "birini Kerim’in eline verdi.",
+          "startMs": 89789,
+          "endMs": 93077,
+          "kind": "narration"
+        },
+        {
+          "text": "Parasını saydı,",
+          "startMs": 93897,
+          "endMs": 96369,
+          "kind": "narration"
+        },
+        {
+          "text": "çıktılar.",
+          "startMs": 96789,
+          "endMs": 98829,
+          "kind": "narration"
+        },
+        {
+          "text": "Sahanın sesi arkalarından geldi.",
+          "startMs": 99649,
+          "endMs": 103585,
+          "kind": "narration"
+        },
+        {
+          "text": "Koray başını çevirmeden evin yoluna girdi.",
+          "startMs": 104405,
+          "endMs": 108533,
+          "kind": "narration"
+        },
+        {
+          "text": "Merdivenleri tırmandılar,",
+          "startMs": 109353,
+          "endMs": 112449,
+          "kind": "narration"
+        },
+        {
+          "text": "evlere ayrıldılar.",
+          "startMs": 112869,
+          "endMs": 115629,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bakkalın",
-          "startMs": 79353,
-          "endMs": 79927,
+          "startMs": 79357,
+          "endMs": 79931,
           "speaker": "narrator"
         },
         {
           "text": "tezgâhı",
-          "startMs": 79927,
-          "endMs": 80486,
+          "startMs": 79931,
+          "endMs": 80490,
           "speaker": "narrator"
         },
         {
           "text": "sıcaktı",
-          "startMs": 80486,
-          "endMs": 81133,
+          "startMs": 80490,
+          "endMs": 81137,
           "speaker": "narrator"
         },
         {
           "text": "ekmek",
-          "startMs": 82965,
-          "endMs": 83392,
+          "startMs": 82969,
+          "endMs": 83396,
           "speaker": "narrator"
         },
         {
           "text": "tazesindi",
-          "startMs": 83407,
-          "endMs": 84289,
+          "startMs": 83411,
+          "endMs": 84293,
           "speaker": "narrator"
         },
         {
           "text": "Koray",
-          "startMs": 86473,
-          "endMs": 86870,
+          "startMs": 86477,
+          "endMs": 86874,
           "speaker": "narrator"
         },
         {
           "text": "iki",
-          "startMs": 86885,
-          "endMs": 87106,
+          "startMs": 86889,
+          "endMs": 87110,
           "speaker": "narrator"
         },
         {
           "text": "somun",
-          "startMs": 87106,
-          "endMs": 87459,
+          "startMs": 87110,
+          "endMs": 87463,
           "speaker": "narrator"
         },
         {
           "text": "istedi",
-          "startMs": 87488,
-          "endMs": 88062,
+          "startMs": 87492,
+          "endMs": 88066,
           "speaker": "narrator"
         },
         {
           "text": "birini",
-          "startMs": 89893,
-          "endMs": 90290,
+          "startMs": 89897,
+          "endMs": 90294,
           "speaker": "narrator"
         },
         {
           "text": "Kerim’in",
-          "startMs": 90290,
-          "endMs": 90849,
+          "startMs": 90294,
+          "endMs": 90853,
           "speaker": "narrator"
         },
         {
           "text": "eline",
-          "startMs": 90864,
-          "endMs": 91246,
+          "startMs": 90868,
+          "endMs": 91250,
           "speaker": "narrator"
         },
         {
           "text": "verdi",
-          "startMs": 91246,
-          "endMs": 91790,
+          "startMs": 91250,
+          "endMs": 91794,
           "speaker": "narrator"
         },
         {
           "text": "Parasını",
-          "startMs": 94001,
-          "endMs": 94545,
+          "startMs": 94005,
+          "endMs": 94549,
           "speaker": "narrator"
         },
         {
           "text": "saydı",
-          "startMs": 94545,
-          "endMs": 95090,
+          "startMs": 94549,
+          "endMs": 95094,
           "speaker": "narrator"
         },
         {
           "text": "çıktılar",
-          "startMs": 96893,
-          "endMs": 97584,
+          "startMs": 96897,
+          "endMs": 97588,
           "speaker": "narrator"
         },
         {
           "text": "Sahanın",
-          "startMs": 99753,
-          "endMs": 100415,
+          "startMs": 99757,
+          "endMs": 100419,
           "speaker": "narrator"
         },
         {
           "text": "sesi",
-          "startMs": 100415,
-          "endMs": 100797,
+          "startMs": 100419,
+          "endMs": 100801,
           "speaker": "narrator"
         },
         {
           "text": "arkalarından",
-          "startMs": 100797,
-          "endMs": 101739,
+          "startMs": 100801,
+          "endMs": 101743,
           "speaker": "narrator"
         },
         {
           "text": "geldi",
-          "startMs": 101753,
-          "endMs": 102312,
+          "startMs": 101757,
+          "endMs": 102316,
           "speaker": "narrator"
         },
         {
           "text": "Koray",
-          "startMs": 104509,
-          "endMs": 104921,
+          "startMs": 104513,
+          "endMs": 104925,
           "speaker": "narrator"
         },
         {
           "text": "başını",
-          "startMs": 104921,
-          "endMs": 105348,
+          "startMs": 104925,
+          "endMs": 105352,
           "speaker": "narrator"
         },
         {
           "text": "çevirmeden",
-          "startMs": 105348,
-          "endMs": 106098,
+          "startMs": 105352,
+          "endMs": 106102,
           "speaker": "narrator"
         },
         {
           "text": "evin",
-          "startMs": 106112,
-          "endMs": 106406,
+          "startMs": 106116,
+          "endMs": 106410,
           "speaker": "narrator"
         },
         {
           "text": "yoluna",
-          "startMs": 106406,
-          "endMs": 106774,
+          "startMs": 106410,
+          "endMs": 106778,
           "speaker": "narrator"
         },
         {
           "text": "girdi",
-          "startMs": 106774,
-          "endMs": 107274,
+          "startMs": 106778,
+          "endMs": 107278,
           "speaker": "narrator"
         },
         {
           "text": "Merdivenleri",
-          "startMs": 109457,
-          "endMs": 110310,
+          "startMs": 109461,
+          "endMs": 110314,
           "speaker": "narrator"
         },
         {
           "text": "tırmandılar",
-          "startMs": 110310,
-          "endMs": 111178,
+          "startMs": 110314,
+          "endMs": 111182,
           "speaker": "narrator"
         },
         {
           "text": "evlere",
-          "startMs": 112973,
-          "endMs": 113459,
+          "startMs": 112977,
+          "endMs": 113463,
           "speaker": "narrator"
         },
         {
           "text": "ayrıldılar",
-          "startMs": 113473,
-          "endMs": 114341,
+          "startMs": 113477,
+          "endMs": 114345,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

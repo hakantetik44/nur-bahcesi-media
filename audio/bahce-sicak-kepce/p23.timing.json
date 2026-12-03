@@ -1,102 +1,125 @@
 {
   "pageNumber": 23,
-  "durationMs": 9792,
+  "durationMs": 10296,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
       "speaker": "narrator",
       "text": "İki kız masanın iki yanına geçti. Tencerenin buharı aralarında ince bir perde gibi yükseldi.",
       "startMs": 0,
-      "endMs": 9724,
+      "endMs": 10228,
+      "sentences": [
+        {
+          "text": "İki kız masanın iki yanına geçti.",
+          "startMs": 0,
+          "endMs": 3912,
+          "kind": "narration"
+        },
+        {
+          "text": "Tencerenin buharı aralarında ince bir perde gibi yükseldi.",
+          "startMs": 4732,
+          "endMs": 10228,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İki",
           "startMs": 108,
-          "endMs": 344,
+          "endMs": 329,
           "speaker": "narrator"
         },
         {
           "text": "kız",
-          "startMs": 358,
-          "endMs": 638,
+          "startMs": 550,
+          "endMs": 829,
           "speaker": "narrator"
         },
         {
           "text": "masanın",
-          "startMs": 638,
-          "endMs": 1167,
+          "startMs": 829,
+          "endMs": 1373,
           "speaker": "narrator"
         },
         {
           "text": "iki",
-          "startMs": 1226,
-          "endMs": 1520,
+          "startMs": 1432,
+          "endMs": 1667,
           "speaker": "narrator"
         },
         {
           "text": "yanına",
-          "startMs": 1520,
-          "endMs": 1888,
+          "startMs": 1667,
+          "endMs": 2020,
           "speaker": "narrator"
         },
         {
           "text": "geçti",
-          "startMs": 1888,
-          "endMs": 2432,
+          "startMs": 2020,
+          "endMs": 2564,
           "speaker": "narrator"
         },
         {
           "text": "Tencerenin",
-          "startMs": 4600,
-          "endMs": 5291,
+          "startMs": 4840,
+          "endMs": 5855,
           "speaker": "narrator"
         },
         {
           "text": "buharı",
-          "startMs": 5292,
-          "endMs": 5689,
+          "startMs": 5855,
+          "endMs": 6252,
           "speaker": "narrator"
         },
         {
           "text": "aralarında",
-          "startMs": 5689,
-          "endMs": 6424,
+          "startMs": 6252,
+          "endMs": 6958,
           "speaker": "narrator"
         },
         {
           "text": "ince",
-          "startMs": 6439,
-          "endMs": 6836,
+          "startMs": 6973,
+          "endMs": 7355,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 6836,
-          "endMs": 6968,
+          "startMs": 7355,
+          "endMs": 7561,
           "speaker": "narrator"
         },
         {
           "text": "perde",
-          "startMs": 6983,
-          "endMs": 7409,
+          "startMs": 7561,
+          "endMs": 7973,
           "speaker": "narrator"
         },
         {
           "text": "gibi",
-          "startMs": 7409,
-          "endMs": 7644,
+          "startMs": 7973,
+          "endMs": 8237,
           "speaker": "narrator"
         },
         {
           "text": "yükseldi",
-          "startMs": 7644,
-          "endMs": 8394,
+          "startMs": 8237,
+          "endMs": 8870,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

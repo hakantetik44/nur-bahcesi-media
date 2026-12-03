@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,56 @@
       "text": "Tan evlerinin kapısına gelmiş, boş kâseyi iki eliyle tutmuş. Bez katlanmış, kulplar soğumuş, kâsenin dibi de soğumuş. Selin kapıyı açmış, tokmağı dikkatle çevirmiş, menteşe kısa bir ses vermiş.",
       "startMs": 0,
       "endMs": 30692,
+      "sentences": [
+        {
+          "text": "Tan evlerinin kapısına gelmiş,",
+          "startMs": 0,
+          "endMs": 3648,
+          "kind": "narration"
+        },
+        {
+          "text": "boş kâseyi iki eliyle tutmuş.",
+          "startMs": 4068,
+          "endMs": 8100,
+          "kind": "narration"
+        },
+        {
+          "text": "Bez katlanmış,",
+          "startMs": 8920,
+          "endMs": 11776,
+          "kind": "narration"
+        },
+        {
+          "text": "kulplar soğumuş,",
+          "startMs": 12196,
+          "endMs": 15004,
+          "kind": "narration"
+        },
+        {
+          "text": "kâsenin dibi de soğumuş.",
+          "startMs": 15424,
+          "endMs": 18712,
+          "kind": "narration"
+        },
+        {
+          "text": "Selin kapıyı açmış,",
+          "startMs": 19532,
+          "endMs": 22604,
+          "kind": "narration"
+        },
+        {
+          "text": "tokmağı dikkatle çevirmiş,",
+          "startMs": 23024,
+          "endMs": 26504,
+          "kind": "narration"
+        },
+        {
+          "text": "menteşe kısa bir ses vermiş.",
+          "startMs": 26924,
+          "endMs": 30692,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Tan",
@@ -181,6 +233,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -188,7 +247,21 @@
       "speaker": "tan",
       "text": "Kâseniz. Annem sağ olsun dedi.",
       "startMs": 31242,
-      "endMs": 37115,
+      "endMs": 37112,
+      "sentences": [
+        {
+          "text": "Kâseniz.",
+          "startMs": 31242,
+          "endMs": 33312,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Annem sağ olsun dedi.",
+          "startMs": 34132,
+          "endMs": 37112,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kâseniz",
@@ -205,208 +278,298 @@
         {
           "text": "sağ",
           "startMs": 34945,
-          "endMs": 35197,
+          "endMs": 35196,
           "speaker": "tan"
         },
         {
           "text": "olsun",
-          "startMs": 35197,
-          "endMs": 35559,
+          "startMs": 35196,
+          "endMs": 35558,
           "speaker": "tan"
         },
         {
           "text": "dedi",
-          "startMs": 35559,
-          "endMs": 35867,
+          "startMs": 35558,
+          "endMs": 35866,
           "speaker": "tan"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 16.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "selin",
       "text": "Biz de sağ ol.",
-      "startMs": 37665,
-      "endMs": 40127,
+      "startMs": 37662,
+      "endMs": 40124,
+      "sentences": [
+        {
+          "text": "Biz de sağ ol.",
+          "startMs": 37662,
+          "endMs": 40124,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Biz",
-          "startMs": 37771,
-          "endMs": 38087,
+          "startMs": 37768,
+          "endMs": 38084,
           "speaker": "selin"
         },
         {
           "text": "de",
-          "startMs": 38087,
-          "endMs": 38274,
+          "startMs": 38084,
+          "endMs": 38271,
           "speaker": "selin"
         },
         {
           "text": "sağ",
-          "startMs": 38274,
-          "endMs": 38561,
+          "startMs": 38271,
+          "endMs": 38558,
           "speaker": "selin"
         },
         {
           "text": "ol",
-          "startMs": 38647,
-          "endMs": 38935,
+          "startMs": 38644,
+          "endMs": 38932,
           "speaker": "selin"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "anne",
       "text": "Teşekkürler, kuzum. Selam söyle.",
-      "startMs": 40677,
-      "endMs": 48421,
+      "startMs": 40674,
+      "endMs": 48418,
+      "sentences": [
+        {
+          "text": "Teşekkürler,",
+          "startMs": 40674,
+          "endMs": 42882,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 43302,
+          "endMs": 45174,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Selam söyle.",
+          "startMs": 45994,
+          "endMs": 48418,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Teşekkürler",
-          "startMs": 40785,
-          "endMs": 41741,
+          "startMs": 40782,
+          "endMs": 41738,
           "speaker": "anne"
         },
         {
           "text": "kuzum",
-          "startMs": 43413,
-          "endMs": 43913,
+          "startMs": 43410,
+          "endMs": 43910,
           "speaker": "anne"
         },
         {
           "text": "Selam",
-          "startMs": 46105,
-          "endMs": 46620,
+          "startMs": 46102,
+          "endMs": 46617,
           "speaker": "anne"
         },
         {
           "text": "söyle",
-          "startMs": 46635,
-          "endMs": 47179,
+          "startMs": 46632,
+          "endMs": 47176,
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Selin kâseyi almış, içi yıkanmış, sabun kokusu kalmış. Annesi kâseyi tezgâha koymuş, Selin Tan’ın gidişini eşiğin taşından izlemiş.",
-      "startMs": 48971,
-      "endMs": 68379,
+      "startMs": 48968,
+      "endMs": 68376,
+      "sentences": [
+        {
+          "text": "Selin kâseyi almış,",
+          "startMs": 48968,
+          "endMs": 52112,
+          "kind": "narration"
+        },
+        {
+          "text": "içi yıkanmış,",
+          "startMs": 52532,
+          "endMs": 55076,
+          "kind": "narration"
+        },
+        {
+          "text": "sabun kokusu kalmış.",
+          "startMs": 55496,
+          "endMs": 58544,
+          "kind": "narration"
+        },
+        {
+          "text": "Annesi kâseyi tezgâha koymuş,",
+          "startMs": 59364,
+          "endMs": 63468,
+          "kind": "narration"
+        },
+        {
+          "text": "Selin Tan’ın gidişini eşiğin taşından izlemiş.",
+          "startMs": 63888,
+          "endMs": 68376,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Selin",
-          "startMs": 49079,
-          "endMs": 49565,
+          "startMs": 49076,
+          "endMs": 49562,
           "speaker": "narrator"
         },
         {
           "text": "kâseyi",
-          "startMs": 49565,
-          "endMs": 50168,
+          "startMs": 49562,
+          "endMs": 50165,
           "speaker": "narrator"
         },
         {
           "text": "almış",
-          "startMs": 50168,
-          "endMs": 50712,
+          "startMs": 50165,
+          "endMs": 50709,
           "speaker": "narrator"
         },
         {
           "text": "içi",
-          "startMs": 52643,
-          "endMs": 52967,
+          "startMs": 52640,
+          "endMs": 52964,
           "speaker": "narrator"
         },
         {
           "text": "yıkanmış",
-          "startMs": 52996,
-          "endMs": 53732,
+          "startMs": 52993,
+          "endMs": 53729,
           "speaker": "narrator"
         },
         {
           "text": "sabun",
-          "startMs": 55607,
-          "endMs": 56122,
+          "startMs": 55604,
+          "endMs": 56119,
           "speaker": "narrator"
         },
         {
           "text": "kokusu",
-          "startMs": 56122,
-          "endMs": 56607,
+          "startMs": 56119,
+          "endMs": 56604,
           "speaker": "narrator"
         },
         {
           "text": "kalmış",
-          "startMs": 56607,
-          "endMs": 57210,
+          "startMs": 56604,
+          "endMs": 57207,
           "speaker": "narrator"
         },
         {
           "text": "Annesi",
-          "startMs": 59475,
-          "endMs": 60255,
+          "startMs": 59472,
+          "endMs": 60252,
           "speaker": "narrator"
         },
         {
           "text": "kâseyi",
-          "startMs": 60255,
-          "endMs": 60828,
+          "startMs": 60252,
+          "endMs": 60825,
           "speaker": "narrator"
         },
         {
           "text": "tezgâha",
-          "startMs": 60828,
-          "endMs": 61402,
+          "startMs": 60825,
+          "endMs": 61399,
           "speaker": "narrator"
         },
         {
           "text": "koymuş",
-          "startMs": 61402,
-          "endMs": 61961,
+          "startMs": 61399,
+          "endMs": 61958,
           "speaker": "narrator"
         },
         {
           "text": "Selin",
-          "startMs": 63999,
-          "endMs": 64543,
+          "startMs": 63996,
+          "endMs": 64540,
           "speaker": "narrator"
         },
         {
           "text": "Tan’ın",
-          "startMs": 64558,
-          "endMs": 64882,
+          "startMs": 64555,
+          "endMs": 64879,
           "speaker": "narrator"
         },
         {
           "text": "gidişini",
-          "startMs": 64882,
-          "endMs": 65455,
+          "startMs": 64879,
+          "endMs": 65452,
           "speaker": "narrator"
         },
         {
           "text": "eşiğin",
-          "startMs": 65455,
-          "endMs": 65867,
+          "startMs": 65452,
+          "endMs": 65864,
           "speaker": "narrator"
         },
         {
           "text": "taşından",
-          "startMs": 65882,
-          "endMs": 66426,
+          "startMs": 65879,
+          "endMs": 66423,
           "speaker": "narrator"
         },
         {
           "text": "izlemiş",
-          "startMs": 66426,
-          "endMs": 67029,
+          "startMs": 66423,
+          "endMs": 67026,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

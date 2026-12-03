@@ -1,9 +1,11 @@
 {
   "pageNumber": 34,
-  "durationMs": 60432,
+  "durationMs": 60240,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,14 @@
       "text": "O gece Yusuf defterin son sayfalarından birine bütün yolculuğu yazdı:",
       "startMs": 0,
       "endMs": 5976,
+      "sentences": [
+        {
+          "text": "O gece Yusuf defterin son sayfalarından birine bütün yolculuğu yazdı:",
+          "startMs": 0,
+          "endMs": 5976,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "O",
@@ -73,6 +83,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -80,393 +97,509 @@
       "speaker": "yusuf",
       "text": "Kapının ardında tohum vardı. Tohumun ardında sabır. Sabrın ardında şükür. Şükrün ardında bir aile ve bir gölge.",
       "startMs": 6526,
-      "endMs": 22354,
+      "endMs": 22176,
+      "sentences": [
+        {
+          "text": "Kapının ardında tohum vardı.",
+          "startMs": 6526,
+          "endMs": 9802,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Tohumun ardında sabır.",
+          "startMs": 10622,
+          "endMs": 13535,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sabrın ardında şükür.",
+          "startMs": 14415,
+          "endMs": 17397,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Şükrün ardında bir aile ve bir gölge.",
+          "startMs": 18277,
+          "endMs": 22176,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kapının",
-          "startMs": 6630,
-          "endMs": 7200,
+          "startMs": 6629,
+          "endMs": 7191,
           "speaker": "yusuf"
         },
         {
           "text": "ardında",
-          "startMs": 7200,
-          "endMs": 7697,
+          "startMs": 7191,
+          "endMs": 7682,
           "speaker": "yusuf"
         },
         {
           "text": "tohum",
-          "startMs": 7697,
-          "endMs": 8068,
+          "startMs": 7682,
+          "endMs": 8048,
           "speaker": "yusuf"
         },
         {
           "text": "vardı",
-          "startMs": 8068,
-          "endMs": 8494,
+          "startMs": 8048,
+          "endMs": 8468,
           "speaker": "yusuf"
         },
         {
           "text": "Tohumun",
-          "startMs": 10769,
-          "endMs": 11350,
+          "startMs": 10724,
+          "endMs": 11296,
           "speaker": "yusuf"
         },
         {
           "text": "ardında",
-          "startMs": 11350,
-          "endMs": 11846,
+          "startMs": 11296,
+          "endMs": 11785,
           "speaker": "yusuf"
         },
         {
           "text": "sabır",
-          "startMs": 11846,
-          "endMs": 12299,
+          "startMs": 11785,
+          "endMs": 12231,
           "speaker": "yusuf"
         },
         {
           "text": "Sabrın",
-          "startMs": 14607,
-          "endMs": 15259,
+          "startMs": 14517,
+          "endMs": 15160,
           "speaker": "yusuf"
         },
         {
           "text": "ardında",
-          "startMs": 15259,
-          "endMs": 15754,
+          "startMs": 15160,
+          "endMs": 15647,
           "speaker": "yusuf"
         },
         {
           "text": "şükür",
-          "startMs": 15755,
-          "endMs": 16222,
+          "startMs": 15648,
+          "endMs": 16108,
           "speaker": "yusuf"
         },
         {
           "text": "Şükrün",
-          "startMs": 18515,
-          "endMs": 19044,
+          "startMs": 18381,
+          "endMs": 18904,
           "speaker": "yusuf"
         },
         {
           "text": "ardında",
-          "startMs": 19044,
-          "endMs": 19545,
+          "startMs": 18904,
+          "endMs": 19399,
           "speaker": "yusuf"
         },
         {
           "text": "bir",
-          "startMs": 19559,
-          "endMs": 19760,
+          "startMs": 19413,
+          "endMs": 19611,
           "speaker": "yusuf"
         },
         {
           "text": "aile",
-          "startMs": 19760,
-          "endMs": 20146,
+          "startMs": 19611,
+          "endMs": 19993,
           "speaker": "yusuf"
         },
         {
           "text": "ve",
-          "startMs": 20146,
-          "endMs": 20303,
+          "startMs": 19993,
+          "endMs": 20149,
           "speaker": "yusuf"
         },
         {
           "text": "bir",
-          "startMs": 20317,
-          "endMs": 20532,
+          "startMs": 20162,
+          "endMs": 20375,
           "speaker": "yusuf"
         },
         {
           "text": "gölge",
-          "startMs": 20532,
-          "endMs": 21033,
+          "startMs": 20375,
+          "endMs": 20870,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Elif de altına bir resim çizdi: bir kapı, bir fidan, dedesinin kasketi, bir de kedi burnu. Mırmır'ın burnu!",
-      "startMs": 22904,
-      "endMs": 40792,
+      "startMs": 22726,
+      "endMs": 40614,
+      "sentences": [
+        {
+          "text": "Elif de altına bir resim çizdi:",
+          "startMs": 22726,
+          "endMs": 26158,
+          "kind": "narration"
+        },
+        {
+          "text": "bir kapı,",
+          "startMs": 26678,
+          "endMs": 28694,
+          "kind": "narration"
+        },
+        {
+          "text": "bir fidan,",
+          "startMs": 29114,
+          "endMs": 31250,
+          "kind": "narration"
+        },
+        {
+          "text": "dedesinin kasketi,",
+          "startMs": 31670,
+          "endMs": 34382,
+          "kind": "narration"
+        },
+        {
+          "text": "bir de kedi burnu.",
+          "startMs": 34802,
+          "endMs": 37370,
+          "kind": "narration"
+        },
+        {
+          "text": "Mırmır'ın burnu!",
+          "startMs": 38190,
+          "endMs": 40614,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
-          "startMs": 23012,
-          "endMs": 23306,
+          "startMs": 22834,
+          "endMs": 23128,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 23306,
-          "endMs": 23468,
+          "startMs": 23128,
+          "endMs": 23290,
           "speaker": "narrator"
         },
         {
           "text": "altına",
-          "startMs": 23468,
-          "endMs": 23983,
+          "startMs": 23290,
+          "endMs": 23805,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 23983,
-          "endMs": 24101,
+          "startMs": 23805,
+          "endMs": 23923,
           "speaker": "narrator"
         },
         {
           "text": "resim",
-          "startMs": 24101,
-          "endMs": 24498,
+          "startMs": 23923,
+          "endMs": 24320,
           "speaker": "narrator"
         },
         {
           "text": "çizdi",
-          "startMs": 24512,
-          "endMs": 25056,
+          "startMs": 24334,
+          "endMs": 24878,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 26964,
-          "endMs": 27214,
+          "startMs": 26786,
+          "endMs": 27036,
           "speaker": "narrator"
         },
         {
           "text": "kapı",
-          "startMs": 27214,
-          "endMs": 27626,
+          "startMs": 27036,
+          "endMs": 27448,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 29400,
-          "endMs": 29709,
+          "startMs": 29222,
+          "endMs": 29531,
           "speaker": "narrator"
         },
         {
           "text": "fidan",
-          "startMs": 29709,
-          "endMs": 30239,
+          "startMs": 29531,
+          "endMs": 30061,
           "speaker": "narrator"
         },
         {
           "text": "dedesinin",
-          "startMs": 31956,
-          "endMs": 32574,
+          "startMs": 31778,
+          "endMs": 32396,
           "speaker": "narrator"
         },
         {
           "text": "kasketi",
-          "startMs": 32574,
-          "endMs": 33324,
+          "startMs": 32396,
+          "endMs": 33146,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 35088,
-          "endMs": 35368,
+          "startMs": 34910,
+          "endMs": 35190,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 35368,
-          "endMs": 35559,
+          "startMs": 35190,
+          "endMs": 35381,
           "speaker": "narrator"
         },
         {
           "text": "kedi",
-          "startMs": 35559,
-          "endMs": 35868,
+          "startMs": 35381,
+          "endMs": 35690,
           "speaker": "narrator"
         },
         {
           "text": "burnu",
-          "startMs": 35868,
-          "endMs": 36338,
+          "startMs": 35690,
+          "endMs": 36160,
           "speaker": "narrator"
         },
         {
           "text": "Mırmır'ın",
-          "startMs": 38476,
-          "endMs": 39079,
+          "startMs": 38298,
+          "endMs": 38901,
           "speaker": "narrator"
         },
         {
           "text": "burnu",
-          "startMs": 39079,
-          "endMs": 39594,
+          "startMs": 38901,
+          "endMs": 39416,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "elif",
       "text": "Bu defter bitiyor ama bahçe bitmiyor.",
-      "startMs": 41342,
-      "endMs": 45317,
+      "startMs": 41164,
+      "endMs": 45139,
+      "sentences": [
+        {
+          "text": "Bu defter bitiyor ama bahçe bitmiyor.",
+          "startMs": 41164,
+          "endMs": 45139,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
-          "startMs": 41447,
-          "endMs": 41605,
+          "startMs": 41269,
+          "endMs": 41427,
           "speaker": "elif"
         },
         {
           "text": "defter",
-          "startMs": 41605,
-          "endMs": 42107,
+          "startMs": 41427,
+          "endMs": 41929,
           "speaker": "elif"
         },
         {
           "text": "bitiyor",
-          "startMs": 42107,
-          "endMs": 42622,
+          "startMs": 41929,
+          "endMs": 42444,
           "speaker": "elif"
         },
         {
           "text": "ama",
-          "startMs": 42808,
-          "endMs": 43038,
+          "startMs": 42630,
+          "endMs": 42860,
           "speaker": "elif"
         },
         {
           "text": "bahçe",
-          "startMs": 43038,
-          "endMs": 43453,
+          "startMs": 42860,
+          "endMs": 43275,
           "speaker": "elif"
         },
         {
           "text": "bitmiyor",
-          "startMs": 43453,
-          "endMs": 44084,
+          "startMs": 43275,
+          "endMs": 43906,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Yusuf yatağa uzandığında gözlerinin önünde yapraklar hışırdıyordu. Rüyasında kapı ardına kadar açıktı ve fidan rüzgârda eğilip yeniden doğruluyordu.",
-      "startMs": 45867,
-      "endMs": 60367,
+      "startMs": 45689,
+      "endMs": 60189,
+      "sentences": [
+        {
+          "text": "Yusuf yatağa uzandığında gözlerinin önünde yapraklar hışırdıyordu.",
+          "startMs": 45689,
+          "endMs": 51473,
+          "kind": "narration"
+        },
+        {
+          "text": "Rüyasında kapı ardına kadar açıktı ve fidan rüzgârda eğilip yeniden doğruluyordu.",
+          "startMs": 52293,
+          "endMs": 60189,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
-          "startMs": 45975,
-          "endMs": 46358,
+          "startMs": 45797,
+          "endMs": 46180,
           "speaker": "narrator"
         },
         {
           "text": "yatağa",
-          "startMs": 46358,
-          "endMs": 46725,
+          "startMs": 46180,
+          "endMs": 46547,
           "speaker": "narrator"
         },
         {
           "text": "uzandığında",
-          "startMs": 46769,
-          "endMs": 47519,
+          "startMs": 46591,
+          "endMs": 47341,
           "speaker": "narrator"
         },
         {
           "text": "gözlerinin",
-          "startMs": 47519,
-          "endMs": 48225,
+          "startMs": 47341,
+          "endMs": 48047,
           "speaker": "narrator"
         },
         {
           "text": "önünde",
-          "startMs": 48240,
-          "endMs": 48696,
+          "startMs": 48062,
+          "endMs": 48518,
           "speaker": "narrator"
         },
         {
           "text": "yapraklar",
-          "startMs": 48696,
-          "endMs": 49358,
+          "startMs": 48518,
+          "endMs": 49180,
           "speaker": "narrator"
         },
         {
           "text": "hışırdıyordu",
-          "startMs": 49358,
-          "endMs": 50314,
+          "startMs": 49180,
+          "endMs": 50136,
           "speaker": "narrator"
         },
         {
           "text": "Rüyasında",
-          "startMs": 52579,
-          "endMs": 53285,
+          "startMs": 52401,
+          "endMs": 53107,
           "speaker": "narrator"
         },
         {
           "text": "kapı",
-          "startMs": 53285,
-          "endMs": 53579,
+          "startMs": 53107,
+          "endMs": 53401,
           "speaker": "narrator"
         },
         {
           "text": "ardına",
-          "startMs": 53579,
-          "endMs": 54050,
+          "startMs": 53401,
+          "endMs": 53872,
           "speaker": "narrator"
         },
         {
           "text": "kadar",
-          "startMs": 54050,
-          "endMs": 54388,
+          "startMs": 53872,
+          "endMs": 54210,
           "speaker": "narrator"
         },
         {
           "text": "açıktı",
-          "startMs": 54388,
-          "endMs": 54918,
+          "startMs": 54210,
+          "endMs": 54740,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 54976,
-          "endMs": 55138,
+          "startMs": 54798,
+          "endMs": 54960,
           "speaker": "narrator"
         },
         {
           "text": "fidan",
-          "startMs": 55138,
-          "endMs": 55535,
+          "startMs": 54960,
+          "endMs": 55357,
           "speaker": "narrator"
         },
         {
           "text": "rüzgârda",
-          "startMs": 55535,
-          "endMs": 56153,
+          "startMs": 55357,
+          "endMs": 55975,
           "speaker": "narrator"
         },
         {
           "text": "eğilip",
-          "startMs": 56153,
-          "endMs": 56594,
+          "startMs": 55975,
+          "endMs": 56416,
           "speaker": "narrator"
         },
         {
           "text": "yeniden",
-          "startMs": 56623,
-          "endMs": 57094,
+          "startMs": 56445,
+          "endMs": 56916,
           "speaker": "narrator"
         },
         {
           "text": "doğruluyordu",
-          "startMs": 57094,
-          "endMs": 58035,
+          "startMs": 56916,
+          "endMs": 57857,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

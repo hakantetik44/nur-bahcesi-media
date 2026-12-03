@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Ertesi gün Banu ve Başak sınıfa erken geldi. Mektubun başına “Emeğinize teşekkür ederiz” yazdılar.",
       "startMs": 0,
       "endMs": 11332,
+      "sentences": [
+        {
+          "text": "Ertesi gün Banu ve Başak sınıfa erken geldi.",
+          "startMs": 0,
+          "endMs": 4992,
+          "kind": "narration"
+        },
+        {
+          "text": "Mektubun başına “Emeğinize teşekkür ederiz” yazdılar.",
+          "startMs": 5812,
+          "endMs": 11332,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ertesi",
@@ -97,6 +113,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -105,6 +128,14 @@
       "text": "Şimdi herkes kendini bulur.",
       "startMs": 11882,
       "endMs": 15113,
+      "sentences": [
+        {
+          "text": "Şimdi herkes kendini bulur.",
+          "startMs": 11882,
+          "endMs": 15113,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Şimdi",
@@ -131,6 +162,14 @@
           "speaker": "başak"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.74
+      },
       "emotion": null,
       "kind": "dialogue"
     }

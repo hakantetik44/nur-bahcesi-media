@@ -1,9 +1,11 @@
 {
   "pageNumber": 30,
-  "durationMs": 62160,
+  "durationMs": 61968,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Sonbahar yaklaşırken dedesi bir sürpriz yaptı. Kapının üstüne kendi elleriyle oyduğu küçük bir tahta levha astı: \"Sabır Bahçesi.\" Harfler biraz eğri büğrüydü ama Yusuf okuyunca içi sevinçle doldu.",
       "startMs": 0,
       "endMs": 20864,
+      "sentences": [
+        {
+          "text": "Sonbahar yaklaşırken dedesi bir sürpriz yaptı.",
+          "startMs": 0,
+          "endMs": 4464,
+          "kind": "narration"
+        },
+        {
+          "text": "Kapının üstüne kendi elleriyle oyduğu küçük bir tahta levha astı:",
+          "startMs": 5284,
+          "endMs": 10828,
+          "kind": "narration"
+        },
+        {
+          "text": "\"Sabır Bahçesi.\" Harfler biraz eğri büğrüydü ama Yusuf okuyunca içi sevinçle doldu.",
+          "startMs": 11348,
+          "endMs": 20804,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Sonbahar",
@@ -181,6 +203,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -188,263 +217,392 @@
       "speaker": "yusuf",
       "text": "Bu… resmî mi?",
       "startMs": 21414,
-      "endMs": 26788,
+      "endMs": 26724,
+      "sentences": [
+        {
+          "text": "Bu…",
+          "startMs": 21414,
+          "endMs": 23199,
+          "kind": "dialogue"
+        },
+        {
+          "text": "resmî mi?",
+          "startMs": 24499,
+          "endMs": 26644,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
-          "startMs": 21518,
-          "endMs": 21873,
+          "startMs": 21517,
+          "endMs": 21868,
           "speaker": "yusuf"
         },
         {
           "text": "resmî",
-          "startMs": 24621,
-          "endMs": 25222,
+          "startMs": 24600,
+          "endMs": 25189,
           "speaker": "yusuf"
         },
         {
           "text": "mi",
-          "startMs": 25250,
-          "endMs": 25446,
+          "startMs": 25216,
+          "endMs": 25408,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "dede",
       "text": "Kalpte resmî olan yeter.",
-      "startMs": 27338,
-      "endMs": 30914,
+      "startMs": 27274,
+      "endMs": 30850,
+      "sentences": [
+        {
+          "text": "Kalpte resmî olan yeter.",
+          "startMs": 27274,
+          "endMs": 30850,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kalpte",
-          "startMs": 27448,
-          "endMs": 28089,
+          "startMs": 27384,
+          "endMs": 28025,
           "speaker": "dede"
         },
         {
           "text": "resmî",
-          "startMs": 28104,
-          "endMs": 28576,
+          "startMs": 28040,
+          "endMs": 28512,
           "speaker": "dede"
         },
         {
           "text": "olan",
-          "startMs": 28577,
-          "endMs": 28973,
+          "startMs": 28513,
+          "endMs": 28909,
           "speaker": "dede"
         },
         {
           "text": "yeter",
-          "startMs": 28973,
-          "endMs": 29491,
+          "startMs": 28909,
+          "endMs": 29427,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Mahalle çocukları levhayı görünce fısıldaştı. Kerem.",
-      "startMs": 31464,
-      "endMs": 38572,
+      "startMs": 31400,
+      "endMs": 38508,
+      "sentences": [
+        {
+          "text": "Mahalle çocukları levhayı görünce fısıldaştı.",
+          "startMs": 31400,
+          "endMs": 35816,
+          "kind": "narration"
+        },
+        {
+          "text": "Kerem.",
+          "startMs": 36636,
+          "endMs": 38508,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Mahalle",
-          "startMs": 31572,
-          "endMs": 32116,
+          "startMs": 31508,
+          "endMs": 32052,
           "speaker": "narrator"
         },
         {
           "text": "çocukları",
-          "startMs": 32116,
-          "endMs": 32734,
+          "startMs": 32052,
+          "endMs": 32670,
           "speaker": "narrator"
         },
         {
           "text": "levhayı",
-          "startMs": 32734,
-          "endMs": 33263,
+          "startMs": 32670,
+          "endMs": 33199,
           "speaker": "narrator"
         },
         {
           "text": "görünce",
-          "startMs": 33264,
-          "endMs": 33764,
+          "startMs": 33200,
+          "endMs": 33700,
           "speaker": "narrator"
         },
         {
           "text": "fısıldaştı",
-          "startMs": 33764,
-          "endMs": 34646,
+          "startMs": 33700,
+          "endMs": 34582,
           "speaker": "narrator"
         },
         {
           "text": "Kerem",
-          "startMs": 36808,
-          "endMs": 37323,
+          "startMs": 36744,
+          "endMs": 37259,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "kerem",
       "text": "Ben de bir şey ekeceğim. Ama bu sefer sabırla,.",
-      "startMs": 39122,
-      "endMs": 46074,
+      "startMs": 39058,
+      "endMs": 46012,
+      "sentences": [
+        {
+          "text": "Ben de bir şey ekeceğim.",
+          "startMs": 39058,
+          "endMs": 42211,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ama bu sefer sabırla,.",
+          "startMs": 43031,
+          "endMs": 46012,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 39226,
-          "endMs": 39553,
+          "startMs": 39162,
+          "endMs": 39490,
           "speaker": "kerem"
         },
         {
           "text": "de",
-          "startMs": 39708,
-          "endMs": 39794,
+          "startMs": 39645,
+          "endMs": 39731,
           "speaker": "kerem"
         },
         {
           "text": "bir",
-          "startMs": 39864,
-          "endMs": 40034,
+          "startMs": 39802,
+          "endMs": 39973,
           "speaker": "kerem"
         },
         {
           "text": "şey",
-          "startMs": 40034,
-          "endMs": 40289,
+          "startMs": 39973,
+          "endMs": 40228,
           "speaker": "kerem"
         },
         {
           "text": "ekeceğim",
-          "startMs": 40289,
-          "endMs": 40969,
+          "startMs": 40228,
+          "endMs": 40910,
           "speaker": "kerem"
         },
         {
           "text": "Ama",
-          "startMs": 43191,
-          "endMs": 43489,
+          "startMs": 43135,
+          "endMs": 43433,
           "speaker": "kerem"
         },
         {
           "text": "bu",
-          "startMs": 43561,
-          "endMs": 43731,
+          "startMs": 43504,
+          "endMs": 43673,
           "speaker": "kerem"
         },
         {
           "text": "sefer",
-          "startMs": 43731,
-          "endMs": 44198,
+          "startMs": 43673,
+          "endMs": 44140,
           "speaker": "kerem"
         },
         {
           "text": "sabırla",
-          "startMs": 44198,
-          "endMs": 44780,
+          "startMs": 44140,
+          "endMs": 44721,
           "speaker": "kerem"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 13.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Dedi. Yusuf kapıyı ardına kadar açtı:",
-      "startMs": 46624,
-      "endMs": 52796,
+      "startMs": 46562,
+      "endMs": 52734,
+      "sentences": [
+        {
+          "text": "Dedi.",
+          "startMs": 46562,
+          "endMs": 48434,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf kapıyı ardına kadar açtı:",
+          "startMs": 49254,
+          "endMs": 52734,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dedi",
-          "startMs": 46732,
-          "endMs": 47159,
+          "startMs": 46670,
+          "endMs": 47097,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf",
-          "startMs": 49424,
-          "endMs": 49851,
+          "startMs": 49362,
+          "endMs": 49789,
           "speaker": "narrator"
         },
         {
           "text": "kapıyı",
-          "startMs": 49851,
-          "endMs": 50292,
+          "startMs": 49789,
+          "endMs": 50230,
           "speaker": "narrator"
         },
         {
           "text": "ardına",
-          "startMs": 50292,
-          "endMs": 50748,
+          "startMs": 50230,
+          "endMs": 50686,
           "speaker": "narrator"
         },
         {
           "text": "kadar",
-          "startMs": 50748,
-          "endMs": 51130,
+          "startMs": 50686,
+          "endMs": 51068,
           "speaker": "narrator"
         },
         {
           "text": "açtı",
-          "startMs": 51130,
-          "endMs": 51615,
+          "startMs": 51068,
+          "endMs": 51553,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "yusuf",
       "text": "Buyurun. Burada acele yasak, şükür serbest.",
-      "startMs": 53346,
-      "endMs": 62103,
+      "startMs": 53284,
+      "endMs": 61902,
+      "sentences": [
+        {
+          "text": "Buyurun.",
+          "startMs": 53284,
+          "endMs": 55260,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Burada acele yasak,",
+          "startMs": 56080,
+          "endMs": 58993,
+          "kind": "dialogue"
+        },
+        {
+          "text": "şükür serbest.",
+          "startMs": 59413,
+          "endMs": 61842,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Buyurun",
-          "startMs": 53448,
-          "endMs": 54187,
+          "startMs": 53384,
+          "endMs": 54105,
           "speaker": "yusuf"
         },
         {
           "text": "Burada",
-          "startMs": 56293,
-          "endMs": 56958,
+          "startMs": 56182,
+          "endMs": 56838,
           "speaker": "yusuf"
         },
         {
           "text": "acele",
-          "startMs": 56959,
-          "endMs": 57441,
+          "startMs": 56839,
+          "endMs": 57313,
           "speaker": "yusuf"
         },
         {
           "text": "yasak",
-          "startMs": 57441,
-          "endMs": 57893,
+          "startMs": 57313,
+          "endMs": 57758,
           "speaker": "yusuf"
         },
         {
           "text": "şükür",
-          "startMs": 59670,
-          "endMs": 60148,
+          "startMs": 59514,
+          "endMs": 59983,
           "speaker": "yusuf"
         },
         {
           "text": "serbest",
-          "startMs": 60148,
-          "endMs": 60794,
+          "startMs": 59983,
+          "endMs": 60617,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

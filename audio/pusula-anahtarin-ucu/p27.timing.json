@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Pencereye yağmur yeniden vurdu. İçeride herkes işiyle uğraştı.",
       "startMs": 0,
       "endMs": 8092,
+      "sentences": [
+        {
+          "text": "Pencereye yağmur yeniden vurdu.",
+          "startMs": 0,
+          "endMs": 3696,
+          "kind": "narration"
+        },
+        {
+          "text": "İçeride herkes işiyle uğraştı.",
+          "startMs": 4516,
+          "endMs": 8092,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Pencereye",
@@ -61,6 +77,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -69,6 +92,14 @@
       "text": "Rüzgâr’ın cebi bu kez hafifti.",
       "startMs": 8332,
       "endMs": 11764,
+      "sentences": [
+        {
+          "text": "Rüzgâr’ın cebi bu kez hafifti.",
+          "startMs": 8332,
+          "endMs": 11764,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Rüzgâr’ın",
@@ -101,6 +132,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

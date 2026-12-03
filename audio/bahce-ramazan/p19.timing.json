@@ -1,9 +1,11 @@
 {
   "pageNumber": 19,
-  "durationMs": 60864,
+  "durationMs": 60840,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Altan su bardağını taşırken önlüğüne biraz su dökmüş. Aleyna ona yardım etmeye koşmuş. Aleyna'nın dilinin ucuna kızgın bir söz takılmış, ama o bu sözü yutmuş.",
       "startMs": 0,
       "endMs": 19652,
+      "sentences": [
+        {
+          "text": "Altan su bardağını taşırken önlüğüne biraz su dökmüş.",
+          "startMs": 0,
+          "endMs": 5424,
+          "kind": "narration"
+        },
+        {
+          "text": "Aleyna ona yardım etmeye koşmuş.",
+          "startMs": 6244,
+          "endMs": 10324,
+          "kind": "narration"
+        },
+        {
+          "text": "Aleyna'nın dilinin ucuna kızgın bir söz takılmış,",
+          "startMs": 11144,
+          "endMs": 16088,
+          "kind": "narration"
+        },
+        {
+          "text": "ama o bu sözü yutmuş.",
+          "startMs": 16508,
+          "endMs": 19652,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Altan",
@@ -163,6 +191,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -170,247 +205,368 @@
       "speaker": "altan",
       "text": "Döküldü. Yine kızacak mısın?",
       "startMs": 20202,
-      "endMs": 26117,
+      "endMs": 26109,
+      "sentences": [
+        {
+          "text": "Döküldü.",
+          "startMs": 20202,
+          "endMs": 22343,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yine kızacak mısın?",
+          "startMs": 23163,
+          "endMs": 26029,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Döküldü",
-          "startMs": 20303,
-          "endMs": 21152,
+          "startMs": 20302,
+          "endMs": 21150,
           "speaker": "altan"
         },
         {
           "text": "Yine",
-          "startMs": 23270,
-          "endMs": 23689,
+          "startMs": 23265,
+          "endMs": 23683,
           "speaker": "altan"
         },
         {
           "text": "kızacak",
-          "startMs": 23690,
-          "endMs": 24289,
+          "startMs": 23684,
+          "endMs": 24283,
           "speaker": "altan"
         },
         {
           "text": "mısın",
-          "startMs": 24304,
-          "endMs": 24791,
+          "startMs": 24297,
+          "endMs": 24785,
           "speaker": "altan"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "aleyna",
       "text": "Kızmıyorum. Bezi uzat, sileriz.",
-      "startMs": 26667,
-      "endMs": 34086,
+      "startMs": 26659,
+      "endMs": 34078,
+      "sentences": [
+        {
+          "text": "Kızmıyorum.",
+          "startMs": 26659,
+          "endMs": 28714,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bezi uzat,",
+          "startMs": 29534,
+          "endMs": 31718,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sileriz.",
+          "startMs": 32138,
+          "endMs": 34078,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kızmıyorum",
-          "startMs": 26770,
-          "endMs": 27483,
+          "startMs": 26762,
+          "endMs": 27475,
           "speaker": "aleyna"
         },
         {
           "text": "Bezi",
-          "startMs": 29645,
-          "endMs": 30026,
+          "startMs": 29637,
+          "endMs": 30018,
           "speaker": "aleyna"
         },
         {
           "text": "uzat",
-          "startMs": 30040,
-          "endMs": 30533,
+          "startMs": 30032,
+          "endMs": 30525,
           "speaker": "aleyna"
         },
         {
           "text": "sileriz",
-          "startMs": 32249,
-          "endMs": 32920,
+          "startMs": 32241,
+          "endMs": 32912,
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "altan",
       "text": "İftara az kaldı, değil mi?",
-      "startMs": 34636,
-      "endMs": 39955,
+      "startMs": 34628,
+      "endMs": 39942,
+      "sentences": [
+        {
+          "text": "İftara az kaldı,",
+          "startMs": 34628,
+          "endMs": 37375,
+          "kind": "dialogue"
+        },
+        {
+          "text": "değil mi?",
+          "startMs": 37795,
+          "endMs": 39862,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İftara",
-          "startMs": 34738,
-          "endMs": 35337,
+          "startMs": 34730,
+          "endMs": 35329,
           "speaker": "altan"
         },
         {
           "text": "az",
-          "startMs": 35337,
-          "endMs": 35601,
+          "startMs": 35329,
+          "endMs": 35593,
           "speaker": "altan"
         },
         {
           "text": "kaldı",
-          "startMs": 35615,
-          "endMs": 36060,
+          "startMs": 35607,
+          "endMs": 36052,
           "speaker": "altan"
         },
         {
           "text": "değil",
-          "startMs": 37904,
-          "endMs": 38492,
+          "startMs": 37895,
+          "endMs": 38481,
           "speaker": "altan"
         },
         {
           "text": "mi",
-          "startMs": 38505,
-          "endMs": 38683,
+          "startMs": 38494,
+          "endMs": 38672,
           "speaker": "altan"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "aleyna",
       "text": "Az. O yüzden dilimi tutuyorum.",
-      "startMs": 40505,
-      "endMs": 46080,
+      "startMs": 40492,
+      "endMs": 46066,
+      "sentences": [
+        {
+          "text": "Az.",
+          "startMs": 40492,
+          "endMs": 42318,
+          "kind": "dialogue"
+        },
+        {
+          "text": "O yüzden dilimi tutuyorum.",
+          "startMs": 43138,
+          "endMs": 46066,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Az",
-          "startMs": 40610,
-          "endMs": 40927,
+          "startMs": 40597,
+          "endMs": 40913,
           "speaker": "aleyna"
         },
         {
           "text": "O",
-          "startMs": 43257,
-          "endMs": 43314,
+          "startMs": 43243,
+          "endMs": 43300,
           "speaker": "aleyna"
         },
         {
           "text": "yüzden",
-          "startMs": 43385,
-          "endMs": 43869,
+          "startMs": 43371,
+          "endMs": 43855,
           "speaker": "aleyna"
         },
         {
           "text": "dilimi",
-          "startMs": 43869,
-          "endMs": 44225,
+          "startMs": 43855,
+          "endMs": 44211,
           "speaker": "aleyna"
         },
         {
           "text": "tutuyorum",
-          "startMs": 44225,
-          "endMs": 44838,
+          "startMs": 44211,
+          "endMs": 44824,
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "İki kardeş dökülen suyu birlikte silmişler. Aleyna bezi sıkınca içinden şükretmiş. Bugün de dilini tutabilmiş.",
-      "startMs": 46630,
-      "endMs": 60798,
+      "startMs": 46616,
+      "endMs": 60784,
+      "sentences": [
+        {
+          "text": "İki kardeş dökülen suyu birlikte silmişler.",
+          "startMs": 46616,
+          "endMs": 51272,
+          "kind": "narration"
+        },
+        {
+          "text": "Aleyna bezi sıkınca içinden şükretmiş.",
+          "startMs": 52092,
+          "endMs": 56436,
+          "kind": "narration"
+        },
+        {
+          "text": "Bugün de dilini tutabilmiş.",
+          "startMs": 57256,
+          "endMs": 60784,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İki",
-          "startMs": 46738,
-          "endMs": 46944,
+          "startMs": 46724,
+          "endMs": 46930,
           "speaker": "narrator"
         },
         {
           "text": "kardeş",
-          "startMs": 47224,
-          "endMs": 47753,
+          "startMs": 47210,
+          "endMs": 47739,
           "speaker": "narrator"
         },
         {
           "text": "dökülen",
-          "startMs": 47753,
-          "endMs": 48268,
+          "startMs": 47739,
+          "endMs": 48254,
           "speaker": "narrator"
         },
         {
           "text": "suyu",
-          "startMs": 48268,
-          "endMs": 48591,
+          "startMs": 48254,
+          "endMs": 48577,
           "speaker": "narrator"
         },
         {
           "text": "birlikte",
-          "startMs": 48591,
-          "endMs": 49106,
+          "startMs": 48577,
+          "endMs": 49092,
           "speaker": "narrator"
         },
         {
           "text": "silmişler",
-          "startMs": 49106,
-          "endMs": 49915,
+          "startMs": 49092,
+          "endMs": 49901,
           "speaker": "narrator"
         },
         {
           "text": "Aleyna",
-          "startMs": 52214,
-          "endMs": 52979,
+          "startMs": 52200,
+          "endMs": 52965,
           "speaker": "narrator"
         },
         {
           "text": "bezi",
-          "startMs": 52979,
-          "endMs": 53303,
+          "startMs": 52965,
+          "endMs": 53289,
           "speaker": "narrator"
         },
         {
           "text": "sıkınca",
-          "startMs": 53303,
-          "endMs": 53817,
+          "startMs": 53289,
+          "endMs": 53803,
           "speaker": "narrator"
         },
         {
           "text": "içinden",
-          "startMs": 53817,
-          "endMs": 54347,
+          "startMs": 53803,
+          "endMs": 54333,
           "speaker": "narrator"
         },
         {
           "text": "şükretmiş",
-          "startMs": 54347,
-          "endMs": 55126,
+          "startMs": 54333,
+          "endMs": 55112,
           "speaker": "narrator"
         },
         {
           "text": "Bugün",
-          "startMs": 57378,
-          "endMs": 58084,
+          "startMs": 57364,
+          "endMs": 58070,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 58143,
-          "endMs": 58246,
+          "startMs": 58129,
+          "endMs": 58232,
           "speaker": "narrator"
         },
         {
           "text": "dilini",
-          "startMs": 58261,
-          "endMs": 58599,
+          "startMs": 58247,
+          "endMs": 58585,
           "speaker": "narrator"
         },
         {
           "text": "tutabilmiş",
-          "startMs": 58599,
-          "endMs": 59467,
+          "startMs": 58585,
+          "endMs": 59453,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

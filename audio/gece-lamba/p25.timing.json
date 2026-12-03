@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Bir hafta sonra sınıfta \"Kıssa Günü\" yapılmış. Her çocuk bildiği bir kıssayı gölge oyunuyla anlatacakmış. Elif'in sırası gelince elleri titremiş.",
       "startMs": 0,
       "endMs": 16448,
+      "sentences": [
+        {
+          "text": "Bir hafta sonra sınıfta \"Kıssa Günü\" yapılmış.",
+          "startMs": 0,
+          "endMs": 4992,
+          "kind": "narration"
+        },
+        {
+          "text": "Her çocuk bildiği bir kıssayı gölge oyunuyla anlatacakmış.",
+          "startMs": 5812,
+          "endMs": 11356,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif'in sırası gelince elleri titremiş.",
+          "startMs": 12176,
+          "endMs": 16448,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -133,6 +155,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -141,6 +170,38 @@
       "text": "Ama sonra perdenin arkasına geçip el fenerini yakmış ve elleriyle bir mağara kemeri yapmış. Sonra yalnızca sesiyle anlatmış: korkan gençleri, sığındıkları mağarayı, Allah'ın korumasını.",
       "startMs": 16688,
       "endMs": 39880,
+      "sentences": [
+        {
+          "text": "Ama sonra perdenin arkasına geçip el fenerini yakmış ve elleriyle bir mağara kemeri yapmış.",
+          "startMs": 16688,
+          "endMs": 24728,
+          "kind": "narration"
+        },
+        {
+          "text": "Sonra yalnızca sesiyle anlatmış:",
+          "startMs": 25548,
+          "endMs": 29748,
+          "kind": "narration"
+        },
+        {
+          "text": "korkan gençleri,",
+          "startMs": 30268,
+          "endMs": 32980,
+          "kind": "narration"
+        },
+        {
+          "text": "sığındıkları mağarayı,",
+          "startMs": 33400,
+          "endMs": 36352,
+          "kind": "narration"
+        },
+        {
+          "text": "Allah'ın korumasını.",
+          "startMs": 36772,
+          "endMs": 39820,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ama",
@@ -287,6 +348,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -295,6 +363,20 @@
       "text": "Sabır, korkunun yanında durup Allah'a güvenmektir.",
       "startMs": 40430,
       "endMs": 46963,
+      "sentences": [
+        {
+          "text": "Sabır,",
+          "startMs": 40430,
+          "endMs": 42272,
+          "kind": "dialogue"
+        },
+        {
+          "text": "korkunun yanında durup Allah'a güvenmektir.",
+          "startMs": 42752,
+          "endMs": 46903,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Sabır",
@@ -333,6 +415,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -341,6 +431,26 @@
       "text": "Bir an sessizlik olmuş. Sonra sınıf alkıştan inlemiş! Hira arkadan.",
       "startMs": 47513,
       "endMs": 58677,
+      "sentences": [
+        {
+          "text": "Bir an sessizlik olmuş.",
+          "startMs": 47513,
+          "endMs": 50849,
+          "kind": "narration"
+        },
+        {
+          "text": "Sonra sınıf alkıştan inlemiş!",
+          "startMs": 51669,
+          "endMs": 55437,
+          "kind": "narration"
+        },
+        {
+          "text": "Hira arkadan.",
+          "startMs": 56157,
+          "endMs": 58677,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -403,6 +513,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -411,6 +528,14 @@
       "text": "Dolap Amca'ya selam!",
       "startMs": 59227,
       "endMs": 61956,
+      "sentences": [
+        {
+          "text": "Dolap Amca'ya selam!",
+          "startMs": 59227,
+          "endMs": 61956,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Dolap",
@@ -431,6 +556,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -439,6 +572,26 @@
       "text": "Fısıldamış. Herkes kahkahayı basmış. Elif'in yanakları al al olmuş.",
       "startMs": 62506,
       "endMs": 73914,
+      "sentences": [
+        {
+          "text": "Fısıldamış.",
+          "startMs": 62506,
+          "endMs": 64906,
+          "kind": "narration"
+        },
+        {
+          "text": "Herkes kahkahayı basmış.",
+          "startMs": 65726,
+          "endMs": 69326,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif'in yanakları al al olmuş.",
+          "startMs": 70146,
+          "endMs": 73914,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Fısıldamış",
@@ -495,6 +648,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

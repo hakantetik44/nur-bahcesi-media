@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Öğleden sonra gökyüzü birden karardı ve ince bir yağmur başladı. Damlalar yapraklara tıpır tıpır düşüyordu. Yusuf içeri kaçmak için koşmaya hazırlanırken dedesinin sesini duydu.",
       "startMs": 0,
       "endMs": 19016,
+      "sentences": [
+        {
+          "text": "Öğleden sonra gökyüzü birden karardı ve ince bir yağmur başladı.",
+          "startMs": 0,
+          "endMs": 5832,
+          "kind": "narration"
+        },
+        {
+          "text": "Damlalar yapraklara tıpır tıpır düşüyordu.",
+          "startMs": 6652,
+          "endMs": 10852,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf içeri kaçmak için koşmaya hazırlanırken dedesinin sesini duydu.",
+          "startMs": 11672,
+          "endMs": 19016,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Öğleden",
@@ -157,6 +179,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -165,6 +194,38 @@
       "text": "Dur, torunum. Yağmur da bize yardım ediyor. Toprağı yumuşatıyor. Biz sadece teşekkür edelim.",
       "startMs": 19566,
       "endMs": 37254,
+      "sentences": [
+        {
+          "text": "Dur,",
+          "startMs": 19566,
+          "endMs": 21462,
+          "kind": "dialogue"
+        },
+        {
+          "text": "torunum.",
+          "startMs": 21882,
+          "endMs": 23994,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yağmur da bize yardım ediyor.",
+          "startMs": 24814,
+          "endMs": 28630,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Toprağı yumuşatıyor.",
+          "startMs": 29450,
+          "endMs": 32594,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Biz sadece teşekkür edelim.",
+          "startMs": 33414,
+          "endMs": 37254,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Dur",
@@ -245,6 +306,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -253,6 +321,32 @@
       "text": "Hepsi kapının eşiğine sığınıp yağmuru seyretti. Kütüğün çevresindeki toprak koyulaştı, kokusu bütün bahçeye yayıldı. Yusuf ilk kez beklemenin bu kadar güzel kokabileceğini fark etti.",
       "startMs": 37804,
       "endMs": 57288,
+      "sentences": [
+        {
+          "text": "Hepsi kapının eşiğine sığınıp yağmuru seyretti.",
+          "startMs": 37804,
+          "endMs": 42244,
+          "kind": "narration"
+        },
+        {
+          "text": "Kütüğün çevresindeki toprak koyulaştı,",
+          "startMs": 43064,
+          "endMs": 46976,
+          "kind": "narration"
+        },
+        {
+          "text": "kokusu bütün bahçeye yayıldı.",
+          "startMs": 47396,
+          "endMs": 50780,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf ilk kez beklemenin bu kadar güzel kokabileceğini fark etti.",
+          "startMs": 51600,
+          "endMs": 57288,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Hepsi",
@@ -399,6 +493,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -407,6 +508,26 @@
       "text": "İşte. Şükür, sabrın kardeşidir.",
       "startMs": 57838,
       "endMs": 66290,
+      "sentences": [
+        {
+          "text": "İşte.",
+          "startMs": 57838,
+          "endMs": 59710,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Şükür,",
+          "startMs": 60530,
+          "endMs": 62738,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sabrın kardeşidir.",
+          "startMs": 63218,
+          "endMs": 66290,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İşte",
@@ -433,6 +554,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     }

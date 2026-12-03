@@ -1,9 +1,11 @@
 {
   "pageNumber": 28,
-  "durationMs": 87552,
+  "durationMs": 87504,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Sabaha karşı perdenin kenarından ince bir ışık süzülmüş. Elif gözlerini ovuşturup doğrulmuş. Ilk kez geceyi baştan sona kendi başına geçirmiş!",
       "startMs": 0,
       "endMs": 16256,
+      "sentences": [
+        {
+          "text": "Sabaha karşı perdenin kenarından ince bir ışık süzülmüş.",
+          "startMs": 0,
+          "endMs": 5448,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif gözlerini ovuşturup doğrulmuş.",
+          "startMs": 6268,
+          "endMs": 10324,
+          "kind": "narration"
+        },
+        {
+          "text": "Ilk kez geceyi baştan sona kendi başına geçirmiş!",
+          "startMs": 11144,
+          "endMs": 16256,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Sabaha",
@@ -133,6 +155,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -141,6 +170,26 @@
       "text": "Kapı aralanmış. Abisi Yusuf uykulu gözlerle başını uzatmış, arkasında da dedesiyle ninesi.",
       "startMs": 16496,
       "endMs": 29088,
+      "sentences": [
+        {
+          "text": "Kapı aralanmış.",
+          "startMs": 16496,
+          "endMs": 19136,
+          "kind": "narration"
+        },
+        {
+          "text": "Abisi Yusuf uykulu gözlerle başını uzatmış,",
+          "startMs": 19956,
+          "endMs": 24804,
+          "kind": "narration"
+        },
+        {
+          "text": "arkasında da dedesiyle ninesi.",
+          "startMs": 25224,
+          "endMs": 29088,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kapı",
@@ -215,6 +264,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -222,347 +278,493 @@
       "speaker": "yusuf",
       "text": "Korkun gitti mi?",
       "startMs": 29638,
-      "endMs": 32194,
+      "endMs": 32147,
+      "sentences": [
+        {
+          "text": "Korkun gitti mi?",
+          "startMs": 29638,
+          "endMs": 32067,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Korkun",
-          "startMs": 29741,
-          "endMs": 30289,
+          "startMs": 29739,
+          "endMs": 30277,
           "speaker": "yusuf"
         },
         {
           "text": "gitti",
-          "startMs": 30317,
-          "endMs": 30683,
+          "startMs": 30304,
+          "endMs": 30663,
           "speaker": "yusuf"
         },
         {
           "text": "mi",
-          "startMs": 30683,
-          "endMs": 30880,
+          "startMs": 30663,
+          "endMs": 30856,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "elif",
       "text": "Tam gitmedi. Ama artık adını biliyorum. Duasını da biliyorum. O yeter.",
-      "startMs": 32744,
-      "endMs": 45024,
+      "startMs": 32697,
+      "endMs": 44977,
+      "sentences": [
+        {
+          "text": "Tam gitmedi.",
+          "startMs": 32697,
+          "endMs": 34878,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ama artık adını biliyorum.",
+          "startMs": 35698,
+          "endMs": 38624,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Duasını da biliyorum.",
+          "startMs": 39444,
+          "endMs": 42173,
+          "kind": "dialogue"
+        },
+        {
+          "text": "O yeter.",
+          "startMs": 42993,
+          "endMs": 44977,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Tam",
-          "startMs": 32847,
-          "endMs": 33115,
+          "startMs": 32800,
+          "endMs": 33068,
           "speaker": "elif"
         },
         {
           "text": "gitmedi",
-          "startMs": 33143,
-          "endMs": 33747,
+          "startMs": 33096,
+          "endMs": 33700,
           "speaker": "elif"
         },
         {
           "text": "Ama",
-          "startMs": 35849,
-          "endMs": 36091,
+          "startMs": 35802,
+          "endMs": 36044,
           "speaker": "elif"
         },
         {
           "text": "artık",
-          "startMs": 36091,
-          "endMs": 36518,
+          "startMs": 36044,
+          "endMs": 36471,
           "speaker": "elif"
         },
         {
           "text": "adını",
-          "startMs": 36519,
-          "endMs": 36860,
+          "startMs": 36472,
+          "endMs": 36813,
           "speaker": "elif"
         },
         {
           "text": "biliyorum",
-          "startMs": 36860,
-          "endMs": 37430,
+          "startMs": 36813,
+          "endMs": 37383,
           "speaker": "elif"
         },
         {
           "text": "Duasını",
-          "startMs": 39595,
-          "endMs": 40261,
+          "startMs": 39548,
+          "endMs": 40214,
           "speaker": "elif"
         },
         {
           "text": "da",
-          "startMs": 40262,
-          "endMs": 40417,
+          "startMs": 40215,
+          "endMs": 40370,
           "speaker": "elif"
         },
         {
           "text": "biliyorum",
-          "startMs": 40417,
-          "endMs": 40970,
+          "startMs": 40370,
+          "endMs": 40923,
           "speaker": "elif"
         },
         {
           "text": "O",
-          "startMs": 43143,
-          "endMs": 43227,
+          "startMs": 43096,
+          "endMs": 43180,
           "speaker": "elif"
         },
         {
           "text": "yeter",
-          "startMs": 43311,
-          "endMs": 43870,
+          "startMs": 43264,
+          "endMs": 43823,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "dede",
       "text": "İşte ümit kapısı. Gece bitti, sabah geldi. Allah merhametlidir.",
-      "startMs": 45574,
-      "endMs": 59022,
+      "startMs": 45527,
+      "endMs": 58975,
+      "sentences": [
+        {
+          "text": "İşte ümit kapısı.",
+          "startMs": 45527,
+          "endMs": 48527,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Gece bitti,",
+          "startMs": 49347,
+          "endMs": 51747,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sabah geldi.",
+          "startMs": 52167,
+          "endMs": 54735,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Allah merhametlidir.",
+          "startMs": 55555,
+          "endMs": 58915,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İşte",
-          "startMs": 45684,
-          "endMs": 46218,
+          "startMs": 45637,
+          "endMs": 46171,
           "speaker": "dede"
         },
         {
           "text": "ümit",
-          "startMs": 46249,
-          "endMs": 46569,
+          "startMs": 46202,
+          "endMs": 46522,
           "speaker": "dede"
         },
         {
           "text": "kapısı",
-          "startMs": 46584,
-          "endMs": 47194,
+          "startMs": 46537,
+          "endMs": 47147,
           "speaker": "dede"
         },
         {
           "text": "Gece",
-          "startMs": 49504,
-          "endMs": 50038,
+          "startMs": 49457,
+          "endMs": 49991,
           "speaker": "dede"
         },
         {
           "text": "bitti",
-          "startMs": 50038,
-          "endMs": 50511,
+          "startMs": 49991,
+          "endMs": 50464,
           "speaker": "dede"
         },
         {
           "text": "sabah",
-          "startMs": 52324,
-          "endMs": 52919,
+          "startMs": 52277,
+          "endMs": 52872,
           "speaker": "dede"
         },
         {
           "text": "geldi",
-          "startMs": 52934,
-          "endMs": 53392,
+          "startMs": 52887,
+          "endMs": 53345,
           "speaker": "dede"
         },
         {
           "text": "Allah",
-          "startMs": 55716,
-          "endMs": 56421,
+          "startMs": 55669,
+          "endMs": 56374,
           "speaker": "dede"
         },
         {
           "text": "merhametlidir",
-          "startMs": 56421,
-          "endMs": 57462,
+          "startMs": 56374,
+          "endMs": 57415,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "nine",
       "text": "Haydi kuzum, sabah hamdini söyleyelim. Yeni bir gün açılır gibi.",
-      "startMs": 59572,
-      "endMs": 69284,
+      "startMs": 59525,
+      "endMs": 69237,
+      "sentences": [
+        {
+          "text": "Haydi kuzum,",
+          "startMs": 59525,
+          "endMs": 61901,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sabah hamdini söyleyelim.",
+          "startMs": 62321,
+          "endMs": 65417,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yeni bir gün açılır gibi.",
+          "startMs": 66237,
+          "endMs": 69237,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Haydi",
-          "startMs": 59681,
-          "endMs": 60113,
+          "startMs": 59634,
+          "endMs": 60066,
           "speaker": "nine"
         },
         {
           "text": "kuzum",
-          "startMs": 60127,
-          "endMs": 60633,
+          "startMs": 60080,
+          "endMs": 60586,
           "speaker": "nine"
         },
         {
           "text": "sabah",
-          "startMs": 62477,
-          "endMs": 62938,
+          "startMs": 62430,
+          "endMs": 62891,
           "speaker": "nine"
         },
         {
           "text": "hamdini",
-          "startMs": 62953,
-          "endMs": 63444,
+          "startMs": 62906,
+          "endMs": 63397,
           "speaker": "nine"
         },
         {
           "text": "söyleyelim",
-          "startMs": 63444,
-          "endMs": 64188,
+          "startMs": 63397,
+          "endMs": 64141,
           "speaker": "nine"
         },
         {
           "text": "Yeni",
-          "startMs": 66393,
-          "endMs": 66720,
+          "startMs": 66346,
+          "endMs": 66673,
           "speaker": "nine"
         },
         {
           "text": "bir",
-          "startMs": 66720,
-          "endMs": 66914,
+          "startMs": 66673,
+          "endMs": 66867,
           "speaker": "nine"
         },
         {
           "text": "gün",
-          "startMs": 66914,
-          "endMs": 67152,
+          "startMs": 66867,
+          "endMs": 67105,
           "speaker": "nine"
         },
         {
           "text": "açılır",
-          "startMs": 67167,
-          "endMs": 67643,
+          "startMs": 67120,
+          "endMs": 67596,
           "speaker": "nine"
         },
         {
           "text": "gibi",
-          "startMs": 67643,
-          "endMs": 68045,
+          "startMs": 67596,
+          "endMs": 67998,
           "speaker": "nine"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "elder_female",
+      "voiceSettings": {
+        "rate": "-16%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Elhamdülillahillezî ahyânâ ba’de mâ emâtenâ ve ileyhi’n-nüşûr.",
-      "startMs": 70484,
-      "endMs": 76820,
+      "startMs": 70437,
+      "endMs": 76773,
+      "sentences": [
+        {
+          "text": "Elhamdülillahillezî ahyânâ ba’de mâ emâtenâ ve ileyhi’n-nüşûr.",
+          "startMs": 70437,
+          "endMs": 76773,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elhamdülillahillezî",
-          "startMs": 70596,
-          "endMs": 72393,
+          "startMs": 70549,
+          "endMs": 72346,
           "speaker": "narrator"
         },
         {
           "text": "ahyânâ",
-          "startMs": 72393,
-          "endMs": 73018,
+          "startMs": 72346,
+          "endMs": 72971,
           "speaker": "narrator"
         },
         {
           "text": "ba’de",
-          "startMs": 73018,
-          "endMs": 73424,
+          "startMs": 72971,
+          "endMs": 73377,
           "speaker": "narrator"
         },
         {
           "text": "mâ",
-          "startMs": 73424,
-          "endMs": 73659,
+          "startMs": 73377,
+          "endMs": 73612,
           "speaker": "narrator"
         },
         {
           "text": "emâtenâ",
-          "startMs": 73659,
-          "endMs": 74174,
+          "startMs": 73612,
+          "endMs": 74127,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 74174,
-          "endMs": 74330,
+          "startMs": 74127,
+          "endMs": 74283,
           "speaker": "narrator"
         },
         {
           "text": "ileyhi’n-nüşûr",
-          "startMs": 74330,
-          "endMs": 75346,
+          "startMs": 74283,
+          "endMs": 75299,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
     {
       "speaker": "narrator",
       "text": "Bizi uyuttuktan sonra uyandıran Allah’a hamdolsun. Dönüş O’nadır.",
-      "startMs": 78020,
-      "endMs": 87492,
+      "startMs": 77973,
+      "endMs": 87445,
+      "sentences": [
+        {
+          "text": "Bizi uyuttuktan sonra uyandıran Allah’a hamdolsun.",
+          "startMs": 77973,
+          "endMs": 83733,
+          "kind": "narration"
+        },
+        {
+          "text": "Dönüş O’nadır.",
+          "startMs": 84613,
+          "endMs": 87445,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bizi",
-          "startMs": 78135,
-          "endMs": 78744,
+          "startMs": 78088,
+          "endMs": 78697,
           "speaker": "narrator"
         },
         {
           "text": "uyuttuktan",
-          "startMs": 78777,
-          "endMs": 79599,
+          "startMs": 78730,
+          "endMs": 79552,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 79599,
-          "endMs": 80109,
+          "startMs": 79552,
+          "endMs": 80062,
           "speaker": "narrator"
         },
         {
           "text": "uyandıran",
-          "startMs": 80125,
-          "endMs": 80882,
+          "startMs": 80078,
+          "endMs": 80835,
           "speaker": "narrator"
         },
         {
           "text": "Allah’a",
-          "startMs": 80882,
-          "endMs": 81375,
+          "startMs": 80835,
+          "endMs": 81328,
           "speaker": "narrator"
         },
         {
           "text": "hamdolsun",
-          "startMs": 81375,
-          "endMs": 82280,
+          "startMs": 81328,
+          "endMs": 82233,
           "speaker": "narrator"
         },
         {
           "text": "Dönüş",
-          "startMs": 84772,
-          "endMs": 85506,
+          "startMs": 84725,
+          "endMs": 85459,
           "speaker": "narrator"
         },
         {
           "text": "O’nadır",
-          "startMs": 85506,
-          "endMs": 86038,
+          "startMs": 85459,
+          "endMs": 85991,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

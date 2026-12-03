@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,50 @@
       "text": "Selin tokmağa bir kez vurmuş, ses kısa çıkmış, metal avucuna soğuk değmiş. Kapı aralanmış, Tan eşikteymiş, elinde bu kez kâse yokmuş, parmakları kapı kenarında.",
       "startMs": 0,
       "endMs": 25528,
+      "sentences": [
+        {
+          "text": "Selin tokmağa bir kez vurmuş,",
+          "startMs": 0,
+          "endMs": 3624,
+          "kind": "narration"
+        },
+        {
+          "text": "ses kısa çıkmış,",
+          "startMs": 4044,
+          "endMs": 6804,
+          "kind": "narration"
+        },
+        {
+          "text": "metal avucuna soğuk değmiş.",
+          "startMs": 7224,
+          "endMs": 10824,
+          "kind": "narration"
+        },
+        {
+          "text": "Kapı aralanmış,",
+          "startMs": 11644,
+          "endMs": 14332,
+          "kind": "narration"
+        },
+        {
+          "text": "Tan eşikteymiş,",
+          "startMs": 14752,
+          "endMs": 17416,
+          "kind": "narration"
+        },
+        {
+          "text": "elinde bu kez kâse yokmuş,",
+          "startMs": 17836,
+          "endMs": 21628,
+          "kind": "narration"
+        },
+        {
+          "text": "parmakları kapı kenarında.",
+          "startMs": 22048,
+          "endMs": 25528,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Selin",
@@ -157,6 +203,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -164,7 +217,27 @@
       "speaker": "selin",
       "text": "Tan, topumuz duvarın ötesine düştü. Alabilir miyiz?",
       "startMs": 26078,
-      "endMs": 34826,
+      "endMs": 34825,
+      "sentences": [
+        {
+          "text": "Tan,",
+          "startMs": 26078,
+          "endMs": 27934,
+          "kind": "dialogue"
+        },
+        {
+          "text": "topumuz duvarın ötesine düştü.",
+          "startMs": 28354,
+          "endMs": 31583,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Alabilir miyiz?",
+          "startMs": 32403,
+          "endMs": 34745,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Tan",
@@ -174,199 +247,268 @@
         },
         {
           "text": "topumuz",
-          "startMs": 28461,
-          "endMs": 28952,
+          "startMs": 28460,
+          "endMs": 28951,
           "speaker": "selin"
         },
         {
           "text": "duvarın",
-          "startMs": 28952,
-          "endMs": 29400,
+          "startMs": 28951,
+          "endMs": 29399,
           "speaker": "selin"
         },
         {
           "text": "ötesine",
-          "startMs": 29415,
-          "endMs": 29920,
+          "startMs": 29414,
+          "endMs": 29919,
           "speaker": "selin"
         },
         {
           "text": "düştü",
-          "startMs": 29920,
-          "endMs": 30411,
+          "startMs": 29919,
+          "endMs": 30410,
           "speaker": "selin"
         },
         {
           "text": "Alabilir",
-          "startMs": 32509,
-          "endMs": 33098,
+          "startMs": 32508,
+          "endMs": 33097,
           "speaker": "selin"
         },
         {
           "text": "miyiz",
-          "startMs": 33098,
-          "endMs": 33586,
+          "startMs": 33097,
+          "endMs": 33585,
           "speaker": "selin"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "tan",
       "text": "Bekle, bakayım.",
-      "startMs": 35376,
-      "endMs": 39868,
+      "startMs": 35375,
+      "endMs": 39866,
+      "sentences": [
+        {
+          "text": "Bekle,",
+          "startMs": 35375,
+          "endMs": 37376,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bakayım.",
+          "startMs": 37796,
+          "endMs": 39866,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bekle",
-          "startMs": 35476,
-          "endMs": 36172,
+          "startMs": 35475,
+          "endMs": 36170,
           "speaker": "tan"
         },
         {
           "text": "bakayım",
-          "startMs": 37899,
-          "endMs": 38663,
+          "startMs": 37896,
+          "endMs": 38660,
           "speaker": "tan"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 16.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Tan bahçelerine dönmüş, adımları toprakta duyulmuş. Selin ve Eren eşiğin dışında beklemiş, tokmak sakin kalmış, bir asma yaprağı duvarın üstünden sarkıyormuş.",
-      "startMs": 40418,
-      "endMs": 61674,
+      "startMs": 40416,
+      "endMs": 61672,
+      "sentences": [
+        {
+          "text": "Tan bahçelerine dönmüş,",
+          "startMs": 40416,
+          "endMs": 43752,
+          "kind": "narration"
+        },
+        {
+          "text": "adımları toprakta duyulmuş.",
+          "startMs": 44172,
+          "endMs": 47724,
+          "kind": "narration"
+        },
+        {
+          "text": "Selin ve Eren eşiğin dışında beklemiş,",
+          "startMs": 48544,
+          "endMs": 52672,
+          "kind": "narration"
+        },
+        {
+          "text": "tokmak sakin kalmış,",
+          "startMs": 53092,
+          "endMs": 56260,
+          "kind": "narration"
+        },
+        {
+          "text": "bir asma yaprağı duvarın üstünden sarkıyormuş.",
+          "startMs": 56680,
+          "endMs": 61672,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Tan",
-          "startMs": 40526,
-          "endMs": 40806,
+          "startMs": 40524,
+          "endMs": 40804,
           "speaker": "narrator"
         },
         {
           "text": "bahçelerine",
-          "startMs": 41012,
-          "endMs": 41762,
+          "startMs": 41010,
+          "endMs": 41760,
           "speaker": "narrator"
         },
         {
           "text": "dönmüş",
-          "startMs": 41762,
-          "endMs": 42350,
+          "startMs": 41760,
+          "endMs": 42348,
           "speaker": "narrator"
         },
         {
           "text": "adımları",
-          "startMs": 44282,
-          "endMs": 45062,
+          "startMs": 44280,
+          "endMs": 45060,
           "speaker": "narrator"
         },
         {
           "text": "toprakta",
-          "startMs": 45062,
-          "endMs": 45709,
+          "startMs": 45060,
+          "endMs": 45707,
           "speaker": "narrator"
         },
         {
           "text": "duyulmuş",
-          "startMs": 45709,
-          "endMs": 46356,
+          "startMs": 45707,
+          "endMs": 46354,
           "speaker": "narrator"
         },
         {
           "text": "Selin",
-          "startMs": 48654,
-          "endMs": 49184,
+          "startMs": 48652,
+          "endMs": 49182,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 49184,
-          "endMs": 49316,
+          "startMs": 49182,
+          "endMs": 49314,
           "speaker": "narrator"
         },
         {
           "text": "Eren",
-          "startMs": 49316,
-          "endMs": 49743,
+          "startMs": 49314,
+          "endMs": 49741,
           "speaker": "narrator"
         },
         {
           "text": "eşiğin",
-          "startMs": 49743,
-          "endMs": 50095,
+          "startMs": 49741,
+          "endMs": 50093,
           "speaker": "narrator"
         },
         {
           "text": "dışında",
-          "startMs": 50096,
-          "endMs": 50551,
+          "startMs": 50094,
+          "endMs": 50549,
           "speaker": "narrator"
         },
         {
           "text": "beklemiş",
-          "startMs": 50551,
-          "endMs": 51272,
+          "startMs": 50549,
+          "endMs": 51270,
           "speaker": "narrator"
         },
         {
           "text": "tokmak",
-          "startMs": 53202,
-          "endMs": 53746,
+          "startMs": 53200,
+          "endMs": 53744,
           "speaker": "narrator"
         },
         {
           "text": "sakin",
-          "startMs": 53746,
-          "endMs": 54246,
+          "startMs": 53744,
+          "endMs": 54244,
           "speaker": "narrator"
         },
         {
           "text": "kalmış",
-          "startMs": 54261,
-          "endMs": 54893,
+          "startMs": 54259,
+          "endMs": 54891,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 56790,
-          "endMs": 57187,
+          "startMs": 56788,
+          "endMs": 57185,
           "speaker": "narrator"
         },
         {
           "text": "asma",
-          "startMs": 57379,
-          "endMs": 57776,
+          "startMs": 57377,
+          "endMs": 57774,
           "speaker": "narrator"
         },
         {
           "text": "yaprağı",
-          "startMs": 57776,
-          "endMs": 58276,
+          "startMs": 57774,
+          "endMs": 58274,
           "speaker": "narrator"
         },
         {
           "text": "duvarın",
-          "startMs": 58276,
-          "endMs": 58761,
+          "startMs": 58274,
+          "endMs": 58759,
           "speaker": "narrator"
         },
         {
           "text": "üstünden",
-          "startMs": 58761,
-          "endMs": 59320,
+          "startMs": 58759,
+          "endMs": 59318,
           "speaker": "narrator"
         },
         {
           "text": "sarkıyormuş",
-          "startMs": 59320,
-          "endMs": 60276,
+          "startMs": 59318,
+          "endMs": 60274,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

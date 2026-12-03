@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Banu isimlerin arasına kendi adını yazmadı. Mektubu hazırlayanların yeri en altta küçücük kaldı.",
       "startMs": 0,
       "endMs": 10756,
+      "sentences": [
+        {
+          "text": "Banu isimlerin arasına kendi adını yazmadı.",
+          "startMs": 0,
+          "endMs": 4704,
+          "kind": "narration"
+        },
+        {
+          "text": "Mektubu hazırlayanların yeri en altta küçücük kaldı.",
+          "startMs": 5524,
+          "endMs": 10756,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Banu",
@@ -91,6 +107,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -99,6 +122,14 @@
       "text": "Böylesi daha doğru.",
       "startMs": 11306,
       "endMs": 13942,
+      "sentences": [
+        {
+          "text": "Böylesi daha doğru.",
+          "startMs": 11306,
+          "endMs": 13942,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Böylesi",
@@ -119,6 +150,14 @@
           "speaker": "banu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.62
+      },
       "emotion": null,
       "kind": "dialogue"
     }

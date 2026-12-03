@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Elif anlatmaya çalışmış: duvardaki kollu gölge, dolaptaki tıkırtı, köşelerdeki karanlık… Kelimeler ağzından karmakarışık dökülmüş.",
       "startMs": 0,
       "endMs": 20420,
+      "sentences": [
+        {
+          "text": "Elif anlatmaya çalışmış:",
+          "startMs": 0,
+          "endMs": 3672,
+          "kind": "narration"
+        },
+        {
+          "text": "duvardaki kollu gölge,",
+          "startMs": 4192,
+          "endMs": 7552,
+          "kind": "narration"
+        },
+        {
+          "text": "dolaptaki tıkırtı,",
+          "startMs": 7972,
+          "endMs": 10996,
+          "kind": "narration"
+        },
+        {
+          "text": "köşelerdeki karanlık…",
+          "startMs": 11416,
+          "endMs": 14704,
+          "kind": "narration"
+        },
+        {
+          "text": "Kelimeler ağzından karmakarışık dökülmüş.",
+          "startMs": 16004,
+          "endMs": 20420,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -97,6 +131,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -105,6 +146,20 @@
       "text": "Annesi hiç acele etmeden dinlemiş, sonra yumuşacık konuşmuş.",
       "startMs": 20660,
       "endMs": 28688,
+      "sentences": [
+        {
+          "text": "Annesi hiç acele etmeden dinlemiş,",
+          "startMs": 20660,
+          "endMs": 24812,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra yumuşacık konuşmuş.",
+          "startMs": 25232,
+          "endMs": 28688,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Annesi",
@@ -155,6 +210,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -163,6 +225,50 @@
       "text": "Korku büyüyünce her şey kocaman görünür. Bir fare bile aslan gibi durur. Ama biz onu küçültebiliriz. Birlikte. Bakarak, nefes alarak… ve dua ederek.",
       "startMs": 29238,
       "endMs": 54266,
+      "sentences": [
+        {
+          "text": "Korku büyüyünce her şey kocaman görünür.",
+          "startMs": 29238,
+          "endMs": 33294,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bir fare bile aslan gibi durur.",
+          "startMs": 34114,
+          "endMs": 37714,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ama biz onu küçültebiliriz.",
+          "startMs": 38534,
+          "endMs": 41774,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Birlikte.",
+          "startMs": 42594,
+          "endMs": 44586,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bakarak,",
+          "startMs": 45406,
+          "endMs": 47398,
+          "kind": "dialogue"
+        },
+        {
+          "text": "nefes alarak…",
+          "startMs": 47818,
+          "endMs": 50290,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ve dua ederek.",
+          "startMs": 51590,
+          "endMs": 54206,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Korku",
@@ -303,6 +409,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -311,6 +424,14 @@
       "text": "Elif bir fareyi aslan kılığında hayal etmiş ve dudaklarının kenarı istemeden kıpırdamış.",
       "startMs": 54816,
       "endMs": 62400,
+      "sentences": [
+        {
+          "text": "Elif bir fareyi aslan kılığında hayal etmiş ve dudaklarının kenarı istemeden kıpırdamış.",
+          "startMs": 54816,
+          "endMs": 62400,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -385,6 +506,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

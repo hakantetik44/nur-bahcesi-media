@@ -1,9 +1,11 @@
 {
   "pageNumber": 11,
-  "durationMs": 95016,
+  "durationMs": 95064,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Elif'in gözleri yavaş yavaş ağırlaşırken ninesi ellerini açmış. Lambanın ışığında ninesinin kırışık ellerini görmek, Elif'e nedense çok güven vermiş.",
       "startMs": 0,
       "endMs": 16168,
+      "sentences": [
+        {
+          "text": "Elif'in gözleri yavaş yavaş ağırlaşırken ninesi ellerini açmış.",
+          "startMs": 0,
+          "endMs": 5880,
+          "kind": "narration"
+        },
+        {
+          "text": "Lambanın ışığında ninesinin kırışık ellerini görmek,",
+          "startMs": 6700,
+          "endMs": 11812,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif'e nedense çok güven vermiş.",
+          "startMs": 12232,
+          "endMs": 16168,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif'in",
@@ -127,6 +149,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -135,6 +164,32 @@
       "text": "Şimdi sana Kur'an'dan bir sabır duası öğreteyim. Ben söyleyeyim, sen dinle: Rabbenâ efrig ‘aleynâ sabran ve teveffenâ müslimîn.",
       "startMs": 16718,
       "endMs": 33010,
+      "sentences": [
+        {
+          "text": "Şimdi sana Kur'an'dan bir sabır duası öğreteyim.",
+          "startMs": 16718,
+          "endMs": 21614,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ben söyleyeyim,",
+          "startMs": 22494,
+          "endMs": 24990,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sen dinle:",
+          "startMs": 25410,
+          "endMs": 27642,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Rabbenâ efrig ‘aleynâ sabran ve teveffenâ müslimîn.",
+          "startMs": 28162,
+          "endMs": 33010,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Şimdi",
@@ -245,6 +300,13 @@
           "speaker": "nine"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "elder_female",
+      "voiceSettings": {
+        "rate": "-16%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -252,7 +314,27 @@
       "speaker": "elif",
       "text": "Sabır yağdır mı demek, Ninecim? Yağmur gibi mi?",
       "startMs": 33560,
-      "endMs": 41807,
+      "endMs": 41833,
+      "sentences": [
+        {
+          "text": "Sabır yağdır mı demek,",
+          "startMs": 33560,
+          "endMs": 36243,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ninecim?",
+          "startMs": 36723,
+          "endMs": 38615,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yağmur gibi mi?",
+          "startMs": 39455,
+          "endMs": 41753,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Sabır",
@@ -280,399 +362,509 @@
         },
         {
           "text": "Ninecim",
-          "startMs": 36824,
-          "endMs": 37430,
+          "startMs": 36826,
+          "endMs": 37440,
           "speaker": "elif"
         },
         {
           "text": "Yağmur",
-          "startMs": 39532,
-          "endMs": 40040,
+          "startMs": 39558,
+          "endMs": 40066,
           "speaker": "elif"
         },
         {
           "text": "gibi",
-          "startMs": 40040,
-          "endMs": 40364,
+          "startMs": 40066,
+          "endMs": 40390,
           "speaker": "elif"
         },
         {
           "text": "mi",
-          "startMs": 40364,
-          "endMs": 40575,
+          "startMs": 40390,
+          "endMs": 40601,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "nine",
       "text": "Evet, kalbe yağmur gibi. Kuru toprağı yumuşatan bir yağmur.",
-      "startMs": 42357,
-      "endMs": 51925,
+      "startMs": 42383,
+      "endMs": 51951,
+      "sentences": [
+        {
+          "text": "Evet,",
+          "startMs": 42383,
+          "endMs": 44255,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kalbe yağmur gibi.",
+          "startMs": 44675,
+          "endMs": 47483,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Kuru toprağı yumuşatan bir yağmur.",
+          "startMs": 48303,
+          "endMs": 51951,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Evet",
-          "startMs": 42466,
-          "endMs": 42898,
+          "startMs": 42492,
+          "endMs": 42924,
           "speaker": "nine"
         },
         {
           "text": "kalbe",
-          "startMs": 44758,
-          "endMs": 45249,
+          "startMs": 44784,
+          "endMs": 45275,
           "speaker": "nine"
         },
         {
           "text": "yağmur",
-          "startMs": 45249,
-          "endMs": 45800,
+          "startMs": 45275,
+          "endMs": 45826,
           "speaker": "nine"
         },
         {
           "text": "gibi",
-          "startMs": 45800,
-          "endMs": 46201,
+          "startMs": 45826,
+          "endMs": 46227,
           "speaker": "nine"
         },
         {
           "text": "Kuru",
-          "startMs": 48386,
-          "endMs": 48654,
+          "startMs": 48412,
+          "endMs": 48680,
           "speaker": "nine"
         },
         {
           "text": "toprağı",
-          "startMs": 48654,
-          "endMs": 49249,
+          "startMs": 48680,
+          "endMs": 49275,
           "speaker": "nine"
         },
         {
           "text": "yumuşatan",
-          "startMs": 49249,
-          "endMs": 49934,
+          "startMs": 49275,
+          "endMs": 49960,
           "speaker": "nine"
         },
         {
           "text": "bir",
-          "startMs": 49934,
-          "endMs": 50127,
+          "startMs": 49960,
+          "endMs": 50153,
           "speaker": "nine"
         },
         {
           "text": "yağmur",
-          "startMs": 50127,
-          "endMs": 50678,
+          "startMs": 50153,
+          "endMs": 50704,
           "speaker": "nine"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "elder_female",
+      "voiceSettings": {
+        "rate": "-16%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Elif ellerini açık tutmuş bir süre. Korku tamamen gitmemiş ama yanına sabır oturmuş. İki misafir varmış artık odada. Ve Elif'in hissine göre sabır, yavaş yavaş ev sahibi olmaya başlıyormuş.",
-      "startMs": 52475,
-      "endMs": 77147,
+      "startMs": 52501,
+      "endMs": 77173,
+      "sentences": [
+        {
+          "text": "Elif ellerini açık tutmuş bir süre.",
+          "startMs": 52501,
+          "endMs": 56557,
+          "kind": "narration"
+        },
+        {
+          "text": "Korku tamamen gitmemiş ama yanına sabır oturmuş.",
+          "startMs": 57377,
+          "endMs": 62537,
+          "kind": "narration"
+        },
+        {
+          "text": "İki misafir varmış artık odada.",
+          "startMs": 63417,
+          "endMs": 67329,
+          "kind": "narration"
+        },
+        {
+          "text": "Ve Elif'in hissine göre sabır,",
+          "startMs": 68149,
+          "endMs": 71869,
+          "kind": "narration"
+        },
+        {
+          "text": "yavaş yavaş ev sahibi olmaya başlıyormuş.",
+          "startMs": 72349,
+          "endMs": 77173,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
-          "startMs": 52583,
-          "endMs": 53201,
+          "startMs": 52609,
+          "endMs": 53227,
           "speaker": "narrator"
         },
         {
           "text": "ellerini",
-          "startMs": 53201,
-          "endMs": 53701,
+          "startMs": 53227,
+          "endMs": 53727,
           "speaker": "narrator"
         },
         {
           "text": "açık",
-          "startMs": 53701,
-          "endMs": 54098,
+          "startMs": 53727,
+          "endMs": 54124,
           "speaker": "narrator"
         },
         {
           "text": "tutmuş",
-          "startMs": 54098,
-          "endMs": 54554,
+          "startMs": 54124,
+          "endMs": 54580,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 54554,
-          "endMs": 54774,
+          "startMs": 54580,
+          "endMs": 54800,
           "speaker": "narrator"
         },
         {
           "text": "süre",
-          "startMs": 54775,
-          "endMs": 55172,
+          "startMs": 54801,
+          "endMs": 55198,
           "speaker": "narrator"
         },
         {
           "text": "Korku",
-          "startMs": 57461,
-          "endMs": 58010,
+          "startMs": 57487,
+          "endMs": 58036,
           "speaker": "narrator"
         },
         {
           "text": "tamamen",
-          "startMs": 58010,
-          "endMs": 58666,
+          "startMs": 58036,
+          "endMs": 58692,
           "speaker": "narrator"
         },
         {
           "text": "gitmemiş",
-          "startMs": 58681,
-          "endMs": 59382,
+          "startMs": 58707,
+          "endMs": 59408,
           "speaker": "narrator"
         },
         {
           "text": "ama",
-          "startMs": 59428,
-          "endMs": 59687,
+          "startMs": 59454,
+          "endMs": 59713,
           "speaker": "narrator"
         },
         {
           "text": "yanına",
-          "startMs": 59687,
-          "endMs": 60068,
+          "startMs": 59713,
+          "endMs": 60094,
           "speaker": "narrator"
         },
         {
           "text": "sabır",
-          "startMs": 60068,
-          "endMs": 60449,
+          "startMs": 60094,
+          "endMs": 60475,
           "speaker": "narrator"
         },
         {
           "text": "oturmuş",
-          "startMs": 60449,
-          "endMs": 61059,
+          "startMs": 60475,
+          "endMs": 61085,
           "speaker": "narrator"
         },
         {
           "text": "İki",
-          "startMs": 63499,
-          "endMs": 63690,
+          "startMs": 63525,
+          "endMs": 63716,
           "speaker": "narrator"
         },
         {
           "text": "misafir",
-          "startMs": 63941,
-          "endMs": 64602,
+          "startMs": 63967,
+          "endMs": 64628,
           "speaker": "narrator"
         },
         {
           "text": "varmış",
-          "startMs": 64602,
-          "endMs": 65102,
+          "startMs": 64628,
+          "endMs": 65128,
           "speaker": "narrator"
         },
         {
           "text": "artık",
-          "startMs": 65102,
-          "endMs": 65485,
+          "startMs": 65128,
+          "endMs": 65511,
           "speaker": "narrator"
         },
         {
           "text": "odada",
-          "startMs": 65485,
-          "endMs": 65941,
+          "startMs": 65511,
+          "endMs": 65967,
           "speaker": "narrator"
         },
         {
           "text": "Ve",
-          "startMs": 68233,
-          "endMs": 68493,
+          "startMs": 68259,
+          "endMs": 68519,
           "speaker": "narrator"
         },
         {
           "text": "Elif'in",
-          "startMs": 68569,
-          "endMs": 69102,
+          "startMs": 68595,
+          "endMs": 69128,
           "speaker": "narrator"
         },
         {
           "text": "hissine",
-          "startMs": 69102,
-          "endMs": 69621,
+          "startMs": 69128,
+          "endMs": 69647,
           "speaker": "narrator"
         },
         {
           "text": "göre",
-          "startMs": 69621,
-          "endMs": 69926,
+          "startMs": 69647,
+          "endMs": 69952,
           "speaker": "narrator"
         },
         {
           "text": "sabır",
-          "startMs": 69926,
-          "endMs": 70383,
+          "startMs": 69952,
+          "endMs": 70409,
           "speaker": "narrator"
         },
         {
           "text": "yavaş",
-          "startMs": 72431,
-          "endMs": 73137,
+          "startMs": 72457,
+          "endMs": 73163,
           "speaker": "narrator"
         },
         {
           "text": "yavaş",
-          "startMs": 73137,
-          "endMs": 73578,
+          "startMs": 73163,
+          "endMs": 73604,
           "speaker": "narrator"
         },
         {
           "text": "ev",
-          "startMs": 73623,
-          "endMs": 73814,
+          "startMs": 73649,
+          "endMs": 73840,
           "speaker": "narrator"
         },
         {
           "text": "sahibi",
-          "startMs": 73814,
-          "endMs": 74358,
+          "startMs": 73840,
+          "endMs": 74384,
           "speaker": "narrator"
         },
         {
           "text": "olmaya",
-          "startMs": 74358,
-          "endMs": 74814,
+          "startMs": 74384,
+          "endMs": 74840,
           "speaker": "narrator"
         },
         {
           "text": "başlıyormuş",
-          "startMs": 74814,
-          "endMs": 75755,
+          "startMs": 74840,
+          "endMs": 75781,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Rabbenâ efrig ‘aleynâ sabran ve teveffenâ müslimîn",
-      "startMs": 78347,
-      "endMs": 84083,
+      "startMs": 78373,
+      "endMs": 84109,
+      "sentences": [
+        {
+          "text": "Rabbenâ efrig ‘aleynâ sabran ve teveffenâ müslimîn",
+          "startMs": 78373,
+          "endMs": 84109,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Rabbenâ",
-          "startMs": 78459,
-          "endMs": 79272,
+          "startMs": 78485,
+          "endMs": 79298,
           "speaker": "narrator"
         },
         {
           "text": "efrig",
-          "startMs": 79272,
-          "endMs": 79803,
+          "startMs": 79298,
+          "endMs": 79829,
           "speaker": "narrator"
         },
         {
           "text": "aleynâ",
-          "startMs": 79990,
-          "endMs": 80475,
+          "startMs": 80016,
+          "endMs": 80501,
           "speaker": "narrator"
         },
         {
           "text": "sabran",
-          "startMs": 80475,
-          "endMs": 81115,
+          "startMs": 80501,
+          "endMs": 81141,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 81115,
-          "endMs": 81256,
+          "startMs": 81141,
+          "endMs": 81282,
           "speaker": "narrator"
         },
         {
           "text": "teveffenâ",
-          "startMs": 81272,
-          "endMs": 81975,
+          "startMs": 81298,
+          "endMs": 82001,
           "speaker": "narrator"
         },
         {
           "text": "müslimîn",
-          "startMs": 81975,
-          "endMs": 82662,
+          "startMs": 82001,
+          "endMs": 82688,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
     {
       "speaker": "narrator",
       "text": "Rabbimiz! Üzerimize sabır yağdır ve bizi müslüman olarak vefat ettir.",
-      "startMs": 85283,
-      "endMs": 94967,
+      "startMs": 85309,
+      "endMs": 94993,
+      "sentences": [
+        {
+          "text": "Rabbimiz!",
+          "startMs": 85309,
+          "endMs": 87685,
+          "kind": "narration"
+        },
+        {
+          "text": "Üzerimize sabır yağdır ve bizi müslüman olarak vefat ettir.",
+          "startMs": 88405,
+          "endMs": 94933,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Rabbimiz",
-          "startMs": 85395,
-          "endMs": 86333,
+          "startMs": 85421,
+          "endMs": 86359,
           "speaker": "narrator"
         },
         {
           "text": "Üzerimize",
-          "startMs": 88494,
-          "endMs": 89596,
+          "startMs": 88520,
+          "endMs": 89622,
           "speaker": "narrator"
         },
         {
           "text": "sabır",
-          "startMs": 89596,
-          "endMs": 90057,
+          "startMs": 89622,
+          "endMs": 90083,
           "speaker": "narrator"
         },
         {
           "text": "yağdır",
-          "startMs": 90057,
-          "endMs": 90616,
+          "startMs": 90083,
+          "endMs": 90642,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 90731,
-          "endMs": 90912,
+          "startMs": 90757,
+          "endMs": 90938,
           "speaker": "narrator"
         },
         {
           "text": "bizi",
-          "startMs": 90929,
-          "endMs": 91323,
+          "startMs": 90955,
+          "endMs": 91349,
           "speaker": "narrator"
         },
         {
           "text": "müslüman",
-          "startMs": 91323,
-          "endMs": 91948,
+          "startMs": 91349,
+          "endMs": 91974,
           "speaker": "narrator"
         },
         {
           "text": "olarak",
-          "startMs": 91948,
-          "endMs": 92376,
+          "startMs": 91974,
+          "endMs": 92402,
           "speaker": "narrator"
         },
         {
           "text": "vefat",
-          "startMs": 92376,
-          "endMs": 92869,
+          "startMs": 92402,
+          "endMs": 92895,
           "speaker": "narrator"
         },
         {
           "text": "ettir",
-          "startMs": 92869,
-          "endMs": 93379,
+          "startMs": 92895,
+          "endMs": 93405,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

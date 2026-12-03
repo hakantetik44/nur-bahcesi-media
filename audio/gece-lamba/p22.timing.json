@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,14 @@
       "text": "Beşinci soruya gelince Elif'in içi bir anda.",
       "startMs": 0,
       "endMs": 4512,
+      "sentences": [
+        {
+          "text": "Beşinci soruya gelince Elif'in içi bir anda.",
+          "startMs": 0,
+          "endMs": 4512,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Beşinci",
@@ -55,6 +65,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -62,7 +79,15 @@
       "speaker": "elif",
       "text": "Kaç!",
       "startMs": 5062,
-      "endMs": 6889,
+      "endMs": 6890,
+      "sentences": [
+        {
+          "text": "Kaç!",
+          "startMs": 5062,
+          "endMs": 6890,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kaç",
@@ -71,442 +96,629 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Bağırmış. Soru çok zormuş. Okudukça kelimeler kâğıdın üstünde dans ediyormuş sanki.",
-      "startMs": 7439,
-      "endMs": 21823,
+      "startMs": 7440,
+      "endMs": 21824,
+      "sentences": [
+        {
+          "text": "Bağırmış.",
+          "startMs": 7440,
+          "endMs": 10104,
+          "kind": "narration"
+        },
+        {
+          "text": "Soru çok zormuş.",
+          "startMs": 11284,
+          "endMs": 14332,
+          "kind": "narration"
+        },
+        {
+          "text": "Okudukça kelimeler kâğıdın üstünde dans ediyormuş sanki.",
+          "startMs": 15512,
+          "endMs": 21464,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bağırmış",
-          "startMs": 7553,
-          "endMs": 8674,
+          "startMs": 7554,
+          "endMs": 8675,
           "speaker": "narrator"
         },
         {
           "text": "Soru",
-          "startMs": 11397,
-          "endMs": 11877,
+          "startMs": 11398,
+          "endMs": 11878,
           "speaker": "narrator"
         },
         {
           "text": "çok",
-          "startMs": 11877,
-          "endMs": 12214,
+          "startMs": 11878,
+          "endMs": 12215,
           "speaker": "narrator"
         },
         {
           "text": "zormuş",
-          "startMs": 12214,
-          "endMs": 12871,
+          "startMs": 12215,
+          "endMs": 12872,
           "speaker": "narrator"
         },
         {
           "text": "Okudukça",
-          "startMs": 15625,
-          "endMs": 16602,
+          "startMs": 15626,
+          "endMs": 16603,
           "speaker": "narrator"
         },
         {
           "text": "kelimeler",
-          "startMs": 16602,
-          "endMs": 17323,
+          "startMs": 16603,
+          "endMs": 17324,
           "speaker": "narrator"
         },
         {
           "text": "kâğıdın",
-          "startMs": 17323,
-          "endMs": 17836,
+          "startMs": 17324,
+          "endMs": 17837,
           "speaker": "narrator"
         },
         {
           "text": "üstünde",
-          "startMs": 17836,
-          "endMs": 18365,
+          "startMs": 17837,
+          "endMs": 18366,
           "speaker": "narrator"
         },
         {
           "text": "dans",
-          "startMs": 18365,
-          "endMs": 18782,
+          "startMs": 18366,
+          "endMs": 18783,
           "speaker": "narrator"
         },
         {
           "text": "ediyormuş",
-          "startMs": 18782,
-          "endMs": 19359,
+          "startMs": 18783,
+          "endMs": 19360,
           "speaker": "narrator"
         },
         {
           "text": "sanki",
-          "startMs": 19359,
-          "endMs": 19984,
+          "startMs": 19360,
+          "endMs": 19985,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "suspense",
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Elif kalemini bırakıp gözlerini kapatmış. Mağarayı hatırlamış: korkmuşlardı ama kaçmamışlardı. \"Dur. Sabret. Düşün,\" demiş içinden. Sonra içinden.",
-      "startMs": 22063,
-      "endMs": 48115,
+      "startMs": 22064,
+      "endMs": 48116,
+      "sentences": [
+        {
+          "text": "Elif kalemini bırakıp gözlerini kapatmış.",
+          "startMs": 22064,
+          "endMs": 26432,
+          "kind": "narration"
+        },
+        {
+          "text": "Mağarayı hatırlamış:",
+          "startMs": 27252,
+          "endMs": 30444,
+          "kind": "narration"
+        },
+        {
+          "text": "korkmuşlardı ama kaçmamışlardı.",
+          "startMs": 30964,
+          "endMs": 34948,
+          "kind": "narration"
+        },
+        {
+          "text": "\"Dur.",
+          "startMs": 35768,
+          "endMs": 37640,
+          "kind": "narration"
+        },
+        {
+          "text": "Sabret.",
+          "startMs": 38460,
+          "endMs": 40596,
+          "kind": "narration"
+        },
+        {
+          "text": "Düşün,\" demiş içinden.",
+          "startMs": 41416,
+          "endMs": 44656,
+          "kind": "narration"
+        },
+        {
+          "text": "Sonra içinden.",
+          "startMs": 45476,
+          "endMs": 48116,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
-          "startMs": 22171,
-          "endMs": 22745,
+          "startMs": 22172,
+          "endMs": 22746,
           "speaker": "narrator"
         },
         {
           "text": "kalemini",
-          "startMs": 22745,
-          "endMs": 23230,
+          "startMs": 22746,
+          "endMs": 23231,
           "speaker": "narrator"
         },
         {
           "text": "bırakıp",
-          "startMs": 23230,
-          "endMs": 23671,
+          "startMs": 23231,
+          "endMs": 23672,
           "speaker": "narrator"
         },
         {
           "text": "gözlerini",
-          "startMs": 23730,
-          "endMs": 24289,
+          "startMs": 23731,
+          "endMs": 24290,
           "speaker": "narrator"
         },
         {
           "text": "kapatmış",
-          "startMs": 24289,
-          "endMs": 25068,
+          "startMs": 24290,
+          "endMs": 25069,
           "speaker": "narrator"
         },
         {
           "text": "Mağarayı",
-          "startMs": 27359,
-          "endMs": 28124,
+          "startMs": 27360,
+          "endMs": 28125,
           "speaker": "narrator"
         },
         {
           "text": "hatırlamış",
-          "startMs": 28124,
-          "endMs": 28992,
+          "startMs": 28125,
+          "endMs": 28993,
           "speaker": "narrator"
         },
         {
           "text": "korkmuşlardı",
-          "startMs": 31071,
-          "endMs": 32145,
+          "startMs": 31072,
+          "endMs": 32146,
           "speaker": "narrator"
         },
         {
           "text": "ama",
-          "startMs": 32145,
-          "endMs": 32424,
+          "startMs": 32146,
+          "endMs": 32425,
           "speaker": "narrator"
         },
         {
           "text": "kaçmamışlardı",
-          "startMs": 32424,
-          "endMs": 33571,
+          "startMs": 32425,
+          "endMs": 33572,
           "speaker": "narrator"
         },
         {
           "text": "Dur",
-          "startMs": 35875,
-          "endMs": 36199,
+          "startMs": 35876,
+          "endMs": 36200,
           "speaker": "narrator"
         },
         {
           "text": "Sabret",
-          "startMs": 38567,
-          "endMs": 39288,
+          "startMs": 38568,
+          "endMs": 39289,
           "speaker": "narrator"
         },
         {
           "text": "Düşün",
-          "startMs": 41523,
-          "endMs": 42273,
+          "startMs": 41524,
+          "endMs": 42274,
           "speaker": "narrator"
         },
         {
           "text": "demiş",
-          "startMs": 42406,
-          "endMs": 42832,
+          "startMs": 42407,
+          "endMs": 42833,
           "speaker": "narrator"
         },
         {
           "text": "içinden",
-          "startMs": 42832,
-          "endMs": 43391,
+          "startMs": 42833,
+          "endMs": 43392,
           "speaker": "narrator"
         },
         {
           "text": "Sonra",
-          "startMs": 45583,
-          "endMs": 46172,
+          "startMs": 45584,
+          "endMs": 46173,
           "speaker": "narrator"
         },
         {
           "text": "içinden",
-          "startMs": 46172,
-          "endMs": 46819,
+          "startMs": 46173,
+          "endMs": 46820,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
     {
       "speaker": "elif",
       "text": "HasbünAllah,.",
-      "startMs": 48665,
-      "endMs": 50892,
+      "startMs": 48666,
+      "endMs": 50893,
+      "sentences": [
+        {
+          "text": "HasbünAllah,.",
+          "startMs": 48666,
+          "endMs": 50893,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "HasbünAllah",
-          "startMs": 48768,
-          "endMs": 49725,
+          "startMs": 48769,
+          "endMs": 49726,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Fısıldamış.",
-      "startMs": 51442,
-      "endMs": 53842,
+      "startMs": 51443,
+      "endMs": 53843,
+      "sentences": [
+        {
+          "text": "Fısıldamış.",
+          "startMs": 51443,
+          "endMs": 53843,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Fısıldamış",
-          "startMs": 51550,
-          "endMs": 52536,
+          "startMs": 51551,
+          "endMs": 52537,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Soru tam çözülmemiş belki ama panik çözülmüş. Elif yazmaya devam etmiş. Zil çaldığında yorgunmuş ama dimdikmiş.",
-      "startMs": 54082,
-      "endMs": 68610,
+      "startMs": 54083,
+      "endMs": 68611,
+      "sentences": [
+        {
+          "text": "Soru tam çözülmemiş belki ama panik çözülmüş.",
+          "startMs": 54083,
+          "endMs": 58907,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif yazmaya devam etmiş.",
+          "startMs": 59727,
+          "endMs": 63279,
+          "kind": "narration"
+        },
+        {
+          "text": "Zil çaldığında yorgunmuş ama dimdikmiş.",
+          "startMs": 64099,
+          "endMs": 68611,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Soru",
-          "startMs": 54190,
-          "endMs": 54617,
+          "startMs": 54191,
+          "endMs": 54618,
           "speaker": "narrator"
         },
         {
           "text": "tam",
-          "startMs": 54632,
-          "endMs": 54940,
+          "startMs": 54633,
+          "endMs": 54941,
           "speaker": "narrator"
         },
         {
           "text": "çözülmemiş",
-          "startMs": 54940,
-          "endMs": 55734,
+          "startMs": 54941,
+          "endMs": 55735,
           "speaker": "narrator"
         },
         {
           "text": "belki",
-          "startMs": 55734,
-          "endMs": 56190,
+          "startMs": 55735,
+          "endMs": 56191,
           "speaker": "narrator"
         },
         {
           "text": "ama",
-          "startMs": 56190,
-          "endMs": 56470,
+          "startMs": 56191,
+          "endMs": 56471,
           "speaker": "narrator"
         },
         {
           "text": "panik",
-          "startMs": 56484,
-          "endMs": 56823,
+          "startMs": 56485,
+          "endMs": 56824,
           "speaker": "narrator"
         },
         {
           "text": "çözülmüş",
-          "startMs": 56823,
-          "endMs": 57543,
+          "startMs": 56824,
+          "endMs": 57544,
           "speaker": "narrator"
         },
         {
           "text": "Elif",
-          "startMs": 59834,
-          "endMs": 60467,
+          "startMs": 59835,
+          "endMs": 60468,
           "speaker": "narrator"
         },
         {
           "text": "yazmaya",
-          "startMs": 60467,
-          "endMs": 61025,
+          "startMs": 60468,
+          "endMs": 61026,
           "speaker": "narrator"
         },
         {
           "text": "devam",
-          "startMs": 61026,
-          "endMs": 61481,
+          "startMs": 61027,
+          "endMs": 61482,
           "speaker": "narrator"
         },
         {
           "text": "etmiş",
-          "startMs": 61481,
-          "endMs": 61981,
+          "startMs": 61482,
+          "endMs": 61982,
           "speaker": "narrator"
         },
         {
           "text": "Zil",
-          "startMs": 64206,
-          "endMs": 64530,
+          "startMs": 64207,
+          "endMs": 64531,
           "speaker": "narrator"
         },
         {
           "text": "çaldığında",
-          "startMs": 64809,
-          "endMs": 65500,
+          "startMs": 64810,
+          "endMs": 65501,
           "speaker": "narrator"
         },
         {
           "text": "yorgunmuş",
-          "startMs": 65500,
-          "endMs": 66236,
+          "startMs": 65501,
+          "endMs": 66237,
           "speaker": "narrator"
         },
         {
           "text": "ama",
-          "startMs": 66250,
-          "endMs": 66500,
+          "startMs": 66251,
+          "endMs": 66501,
           "speaker": "narrator"
         },
         {
           "text": "dimdikmiş",
-          "startMs": 66500,
-          "endMs": 67280,
+          "startMs": 66501,
+          "endMs": 67281,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "elif",
       "text": "Kazansam da kaybetsem de kaçmadım.",
-      "startMs": 69160,
-      "endMs": 72800,
+      "startMs": 69161,
+      "endMs": 72801,
+      "sentences": [
+        {
+          "text": "Kazansam da kaybetsem de kaçmadım.",
+          "startMs": 69161,
+          "endMs": 72801,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kazansam",
-          "startMs": 69265,
-          "endMs": 69923,
+          "startMs": 69266,
+          "endMs": 69924,
           "speaker": "elif"
         },
         {
           "text": "da",
-          "startMs": 69938,
-          "endMs": 70052,
+          "startMs": 69939,
+          "endMs": 70053,
           "speaker": "elif"
         },
         {
           "text": "kaybetsem",
-          "startMs": 70052,
-          "endMs": 70766,
+          "startMs": 70053,
+          "endMs": 70767,
           "speaker": "elif"
         },
         {
           "text": "de",
-          "startMs": 70766,
-          "endMs": 70881,
+          "startMs": 70767,
+          "endMs": 70882,
           "speaker": "elif"
         },
         {
           "text": "kaçmadım",
-          "startMs": 70895,
-          "endMs": 71539,
+          "startMs": 70896,
+          "endMs": 71540,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Bunu söylerken Elif'in yanakları kızarmış. Bu kez korkudan değil, gururdan.",
-      "startMs": 73350,
-      "endMs": 84814,
+      "startMs": 73351,
+      "endMs": 84815,
+      "sentences": [
+        {
+          "text": "Bunu söylerken Elif'in yanakları kızarmış.",
+          "startMs": 73351,
+          "endMs": 78007,
+          "kind": "narration"
+        },
+        {
+          "text": "Bu kez korkudan değil,",
+          "startMs": 78827,
+          "endMs": 82091,
+          "kind": "narration"
+        },
+        {
+          "text": "gururdan.",
+          "startMs": 82511,
+          "endMs": 84815,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bunu",
-          "startMs": 73458,
-          "endMs": 74017,
+          "startMs": 73459,
+          "endMs": 74018,
           "speaker": "narrator"
         },
         {
           "text": "söylerken",
-          "startMs": 74017,
-          "endMs": 74826,
+          "startMs": 74018,
+          "endMs": 74827,
           "speaker": "narrator"
         },
         {
           "text": "Elif'in",
-          "startMs": 74841,
-          "endMs": 75238,
+          "startMs": 74842,
+          "endMs": 75239,
           "speaker": "narrator"
         },
         {
           "text": "yanakları",
-          "startMs": 75238,
-          "endMs": 75841,
+          "startMs": 75239,
+          "endMs": 75842,
           "speaker": "narrator"
         },
         {
           "text": "kızarmış",
-          "startMs": 75841,
-          "endMs": 76635,
+          "startMs": 75842,
+          "endMs": 76636,
           "speaker": "narrator"
         },
         {
           "text": "Bu",
-          "startMs": 78934,
-          "endMs": 79111,
+          "startMs": 78935,
+          "endMs": 79112,
           "speaker": "narrator"
         },
         {
           "text": "kez",
-          "startMs": 79346,
-          "endMs": 79655,
+          "startMs": 79347,
+          "endMs": 79656,
           "speaker": "narrator"
         },
         {
           "text": "korkudan",
-          "startMs": 79670,
-          "endMs": 80317,
+          "startMs": 79671,
+          "endMs": 80318,
           "speaker": "narrator"
         },
         {
           "text": "değil",
-          "startMs": 80317,
-          "endMs": 80728,
+          "startMs": 80318,
+          "endMs": 80729,
           "speaker": "narrator"
         },
         {
           "text": "gururdan",
-          "startMs": 82618,
-          "endMs": 83515,
+          "startMs": 82619,
+          "endMs": 83516,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

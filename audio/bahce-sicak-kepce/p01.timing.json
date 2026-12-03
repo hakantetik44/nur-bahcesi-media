@@ -1,9 +1,11 @@
 {
   "pageNumber": 1,
-  "durationMs": 20280,
+  "durationMs": 20352,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Ada, mutfak masasındaki parlak kepçeyi görünce parmak uçlarıyla sapına dokundu. Kepçe, tencerenin yanında güneş gibi parlıyordu.",
       "startMs": 0,
       "endMs": 16492,
+      "sentences": [
+        {
+          "text": "Ada,",
+          "startMs": 0,
+          "endMs": 1872,
+          "kind": "narration"
+        },
+        {
+          "text": "mutfak masasındaki parlak kepçeyi görünce parmak uçlarıyla sapına dokundu.",
+          "startMs": 2292,
+          "endMs": 9012,
+          "kind": "narration"
+        },
+        {
+          "text": "Kepçe,",
+          "startMs": 9832,
+          "endMs": 11752,
+          "kind": "narration"
+        },
+        {
+          "text": "tencerenin yanında güneş gibi parlıyordu.",
+          "startMs": 12172,
+          "endMs": 16492,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ada",
@@ -109,6 +137,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -116,33 +151,49 @@
       "speaker": "ada",
       "text": "Bugün çorbayı ben dağıtayım.",
       "startMs": 17042,
-      "endMs": 20227,
+      "endMs": 20282,
+      "sentences": [
+        {
+          "text": "Bugün çorbayı ben dağıtayım.",
+          "startMs": 17042,
+          "endMs": 20282,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bugün",
-          "startMs": 17147,
-          "endMs": 17531,
+          "startMs": 17148,
+          "endMs": 17540,
           "speaker": "ada"
         },
         {
           "text": "çorbayı",
-          "startMs": 17531,
-          "endMs": 18073,
+          "startMs": 17540,
+          "endMs": 18090,
           "speaker": "ada"
         },
         {
           "text": "ben",
-          "startMs": 18073,
-          "endMs": 18344,
+          "startMs": 18090,
+          "endMs": 18366,
           "speaker": "ada"
         },
         {
           "text": "dağıtayım",
-          "startMs": 18344,
-          "endMs": 18984,
+          "startMs": 18366,
+          "endMs": 19018,
           "speaker": "ada"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

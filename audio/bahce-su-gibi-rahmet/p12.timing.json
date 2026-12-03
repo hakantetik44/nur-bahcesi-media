@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Birikintiler güneşte incelmiş, su taşların arasından toprağa kaçıyormuş. Nehir parmağını bir birikintiye değdirmiş.",
       "startMs": 0,
       "endMs": 14200,
+      "sentences": [
+        {
+          "text": "Birikintiler güneşte incelmiş,",
+          "startMs": 0,
+          "endMs": 3864,
+          "kind": "narration"
+        },
+        {
+          "text": "su taşların arasından toprağa kaçıyormuş.",
+          "startMs": 4284,
+          "endMs": 8868,
+          "kind": "narration"
+        },
+        {
+          "text": "Nehir parmağını bir birikintiye değdirmiş.",
+          "startMs": 9688,
+          "endMs": 14200,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Birikintiler",
@@ -91,6 +113,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -99,6 +128,14 @@
       "text": "Gerçekten evde kalmamış.",
       "startMs": 14750,
       "endMs": 17864,
+      "sentences": [
+        {
+          "text": "Gerçekten evde kalmamış.",
+          "startMs": 14750,
+          "endMs": 17864,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Gerçekten",
@@ -119,6 +156,14 @@
           "speaker": "nehir"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.18
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -127,6 +172,32 @@
       "text": "Nehir’in içi cız etmiş. Teknesini düşünmüş, tencereyi de düşünmüş, ikisi birden aklına gelmiş.",
       "startMs": 18414,
       "endMs": 32722,
+      "sentences": [
+        {
+          "text": "Nehir’in içi cız etmiş.",
+          "startMs": 18414,
+          "endMs": 21678,
+          "kind": "narration"
+        },
+        {
+          "text": "Teknesini düşünmüş,",
+          "startMs": 22498,
+          "endMs": 25330,
+          "kind": "narration"
+        },
+        {
+          "text": "tencereyi de düşünmüş,",
+          "startMs": 25750,
+          "endMs": 28822,
+          "kind": "narration"
+        },
+        {
+          "text": "ikisi birden aklına gelmiş.",
+          "startMs": 29242,
+          "endMs": 32722,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nehir’in",
@@ -207,6 +278,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

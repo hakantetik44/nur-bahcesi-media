@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "O gece Elif bir rüya görmüş. Rüyasında elinde küçük bir fenerle bir mağaranın girişinde duruyormuş. İçeride korku yokmuş. Yalnızca serinlik ve tatlı bir sessizlik varmış.",
       "startMs": 0,
       "endMs": 20796,
+      "sentences": [
+        {
+          "text": "O gece Elif bir rüya görmüş.",
+          "startMs": 0,
+          "endMs": 3720,
+          "kind": "narration"
+        },
+        {
+          "text": "Rüyasında elinde küçük bir fenerle bir mağaranın girişinde duruyormuş.",
+          "startMs": 4540,
+          "endMs": 10732,
+          "kind": "narration"
+        },
+        {
+          "text": "İçeride korku yokmuş.",
+          "startMs": 11552,
+          "endMs": 14768,
+          "kind": "narration"
+        },
+        {
+          "text": "Yalnızca serinlik ve tatlı bir sessizlik varmış.",
+          "startMs": 15588,
+          "endMs": 20796,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "O",
@@ -163,6 +191,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -171,6 +206,26 @@
       "text": "Mağaranın kapısında sadık bir köpeğin gölgesi yatıyormuş. Elif bir adım atmış, sonra durup fısıldamış:",
       "startMs": 21036,
       "endMs": 34324,
+      "sentences": [
+        {
+          "text": "Mağaranın kapısında sadık bir köpeğin gölgesi yatıyormuş.",
+          "startMs": 21036,
+          "endMs": 26604,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif bir adım atmış,",
+          "startMs": 27424,
+          "endMs": 30496,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra durup fısıldamış:",
+          "startMs": 30916,
+          "endMs": 34324,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Mağaranın",
@@ -257,6 +312,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -265,6 +327,20 @@
       "text": "Sabah gözlerini açtığında yüzünde kocaman bir gülümseme varmış. Ninesi mutfakta çay demliyormuş.",
       "startMs": 34564,
       "endMs": 45416,
+      "sentences": [
+        {
+          "text": "Sabah gözlerini açtığında yüzünde kocaman bir gülümseme varmış.",
+          "startMs": 34564,
+          "endMs": 40516,
+          "kind": "narration"
+        },
+        {
+          "text": "Ninesi mutfakta çay demliyormuş.",
+          "startMs": 41336,
+          "endMs": 45416,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Sabah",
@@ -339,6 +415,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -347,6 +430,20 @@
       "text": "Ninecim, rüyam tıpkı kıssa gibiydi!",
       "startMs": 45966,
       "endMs": 51367,
+      "sentences": [
+        {
+          "text": "Ninecim,",
+          "startMs": 45966,
+          "endMs": 47904,
+          "kind": "dialogue"
+        },
+        {
+          "text": "rüyam tıpkı kıssa gibiydi!",
+          "startMs": 48324,
+          "endMs": 51367,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ninecim",
@@ -379,6 +476,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -387,6 +492,20 @@
       "text": "Kalp dinleyince kıssa bazen rüyaya da gelir, kuzum.",
       "startMs": 51917,
       "endMs": 58793,
+      "sentences": [
+        {
+          "text": "Kalp dinleyince kıssa bazen rüyaya da gelir,",
+          "startMs": 51917,
+          "endMs": 56477,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 56897,
+          "endMs": 58793,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kalp",
@@ -437,6 +556,13 @@
           "speaker": "nine"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "elder_female",
+      "voiceSettings": {
+        "rate": "-16%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     }

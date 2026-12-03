@@ -1,9 +1,11 @@
 {
   "pageNumber": 2,
-  "durationMs": 66528,
+  "durationMs": 66408,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Bahçenin duvarına \"Geleneksel Koşu Günü\" yazan bir bez asılmıştı. Rüzgâr estikçe bez hışırdıyor, harfler dalgalanıyordu. Bu gün aslında iki hafta sonraydı. Bugün sadece seçme antrenmanıydı.",
       "startMs": 0,
       "endMs": 22896,
+      "sentences": [
+        {
+          "text": "Bahçenin duvarına \"Geleneksel Koşu Günü\" yazan bir bez asılmıştı.",
+          "startMs": 0,
+          "endMs": 5592,
+          "kind": "narration"
+        },
+        {
+          "text": "Rüzgâr estikçe bez hışırdıyor,",
+          "startMs": 6412,
+          "endMs": 9964,
+          "kind": "narration"
+        },
+        {
+          "text": "harfler dalgalanıyordu.",
+          "startMs": 10384,
+          "endMs": 13408,
+          "kind": "narration"
+        },
+        {
+          "text": "Bu gün aslında iki hafta sonraydı.",
+          "startMs": 14228,
+          "endMs": 18092,
+          "kind": "narration"
+        },
+        {
+          "text": "Bugün sadece seçme antrenmanıydı.",
+          "startMs": 18912,
+          "endMs": 22896,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bahçenin",
@@ -163,6 +197,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -171,6 +212,14 @@
       "text": "En yakın arkadaşı Selim yanına gelip ısınma hareketleri yapmaya başladı.",
       "startMs": 23136,
       "endMs": 29040,
+      "sentences": [
+        {
+          "text": "En yakın arkadaşı Selim yanına gelip ısınma hareketleri yapmaya başladı.",
+          "startMs": 23136,
+          "endMs": 29040,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "En",
@@ -233,6 +282,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -240,225 +296,329 @@
       "speaker": "yusuf",
       "text": "Bu yıl birinci olacağım, Selim. Göreceksin.",
       "startMs": 29590,
-      "endMs": 38150,
+      "endMs": 38034,
+      "sentences": [
+        {
+          "text": "Bu yıl birinci olacağım,",
+          "startMs": 29590,
+          "endMs": 32721,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Selim.",
+          "startMs": 33141,
+          "endMs": 34954,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Göreceksin.",
+          "startMs": 35774,
+          "endMs": 38034,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
-          "startMs": 29694,
-          "endMs": 30022,
+          "startMs": 29693,
+          "endMs": 30016,
           "speaker": "yusuf"
         },
         {
           "text": "yıl",
-          "startMs": 30121,
-          "endMs": 30348,
+          "startMs": 30114,
+          "endMs": 30338,
           "speaker": "yusuf"
         },
         {
           "text": "birinci",
-          "startMs": 30348,
-          "endMs": 30760,
+          "startMs": 30338,
+          "endMs": 30743,
           "speaker": "yusuf"
         },
         {
           "text": "olacağım",
-          "startMs": 30760,
-          "endMs": 31471,
+          "startMs": 30743,
+          "endMs": 31444,
           "speaker": "yusuf"
         },
         {
           "text": "Selim",
-          "startMs": 33289,
-          "endMs": 33825,
+          "startMs": 33243,
+          "endMs": 33771,
           "speaker": "yusuf"
         },
         {
           "text": "Göreceksin",
-          "startMs": 35948,
-          "endMs": 36940,
+          "startMs": 35875,
+          "endMs": 36848,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Selim \"İnşAllah,\" dedi, sonra ekledi.",
-      "startMs": 38700,
-      "endMs": 44736,
+      "startMs": 38584,
+      "endMs": 44620,
+      "sentences": [
+        {
+          "text": "Selim \"İnşAllah,\" dedi,",
+          "startMs": 38584,
+          "endMs": 41752,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra ekledi.",
+          "startMs": 42172,
+          "endMs": 44620,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Selim",
-          "startMs": 38808,
-          "endMs": 39264,
+          "startMs": 38692,
+          "endMs": 39148,
           "speaker": "narrator"
         },
         {
           "text": "İnşAllah",
-          "startMs": 39323,
-          "endMs": 40102,
+          "startMs": 39207,
+          "endMs": 39986,
           "speaker": "narrator"
         },
         {
           "text": "dedi",
-          "startMs": 40132,
-          "endMs": 40588,
+          "startMs": 40016,
+          "endMs": 40472,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 42396,
-          "endMs": 42852,
+          "startMs": 42280,
+          "endMs": 42736,
           "speaker": "narrator"
         },
         {
           "text": "ekledi",
-          "startMs": 42867,
-          "endMs": 43499,
+          "startMs": 42751,
+          "endMs": 43383,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
     {
       "speaker": "selim",
       "text": "Ama ya düşersen?",
-      "startMs": 45286,
-      "endMs": 48069,
+      "startMs": 45170,
+      "endMs": 47951,
+      "sentences": [
+        {
+          "text": "Ama ya düşersen?",
+          "startMs": 45170,
+          "endMs": 47871,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ama",
-          "startMs": 45388,
-          "endMs": 45764,
+          "startMs": 45272,
+          "endMs": 45648,
           "speaker": "selim"
         },
         {
           "text": "ya",
-          "startMs": 45778,
-          "endMs": 45917,
+          "startMs": 45662,
+          "endMs": 45801,
           "speaker": "selim"
         },
         {
           "text": "düşersen",
-          "startMs": 45917,
-          "endMs": 46752,
+          "startMs": 45801,
+          "endMs": 46635,
           "speaker": "selim"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 16.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Yusuf cevap vermedi. Düşmek mi? O hiç düşmezdi. Bu soruyu kalbine sokmak bile istemedi. Kapının önünde bekletti.",
-      "startMs": 48619,
-      "endMs": 66463,
+      "startMs": 48501,
+      "endMs": 66345,
+      "sentences": [
+        {
+          "text": "Yusuf cevap vermedi.",
+          "startMs": 48501,
+          "endMs": 51381,
+          "kind": "narration"
+        },
+        {
+          "text": "Düşmek mi?",
+          "startMs": 52201,
+          "endMs": 54313,
+          "kind": "narration"
+        },
+        {
+          "text": "O hiç düşmezdi.",
+          "startMs": 55153,
+          "endMs": 57769,
+          "kind": "narration"
+        },
+        {
+          "text": "Bu soruyu kalbine sokmak bile istemedi.",
+          "startMs": 58589,
+          "endMs": 62549,
+          "kind": "narration"
+        },
+        {
+          "text": "Kapının önünde bekletti.",
+          "startMs": 63369,
+          "endMs": 66345,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
-          "startMs": 48727,
-          "endMs": 49139,
+          "startMs": 48609,
+          "endMs": 49021,
           "speaker": "narrator"
         },
         {
           "text": "cevap",
-          "startMs": 49154,
-          "endMs": 49595,
+          "startMs": 49036,
+          "endMs": 49477,
           "speaker": "narrator"
         },
         {
           "text": "vermedi",
-          "startMs": 49610,
-          "endMs": 50271,
+          "startMs": 49492,
+          "endMs": 50153,
           "speaker": "narrator"
         },
         {
           "text": "Düşmek",
-          "startMs": 52427,
-          "endMs": 52942,
+          "startMs": 52309,
+          "endMs": 52824,
           "speaker": "narrator"
         },
         {
           "text": "mi",
-          "startMs": 52957,
-          "endMs": 53207,
+          "startMs": 52839,
+          "endMs": 53089,
           "speaker": "narrator"
         },
         {
           "text": "O",
-          "startMs": 55379,
-          "endMs": 55468,
+          "startMs": 55261,
+          "endMs": 55350,
           "speaker": "narrator"
         },
         {
           "text": "hiç",
-          "startMs": 55556,
-          "endMs": 55806,
+          "startMs": 55438,
+          "endMs": 55688,
           "speaker": "narrator"
         },
         {
           "text": "düşmezdi",
-          "startMs": 55865,
-          "endMs": 56659,
+          "startMs": 55747,
+          "endMs": 56541,
           "speaker": "narrator"
         },
         {
           "text": "Bu",
-          "startMs": 58815,
-          "endMs": 58992,
+          "startMs": 58697,
+          "endMs": 58874,
           "speaker": "narrator"
         },
         {
           "text": "soruyu",
-          "startMs": 58992,
-          "endMs": 59404,
+          "startMs": 58874,
+          "endMs": 59286,
           "speaker": "narrator"
         },
         {
           "text": "kalbine",
-          "startMs": 59404,
-          "endMs": 59948,
+          "startMs": 59286,
+          "endMs": 59830,
           "speaker": "narrator"
         },
         {
           "text": "sokmak",
-          "startMs": 59948,
-          "endMs": 60418,
+          "startMs": 59830,
+          "endMs": 60300,
           "speaker": "narrator"
         },
         {
           "text": "bile",
-          "startMs": 60433,
-          "endMs": 60712,
+          "startMs": 60315,
+          "endMs": 60594,
           "speaker": "narrator"
         },
         {
           "text": "istemedi",
-          "startMs": 60712,
-          "endMs": 61418,
+          "startMs": 60594,
+          "endMs": 61300,
           "speaker": "narrator"
         },
         {
           "text": "Kapının",
-          "startMs": 63595,
-          "endMs": 64051,
+          "startMs": 63477,
+          "endMs": 63933,
           "speaker": "narrator"
         },
         {
           "text": "önünde",
-          "startMs": 64081,
-          "endMs": 64522,
+          "startMs": 63963,
+          "endMs": 64404,
           "speaker": "narrator"
         },
         {
           "text": "bekletti",
-          "startMs": 64522,
-          "endMs": 65228,
+          "startMs": 64404,
+          "endMs": 65110,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

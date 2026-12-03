@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Öğretmen, sınıfın kütüphanesine yardım eden görevliler için mektup hazırlamalarını söylemişti. Başak kâğıtları sıraya dizdi.",
       "startMs": 0,
       "endMs": 14560,
+      "sentences": [
+        {
+          "text": "Öğretmen,",
+          "startMs": 0,
+          "endMs": 2328,
+          "kind": "narration"
+        },
+        {
+          "text": "sınıfın kütüphanesine yardım eden görevliler için mektup hazırlamalarını söylemişti.",
+          "startMs": 2748,
+          "endMs": 9996,
+          "kind": "narration"
+        },
+        {
+          "text": "Başak kâğıtları sıraya dizdi.",
+          "startMs": 10816,
+          "endMs": 14560,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Öğretmen",
@@ -97,6 +119,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -105,6 +134,20 @@
       "text": "Her cümle, birinin emeğini görsün.",
       "startMs": 15110,
       "endMs": 20738,
+      "sentences": [
+        {
+          "text": "Her cümle,",
+          "startMs": 15110,
+          "endMs": 17342,
+          "kind": "dialogue"
+        },
+        {
+          "text": "birinin emeğini görsün.",
+          "startMs": 17762,
+          "endMs": 20738,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Her",
@@ -137,6 +180,13 @@
           "speaker": "ogretmen"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+10Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     }

@@ -1,9 +1,11 @@
 {
   "pageNumber": 19,
-  "durationMs": 74616,
+  "durationMs": 74448,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Eve dönerken bir de ne görsünler: sebze tarhındaki biber fideleri boynunu bükmüş, toprak çatlamış! Meğer sulama hortumu çalıların arasına sıkışmış, düğüm düğüm olmuştu.",
       "startMs": 0,
       "endMs": 19864,
+      "sentences": [
+        {
+          "text": "Eve dönerken bir de ne görsünler:",
+          "startMs": 0,
+          "endMs": 3816,
+          "kind": "narration"
+        },
+        {
+          "text": "sebze tarhındaki biber fideleri boynunu bükmüş,",
+          "startMs": 4336,
+          "endMs": 8752,
+          "kind": "narration"
+        },
+        {
+          "text": "toprak çatlamış!",
+          "startMs": 9172,
+          "endMs": 11668,
+          "kind": "narration"
+        },
+        {
+          "text": "Meğer sulama hortumu çalıların arasına sıkışmış,",
+          "startMs": 12388,
+          "endMs": 16756,
+          "kind": "narration"
+        },
+        {
+          "text": "düğüm düğüm olmuştu.",
+          "startMs": 17176,
+          "endMs": 19864,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Eve",
@@ -151,6 +185,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -158,347 +199,453 @@
       "speaker": "yusuf",
       "text": "Su bu düğümden geçemiyor, Baba. Tıpkı… tıpkı kalbin düğümlenmesi gibi.",
       "startMs": 20414,
-      "endMs": 33252,
+      "endMs": 33090,
+      "sentences": [
+        {
+          "text": "Su bu düğümden geçemiyor,",
+          "startMs": 20414,
+          "endMs": 23545,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Baba.",
+          "startMs": 23965,
+          "endMs": 25739,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Tıpkı…",
+          "startMs": 26559,
+          "endMs": 28354,
+          "kind": "dialogue"
+        },
+        {
+          "text": "tıpkı kalbin düğümlenmesi gibi.",
+          "startMs": 29654,
+          "endMs": 33090,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Su",
-          "startMs": 20518,
-          "endMs": 20789,
+          "startMs": 20517,
+          "endMs": 20783,
           "speaker": "yusuf"
         },
         {
           "text": "bu",
-          "startMs": 20817,
-          "endMs": 21016,
+          "startMs": 20811,
+          "endMs": 21007,
           "speaker": "yusuf"
         },
         {
           "text": "düğümden",
-          "startMs": 21030,
-          "endMs": 21570,
+          "startMs": 21022,
+          "endMs": 21554,
           "speaker": "yusuf"
         },
         {
           "text": "geçemiyor",
-          "startMs": 21584,
-          "endMs": 22266,
+          "startMs": 21567,
+          "endMs": 22239,
           "speaker": "yusuf"
         },
         {
           "text": "Baba",
-          "startMs": 24115,
-          "endMs": 24588,
+          "startMs": 24067,
+          "endMs": 24528,
           "speaker": "yusuf"
         },
         {
           "text": "Tıpkı",
-          "startMs": 26755,
-          "endMs": 27314,
+          "startMs": 26663,
+          "endMs": 27213,
           "speaker": "yusuf"
         },
         {
           "text": "tıpkı",
-          "startMs": 29876,
-          "endMs": 30303,
+          "startMs": 29757,
+          "endMs": 30178,
           "speaker": "yusuf"
         },
         {
           "text": "kalbin",
-          "startMs": 30374,
-          "endMs": 30843,
+          "startMs": 30249,
+          "endMs": 30712,
           "speaker": "yusuf"
         },
         {
           "text": "düğümlenmesi",
-          "startMs": 30872,
-          "endMs": 31597,
+          "startMs": 30740,
+          "endMs": 31456,
           "speaker": "yusuf"
         },
         {
           "text": "gibi",
-          "startMs": 31597,
-          "endMs": 31938,
+          "startMs": 31456,
+          "endMs": 31793,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "baba",
       "text": "Ne güzel benzettin. Namaz da kalpteki düğümleri çözer.",
-      "startMs": 33802,
-      "endMs": 41774,
+      "startMs": 33640,
+      "endMs": 41612,
+      "sentences": [
+        {
+          "text": "Ne güzel benzettin.",
+          "startMs": 33640,
+          "endMs": 36712,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Namaz da kalpteki düğümleri çözer.",
+          "startMs": 37532,
+          "endMs": 41612,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ne",
-          "startMs": 33910,
-          "endMs": 34160,
+          "startMs": 33748,
+          "endMs": 33998,
           "speaker": "baba"
         },
         {
           "text": "güzel",
-          "startMs": 34322,
-          "endMs": 34778,
+          "startMs": 34160,
+          "endMs": 34616,
           "speaker": "baba"
         },
         {
           "text": "benzettin",
-          "startMs": 34778,
-          "endMs": 35543,
+          "startMs": 34616,
+          "endMs": 35381,
           "speaker": "baba"
         },
         {
           "text": "Namaz",
-          "startMs": 37802,
-          "endMs": 38582,
+          "startMs": 37640,
+          "endMs": 38420,
           "speaker": "baba"
         },
         {
           "text": "da",
-          "startMs": 38582,
-          "endMs": 38714,
+          "startMs": 38420,
+          "endMs": 38552,
           "speaker": "baba"
         },
         {
           "text": "kalpteki",
-          "startMs": 38714,
-          "endMs": 39346,
+          "startMs": 38552,
+          "endMs": 39184,
           "speaker": "baba"
         },
         {
           "text": "düğümleri",
-          "startMs": 39346,
-          "endMs": 39832,
+          "startMs": 39184,
+          "endMs": 39670,
           "speaker": "baba"
         },
         {
           "text": "çözer",
-          "startMs": 39832,
-          "endMs": 40391,
+          "startMs": 39670,
+          "endMs": 40229,
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Yusuf dilini dişlerinin arasına alıp ciddi ciddi düğümleri çözmeye koyuldu. Bir, iki, üç… Son düğüm de açılınca hortumdan fışkıran su Elif'in eteğini ıslattı. Elif çığlık atıp güldü. Fideler biraz sonra teşekkür eder gibi başlarını kaldırdı.",
-      "startMs": 42324,
-      "endMs": 74548,
+      "startMs": 42162,
+      "endMs": 74386,
+      "sentences": [
+        {
+          "text": "Yusuf dilini dişlerinin arasına alıp ciddi ciddi düğümleri çözmeye koyuldu.",
+          "startMs": 42162,
+          "endMs": 50154,
+          "kind": "narration"
+        },
+        {
+          "text": "Bir,",
+          "startMs": 50974,
+          "endMs": 52846,
+          "kind": "narration"
+        },
+        {
+          "text": "iki,",
+          "startMs": 53266,
+          "endMs": 55138,
+          "kind": "narration"
+        },
+        {
+          "text": "üç…",
+          "startMs": 55558,
+          "endMs": 57430,
+          "kind": "narration"
+        },
+        {
+          "text": "Son düğüm de açılınca hortumdan fışkıran su Elif'in eteğini ıslattı.",
+          "startMs": 58730,
+          "endMs": 64634,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif çığlık atıp güldü.",
+          "startMs": 65454,
+          "endMs": 68334,
+          "kind": "narration"
+        },
+        {
+          "text": "Fideler biraz sonra teşekkür eder gibi başlarını kaldırdı.",
+          "startMs": 69154,
+          "endMs": 74386,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
-          "startMs": 42432,
-          "endMs": 42785,
+          "startMs": 42270,
+          "endMs": 42623,
           "speaker": "narrator"
         },
         {
           "text": "dilini",
-          "startMs": 42785,
-          "endMs": 43182,
+          "startMs": 42623,
+          "endMs": 43020,
           "speaker": "narrator"
         },
         {
           "text": "dişlerinin",
-          "startMs": 43182,
-          "endMs": 43829,
+          "startMs": 43020,
+          "endMs": 43667,
           "speaker": "narrator"
         },
         {
           "text": "arasına",
-          "startMs": 43829,
-          "endMs": 44359,
+          "startMs": 43667,
+          "endMs": 44197,
           "speaker": "narrator"
         },
         {
           "text": "alıp",
-          "startMs": 44359,
-          "endMs": 44653,
+          "startMs": 44197,
+          "endMs": 44491,
           "speaker": "narrator"
         },
         {
           "text": "ciddi",
-          "startMs": 44668,
-          "endMs": 45065,
+          "startMs": 44506,
+          "endMs": 44903,
           "speaker": "narrator"
         },
         {
           "text": "ciddi",
-          "startMs": 45065,
-          "endMs": 45491,
+          "startMs": 44903,
+          "endMs": 45329,
           "speaker": "narrator"
         },
         {
           "text": "düğümleri",
-          "startMs": 45491,
-          "endMs": 45976,
+          "startMs": 45329,
+          "endMs": 45814,
           "speaker": "narrator"
         },
         {
           "text": "çözmeye",
-          "startMs": 45976,
-          "endMs": 46462,
+          "startMs": 45814,
+          "endMs": 46300,
           "speaker": "narrator"
         },
         {
           "text": "koyuldu",
-          "startMs": 46462,
-          "endMs": 47124,
+          "startMs": 46300,
+          "endMs": 46962,
           "speaker": "narrator"
         },
         {
           "text": "Bir",
-          "startMs": 51244,
-          "endMs": 51641,
+          "startMs": 51082,
+          "endMs": 51479,
           "speaker": "narrator"
         },
         {
           "text": "iki",
-          "startMs": 53536,
-          "endMs": 53904,
+          "startMs": 53374,
+          "endMs": 53742,
           "speaker": "narrator"
         },
         {
           "text": "üç",
-          "startMs": 55830,
-          "endMs": 55998,
+          "startMs": 55668,
+          "endMs": 55836,
           "speaker": "narrator"
         },
         {
           "text": "Son",
-          "startMs": 59000,
-          "endMs": 59339,
+          "startMs": 58838,
+          "endMs": 59177,
           "speaker": "narrator"
         },
         {
           "text": "düğüm",
-          "startMs": 59353,
-          "endMs": 59603,
+          "startMs": 59191,
+          "endMs": 59441,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 59633,
-          "endMs": 59780,
+          "startMs": 59471,
+          "endMs": 59618,
           "speaker": "narrator"
         },
         {
           "text": "açılınca",
-          "startMs": 59794,
-          "endMs": 60427,
+          "startMs": 59632,
+          "endMs": 60265,
           "speaker": "narrator"
         },
         {
           "text": "hortumdan",
-          "startMs": 60427,
-          "endMs": 61133,
+          "startMs": 60265,
+          "endMs": 60971,
           "speaker": "narrator"
         },
         {
           "text": "fışkıran",
-          "startMs": 61133,
-          "endMs": 61750,
+          "startMs": 60971,
+          "endMs": 61588,
           "speaker": "narrator"
         },
         {
           "text": "su",
-          "startMs": 61750,
-          "endMs": 61971,
+          "startMs": 61588,
+          "endMs": 61809,
           "speaker": "narrator"
         },
         {
           "text": "Elif'in",
-          "startMs": 61971,
-          "endMs": 62397,
+          "startMs": 61809,
+          "endMs": 62235,
           "speaker": "narrator"
         },
         {
           "text": "eteğini",
-          "startMs": 62397,
-          "endMs": 62809,
+          "startMs": 62235,
+          "endMs": 62647,
           "speaker": "narrator"
         },
         {
           "text": "ıslattı",
-          "startMs": 62809,
-          "endMs": 63486,
+          "startMs": 62647,
+          "endMs": 63324,
           "speaker": "narrator"
         },
         {
           "text": "Elif",
-          "startMs": 65724,
-          "endMs": 66063,
+          "startMs": 65562,
+          "endMs": 65901,
           "speaker": "narrator"
         },
         {
           "text": "çığlık",
-          "startMs": 66077,
-          "endMs": 66474,
+          "startMs": 65915,
+          "endMs": 66312,
           "speaker": "narrator"
         },
         {
           "text": "atıp",
-          "startMs": 66489,
-          "endMs": 66798,
+          "startMs": 66327,
+          "endMs": 66636,
           "speaker": "narrator"
         },
         {
           "text": "güldü",
-          "startMs": 66827,
-          "endMs": 67327,
+          "startMs": 66665,
+          "endMs": 67165,
           "speaker": "narrator"
         },
         {
           "text": "Fideler",
-          "startMs": 69424,
-          "endMs": 70027,
+          "startMs": 69262,
+          "endMs": 69865,
           "speaker": "narrator"
         },
         {
           "text": "biraz",
-          "startMs": 70027,
-          "endMs": 70410,
+          "startMs": 69865,
+          "endMs": 70248,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 70410,
-          "endMs": 70807,
+          "startMs": 70248,
+          "endMs": 70645,
           "speaker": "narrator"
         },
         {
           "text": "teşekkür",
-          "startMs": 70807,
-          "endMs": 71395,
+          "startMs": 70645,
+          "endMs": 71233,
           "speaker": "narrator"
         },
         {
           "text": "eder",
-          "startMs": 71395,
-          "endMs": 71748,
+          "startMs": 71233,
+          "endMs": 71586,
           "speaker": "narrator"
         },
         {
           "text": "gibi",
-          "startMs": 71748,
-          "endMs": 71983,
+          "startMs": 71586,
+          "endMs": 71821,
           "speaker": "narrator"
         },
         {
           "text": "başlarını",
-          "startMs": 71983,
-          "endMs": 72542,
+          "startMs": 71821,
+          "endMs": 72380,
           "speaker": "narrator"
         },
         {
           "text": "kaldırdı",
-          "startMs": 72542,
-          "endMs": 73263,
+          "startMs": 72380,
+          "endMs": 73101,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "happy",
       "kind": null
     }

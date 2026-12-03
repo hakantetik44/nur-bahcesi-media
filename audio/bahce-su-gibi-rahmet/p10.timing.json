@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Bahçeye çıkınca ıslak taşlar güneşte parlıyormuş. Nehir’in dedesi yolun kenarında, ıslaklığa bakıyormuş.",
       "startMs": 0,
       "endMs": 13552,
+      "sentences": [
+        {
+          "text": "Bahçeye çıkınca ıslak taşlar güneşte parlıyormuş.",
+          "startMs": 0,
+          "endMs": 5304,
+          "kind": "narration"
+        },
+        {
+          "text": "Nehir’in dedesi yolun kenarında,",
+          "startMs": 6124,
+          "endMs": 9964,
+          "kind": "narration"
+        },
+        {
+          "text": "ıslaklığa bakıyormuş.",
+          "startMs": 10384,
+          "endMs": 13552,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bahçeye",
@@ -85,6 +107,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -93,6 +122,20 @@
       "text": "Çok su akmış, evlâdım.",
       "startMs": 14102,
       "endMs": 19418,
+      "sentences": [
+        {
+          "text": "Çok su akmış,",
+          "startMs": 14102,
+          "endMs": 16622,
+          "kind": "dialogue"
+        },
+        {
+          "text": "evlâdım.",
+          "startMs": 17042,
+          "endMs": 19418,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Çok",
@@ -119,6 +162,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -127,6 +177,26 @@
       "text": "Teknem de gitti, Dede. Dere olsun istemiştim.",
       "startMs": 19968,
       "endMs": 28471,
+      "sentences": [
+        {
+          "text": "Teknem de gitti,",
+          "startMs": 19968,
+          "endMs": 22432,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Dede.",
+          "startMs": 22852,
+          "endMs": 24676,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Dere olsun istemiştim.",
+          "startMs": 25496,
+          "endMs": 28471,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Teknem",
@@ -171,6 +241,14 @@
           "speaker": "nehir"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.18
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -179,6 +257,26 @@
       "text": "Gel, bir bakayım. Sana bir şey söyleyeceğim.",
       "startMs": 29021,
       "endMs": 38373,
+      "sentences": [
+        {
+          "text": "Gel,",
+          "startMs": 29021,
+          "endMs": 30941,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bir bakayım.",
+          "startMs": 31361,
+          "endMs": 34001,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sana bir şey söyleyeceğim.",
+          "startMs": 34821,
+          "endMs": 38373,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Gel",
@@ -223,6 +321,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -231,6 +336,26 @@
       "text": "Nehir onun yanına çömelmiş. Islak toprağın kokusu burnuna dolmuş, dizleri taşların serinliğini almış.",
       "startMs": 38923,
       "endMs": 52283,
+      "sentences": [
+        {
+          "text": "Nehir onun yanına çömelmiş.",
+          "startMs": 38923,
+          "endMs": 42547,
+          "kind": "narration"
+        },
+        {
+          "text": "Islak toprağın kokusu burnuna dolmuş,",
+          "startMs": 43367,
+          "endMs": 47759,
+          "kind": "narration"
+        },
+        {
+          "text": "dizleri taşların serinliğini almış.",
+          "startMs": 48179,
+          "endMs": 52283,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nehir",
@@ -311,6 +436,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

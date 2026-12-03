@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Sokağa çıktığında karşı kapının eşiğinde reçel tabağı duruyordu. Tabak boştu ama çilek kokusu hâlâ hissediliyordu.",
       "startMs": 0,
       "endMs": 11764,
+      "sentences": [
+        {
+          "text": "Sokağa çıktığında karşı kapının eşiğinde reçel tabağı duruyordu.",
+          "startMs": 0,
+          "endMs": 5688,
+          "kind": "narration"
+        },
+        {
+          "text": "Tabak boştu ama çilek kokusu hâlâ hissediliyordu.",
+          "startMs": 6508,
+          "endMs": 11764,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Sokağa",
@@ -103,6 +119,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -111,6 +134,14 @@
       "text": "Taşımın işi bitti.",
       "startMs": 12314,
       "endMs": 14800,
+      "sentences": [
+        {
+          "text": "Taşımın işi bitti.",
+          "startMs": 12314,
+          "endMs": 14800,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Taşımın",
@@ -131,6 +162,14 @@
           "speaker": "nisan"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-7%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

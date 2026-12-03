@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Alya kapıyı tutarak eşiğe yavaş basmış, bakışını annesine çevirmiş, incire henüz uzanmamış. Eşiğin taşı ayağının altında serinmiş.",
       "startMs": 0,
       "endMs": 17692,
+      "sentences": [
+        {
+          "text": "Alya kapıyı tutarak eşiğe yavaş basmış,",
+          "startMs": 0,
+          "endMs": 4584,
+          "kind": "narration"
+        },
+        {
+          "text": "bakışını annesine çevirmiş,",
+          "startMs": 5004,
+          "endMs": 8820,
+          "kind": "narration"
+        },
+        {
+          "text": "incire henüz uzanmamış.",
+          "startMs": 9240,
+          "endMs": 12696,
+          "kind": "narration"
+        },
+        {
+          "text": "Eşiğin taşı ayağının altında serinmiş.",
+          "startMs": 13516,
+          "endMs": 17692,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya",
@@ -115,6 +143,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -123,6 +158,14 @@
       "text": "Es-selâmü aleyküm.",
       "startMs": 18242,
       "endMs": 20855,
+      "sentences": [
+        {
+          "text": "Es-selâmü aleyküm.",
+          "startMs": 18242,
+          "endMs": 20855,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Es-selâmü",
@@ -137,6 +180,14 @@
           "speaker": "alya"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -145,6 +196,26 @@
       "text": "Ve aleykümü’s-selâm. Gel bakalım, incirin güzelmiş.",
       "startMs": 21405,
       "endMs": 30397,
+      "sentences": [
+        {
+          "text": "Ve aleykümü’s-selâm.",
+          "startMs": 21405,
+          "endMs": 24285,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Gel bakalım,",
+          "startMs": 25105,
+          "endMs": 27361,
+          "kind": "dialogue"
+        },
+        {
+          "text": "incirin güzelmiş.",
+          "startMs": 27781,
+          "endMs": 30397,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ve",
@@ -183,6 +254,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -191,6 +269,56 @@
       "text": "Alya bu kez eşiğe yavaş basmış, içeri girmiş. Kapı arkasında yavaş kapanmış, tokmak yerine oturmuş. Alya inciri yeniden avucuna almış, bu kez annesine uzatmış. Annesi almış, kabuğu parmaklarının arasında mor duruyormuş.",
       "startMs": 30947,
       "endMs": 63407,
+      "sentences": [
+        {
+          "text": "Alya bu kez eşiğe yavaş basmış,",
+          "startMs": 30947,
+          "endMs": 34907,
+          "kind": "narration"
+        },
+        {
+          "text": "içeri girmiş.",
+          "startMs": 35327,
+          "endMs": 37967,
+          "kind": "narration"
+        },
+        {
+          "text": "Kapı arkasında yavaş kapanmış,",
+          "startMs": 38787,
+          "endMs": 42579,
+          "kind": "narration"
+        },
+        {
+          "text": "tokmak yerine oturmuş.",
+          "startMs": 42999,
+          "endMs": 46143,
+          "kind": "narration"
+        },
+        {
+          "text": "Alya inciri yeniden avucuna almış,",
+          "startMs": 46963,
+          "endMs": 51091,
+          "kind": "narration"
+        },
+        {
+          "text": "bu kez annesine uzatmış.",
+          "startMs": 51511,
+          "endMs": 55063,
+          "kind": "narration"
+        },
+        {
+          "text": "Annesi almış,",
+          "startMs": 55883,
+          "endMs": 58643,
+          "kind": "narration"
+        },
+        {
+          "text": "kabuğu parmaklarının arasında mor duruyormuş.",
+          "startMs": 59063,
+          "endMs": 63407,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya",
@@ -379,6 +507,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

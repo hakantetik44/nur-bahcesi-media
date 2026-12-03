@@ -1,9 +1,11 @@
 {
   "pageNumber": 33,
-  "durationMs": 39840,
+  "durationMs": 39816,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Elif dizdiği ayakkabılara bakıp gülümsemiş. Evlerinin kapısı sıradan, beyaz bir kapıymış. Ama Elif'e göre o gün kalbinde bir kapı daha açılmış: saygı kapısı.",
       "startMs": 0,
       "endMs": 21732,
+      "sentences": [
+        {
+          "text": "Elif dizdiği ayakkabılara bakıp gülümsemiş.",
+          "startMs": 0,
+          "endMs": 4536,
+          "kind": "narration"
+        },
+        {
+          "text": "Evlerinin kapısı sıradan,",
+          "startMs": 5356,
+          "endMs": 8740,
+          "kind": "narration"
+        },
+        {
+          "text": "beyaz bir kapıymış.",
+          "startMs": 9160,
+          "endMs": 12280,
+          "kind": "narration"
+        },
+        {
+          "text": "Ama Elif'e göre o gün kalbinde bir kapı daha açılmış:",
+          "startMs": 13100,
+          "endMs": 18572,
+          "kind": "narration"
+        },
+        {
+          "text": "saygı kapısı.",
+          "startMs": 19092,
+          "endMs": 21732,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -151,6 +185,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -159,6 +200,20 @@
       "text": "Yusuf da kendi ayakkabılarını kardeşininkilerin yanına koymuş. İkisi yan yana durup kapıya bakmışlar.",
       "startMs": 21972,
       "endMs": 32608,
+      "sentences": [
+        {
+          "text": "Yusuf da kendi ayakkabılarını kardeşininkilerin yanına koymuş.",
+          "startMs": 21972,
+          "endMs": 27564,
+          "kind": "narration"
+        },
+        {
+          "text": "İkisi yan yana durup kapıya bakmışlar.",
+          "startMs": 28384,
+          "endMs": 32608,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
@@ -239,6 +294,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -247,6 +309,14 @@
       "text": "Cami kapısındaki gibi oldu.",
       "startMs": 33158,
       "endMs": 36388,
+      "sentences": [
+        {
+          "text": "Cami kapısındaki gibi oldu.",
+          "startMs": 33158,
+          "endMs": 36388,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Cami",
@@ -273,6 +343,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -280,27 +358,43 @@
       "speaker": "yusuf",
       "text": "Rahmet kapısı gibi.",
       "startMs": 36938,
-      "endMs": 39790,
+      "endMs": 39746,
+      "sentences": [
+        {
+          "text": "Rahmet kapısı gibi.",
+          "startMs": 36938,
+          "endMs": 39686,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Rahmet",
-          "startMs": 37042,
-          "endMs": 37650,
+          "startMs": 37040,
+          "endMs": 37639,
           "speaker": "yusuf"
         },
         {
           "text": "kapısı",
-          "startMs": 37664,
-          "endMs": 38089,
+          "startMs": 37652,
+          "endMs": 38071,
           "speaker": "yusuf"
         },
         {
           "text": "gibi",
-          "startMs": 38089,
-          "endMs": 38427,
+          "startMs": 38071,
+          "endMs": 38404,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

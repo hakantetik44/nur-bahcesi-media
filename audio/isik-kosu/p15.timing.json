@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Can'ın ayakkabısının bağcığı kopmuştu. Ayakkabı yarı yarıya ayağından çıkmış, Can sendeleyip dizlerinin üstüne düşmüştü. Bitiş çizgisi otuz adım ötedeydi.",
       "startMs": 0,
       "endMs": 17636,
+      "sentences": [
+        {
+          "text": "Can'ın ayakkabısının bağcığı kopmuştu.",
+          "startMs": 0,
+          "endMs": 3864,
+          "kind": "narration"
+        },
+        {
+          "text": "Ayakkabı yarı yarıya ayağından çıkmış,",
+          "startMs": 4684,
+          "endMs": 8500,
+          "kind": "narration"
+        },
+        {
+          "text": "Can sendeleyip dizlerinin üstüne düşmüştü.",
+          "startMs": 8920,
+          "endMs": 13096,
+          "kind": "narration"
+        },
+        {
+          "text": "Bitiş çizgisi otuz adım ötedeydi.",
+          "startMs": 13916,
+          "endMs": 17636,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Can'ın",
@@ -127,6 +155,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -135,6 +170,26 @@
       "text": "Zaman sanki yavaşladı. Tribünlerin sesi uzaklaştı. Yusuf'un kafasındaki ses bağırdı.",
       "startMs": 17876,
       "endMs": 29692,
+      "sentences": [
+        {
+          "text": "Zaman sanki yavaşladı.",
+          "startMs": 17876,
+          "endMs": 21020,
+          "kind": "narration"
+        },
+        {
+          "text": "Tribünlerin sesi uzaklaştı.",
+          "startMs": 21840,
+          "endMs": 25248,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf'un kafasındaki ses bağırdı.",
+          "startMs": 26068,
+          "endMs": 29692,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Zaman",
@@ -197,6 +252,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "excited",
       "kind": null
     },
@@ -204,299 +266,440 @@
       "speaker": "yusuf",
       "text": "Atla, geç! Birincilik orada!",
       "startMs": 30242,
-      "endMs": 37653,
+      "endMs": 37654,
+      "sentences": [
+        {
+          "text": "Atla,",
+          "startMs": 30242,
+          "endMs": 32082,
+          "kind": "dialogue"
+        },
+        {
+          "text": "geç!",
+          "startMs": 32502,
+          "endMs": 34315,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Birincilik orada!",
+          "startMs": 35035,
+          "endMs": 37654,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Atla",
           "startMs": 30343,
-          "endMs": 30849,
+          "endMs": 30852,
           "speaker": "yusuf"
         },
         {
           "text": "geç",
-          "startMs": 32600,
-          "endMs": 33042,
+          "startMs": 32607,
+          "endMs": 33048,
           "speaker": "yusuf"
         },
         {
           "text": "Birincilik",
-          "startMs": 35132,
-          "endMs": 35935,
+          "startMs": 35137,
+          "endMs": 35939,
           "speaker": "yusuf"
         },
         {
           "text": "orada",
-          "startMs": 35935,
-          "endMs": 36365,
+          "startMs": 35939,
+          "endMs": 36368,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Ama kalbi tek bir kelime söyledi:",
-      "startMs": 38203,
-      "endMs": 41683,
+      "startMs": 38204,
+      "endMs": 41684,
+      "sentences": [
+        {
+          "text": "Ama kalbi tek bir kelime söyledi:",
+          "startMs": 38204,
+          "endMs": 41684,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ama",
-          "startMs": 38311,
-          "endMs": 38547,
+          "startMs": 38312,
+          "endMs": 38548,
           "speaker": "narrator"
         },
         {
           "text": "kalbi",
-          "startMs": 38547,
-          "endMs": 38958,
+          "startMs": 38548,
+          "endMs": 38959,
           "speaker": "narrator"
         },
         {
           "text": "tek",
-          "startMs": 38958,
-          "endMs": 39223,
+          "startMs": 38959,
+          "endMs": 39224,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 39238,
-          "endMs": 39370,
+          "startMs": 39239,
+          "endMs": 39371,
           "speaker": "narrator"
         },
         {
           "text": "kelime",
-          "startMs": 39370,
-          "endMs": 39782,
+          "startMs": 39371,
+          "endMs": 39783,
           "speaker": "narrator"
         },
         {
           "text": "söyledi",
-          "startMs": 39782,
-          "endMs": 40385,
+          "startMs": 39783,
+          "endMs": 40386,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
     {
       "speaker": "yusuf",
       "text": "Dur.",
-      "startMs": 42233,
-      "endMs": 44029,
+      "startMs": 42234,
+      "endMs": 44026,
+      "sentences": [
+        {
+          "text": "Dur.",
+          "startMs": 42234,
+          "endMs": 44026,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Dur",
           "startMs": 42337,
-          "endMs": 42647,
+          "endMs": 42648,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Yusuf durdu. Antrenmandaki o boş zaferi hatırladı. Eğildi, Can'ın koluna girdi.",
-      "startMs": 44579,
-      "endMs": 57583,
+      "startMs": 44576,
+      "endMs": 57580,
+      "sentences": [
+        {
+          "text": "Yusuf durdu.",
+          "startMs": 44576,
+          "endMs": 46808,
+          "kind": "narration"
+        },
+        {
+          "text": "Antrenmandaki o boş zaferi hatırladı.",
+          "startMs": 47628,
+          "endMs": 51684,
+          "kind": "narration"
+        },
+        {
+          "text": "Eğildi,",
+          "startMs": 52504,
+          "endMs": 54496,
+          "kind": "narration"
+        },
+        {
+          "text": "Can'ın koluna girdi.",
+          "startMs": 54916,
+          "endMs": 57580,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
-          "startMs": 44687,
-          "endMs": 45128,
+          "startMs": 44684,
+          "endMs": 45125,
           "speaker": "narrator"
         },
         {
           "text": "durdu",
-          "startMs": 45129,
-          "endMs": 45584,
+          "startMs": 45126,
+          "endMs": 45581,
           "speaker": "narrator"
         },
         {
           "text": "Antrenmandaki",
-          "startMs": 47739,
-          "endMs": 48783,
+          "startMs": 47736,
+          "endMs": 48780,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 48857,
-          "endMs": 49019,
+          "startMs": 48854,
+          "endMs": 49016,
           "speaker": "narrator"
         },
         {
           "text": "boş",
-          "startMs": 49033,
-          "endMs": 49298,
+          "startMs": 49030,
+          "endMs": 49295,
           "speaker": "narrator"
         },
         {
           "text": "zaferi",
-          "startMs": 49298,
-          "endMs": 49754,
+          "startMs": 49295,
+          "endMs": 49751,
           "speaker": "narrator"
         },
         {
           "text": "hatırladı",
-          "startMs": 49754,
-          "endMs": 50445,
+          "startMs": 49751,
+          "endMs": 50442,
           "speaker": "narrator"
         },
         {
           "text": "Eğildi",
-          "startMs": 52615,
-          "endMs": 53189,
+          "startMs": 52612,
+          "endMs": 53186,
           "speaker": "narrator"
         },
         {
           "text": "Can'ın",
-          "startMs": 55027,
-          "endMs": 55366,
+          "startMs": 55024,
+          "endMs": 55363,
           "speaker": "narrator"
         },
         {
           "text": "koluna",
-          "startMs": 55380,
-          "endMs": 55821,
+          "startMs": 55377,
+          "endMs": 55818,
           "speaker": "narrator"
         },
         {
           "text": "girdi",
-          "startMs": 55821,
-          "endMs": 56336,
+          "startMs": 55818,
+          "endMs": 56333,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "yusuf",
       "text": "Tut elimi. Birincilik gidebilir, yeter ki sen düşmeyesin.",
-      "startMs": 58133,
-      "endMs": 67300,
+      "startMs": 58130,
+      "endMs": 67294,
+      "sentences": [
+        {
+          "text": "Tut elimi.",
+          "startMs": 58130,
+          "endMs": 60106,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Birincilik gidebilir,",
+          "startMs": 60926,
+          "endMs": 63743,
+          "kind": "dialogue"
+        },
+        {
+          "text": "yeter ki sen düşmeyesin.",
+          "startMs": 64163,
+          "endMs": 67294,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Tut",
-          "startMs": 58233,
-          "endMs": 58479,
+          "startMs": 58230,
+          "endMs": 58475,
           "speaker": "yusuf"
         },
         {
           "text": "elimi",
-          "startMs": 58520,
-          "endMs": 58915,
+          "startMs": 58516,
+          "endMs": 58911,
           "speaker": "yusuf"
         },
         {
           "text": "Birincilik",
-          "startMs": 61035,
-          "endMs": 61842,
+          "startMs": 61028,
+          "endMs": 61836,
           "speaker": "yusuf"
         },
         {
           "text": "gidebilir",
-          "startMs": 61842,
-          "endMs": 62483,
+          "startMs": 61836,
+          "endMs": 62476,
           "speaker": "yusuf"
         },
         {
           "text": "yeter",
-          "startMs": 64272,
-          "endMs": 64860,
+          "startMs": 64266,
+          "endMs": 64854,
           "speaker": "yusuf"
         },
         {
           "text": "ki",
-          "startMs": 64860,
-          "endMs": 65000,
+          "startMs": 64854,
+          "endMs": 64994,
           "speaker": "yusuf"
         },
         {
           "text": "sen",
-          "startMs": 65000,
-          "endMs": 65280,
+          "startMs": 64994,
+          "endMs": 65274,
           "speaker": "yusuf"
         },
         {
           "text": "düşmeyesin",
-          "startMs": 65280,
-          "endMs": 66023,
+          "startMs": 65274,
+          "endMs": 66017,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Boynundaki yedek bağcığı çıkarıp Can'a uzattı. Can şaşkınlıkla ona baktı.",
-      "startMs": 67850,
-      "endMs": 76494,
+      "startMs": 67844,
+      "endMs": 76488,
+      "sentences": [
+        {
+          "text": "Boynundaki yedek bağcığı çıkarıp Can'a uzattı.",
+          "startMs": 67844,
+          "endMs": 72380,
+          "kind": "narration"
+        },
+        {
+          "text": "Can şaşkınlıkla ona baktı.",
+          "startMs": 73200,
+          "endMs": 76488,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Boynundaki",
-          "startMs": 67958,
-          "endMs": 68723,
+          "startMs": 67952,
+          "endMs": 68717,
           "speaker": "narrator"
         },
         {
           "text": "yedek",
-          "startMs": 68723,
-          "endMs": 69105,
+          "startMs": 68717,
+          "endMs": 69099,
           "speaker": "narrator"
         },
         {
           "text": "bağcığı",
-          "startMs": 69105,
-          "endMs": 69591,
+          "startMs": 69099,
+          "endMs": 69585,
           "speaker": "narrator"
         },
         {
           "text": "çıkarıp",
-          "startMs": 69591,
-          "endMs": 70032,
+          "startMs": 69585,
+          "endMs": 70026,
           "speaker": "narrator"
         },
         {
           "text": "Can'a",
-          "startMs": 70076,
-          "endMs": 70444,
+          "startMs": 70070,
+          "endMs": 70438,
           "speaker": "narrator"
         },
         {
           "text": "uzattı",
-          "startMs": 70444,
-          "endMs": 71105,
+          "startMs": 70438,
+          "endMs": 71099,
           "speaker": "narrator"
         },
         {
           "text": "Can",
-          "startMs": 73314,
-          "endMs": 73638,
+          "startMs": 73308,
+          "endMs": 73632,
           "speaker": "narrator"
         },
         {
           "text": "şaşkınlıkla",
-          "startMs": 73638,
-          "endMs": 74476,
+          "startMs": 73632,
+          "endMs": 74470,
           "speaker": "narrator"
         },
         {
           "text": "ona",
-          "startMs": 74491,
-          "endMs": 74770,
+          "startMs": 74485,
+          "endMs": 74764,
           "speaker": "narrator"
         },
         {
           "text": "baktı",
-          "startMs": 74770,
-          "endMs": 75255,
+          "startMs": 74764,
+          "endMs": 75249,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

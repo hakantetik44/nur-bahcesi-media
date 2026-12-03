@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Ertesi sabah Elif okulda esneyip duruyormuş. Sıra arkadaşı Hira dirseğiyle onu dürtmüş: \"Ne oldu, uyumadın mı?",
       "startMs": 0,
       "endMs": 15928,
+      "sentences": [
+        {
+          "text": "Ertesi sabah Elif okulda esneyip duruyormuş.",
+          "startMs": 0,
+          "endMs": 4896,
+          "kind": "narration"
+        },
+        {
+          "text": "Sıra arkadaşı Hira dirseğiyle onu dürtmüş:",
+          "startMs": 5716,
+          "endMs": 10252,
+          "kind": "narration"
+        },
+        {
+          "text": "\"Ne oldu,",
+          "startMs": 10772,
+          "endMs": 12956,
+          "kind": "narration"
+        },
+        {
+          "text": "uyumadın mı?",
+          "startMs": 13376,
+          "endMs": 15848,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ertesi",
@@ -109,6 +137,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -117,6 +152,14 @@
       "text": "Elif ona her şeyi fısıltıyla anlatmış:",
       "startMs": 16168,
       "endMs": 21236,
+      "sentences": [
+        {
+          "text": "Elif ona her şeyi fısıltıyla anlatmış:",
+          "startMs": 16168,
+          "endMs": 21016,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -155,6 +198,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "whisper",
       "kind": "tag"
     },
@@ -163,6 +213,38 @@
       "text": "lambayı, mağarayı, Dolap Amca'yı, Musluk Hanım'ı… Hira öyle bir gülmüş ki öğretmen dönüp bakmış.",
       "startMs": 21786,
       "endMs": 38720,
+      "sentences": [
+        {
+          "text": "lambayı,",
+          "startMs": 21786,
+          "endMs": 23816,
+          "kind": "dialogue"
+        },
+        {
+          "text": "mağarayı,",
+          "startMs": 24456,
+          "endMs": 26486,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Dolap Amca'yı,",
+          "startMs": 27126,
+          "endMs": 29470,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Musluk Hanım'ı…",
+          "startMs": 30110,
+          "endMs": 32596,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Hira öyle bir gülmüş ki öğretmen dönüp bakmış.",
+          "startMs": 34116,
+          "endMs": 38500,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "lambayı",
@@ -249,6 +331,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": "whisper",
       "kind": "dialogue"
     },
@@ -257,6 +347,20 @@
       "text": "Gerçekten! İsim koyunca korku küçülüyor.",
       "startMs": 38960,
       "endMs": 45116,
+      "sentences": [
+        {
+          "text": "Gerçekten!",
+          "startMs": 38960,
+          "endMs": 41061,
+          "kind": "dialogue"
+        },
+        {
+          "text": "İsim koyunca korku küçülüyor.",
+          "startMs": 41781,
+          "endMs": 45116,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Gerçekten",
@@ -289,6 +393,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -297,6 +409,26 @@
       "text": "Teneffüste Hira kendi sırrını söylemiş: \"Ben de sınavlardan korkuyorum. Sınav kâğıdına 'Dev Kâğıt' diyordum.",
       "startMs": 45666,
       "endMs": 59390,
+      "sentences": [
+        {
+          "text": "Teneffüste Hira kendi sırrını söylemiş:",
+          "startMs": 45666,
+          "endMs": 50058,
+          "kind": "narration"
+        },
+        {
+          "text": "\"Ben de sınavlardan korkuyorum.",
+          "startMs": 50578,
+          "endMs": 54370,
+          "kind": "narration"
+        },
+        {
+          "text": "Sınav kâğıdına 'Dev Kâğıt' diyordum.",
+          "startMs": 55190,
+          "endMs": 59390,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Teneffüste",
@@ -383,6 +515,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -390,7 +529,33 @@
       "speaker": "elif",
       "text": "O zaman ona yeni bir isim ver. Mesela… Geçit! Bir geçitten geçer gibi geçersin.",
       "startMs": 59940,
-      "endMs": 73397,
+      "endMs": 73406,
+      "sentences": [
+        {
+          "text": "O zaman ona yeni bir isim ver.",
+          "startMs": 59940,
+          "endMs": 63124,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Mesela…",
+          "startMs": 63944,
+          "endMs": 65928,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Geçit!",
+          "startMs": 67228,
+          "endMs": 69071,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bir geçitten geçer gibi geçersin.",
+          "startMs": 69791,
+          "endMs": 73406,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "O",
@@ -443,164 +608,199 @@
         {
           "text": "Geçit",
           "startMs": 67334,
-          "endMs": 67781,
+          "endMs": 67783,
           "speaker": "elif"
         },
         {
           "text": "Bir",
-          "startMs": 69887,
-          "endMs": 70087,
+          "startMs": 69896,
+          "endMs": 70096,
           "speaker": "elif"
         },
         {
           "text": "geçitten",
-          "startMs": 70087,
-          "endMs": 70745,
+          "startMs": 70096,
+          "endMs": 70754,
           "speaker": "elif"
         },
         {
           "text": "geçer",
-          "startMs": 70745,
-          "endMs": 71202,
+          "startMs": 70754,
+          "endMs": 71211,
           "speaker": "elif"
         },
         {
           "text": "gibi",
-          "startMs": 71202,
-          "endMs": 71431,
+          "startMs": 71211,
+          "endMs": 71440,
           "speaker": "elif"
         },
         {
           "text": "geçersin",
-          "startMs": 71431,
-          "endMs": 72231,
+          "startMs": 71440,
+          "endMs": 72240,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Hira'nın yüzü aydınlanmış. Elif ise ilk kez korkusunu başkasına yardım etmek için kullandığını fark etmiş. Içi pır pır olmuş.",
-      "startMs": 73947,
-      "endMs": 88979,
+      "startMs": 73956,
+      "endMs": 88988,
+      "sentences": [
+        {
+          "text": "Hira'nın yüzü aydınlanmış.",
+          "startMs": 73956,
+          "endMs": 77364,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif ise ilk kez korkusunu başkasına yardım etmek için kullandığını fark etmiş.",
+          "startMs": 78184,
+          "endMs": 85336,
+          "kind": "narration"
+        },
+        {
+          "text": "Içi pır pır olmuş.",
+          "startMs": 86156,
+          "endMs": 88988,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Hira'nın",
-          "startMs": 74055,
-          "endMs": 74717,
+          "startMs": 74064,
+          "endMs": 74726,
           "speaker": "narrator"
         },
         {
           "text": "yüzü",
-          "startMs": 74717,
-          "endMs": 75055,
+          "startMs": 74726,
+          "endMs": 75064,
           "speaker": "narrator"
         },
         {
           "text": "aydınlanmış",
-          "startMs": 75055,
-          "endMs": 75996,
+          "startMs": 75064,
+          "endMs": 76005,
           "speaker": "narrator"
         },
         {
           "text": "Elif",
-          "startMs": 78283,
-          "endMs": 78901,
+          "startMs": 78292,
+          "endMs": 78910,
           "speaker": "narrator"
         },
         {
           "text": "ise",
-          "startMs": 78901,
-          "endMs": 79269,
+          "startMs": 78910,
+          "endMs": 79278,
           "speaker": "narrator"
         },
         {
           "text": "ilk",
-          "startMs": 79327,
-          "endMs": 79577,
+          "startMs": 79336,
+          "endMs": 79586,
           "speaker": "narrator"
         },
         {
           "text": "kez",
-          "startMs": 79607,
-          "endMs": 79901,
+          "startMs": 79616,
+          "endMs": 79910,
           "speaker": "narrator"
         },
         {
           "text": "korkusunu",
-          "startMs": 79901,
-          "endMs": 80548,
+          "startMs": 79910,
+          "endMs": 80557,
           "speaker": "narrator"
         },
         {
           "text": "başkasına",
-          "startMs": 80548,
-          "endMs": 81269,
+          "startMs": 80557,
+          "endMs": 81278,
           "speaker": "narrator"
         },
         {
           "text": "yardım",
-          "startMs": 81269,
-          "endMs": 81754,
+          "startMs": 81278,
+          "endMs": 81763,
           "speaker": "narrator"
         },
         {
           "text": "etmek",
-          "startMs": 81754,
-          "endMs": 82107,
+          "startMs": 81763,
+          "endMs": 82116,
           "speaker": "narrator"
         },
         {
           "text": "için",
-          "startMs": 82107,
-          "endMs": 82386,
+          "startMs": 82116,
+          "endMs": 82395,
           "speaker": "narrator"
         },
         {
           "text": "kullandığını",
-          "startMs": 82386,
-          "endMs": 83122,
+          "startMs": 82395,
+          "endMs": 83131,
           "speaker": "narrator"
         },
         {
           "text": "fark",
-          "startMs": 83122,
-          "endMs": 83489,
+          "startMs": 83131,
+          "endMs": 83498,
           "speaker": "narrator"
         },
         {
           "text": "etmiş",
-          "startMs": 83489,
-          "endMs": 83989,
+          "startMs": 83498,
+          "endMs": 83998,
           "speaker": "narrator"
         },
         {
           "text": "Içi",
-          "startMs": 86255,
-          "endMs": 86564,
+          "startMs": 86264,
+          "endMs": 86573,
           "speaker": "narrator"
         },
         {
           "text": "pır",
-          "startMs": 86667,
-          "endMs": 86888,
+          "startMs": 86676,
+          "endMs": 86897,
           "speaker": "narrator"
         },
         {
           "text": "pır",
-          "startMs": 86888,
-          "endMs": 87108,
+          "startMs": 86897,
+          "endMs": 87117,
           "speaker": "narrator"
         },
         {
           "text": "olmuş",
-          "startMs": 87108,
-          "endMs": 87638,
+          "startMs": 87117,
+          "endMs": 87647,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

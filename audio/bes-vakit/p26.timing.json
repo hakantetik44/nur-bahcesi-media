@@ -1,9 +1,11 @@
 {
   "pageNumber": 26,
-  "durationMs": 64728,
+  "durationMs": 64512,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Ertesi gün Ömer geldi. Yusuf onu daha kapıdan girer girmez bahçeye çekiştirdi.",
       "startMs": 0,
       "endMs": 9052,
+      "sentences": [
+        {
+          "text": "Ertesi gün Ömer geldi.",
+          "startMs": 0,
+          "endMs": 3168,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf onu daha kapıdan girer girmez bahçeye çekiştirdi.",
+          "startMs": 3988,
+          "endMs": 9052,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ertesi",
@@ -85,6 +101,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -93,6 +116,32 @@
       "text": "Sınıf arkadaşı Ömer önce her şeyi bir yarış sandı. Gülün yanından koşarak geçti, çeşmeye kadar nefes nefese gitti. Yusuf onu kolundan tuttu.",
       "startMs": 9292,
       "endMs": 26520,
+      "sentences": [
+        {
+          "text": "Sınıf arkadaşı Ömer önce her şeyi bir yarış sandı.",
+          "startMs": 9292,
+          "endMs": 14188,
+          "kind": "narration"
+        },
+        {
+          "text": "Gülün yanından koşarak geçti,",
+          "startMs": 15008,
+          "endMs": 18488,
+          "kind": "narration"
+        },
+        {
+          "text": "çeşmeye kadar nefes nefese gitti.",
+          "startMs": 18908,
+          "endMs": 22604,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf onu kolundan tuttu.",
+          "startMs": 23424,
+          "endMs": 26520,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Sınıf",
@@ -227,6 +276,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -234,275 +290,358 @@
       "speaker": "yusuf",
       "text": "Dur, burası yarış pisti değil! Her durakta bir nefes alacağız.",
       "startMs": 27070,
-      "endMs": 37105,
+      "endMs": 36981,
+      "sentences": [
+        {
+          "text": "Dur,",
+          "startMs": 27070,
+          "endMs": 28865,
+          "kind": "dialogue"
+        },
+        {
+          "text": "burası yarış pisti değil!",
+          "startMs": 29285,
+          "endMs": 32536,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Her durakta bir nefes alacağız.",
+          "startMs": 33256,
+          "endMs": 36981,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Dur",
-          "startMs": 27175,
-          "endMs": 27563,
+          "startMs": 27174,
+          "endMs": 27554,
           "speaker": "yusuf"
         },
         {
           "text": "burası",
-          "startMs": 29421,
-          "endMs": 30189,
+          "startMs": 29388,
+          "endMs": 30145,
           "speaker": "yusuf"
         },
         {
           "text": "yarış",
-          "startMs": 30189,
-          "endMs": 30573,
+          "startMs": 30145,
+          "endMs": 30524,
           "speaker": "yusuf"
         },
         {
           "text": "pisti",
-          "startMs": 30588,
-          "endMs": 30958,
+          "startMs": 30538,
+          "endMs": 30904,
           "speaker": "yusuf"
         },
         {
           "text": "değil",
-          "startMs": 30958,
-          "endMs": 31385,
+          "startMs": 30904,
+          "endMs": 31325,
           "speaker": "yusuf"
         },
         {
           "text": "Her",
-          "startMs": 33438,
-          "endMs": 33909,
+          "startMs": 33359,
+          "endMs": 33825,
           "speaker": "yusuf"
         },
         {
           "text": "durakta",
-          "startMs": 33966,
-          "endMs": 34465,
+          "startMs": 33881,
+          "endMs": 34374,
           "speaker": "yusuf"
         },
         {
           "text": "bir",
-          "startMs": 34465,
-          "endMs": 34665,
+          "startMs": 34374,
+          "endMs": 34571,
           "speaker": "yusuf"
         },
         {
           "text": "nefes",
-          "startMs": 34665,
-          "endMs": 35107,
+          "startMs": 34571,
+          "endMs": 35008,
           "speaker": "yusuf"
         },
         {
           "text": "alacağız",
-          "startMs": 35107,
-          "endMs": 35806,
+          "startMs": 35008,
+          "endMs": 35698,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Çeşmede birbirlerine su sıçratıp güldüler. Ama İkindi Taşı'na gelince ikisi de kendiliğinden sustu. Taşın sessizliği onlara da geçmişti. Ayrılırken Ömer kapının önünde durdu.",
-      "startMs": 37655,
-      "endMs": 57707,
+      "startMs": 37531,
+      "endMs": 57583,
+      "sentences": [
+        {
+          "text": "Çeşmede birbirlerine su sıçratıp güldüler.",
+          "startMs": 37531,
+          "endMs": 41731,
+          "kind": "narration"
+        },
+        {
+          "text": "Ama İkindi Taşı'na gelince ikisi de kendiliğinden sustu.",
+          "startMs": 42551,
+          "endMs": 47879,
+          "kind": "narration"
+        },
+        {
+          "text": "Taşın sessizliği onlara da geçmişti.",
+          "startMs": 48699,
+          "endMs": 52587,
+          "kind": "narration"
+        },
+        {
+          "text": "Ayrılırken Ömer kapının önünde durdu.",
+          "startMs": 53407,
+          "endMs": 57583,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Çeşmede",
-          "startMs": 37763,
-          "endMs": 38337,
+          "startMs": 37639,
+          "endMs": 38213,
           "speaker": "narrator"
         },
         {
           "text": "birbirlerine",
-          "startMs": 38337,
-          "endMs": 39146,
+          "startMs": 38213,
+          "endMs": 39022,
           "speaker": "narrator"
         },
         {
           "text": "su",
-          "startMs": 39146,
-          "endMs": 39337,
+          "startMs": 39022,
+          "endMs": 39213,
           "speaker": "narrator"
         },
         {
           "text": "sıçratıp",
-          "startMs": 39337,
-          "endMs": 39896,
+          "startMs": 39213,
+          "endMs": 39772,
           "speaker": "narrator"
         },
         {
           "text": "güldüler",
-          "startMs": 39910,
-          "endMs": 40572,
+          "startMs": 39786,
+          "endMs": 40448,
           "speaker": "narrator"
         },
         {
           "text": "Ama",
-          "startMs": 42783,
-          "endMs": 43033,
+          "startMs": 42659,
+          "endMs": 42909,
           "speaker": "narrator"
         },
         {
           "text": "İkindi",
-          "startMs": 43033,
-          "endMs": 43445,
+          "startMs": 42909,
+          "endMs": 43321,
           "speaker": "narrator"
         },
         {
           "text": "Taşı'na",
-          "startMs": 43445,
-          "endMs": 43886,
+          "startMs": 43321,
+          "endMs": 43762,
           "speaker": "narrator"
         },
         {
           "text": "gelince",
-          "startMs": 43886,
-          "endMs": 44416,
+          "startMs": 43762,
+          "endMs": 44292,
           "speaker": "narrator"
         },
         {
           "text": "ikisi",
-          "startMs": 44416,
-          "endMs": 44842,
+          "startMs": 44292,
+          "endMs": 44718,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 44842,
-          "endMs": 45033,
+          "startMs": 44718,
+          "endMs": 44909,
           "speaker": "narrator"
         },
         {
           "text": "kendiliğinden",
-          "startMs": 45048,
-          "endMs": 45857,
+          "startMs": 44924,
+          "endMs": 45733,
           "speaker": "narrator"
         },
         {
           "text": "sustu",
-          "startMs": 45857,
-          "endMs": 46416,
+          "startMs": 45733,
+          "endMs": 46292,
           "speaker": "narrator"
         },
         {
           "text": "Taşın",
-          "startMs": 48931,
-          "endMs": 49314,
+          "startMs": 48807,
+          "endMs": 49190,
           "speaker": "narrator"
         },
         {
           "text": "sessizliği",
-          "startMs": 49314,
-          "endMs": 50078,
+          "startMs": 49190,
+          "endMs": 49954,
           "speaker": "narrator"
         },
         {
           "text": "onlara",
-          "startMs": 50123,
-          "endMs": 50564,
+          "startMs": 49999,
+          "endMs": 50440,
           "speaker": "narrator"
         },
         {
           "text": "da",
-          "startMs": 50564,
-          "endMs": 50711,
+          "startMs": 50440,
+          "endMs": 50587,
           "speaker": "narrator"
         },
         {
           "text": "geçmişti",
-          "startMs": 50711,
-          "endMs": 51475,
+          "startMs": 50587,
+          "endMs": 51351,
           "speaker": "narrator"
         },
         {
           "text": "Ayrılırken",
-          "startMs": 53639,
-          "endMs": 54463,
+          "startMs": 53515,
+          "endMs": 54339,
           "speaker": "narrator"
         },
         {
           "text": "Ömer",
-          "startMs": 54507,
-          "endMs": 54875,
+          "startMs": 54383,
+          "endMs": 54751,
           "speaker": "narrator"
         },
         {
           "text": "kapının",
-          "startMs": 54875,
-          "endMs": 55331,
+          "startMs": 54751,
+          "endMs": 55207,
           "speaker": "narrator"
         },
         {
           "text": "önünde",
-          "startMs": 55345,
-          "endMs": 55786,
+          "startMs": 55221,
+          "endMs": 55662,
           "speaker": "narrator"
         },
         {
           "text": "durdu",
-          "startMs": 55786,
-          "endMs": 56316,
+          "startMs": 55662,
+          "endMs": 56192,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "yusuf",
       "text": "Oyun gibi ama oyundan daha güzel, değil mi?",
-      "startMs": 58257,
-      "endMs": 64667,
+      "startMs": 58133,
+      "endMs": 64453,
+      "sentences": [
+        {
+          "text": "Oyun gibi ama oyundan daha güzel,",
+          "startMs": 58133,
+          "endMs": 61883,
+          "kind": "dialogue"
+        },
+        {
+          "text": "değil mi?",
+          "startMs": 62303,
+          "endMs": 64373,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Oyun",
-          "startMs": 58362,
-          "endMs": 58833,
+          "startMs": 58237,
+          "endMs": 58702,
           "speaker": "yusuf"
         },
         {
           "text": "gibi",
-          "startMs": 58861,
-          "endMs": 59118,
+          "startMs": 58730,
+          "endMs": 58984,
           "speaker": "yusuf"
         },
         {
           "text": "ama",
-          "startMs": 59118,
-          "endMs": 59446,
+          "startMs": 58984,
+          "endMs": 59308,
           "speaker": "yusuf"
         },
         {
           "text": "oyundan",
-          "startMs": 59446,
-          "endMs": 59974,
+          "startMs": 59308,
+          "endMs": 59830,
           "speaker": "yusuf"
         },
         {
           "text": "daha",
-          "startMs": 59974,
-          "endMs": 60231,
+          "startMs": 59830,
+          "endMs": 60084,
           "speaker": "yusuf"
         },
         {
           "text": "güzel",
-          "startMs": 60231,
-          "endMs": 60759,
+          "startMs": 60084,
+          "endMs": 60605,
           "speaker": "yusuf"
         },
         {
           "text": "değil",
-          "startMs": 62574,
-          "endMs": 63174,
+          "startMs": 62403,
+          "endMs": 62990,
           "speaker": "yusuf"
         },
         {
           "text": "mi",
-          "startMs": 63187,
-          "endMs": 63369,
+          "startMs": 63003,
+          "endMs": 63181,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

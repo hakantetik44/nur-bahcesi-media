@@ -1,9 +1,11 @@
 {
   "pageNumber": 30,
-  "durationMs": 14424,
+  "durationMs": 14472,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Ada eve döndüğünde ellerini yıkadı. Suyun altında kepçenin parlak sapını ve bekleyen kaseleri düşündü.",
       "startMs": 0,
       "endMs": 10708,
+      "sentences": [
+        {
+          "text": "Ada eve döndüğünde ellerini yıkadı.",
+          "startMs": 0,
+          "endMs": 3792,
+          "kind": "narration"
+        },
+        {
+          "text": "Suyun altında kepçenin parlak sapını ve bekleyen kaseleri düşündü.",
+          "startMs": 4612,
+          "endMs": 10708,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ada",
@@ -97,6 +113,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -104,33 +127,49 @@
       "speaker": "ada",
       "text": "İyilik sıcak kepçe gibiymiş.",
       "startMs": 11258,
-      "endMs": 14372,
+      "endMs": 14421,
+      "sentences": [
+        {
+          "text": "İyilik sıcak kepçe gibiymiş.",
+          "startMs": 11258,
+          "endMs": 14421,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İyilik",
-          "startMs": 11363,
-          "endMs": 11762,
+          "startMs": 11364,
+          "endMs": 11769,
           "speaker": "ada"
         },
         {
           "text": "sıcak",
-          "startMs": 11762,
-          "endMs": 12160,
+          "startMs": 11769,
+          "endMs": 12175,
           "speaker": "ada"
         },
         {
           "text": "kepçe",
-          "startMs": 12175,
-          "endMs": 12587,
+          "startMs": 12189,
+          "endMs": 12608,
           "speaker": "ada"
         },
         {
           "text": "gibiymiş",
-          "startMs": 12587,
-          "endMs": 13214,
+          "startMs": 12608,
+          "endMs": 13245,
           "speaker": "ada"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

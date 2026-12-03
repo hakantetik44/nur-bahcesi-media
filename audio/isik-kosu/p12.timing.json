@@ -1,9 +1,11 @@
 {
   "pageNumber": 12,
-  "durationMs": 70224,
+  "durationMs": 70080,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,50 @@
       "text": "İlk turda Yusuf ortalardaydı. İçinden bir ses durmadan bağırıyordu: \"Hızlan! Geç onları!\" Ama başka, daha yumuşak bir ses de vardı: \"Işık izinde… gör.",
       "startMs": 0,
       "endMs": 25900,
+      "sentences": [
+        {
+          "text": "İlk turda Yusuf ortalardaydı.",
+          "startMs": 0,
+          "endMs": 3504,
+          "kind": "narration"
+        },
+        {
+          "text": "İçinden bir ses durmadan bağırıyordu:",
+          "startMs": 4324,
+          "endMs": 8332,
+          "kind": "narration"
+        },
+        {
+          "text": "\"Hızlan!",
+          "startMs": 8852,
+          "endMs": 10772,
+          "kind": "narration"
+        },
+        {
+          "text": "Geç onları!\" Ama başka,",
+          "startMs": 11492,
+          "endMs": 15812,
+          "kind": "narration"
+        },
+        {
+          "text": "daha yumuşak bir ses de vardı:",
+          "startMs": 16232,
+          "endMs": 19712,
+          "kind": "narration"
+        },
+        {
+          "text": "\"Işık izinde…",
+          "startMs": 20232,
+          "endMs": 22728,
+          "kind": "narration"
+        },
+        {
+          "text": "gör.",
+          "startMs": 24028,
+          "endMs": 25900,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İlk",
@@ -151,6 +197,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -159,6 +212,26 @@
       "text": "Önünde soluk soluğa kalmış bir çocuk vardı. Yusuf yanından geçerken dirseğini açmadı, aradaki boşluğu bekledi.",
       "startMs": 26140,
       "endMs": 38708,
+      "sentences": [
+        {
+          "text": "Önünde soluk soluğa kalmış bir çocuk vardı.",
+          "startMs": 26140,
+          "endMs": 30220,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf yanından geçerken dirseğini açmadı,",
+          "startMs": 31040,
+          "endMs": 35360,
+          "kind": "narration"
+        },
+        {
+          "text": "aradaki boşluğu bekledi.",
+          "startMs": 35780,
+          "endMs": 38708,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Önünde",
@@ -251,6 +324,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -258,183 +338,275 @@
       "speaker": "yusuf",
       "text": "Geçebilirim… ama çarpmadan.",
       "startMs": 39258,
-      "endMs": 45460,
+      "endMs": 45367,
+      "sentences": [
+        {
+          "text": "Geçebilirim…",
+          "startMs": 39258,
+          "endMs": 41538,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ama çarpmadan.",
+          "startMs": 42838,
+          "endMs": 45367,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Geçebilirim",
-          "startMs": 39361,
-          "endMs": 40340,
+          "startMs": 39359,
+          "endMs": 40318,
           "speaker": "yusuf"
         },
         {
           "text": "ama",
-          "startMs": 42989,
-          "endMs": 43370,
+          "startMs": 42940,
+          "endMs": 43313,
           "speaker": "yusuf"
         },
         {
           "text": "çarpmadan",
-          "startMs": 43384,
-          "endMs": 44215,
+          "startMs": 43327,
+          "endMs": 44144,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Ve geçti, tertemiz geçti. Tribünden biri.",
-      "startMs": 46010,
-      "endMs": 54450,
+      "startMs": 45917,
+      "endMs": 54357,
+      "sentences": [
+        {
+          "text": "Ve geçti,",
+          "startMs": 45917,
+          "endMs": 48077,
+          "kind": "narration"
+        },
+        {
+          "text": "tertemiz geçti.",
+          "startMs": 48497,
+          "endMs": 51041,
+          "kind": "narration"
+        },
+        {
+          "text": "Tribünden biri.",
+          "startMs": 51861,
+          "endMs": 54357,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ve",
-          "startMs": 46118,
-          "endMs": 46309,
+          "startMs": 46025,
+          "endMs": 46216,
           "speaker": "narrator"
         },
         {
           "text": "geçti",
-          "startMs": 46310,
-          "endMs": 46898,
+          "startMs": 46217,
+          "endMs": 46805,
           "speaker": "narrator"
         },
         {
           "text": "tertemiz",
-          "startMs": 48698,
-          "endMs": 49360,
+          "startMs": 48605,
+          "endMs": 49267,
           "speaker": "narrator"
         },
         {
           "text": "geçti",
-          "startMs": 49360,
-          "endMs": 49904,
+          "startMs": 49267,
+          "endMs": 49811,
           "speaker": "narrator"
         },
         {
           "text": "Tribünden",
-          "startMs": 52062,
-          "endMs": 52798,
+          "startMs": 51969,
+          "endMs": 52705,
           "speaker": "narrator"
         },
         {
           "text": "biri",
-          "startMs": 52798,
-          "endMs": 53209,
+          "startMs": 52705,
+          "endMs": 53116,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "yusuf",
       "text": "Bravo!",
-      "startMs": 55000,
-      "endMs": 57023,
+      "startMs": 54907,
+      "endMs": 56883,
+      "sentences": [
+        {
+          "text": "Bravo!",
+          "startMs": 54907,
+          "endMs": 56883,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bravo",
-          "startMs": 55102,
-          "endMs": 55841,
+          "startMs": 55007,
+          "endMs": 55728,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Bağırdı ama Yusuf duymadı bile. Kalbinin içindeki iki sesi dinliyordu. İkinci ses gittikçe netleşti.",
-      "startMs": 57573,
-      "endMs": 70157,
+      "startMs": 57433,
+      "endMs": 70017,
+      "sentences": [
+        {
+          "text": "Bağırdı ama Yusuf duymadı bile.",
+          "startMs": 57433,
+          "endMs": 60913,
+          "kind": "narration"
+        },
+        {
+          "text": "Kalbinin içindeki iki sesi dinliyordu.",
+          "startMs": 61733,
+          "endMs": 65693,
+          "kind": "narration"
+        },
+        {
+          "text": "İkinci ses gittikçe netleşti.",
+          "startMs": 66513,
+          "endMs": 70017,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bağırdı",
-          "startMs": 57681,
-          "endMs": 58314,
+          "startMs": 57541,
+          "endMs": 58174,
           "speaker": "narrator"
         },
         {
           "text": "ama",
-          "startMs": 58402,
-          "endMs": 58667,
+          "startMs": 58262,
+          "endMs": 58527,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf",
-          "startMs": 58667,
-          "endMs": 59034,
+          "startMs": 58527,
+          "endMs": 58894,
           "speaker": "narrator"
         },
         {
           "text": "duymadı",
-          "startMs": 59034,
-          "endMs": 59490,
+          "startMs": 58894,
+          "endMs": 59350,
           "speaker": "narrator"
         },
         {
           "text": "bile",
-          "startMs": 59490,
-          "endMs": 59828,
+          "startMs": 59350,
+          "endMs": 59688,
           "speaker": "narrator"
         },
         {
           "text": "Kalbinin",
-          "startMs": 61981,
-          "endMs": 62599,
+          "startMs": 61841,
+          "endMs": 62459,
           "speaker": "narrator"
         },
         {
           "text": "içindeki",
-          "startMs": 62599,
-          "endMs": 63172,
+          "startMs": 62459,
+          "endMs": 63032,
           "speaker": "narrator"
         },
         {
           "text": "iki",
-          "startMs": 63187,
-          "endMs": 63452,
+          "startMs": 63047,
+          "endMs": 63312,
           "speaker": "narrator"
         },
         {
           "text": "sesi",
-          "startMs": 63452,
-          "endMs": 63805,
+          "startMs": 63312,
+          "endMs": 63665,
           "speaker": "narrator"
         },
         {
           "text": "dinliyordu",
-          "startMs": 63805,
-          "endMs": 64599,
+          "startMs": 63665,
+          "endMs": 64459,
           "speaker": "narrator"
         },
         {
           "text": "İkinci",
-          "startMs": 66761,
-          "endMs": 67247,
+          "startMs": 66621,
+          "endMs": 67107,
           "speaker": "narrator"
         },
         {
           "text": "ses",
-          "startMs": 67247,
-          "endMs": 67600,
+          "startMs": 67107,
+          "endMs": 67460,
           "speaker": "narrator"
         },
         {
           "text": "gittikçe",
-          "startMs": 67600,
-          "endMs": 68144,
+          "startMs": 67460,
+          "endMs": 68004,
           "speaker": "narrator"
         },
         {
           "text": "netleşti",
-          "startMs": 68144,
-          "endMs": 68923,
+          "startMs": 68004,
+          "endMs": 68783,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "excited",
       "kind": null
     }

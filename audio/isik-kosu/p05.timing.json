@@ -1,9 +1,11 @@
 {
   "pageNumber": 5,
-  "durationMs": 97752,
+  "durationMs": 97608,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Antrenman koşusu başladı. Yusuf düdükle birlikte öne fırladı. Rüzgâr kulaklarında uğulduyordu. İkinci virajda yanındaki Can'ın ayağı takıldı, yere kapaklandı.",
       "startMs": 0,
       "endMs": 20232,
+      "sentences": [
+        {
+          "text": "Antrenman koşusu başladı.",
+          "startMs": 0,
+          "endMs": 3216,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf düdükle birlikte öne fırladı.",
+          "startMs": 4036,
+          "endMs": 7708,
+          "kind": "narration"
+        },
+        {
+          "text": "Rüzgâr kulaklarında uğulduyordu.",
+          "startMs": 8528,
+          "endMs": 12032,
+          "kind": "narration"
+        },
+        {
+          "text": "İkinci virajda yanındaki Can'ın ayağı takıldı,",
+          "startMs": 12852,
+          "endMs": 17196,
+          "kind": "narration"
+        },
+        {
+          "text": "yere kapaklandı.",
+          "startMs": 17616,
+          "endMs": 20232,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Antrenman",
@@ -127,6 +161,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -135,6 +176,32 @@
       "text": "Yusuf bir an duraksadı. Bir an, sadece bir an… Sonra içinden.",
       "startMs": 20472,
       "endMs": 33164,
+      "sentences": [
+        {
+          "text": "Yusuf bir an duraksadı.",
+          "startMs": 20472,
+          "endMs": 23424,
+          "kind": "narration"
+        },
+        {
+          "text": "Bir an,",
+          "startMs": 24244,
+          "endMs": 26236,
+          "kind": "narration"
+        },
+        {
+          "text": "sadece bir an…",
+          "startMs": 26656,
+          "endMs": 29368,
+          "kind": "narration"
+        },
+        {
+          "text": "Sonra içinden.",
+          "startMs": 30668,
+          "endMs": 33164,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
@@ -203,6 +270,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -210,427 +284,609 @@
       "speaker": "yusuf",
       "text": "Sonra özür dilerim,.",
       "startMs": 33714,
-      "endMs": 36598,
+      "endMs": 36552,
+      "sentences": [
+        {
+          "text": "Sonra özür dilerim,.",
+          "startMs": 33714,
+          "endMs": 36552,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Sonra",
-          "startMs": 33818,
-          "endMs": 34412,
+          "startMs": 33816,
+          "endMs": 34401,
           "speaker": "yusuf"
         },
         {
           "text": "özür",
-          "startMs": 34440,
-          "endMs": 34850,
+          "startMs": 34428,
+          "endMs": 34832,
           "speaker": "yusuf"
         },
         {
           "text": "dilerim",
-          "startMs": 34850,
-          "endMs": 35359,
+          "startMs": 34832,
+          "endMs": 35333,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Geçirip hızlandı.",
-      "startMs": 37148,
-      "endMs": 39764,
+      "startMs": 37102,
+      "endMs": 39718,
+      "sentences": [
+        {
+          "text": "Geçirip hızlandı.",
+          "startMs": 37102,
+          "endMs": 39718,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Geçirip",
-          "startMs": 37256,
-          "endMs": 37756,
+          "startMs": 37210,
+          "endMs": 37710,
           "speaker": "narrator"
         },
         {
           "text": "hızlandı",
-          "startMs": 37771,
-          "endMs": 38506,
+          "startMs": 37725,
+          "endMs": 38460,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Bitiş çizgisini birinci geçti. Ama tuhaf bir şey oldu: içi boştu. Sevinmesi gerekiyordu, sevinemedi. Kemal Bey yanına gelip omzuna dokundu.",
-      "startMs": 40004,
-      "endMs": 60996,
+      "startMs": 39958,
+      "endMs": 60950,
+      "sentences": [
+        {
+          "text": "Bitiş çizgisini birinci geçti.",
+          "startMs": 39958,
+          "endMs": 43390,
+          "kind": "narration"
+        },
+        {
+          "text": "Ama tuhaf bir şey oldu:",
+          "startMs": 44210,
+          "endMs": 47042,
+          "kind": "narration"
+        },
+        {
+          "text": "içi boştu.",
+          "startMs": 47562,
+          "endMs": 49722,
+          "kind": "narration"
+        },
+        {
+          "text": "Sevinmesi gerekiyordu,",
+          "startMs": 50542,
+          "endMs": 53590,
+          "kind": "narration"
+        },
+        {
+          "text": "sevinemedi.",
+          "startMs": 54010,
+          "endMs": 56242,
+          "kind": "narration"
+        },
+        {
+          "text": "Kemal Bey yanına gelip omzuna dokundu.",
+          "startMs": 57062,
+          "endMs": 60950,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bitiş",
-          "startMs": 40112,
-          "endMs": 40524,
+          "startMs": 40066,
+          "endMs": 40478,
           "speaker": "narrator"
         },
         {
           "text": "çizgisini",
-          "startMs": 40524,
-          "endMs": 41201,
+          "startMs": 40478,
+          "endMs": 41155,
           "speaker": "narrator"
         },
         {
           "text": "birinci",
-          "startMs": 41201,
-          "endMs": 41671,
+          "startMs": 41155,
+          "endMs": 41625,
           "speaker": "narrator"
         },
         {
           "text": "geçti",
-          "startMs": 41671,
-          "endMs": 42215,
+          "startMs": 41625,
+          "endMs": 42169,
           "speaker": "narrator"
         },
         {
           "text": "Ama",
-          "startMs": 44364,
-          "endMs": 44629,
+          "startMs": 44318,
+          "endMs": 44583,
           "speaker": "narrator"
         },
         {
           "text": "tuhaf",
-          "startMs": 44629,
-          "endMs": 45026,
+          "startMs": 44583,
+          "endMs": 44980,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 45026,
-          "endMs": 45158,
+          "startMs": 44980,
+          "endMs": 45112,
           "speaker": "narrator"
         },
         {
           "text": "şey",
-          "startMs": 45158,
-          "endMs": 45408,
+          "startMs": 45112,
+          "endMs": 45362,
           "speaker": "narrator"
         },
         {
           "text": "oldu",
-          "startMs": 45408,
-          "endMs": 45850,
+          "startMs": 45362,
+          "endMs": 45804,
           "speaker": "narrator"
         },
         {
           "text": "içi",
-          "startMs": 47716,
-          "endMs": 48025,
+          "startMs": 47670,
+          "endMs": 47979,
           "speaker": "narrator"
         },
         {
           "text": "boştu",
-          "startMs": 48025,
-          "endMs": 48584,
+          "startMs": 47979,
+          "endMs": 48538,
           "speaker": "narrator"
         },
         {
           "text": "Sevinmesi",
-          "startMs": 50696,
-          "endMs": 51417,
+          "startMs": 50650,
+          "endMs": 51371,
           "speaker": "narrator"
         },
         {
           "text": "gerekiyordu",
-          "startMs": 51417,
-          "endMs": 52329,
+          "startMs": 51371,
+          "endMs": 52283,
           "speaker": "narrator"
         },
         {
           "text": "sevinemedi",
-          "startMs": 54164,
-          "endMs": 55061,
+          "startMs": 54118,
+          "endMs": 55015,
           "speaker": "narrator"
         },
         {
           "text": "Kemal",
-          "startMs": 57216,
-          "endMs": 57643,
+          "startMs": 57170,
+          "endMs": 57597,
           "speaker": "narrator"
         },
         {
           "text": "Bey",
-          "startMs": 57643,
-          "endMs": 57893,
+          "startMs": 57597,
+          "endMs": 57847,
           "speaker": "narrator"
         },
         {
           "text": "yanına",
-          "startMs": 57893,
-          "endMs": 58260,
+          "startMs": 57847,
+          "endMs": 58214,
           "speaker": "narrator"
         },
         {
           "text": "gelip",
-          "startMs": 58260,
-          "endMs": 58584,
+          "startMs": 58214,
+          "endMs": 58538,
           "speaker": "narrator"
         },
         {
           "text": "omzuna",
-          "startMs": 58628,
-          "endMs": 59113,
+          "startMs": 58582,
+          "endMs": 59067,
           "speaker": "narrator"
         },
         {
           "text": "dokundu",
-          "startMs": 59113,
-          "endMs": 59731,
+          "startMs": 59067,
+          "endMs": 59685,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "kemal",
       "text": "Tempon çok iyi. Ama gözlerin sadece çizgide. Yanındakini de gör, Yusuf.",
-      "startMs": 61546,
-      "endMs": 74790,
+      "startMs": 61500,
+      "endMs": 74744,
+      "sentences": [
+        {
+          "text": "Tempon çok iyi.",
+          "startMs": 61500,
+          "endMs": 64140,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ama gözlerin sadece çizgide.",
+          "startMs": 64960,
+          "endMs": 68704,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yanındakini de gör,",
+          "startMs": 69524,
+          "endMs": 72356,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yusuf.",
+          "startMs": 72776,
+          "endMs": 74744,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Tempon",
-          "startMs": 61654,
-          "endMs": 62316,
+          "startMs": 61608,
+          "endMs": 62270,
           "speaker": "kemal"
         },
         {
           "text": "çok",
-          "startMs": 62331,
-          "endMs": 62610,
+          "startMs": 62285,
+          "endMs": 62564,
           "speaker": "kemal"
         },
         {
           "text": "iyi",
-          "startMs": 62610,
-          "endMs": 62875,
+          "startMs": 62564,
+          "endMs": 62829,
           "speaker": "kemal"
         },
         {
           "text": "Ama",
-          "startMs": 65114,
-          "endMs": 65467,
+          "startMs": 65068,
+          "endMs": 65421,
           "speaker": "kemal"
         },
         {
           "text": "gözlerin",
-          "startMs": 65570,
-          "endMs": 66217,
+          "startMs": 65524,
+          "endMs": 66171,
           "speaker": "kemal"
         },
         {
           "text": "sadece",
-          "startMs": 66217,
-          "endMs": 66820,
+          "startMs": 66171,
+          "endMs": 66774,
           "speaker": "kemal"
         },
         {
           "text": "çizgide",
-          "startMs": 66820,
-          "endMs": 67408,
+          "startMs": 66774,
+          "endMs": 67362,
           "speaker": "kemal"
         },
         {
           "text": "Yanındakini",
-          "startMs": 69678,
-          "endMs": 70590,
+          "startMs": 69632,
+          "endMs": 70544,
           "speaker": "kemal"
         },
         {
           "text": "de",
-          "startMs": 70590,
-          "endMs": 70752,
+          "startMs": 70544,
+          "endMs": 70706,
           "speaker": "kemal"
         },
         {
           "text": "gör",
-          "startMs": 70752,
-          "endMs": 71090,
+          "startMs": 70706,
+          "endMs": 71044,
           "speaker": "kemal"
         },
         {
           "text": "Yusuf",
-          "startMs": 72930,
-          "endMs": 73592,
+          "startMs": 72884,
+          "endMs": 73546,
           "speaker": "kemal"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "yusuf",
       "text": "Yarışta yanındakini görmek kaybettirmez mi, hocam?",
-      "startMs": 75340,
-      "endMs": 82283,
+      "startMs": 75294,
+      "endMs": 82147,
+      "sentences": [
+        {
+          "text": "Yarışta yanındakini görmek kaybettirmez mi,",
+          "startMs": 75294,
+          "endMs": 79671,
+          "kind": "dialogue"
+        },
+        {
+          "text": "hocam?",
+          "startMs": 80091,
+          "endMs": 82067,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yarışta",
-          "startMs": 75445,
-          "endMs": 76148,
+          "startMs": 75398,
+          "endMs": 76094,
           "speaker": "yusuf"
         },
         {
           "text": "yanındakini",
-          "startMs": 76148,
-          "endMs": 76807,
+          "startMs": 76094,
+          "endMs": 76746,
           "speaker": "yusuf"
         },
         {
           "text": "görmek",
-          "startMs": 76807,
-          "endMs": 77265,
+          "startMs": 76746,
+          "endMs": 77201,
           "speaker": "yusuf"
         },
         {
           "text": "kaybettirmez",
-          "startMs": 77265,
-          "endMs": 78168,
+          "startMs": 77201,
+          "endMs": 78094,
           "speaker": "yusuf"
         },
         {
           "text": "mi",
-          "startMs": 78168,
-          "endMs": 78369,
+          "startMs": 78094,
+          "endMs": 78293,
           "speaker": "yusuf"
         },
         {
           "text": "hocam",
-          "startMs": 80282,
-          "endMs": 81034,
+          "startMs": 80191,
+          "endMs": 80925,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Kemal Bey göz kırptı.",
-      "startMs": 82833,
-      "endMs": 85665,
+      "startMs": 82697,
+      "endMs": 85529,
+      "sentences": [
+        {
+          "text": "Kemal Bey göz kırptı.",
+          "startMs": 82697,
+          "endMs": 85529,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kemal",
-          "startMs": 82941,
-          "endMs": 83397,
+          "startMs": 82805,
+          "endMs": 83261,
           "speaker": "narrator"
         },
         {
           "text": "Bey",
-          "startMs": 83397,
-          "endMs": 83618,
+          "startMs": 83261,
+          "endMs": 83482,
           "speaker": "narrator"
         },
         {
           "text": "göz",
-          "startMs": 83618,
-          "endMs": 83927,
+          "startMs": 83482,
+          "endMs": 83791,
           "speaker": "narrator"
         },
         {
           "text": "kırptı",
-          "startMs": 83941,
-          "endMs": 84427,
+          "startMs": 83805,
+          "endMs": 84291,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "kemal",
       "text": "Bazen kazandırır. Başka bir kupayı.",
-      "startMs": 86215,
-      "endMs": 93011,
+      "startMs": 86079,
+      "endMs": 92875,
+      "sentences": [
+        {
+          "text": "Bazen kazandırır.",
+          "startMs": 86079,
+          "endMs": 89199,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Başka bir kupayı.",
+          "startMs": 90019,
+          "endMs": 92875,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bazen",
-          "startMs": 86323,
-          "endMs": 87103,
+          "startMs": 86187,
+          "endMs": 86967,
           "speaker": "kemal"
         },
         {
           "text": "kazandırır",
-          "startMs": 87103,
-          "endMs": 87970,
+          "startMs": 86967,
+          "endMs": 87834,
           "speaker": "kemal"
         },
         {
           "text": "Başka",
-          "startMs": 90263,
-          "endMs": 90925,
+          "startMs": 90127,
+          "endMs": 90789,
           "speaker": "kemal"
         },
         {
           "text": "bir",
-          "startMs": 90925,
-          "endMs": 91131,
+          "startMs": 90789,
+          "endMs": 90995,
           "speaker": "kemal"
         },
         {
           "text": "kupayı",
-          "startMs": 91131,
-          "endMs": 91690,
+          "startMs": 90995,
+          "endMs": 91554,
           "speaker": "kemal"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Yusuf o gece bu cümleyi yastığına götürdü.",
-      "startMs": 93561,
-      "endMs": 97689,
+      "startMs": 93425,
+      "endMs": 97553,
+      "sentences": [
+        {
+          "text": "Yusuf o gece bu cümleyi yastığına götürdü.",
+          "startMs": 93425,
+          "endMs": 97553,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
-          "startMs": 93669,
-          "endMs": 94125,
+          "startMs": 93533,
+          "endMs": 93989,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 94155,
-          "endMs": 94287,
+          "startMs": 94019,
+          "endMs": 94151,
           "speaker": "narrator"
         },
         {
           "text": "gece",
-          "startMs": 94287,
-          "endMs": 94655,
+          "startMs": 94151,
+          "endMs": 94519,
           "speaker": "narrator"
         },
         {
           "text": "bu",
-          "startMs": 94655,
-          "endMs": 94831,
+          "startMs": 94519,
+          "endMs": 94695,
           "speaker": "narrator"
         },
         {
           "text": "cümleyi",
-          "startMs": 94831,
-          "endMs": 95316,
+          "startMs": 94695,
+          "endMs": 95180,
           "speaker": "narrator"
         },
         {
           "text": "yastığına",
-          "startMs": 95316,
-          "endMs": 95875,
+          "startMs": 95180,
+          "endMs": 95739,
           "speaker": "narrator"
         },
         {
           "text": "götürdü",
-          "startMs": 95875,
-          "endMs": 96478,
+          "startMs": 95739,
+          "endMs": 96342,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Annesi bir kâseye çorba doldurmuş, üstünü bir bezle örtmüş. Bezin kenarı buharla nemlenmiş, ketenin kumaşı koyulaşmış. Kâseyi iki eliyle Selin’e uzatmış, kulpları sıcakmış.",
       "startMs": 0,
       "endMs": 25028,
+      "sentences": [
+        {
+          "text": "Annesi bir kâseye çorba doldurmuş,",
+          "startMs": 0,
+          "endMs": 4368,
+          "kind": "narration"
+        },
+        {
+          "text": "üstünü bir bezle örtmüş.",
+          "startMs": 4788,
+          "endMs": 8196,
+          "kind": "narration"
+        },
+        {
+          "text": "Bezin kenarı buharla nemlenmiş,",
+          "startMs": 9016,
+          "endMs": 12928,
+          "kind": "narration"
+        },
+        {
+          "text": "ketenin kumaşı koyulaşmış.",
+          "startMs": 13348,
+          "endMs": 16780,
+          "kind": "narration"
+        },
+        {
+          "text": "Kâseyi iki eliyle Selin’e uzatmış,",
+          "startMs": 17600,
+          "endMs": 21704,
+          "kind": "narration"
+        },
+        {
+          "text": "kulpları sıcakmış.",
+          "startMs": 22124,
+          "endMs": 25028,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Annesi",
@@ -151,6 +191,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -159,6 +206,32 @@
       "text": "Bunu Tan’lara götür, kuzum. Dikkat et, dökülmesin.",
       "startMs": 25578,
       "endMs": 36166,
+      "sentences": [
+        {
+          "text": "Bunu Tan’lara götür,",
+          "startMs": 25578,
+          "endMs": 28338,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 28758,
+          "endMs": 30630,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Dikkat et,",
+          "startMs": 31450,
+          "endMs": 33562,
+          "kind": "dialogue"
+        },
+        {
+          "text": "dökülmesin.",
+          "startMs": 33982,
+          "endMs": 36166,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bunu",
@@ -203,6 +276,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -210,7 +290,21 @@
       "speaker": "selin",
       "text": "Şimdi mi, Anne?",
       "startMs": 36716,
-      "endMs": 41167,
+      "endMs": 41176,
+      "sentences": [
+        {
+          "text": "Şimdi mi,",
+          "startMs": 36716,
+          "endMs": 38818,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Anne?",
+          "startMs": 39238,
+          "endMs": 41096,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Şimdi",
@@ -227,252 +321,332 @@
         {
           "text": "Anne",
           "startMs": 39345,
-          "endMs": 39752,
+          "endMs": 39754,
           "speaker": "selin"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "anne",
       "text": "Şimdi. Sıcak gitsin.",
-      "startMs": 41717,
-      "endMs": 46881,
+      "startMs": 41726,
+      "endMs": 46890,
+      "sentences": [
+        {
+          "text": "Şimdi.",
+          "startMs": 41726,
+          "endMs": 43694,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sıcak gitsin.",
+          "startMs": 44514,
+          "endMs": 46890,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Şimdi",
-          "startMs": 41825,
-          "endMs": 42428,
+          "startMs": 41834,
+          "endMs": 42437,
           "speaker": "anne"
         },
         {
           "text": "Sıcak",
-          "startMs": 44613,
-          "endMs": 45099,
+          "startMs": 44622,
+          "endMs": 45108,
           "speaker": "anne"
         },
         {
           "text": "gitsin",
-          "startMs": 45113,
-          "endMs": 45716,
+          "startMs": 45122,
+          "endMs": 45725,
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Selin kâseyi eline almış. Bezin altından gelen ılık çorba avuçlarını ısıtmış. Holün ortasında bir an duraklamış. Kâse hafif sallanınca bezin kenarından bir damla çorba sızmış; Selin hemen düzeltmiş. Aklına bahçedeki top gelmiş, adımları ağırlaşmış.",
-      "startMs": 47431,
-      "endMs": 79999,
+      "startMs": 47440,
+      "endMs": 80008,
+      "sentences": [
+        {
+          "text": "Selin kâseyi eline almış.",
+          "startMs": 47440,
+          "endMs": 50944,
+          "kind": "narration"
+        },
+        {
+          "text": "Bezin altından gelen ılık çorba avuçlarını ısıtmış.",
+          "startMs": 51764,
+          "endMs": 56924,
+          "kind": "narration"
+        },
+        {
+          "text": "Holün ortasında bir an duraklamış.",
+          "startMs": 57744,
+          "endMs": 61632,
+          "kind": "narration"
+        },
+        {
+          "text": "Kâse hafif sallanınca bezin kenarından bir damla çorba sızmış;",
+          "startMs": 62452,
+          "endMs": 68284,
+          "kind": "narration"
+        },
+        {
+          "text": "Selin hemen düzeltmiş.",
+          "startMs": 68784,
+          "endMs": 71952,
+          "kind": "narration"
+        },
+        {
+          "text": "Aklına bahçedeki top gelmiş,",
+          "startMs": 72772,
+          "endMs": 76420,
+          "kind": "narration"
+        },
+        {
+          "text": "adımları ağırlaşmış.",
+          "startMs": 76840,
+          "endMs": 80008,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Selin",
-          "startMs": 47539,
-          "endMs": 48039,
+          "startMs": 47548,
+          "endMs": 48048,
           "speaker": "narrator"
         },
         {
           "text": "kâseyi",
-          "startMs": 48039,
-          "endMs": 48672,
+          "startMs": 48048,
+          "endMs": 48681,
           "speaker": "narrator"
         },
         {
           "text": "eline",
-          "startMs": 48672,
-          "endMs": 49025,
+          "startMs": 48681,
+          "endMs": 49034,
           "speaker": "narrator"
         },
         {
           "text": "almış",
-          "startMs": 49025,
-          "endMs": 49569,
+          "startMs": 49034,
+          "endMs": 49578,
           "speaker": "narrator"
         },
         {
           "text": "Bezin",
-          "startMs": 51863,
-          "endMs": 52481,
+          "startMs": 51872,
+          "endMs": 52490,
           "speaker": "narrator"
         },
         {
           "text": "altından",
-          "startMs": 52481,
-          "endMs": 53099,
+          "startMs": 52490,
+          "endMs": 53108,
           "speaker": "narrator"
         },
         {
           "text": "gelen",
-          "startMs": 53099,
-          "endMs": 53510,
+          "startMs": 53108,
+          "endMs": 53519,
           "speaker": "narrator"
         },
         {
           "text": "ılık",
-          "startMs": 53510,
-          "endMs": 53760,
+          "startMs": 53519,
+          "endMs": 53769,
           "speaker": "narrator"
         },
         {
           "text": "çorba",
-          "startMs": 53760,
-          "endMs": 54172,
+          "startMs": 53769,
+          "endMs": 54181,
           "speaker": "narrator"
         },
         {
           "text": "avuçlarını",
-          "startMs": 54172,
-          "endMs": 54893,
+          "startMs": 54181,
+          "endMs": 54902,
           "speaker": "narrator"
         },
         {
           "text": "ısıtmış",
-          "startMs": 54893,
-          "endMs": 55569,
+          "startMs": 54902,
+          "endMs": 55578,
           "speaker": "narrator"
         },
         {
           "text": "Holün",
-          "startMs": 57843,
-          "endMs": 58373,
+          "startMs": 57852,
+          "endMs": 58382,
           "speaker": "narrator"
         },
         {
           "text": "ortasında",
-          "startMs": 58373,
-          "endMs": 59064,
+          "startMs": 58382,
+          "endMs": 59073,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 59064,
-          "endMs": 59255,
+          "startMs": 59073,
+          "endMs": 59264,
           "speaker": "narrator"
         },
         {
           "text": "an",
-          "startMs": 59255,
-          "endMs": 59461,
+          "startMs": 59264,
+          "endMs": 59470,
           "speaker": "narrator"
         },
         {
           "text": "duraklamış",
-          "startMs": 59461,
-          "endMs": 60270,
+          "startMs": 59470,
+          "endMs": 60279,
           "speaker": "narrator"
         },
         {
           "text": "Kâse",
-          "startMs": 62551,
-          "endMs": 63066,
+          "startMs": 62560,
+          "endMs": 63075,
           "speaker": "narrator"
         },
         {
           "text": "hafif",
-          "startMs": 63066,
-          "endMs": 63404,
+          "startMs": 63075,
+          "endMs": 63413,
           "speaker": "narrator"
         },
         {
           "text": "sallanınca",
-          "startMs": 63404,
-          "endMs": 64140,
+          "startMs": 63413,
+          "endMs": 64149,
           "speaker": "narrator"
         },
         {
           "text": "bezin",
-          "startMs": 64140,
-          "endMs": 64478,
+          "startMs": 64149,
+          "endMs": 64487,
           "speaker": "narrator"
         },
         {
           "text": "kenarından",
-          "startMs": 64478,
-          "endMs": 65242,
+          "startMs": 64487,
+          "endMs": 65251,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 65272,
-          "endMs": 65463,
+          "startMs": 65281,
+          "endMs": 65472,
           "speaker": "narrator"
         },
         {
           "text": "damla",
-          "startMs": 65463,
-          "endMs": 65860,
+          "startMs": 65472,
+          "endMs": 65869,
           "speaker": "narrator"
         },
         {
           "text": "çorba",
-          "startMs": 65860,
-          "endMs": 66272,
+          "startMs": 65869,
+          "endMs": 66281,
           "speaker": "narrator"
         },
         {
           "text": "sızmış",
-          "startMs": 66272,
-          "endMs": 66875,
+          "startMs": 66281,
+          "endMs": 66884,
           "speaker": "narrator"
         },
         {
           "text": "Selin",
-          "startMs": 68883,
-          "endMs": 69413,
+          "startMs": 68892,
+          "endMs": 69422,
           "speaker": "narrator"
         },
         {
           "text": "hemen",
-          "startMs": 69413,
-          "endMs": 69869,
+          "startMs": 69422,
+          "endMs": 69878,
           "speaker": "narrator"
         },
         {
           "text": "düzeltmiş",
-          "startMs": 69869,
-          "endMs": 70663,
+          "startMs": 69878,
+          "endMs": 70672,
           "speaker": "narrator"
         },
         {
           "text": "Aklına",
-          "startMs": 72871,
-          "endMs": 73504,
+          "startMs": 72880,
+          "endMs": 73513,
           "speaker": "narrator"
         },
         {
           "text": "bahçedeki",
-          "startMs": 73504,
-          "endMs": 74195,
+          "startMs": 73513,
+          "endMs": 74204,
           "speaker": "narrator"
         },
         {
           "text": "top",
-          "startMs": 74195,
-          "endMs": 74474,
+          "startMs": 74204,
+          "endMs": 74483,
           "speaker": "narrator"
         },
         {
           "text": "gelmiş",
-          "startMs": 74504,
-          "endMs": 75062,
+          "startMs": 74513,
+          "endMs": 75071,
           "speaker": "narrator"
         },
         {
           "text": "adımları",
-          "startMs": 76939,
-          "endMs": 77719,
+          "startMs": 76948,
+          "endMs": 77728,
           "speaker": "narrator"
         },
         {
           "text": "ağırlaşmış",
-          "startMs": 77719,
-          "endMs": 78675,
+          "startMs": 77728,
+          "endMs": 78684,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

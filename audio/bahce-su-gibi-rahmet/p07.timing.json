@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Nehir musluğa koşmuş, suyu sıkıca kapatmış. Yol ıslak kalmış, çorapları vıcık vıcık olmuş.",
       "startMs": 0,
       "endMs": 14644,
+      "sentences": [
+        {
+          "text": "Nehir musluğa koşmuş,",
+          "startMs": 0,
+          "endMs": 3288,
+          "kind": "narration"
+        },
+        {
+          "text": "suyu sıkıca kapatmış.",
+          "startMs": 3708,
+          "endMs": 6900,
+          "kind": "narration"
+        },
+        {
+          "text": "Yol ıslak kalmış,",
+          "startMs": 7720,
+          "endMs": 10744,
+          "kind": "narration"
+        },
+        {
+          "text": "çorapları vıcık vıcık olmuş.",
+          "startMs": 11164,
+          "endMs": 14644,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nehir",
@@ -91,6 +119,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -99,6 +134,14 @@
       "text": "Teknem gitti…",
       "startMs": 15194,
       "endMs": 17717,
+      "sentences": [
+        {
+          "text": "Teknem gitti…",
+          "startMs": 15194,
+          "endMs": 17517,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Teknem",
@@ -113,6 +156,14 @@
           "speaker": "nehir"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.18
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -121,6 +172,32 @@
       "text": "Sürahiyi eline almış, içi boşmuş. Nehir’in boğazı bir an düğümlenmiş, içeride tencere bekliyormuş.",
       "startMs": 18267,
       "endMs": 33175,
+      "sentences": [
+        {
+          "text": "Sürahiyi eline almış,",
+          "startMs": 18267,
+          "endMs": 21531,
+          "kind": "narration"
+        },
+        {
+          "text": "içi boşmuş.",
+          "startMs": 21951,
+          "endMs": 24351,
+          "kind": "narration"
+        },
+        {
+          "text": "Nehir’in boğazı bir an düğümlenmiş,",
+          "startMs": 25171,
+          "endMs": 29107,
+          "kind": "narration"
+        },
+        {
+          "text": "içeride tencere bekliyormuş.",
+          "startMs": 29527,
+          "endMs": 33175,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Sürahiyi",
@@ -201,6 +278,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

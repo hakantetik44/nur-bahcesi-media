@@ -1,9 +1,11 @@
 {
   "pageNumber": 18,
-  "durationMs": 69528,
+  "durationMs": 69408,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Sabah olur olmaz bahçeye koştu. Filiz yere yatmıştı. Yaprağı çamura değmiş, ince gövdesi eğilmişti. Yusuf'un boğazı düğümlendi.",
       "startMs": 0,
       "endMs": 18456,
+      "sentences": [
+        {
+          "text": "Sabah olur olmaz bahçeye koştu.",
+          "startMs": 0,
+          "endMs": 3624,
+          "kind": "narration"
+        },
+        {
+          "text": "Filiz yere yatmıştı.",
+          "startMs": 4444,
+          "endMs": 7276,
+          "kind": "narration"
+        },
+        {
+          "text": "Yaprağı çamura değmiş,",
+          "startMs": 8096,
+          "endMs": 10928,
+          "kind": "narration"
+        },
+        {
+          "text": "ince gövdesi eğilmişti.",
+          "startMs": 11348,
+          "endMs": 14492,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf'un boğazı düğümlendi.",
+          "startMs": 15312,
+          "endMs": 18456,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Sabah",
@@ -115,6 +149,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -122,335 +163,470 @@
       "speaker": "yusuf",
       "text": "Kırıldı mı?",
       "startMs": 19006,
-      "endMs": 21230,
+      "endMs": 21186,
+      "sentences": [
+        {
+          "text": "Kırıldı mı?",
+          "startMs": 19006,
+          "endMs": 21106,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kırıldı",
-          "startMs": 19109,
-          "endMs": 19724,
+          "startMs": 19107,
+          "endMs": 19709,
           "speaker": "yusuf"
         },
         {
           "text": "mı",
-          "startMs": 19724,
-          "endMs": 19934,
+          "startMs": 19709,
+          "endMs": 19915,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Tam o sırada arkasından babasının ayak sesleri geldi. Babası çömelip filize dikkatle baktı.",
-      "startMs": 21780,
-      "endMs": 31600,
+      "startMs": 21736,
+      "endMs": 31556,
+      "sentences": [
+        {
+          "text": "Tam o sırada arkasından babasının ayak sesleri geldi.",
+          "startMs": 21736,
+          "endMs": 26920,
+          "kind": "narration"
+        },
+        {
+          "text": "Babası çömelip filize dikkatle baktı.",
+          "startMs": 27740,
+          "endMs": 31556,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Tam",
-          "startMs": 21888,
-          "endMs": 22153,
+          "startMs": 21844,
+          "endMs": 22109,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 22197,
-          "endMs": 22329,
+          "startMs": 22153,
+          "endMs": 22285,
           "speaker": "narrator"
         },
         {
           "text": "sırada",
-          "startMs": 22330,
-          "endMs": 22785,
+          "startMs": 22286,
+          "endMs": 22741,
           "speaker": "narrator"
         },
         {
           "text": "arkasından",
-          "startMs": 22800,
-          "endMs": 23653,
+          "startMs": 22756,
+          "endMs": 23609,
           "speaker": "narrator"
         },
         {
           "text": "babasının",
-          "startMs": 23653,
-          "endMs": 24271,
+          "startMs": 23609,
+          "endMs": 24227,
           "speaker": "narrator"
         },
         {
           "text": "ayak",
-          "startMs": 24285,
-          "endMs": 24609,
+          "startMs": 24241,
+          "endMs": 24565,
           "speaker": "narrator"
         },
         {
           "text": "sesleri",
-          "startMs": 24609,
-          "endMs": 25124,
+          "startMs": 24565,
+          "endMs": 25080,
           "speaker": "narrator"
         },
         {
           "text": "geldi",
-          "startMs": 25124,
-          "endMs": 25653,
+          "startMs": 25080,
+          "endMs": 25609,
           "speaker": "narrator"
         },
         {
           "text": "Babası",
-          "startMs": 27892,
-          "endMs": 28333,
+          "startMs": 27848,
+          "endMs": 28289,
           "speaker": "narrator"
         },
         {
           "text": "çömelip",
-          "startMs": 28334,
-          "endMs": 28819,
+          "startMs": 28290,
+          "endMs": 28775,
           "speaker": "narrator"
         },
         {
           "text": "filize",
-          "startMs": 28834,
-          "endMs": 29275,
+          "startMs": 28790,
+          "endMs": 29231,
           "speaker": "narrator"
         },
         {
           "text": "dikkatle",
-          "startMs": 29275,
-          "endMs": 29819,
+          "startMs": 29231,
+          "endMs": 29775,
           "speaker": "narrator"
         },
         {
           "text": "baktı",
-          "startMs": 29819,
-          "endMs": 30333,
+          "startMs": 29775,
+          "endMs": 30289,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "baba",
       "text": "Kırılmamış. Yorgun. Bir destek lazım.",
-      "startMs": 32150,
-      "endMs": 41326,
+      "startMs": 32106,
+      "endMs": 41282,
+      "sentences": [
+        {
+          "text": "Kırılmamış.",
+          "startMs": 32106,
+          "endMs": 34482,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yorgun.",
+          "startMs": 35302,
+          "endMs": 37438,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bir destek lazım.",
+          "startMs": 38258,
+          "endMs": 41282,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kırılmamış",
-          "startMs": 32258,
-          "endMs": 33199,
+          "startMs": 32214,
+          "endMs": 33155,
           "speaker": "baba"
         },
         {
           "text": "Yorgun",
-          "startMs": 35454,
-          "endMs": 36219,
+          "startMs": 35410,
+          "endMs": 36175,
           "speaker": "baba"
         },
         {
           "text": "Bir",
-          "startMs": 38410,
-          "endMs": 38837,
+          "startMs": 38366,
+          "endMs": 38793,
           "speaker": "baba"
         },
         {
           "text": "destek",
-          "startMs": 38896,
-          "endMs": 39410,
+          "startMs": 38852,
+          "endMs": 39366,
           "speaker": "baba"
         },
         {
           "text": "lazım",
-          "startMs": 39425,
-          "endMs": 40013,
+          "startMs": 39381,
+          "endMs": 39969,
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "İnce bir çubuk ve yumuşak bir iple filizi nazikçe doğrulttular. Yusuf fısıldadı:",
-      "startMs": 41876,
-      "endMs": 51512,
+      "startMs": 41832,
+      "endMs": 51468,
+      "sentences": [
+        {
+          "text": "İnce bir çubuk ve yumuşak bir iple filizi nazikçe doğrulttular.",
+          "startMs": 41832,
+          "endMs": 47544,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf fısıldadı:",
+          "startMs": 48584,
+          "endMs": 51248,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İnce",
-          "startMs": 41990,
-          "endMs": 42390,
+          "startMs": 41946,
+          "endMs": 42346,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 42390,
-          "endMs": 42599,
+          "startMs": 42346,
+          "endMs": 42555,
           "speaker": "narrator"
         },
         {
           "text": "çubuk",
-          "startMs": 42599,
-          "endMs": 42999,
+          "startMs": 42555,
+          "endMs": 42955,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 43015,
-          "endMs": 43192,
+          "startMs": 42971,
+          "endMs": 43148,
           "speaker": "narrator"
         },
         {
           "text": "yumuşak",
-          "startMs": 43192,
-          "endMs": 43768,
+          "startMs": 43148,
+          "endMs": 43724,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 43768,
-          "endMs": 43929,
+          "startMs": 43724,
+          "endMs": 43885,
           "speaker": "narrator"
         },
         {
           "text": "iple",
-          "startMs": 43929,
-          "endMs": 44281,
+          "startMs": 43885,
+          "endMs": 44237,
           "speaker": "narrator"
         },
         {
           "text": "filizi",
-          "startMs": 44281,
-          "endMs": 44714,
+          "startMs": 44237,
+          "endMs": 44670,
           "speaker": "narrator"
         },
         {
           "text": "nazikçe",
-          "startMs": 44714,
-          "endMs": 45307,
+          "startMs": 44670,
+          "endMs": 45263,
           "speaker": "narrator"
         },
         {
           "text": "doğrulttular",
-          "startMs": 45307,
-          "endMs": 46220,
+          "startMs": 45263,
+          "endMs": 46176,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf",
-          "startMs": 48742,
-          "endMs": 49222,
+          "startMs": 48698,
+          "endMs": 49178,
           "speaker": "narrator"
         },
         {
           "text": "fısıldadı",
-          "startMs": 49222,
-          "endMs": 49976,
+          "startMs": 49178,
+          "endMs": 49932,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "whisper",
       "kind": null
     },
     {
       "speaker": "yusuf",
       "text": "Özür dilerim, seni fırtınada yalnız bıraktım.",
-      "startMs": 52062,
-      "endMs": 58518,
+      "startMs": 52018,
+      "endMs": 58387,
+      "sentences": [
+        {
+          "text": "Özür dilerim,",
+          "startMs": 52018,
+          "endMs": 54427,
+          "kind": "dialogue"
+        },
+        {
+          "text": "seni fırtınada yalnız bıraktım.",
+          "startMs": 54847,
+          "endMs": 58387,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Özür",
-          "startMs": 52165,
-          "endMs": 52798,
+          "startMs": 52119,
+          "endMs": 52740,
           "speaker": "yusuf"
         },
         {
           "text": "dilerim",
-          "startMs": 52798,
-          "endMs": 53331,
+          "startMs": 52740,
+          "endMs": 53265,
           "speaker": "yusuf"
         },
         {
           "text": "seni",
-          "startMs": 55040,
-          "endMs": 55467,
+          "startMs": 54950,
+          "endMs": 55373,
           "speaker": "yusuf"
         },
         {
           "text": "fırtınada",
-          "startMs": 55468,
-          "endMs": 56095,
+          "startMs": 55374,
+          "endMs": 55993,
           "speaker": "yusuf"
         },
         {
           "text": "yalnız",
-          "startMs": 56095,
-          "endMs": 56594,
+          "startMs": 55993,
+          "endMs": 56486,
           "speaker": "yusuf"
         },
         {
           "text": "bıraktım",
-          "startMs": 56594,
-          "endMs": 57221,
+          "startMs": 56486,
+          "endMs": 57105,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "elif",
       "text": "Yalnız bırakmadık. Bu sabah yanındayız. Sabır bazen toparlanmaktır.",
-      "startMs": 59068,
-      "endMs": 69469,
+      "startMs": 58937,
+      "endMs": 69338,
+      "sentences": [
+        {
+          "text": "Yalnız bırakmadık.",
+          "startMs": 58937,
+          "endMs": 61549,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bu sabah yanındayız.",
+          "startMs": 62369,
+          "endMs": 65052,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sabır bazen toparlanmaktır.",
+          "startMs": 65872,
+          "endMs": 69278,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yalnız",
-          "startMs": 59172,
-          "endMs": 59668,
+          "startMs": 59041,
+          "endMs": 59537,
           "speaker": "elif"
         },
         {
           "text": "bırakmadık",
-          "startMs": 59668,
-          "endMs": 60390,
+          "startMs": 59537,
+          "endMs": 60259,
           "speaker": "elif"
         },
         {
           "text": "Bu",
-          "startMs": 62604,
-          "endMs": 62775,
+          "startMs": 62473,
+          "endMs": 62644,
           "speaker": "elif"
         },
         {
           "text": "sabah",
-          "startMs": 62775,
-          "endMs": 63200,
+          "startMs": 62644,
+          "endMs": 63069,
           "speaker": "elif"
         },
         {
           "text": "yanındayız",
-          "startMs": 63200,
-          "endMs": 64007,
+          "startMs": 63069,
+          "endMs": 63876,
           "speaker": "elif"
         },
         {
           "text": "Sabır",
-          "startMs": 66108,
-          "endMs": 66508,
+          "startMs": 65977,
+          "endMs": 66377,
           "speaker": "elif"
         },
         {
           "text": "bazen",
-          "startMs": 66508,
-          "endMs": 67037,
+          "startMs": 66377,
+          "endMs": 66906,
           "speaker": "elif"
         },
         {
           "text": "toparlanmaktır",
-          "startMs": 67037,
-          "endMs": 68167,
+          "startMs": 66906,
+          "endMs": 68036,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

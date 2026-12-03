@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,86 @@
       "text": "Telefonunun ekranında sınıf grubu yandı. Bir kare vardı: Kerim’in çantası yakından çekilmiş, altına kısa bir yazı konmuştu. Yazıyı okuyunca içi daraldı. Bu, koridordaki gülüşün ekrana taşınmış hâliydi. Bahçedeki kendi gülüşü de aklına geldi, kareye katılmak o gülüşü bir kez daha yapmak gibi geldi, elini geri çekti. Tepki vermek kolaydı, iletmek daha da kolaydı. Tepki de iletmek de Kerim’i evin her yerine yayardı.",
       "startMs": 0,
       "endMs": 52924,
+      "sentences": [
+        {
+          "text": "Telefonunun ekranında sınıf grubu yandı.",
+          "startMs": 0,
+          "endMs": 4056,
+          "kind": "narration"
+        },
+        {
+          "text": "Bir kare vardı:",
+          "startMs": 4876,
+          "endMs": 7420,
+          "kind": "narration"
+        },
+        {
+          "text": "Kerim’in çantası yakından çekilmiş,",
+          "startMs": 7940,
+          "endMs": 11540,
+          "kind": "narration"
+        },
+        {
+          "text": "altına kısa bir yazı konmuştu.",
+          "startMs": 11960,
+          "endMs": 15440,
+          "kind": "narration"
+        },
+        {
+          "text": "Yazıyı okuyunca içi daraldı.",
+          "startMs": 16260,
+          "endMs": 19716,
+          "kind": "narration"
+        },
+        {
+          "text": "Bu,",
+          "startMs": 20536,
+          "endMs": 22408,
+          "kind": "narration"
+        },
+        {
+          "text": "koridordaki gülüşün ekrana taşınmış hâliydi.",
+          "startMs": 22828,
+          "endMs": 27148,
+          "kind": "narration"
+        },
+        {
+          "text": "Bahçedeki kendi gülüşü de aklına geldi,",
+          "startMs": 27968,
+          "endMs": 32048,
+          "kind": "narration"
+        },
+        {
+          "text": "kareye katılmak o gülüşü bir kez daha yapmak gibi geldi,",
+          "startMs": 32468,
+          "endMs": 37340,
+          "kind": "narration"
+        },
+        {
+          "text": "elini geri çekti.",
+          "startMs": 37760,
+          "endMs": 40280,
+          "kind": "narration"
+        },
+        {
+          "text": "Tepki vermek kolaydı,",
+          "startMs": 41100,
+          "endMs": 43932,
+          "kind": "narration"
+        },
+        {
+          "text": "iletmek daha da kolaydı.",
+          "startMs": 44352,
+          "endMs": 47328,
+          "kind": "narration"
+        },
+        {
+          "text": "Tepki de iletmek de Kerim’i evin her yerine yayardı.",
+          "startMs": 48148,
+          "endMs": 52924,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Telefonunun",
@@ -385,6 +467,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -392,241 +481,320 @@
       "speaker": "koray",
       "text": "Bunu göndermemeliydiler. Ben yazmayacağım.",
       "startMs": 53474,
-      "endMs": 60395,
+      "endMs": 60399,
+      "sentences": [
+        {
+          "text": "Bunu göndermemeliydiler.",
+          "startMs": 53474,
+          "endMs": 56719,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ben yazmayacağım.",
+          "startMs": 57539,
+          "endMs": 60399,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bunu",
           "startMs": 53578,
-          "endMs": 54103,
+          "endMs": 54104,
           "speaker": "koray"
         },
         {
           "text": "göndermemeliydiler",
           "startMs": 54118,
-          "endMs": 55423,
+          "endMs": 55425,
           "speaker": "koray"
         },
         {
           "text": "Ben",
-          "startMs": 57640,
-          "endMs": 58008,
+          "startMs": 57643,
+          "endMs": 58011,
           "speaker": "koray"
         },
         {
           "text": "yazmayacağım",
-          "startMs": 58177,
-          "endMs": 59123,
+          "startMs": 58180,
+          "endMs": 59127,
           "speaker": "koray"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 13.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Koray'ın başparmağı tepki tuşunun üstünde bir an bekledi. Tepki tuşundan elini çekti. Kareyi iletmedi. Ekranı kapadı, telefonu yüzüstü masaya koydu, ondan bir adım çekildi. Yarın gönderene üç kelime söyleyeceğini aklında tuttu: bunu gönderme.",
-      "startMs": 60945,
-      "endMs": 92417,
+      "startMs": 60949,
+      "endMs": 92421,
+      "sentences": [
+        {
+          "text": "Koray'ın başparmağı tepki tuşunun üstünde bir an bekledi.",
+          "startMs": 60949,
+          "endMs": 65917,
+          "kind": "narration"
+        },
+        {
+          "text": "Tepki tuşundan elini çekti.",
+          "startMs": 66737,
+          "endMs": 70001,
+          "kind": "narration"
+        },
+        {
+          "text": "Kareyi iletmedi.",
+          "startMs": 70821,
+          "endMs": 73293,
+          "kind": "narration"
+        },
+        {
+          "text": "Ekranı kapadı,",
+          "startMs": 74113,
+          "endMs": 76441,
+          "kind": "narration"
+        },
+        {
+          "text": "telefonu yüzüstü masaya koydu,",
+          "startMs": 76861,
+          "endMs": 80317,
+          "kind": "narration"
+        },
+        {
+          "text": "ondan bir adım çekildi.",
+          "startMs": 80737,
+          "endMs": 83713,
+          "kind": "narration"
+        },
+        {
+          "text": "Yarın gönderene üç kelime söyleyeceğini aklında tuttu:",
+          "startMs": 84533,
+          "endMs": 89405,
+          "kind": "narration"
+        },
+        {
+          "text": "bunu gönderme.",
+          "startMs": 89925,
+          "endMs": 92421,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Koray'ın",
-          "startMs": 61053,
-          "endMs": 61509,
+          "startMs": 61057,
+          "endMs": 61513,
           "speaker": "narrator"
         },
         {
           "text": "başparmağı",
-          "startMs": 61509,
-          "endMs": 62259,
+          "startMs": 61513,
+          "endMs": 62263,
           "speaker": "narrator"
         },
         {
           "text": "tepki",
-          "startMs": 62259,
-          "endMs": 62642,
+          "startMs": 62263,
+          "endMs": 62646,
           "speaker": "narrator"
         },
         {
           "text": "tuşunun",
-          "startMs": 62642,
-          "endMs": 63097,
+          "startMs": 62646,
+          "endMs": 63101,
           "speaker": "narrator"
         },
         {
           "text": "üstünde",
-          "startMs": 63142,
-          "endMs": 63671,
+          "startMs": 63146,
+          "endMs": 63675,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 63671,
-          "endMs": 63847,
+          "startMs": 63675,
+          "endMs": 63851,
           "speaker": "narrator"
         },
         {
           "text": "an",
-          "startMs": 63847,
-          "endMs": 64053,
+          "startMs": 63851,
+          "endMs": 64057,
           "speaker": "narrator"
         },
         {
           "text": "bekledi",
-          "startMs": 64053,
-          "endMs": 64671,
+          "startMs": 64057,
+          "endMs": 64675,
           "speaker": "narrator"
         },
         {
           "text": "Tepki",
-          "startMs": 66841,
-          "endMs": 67224,
+          "startMs": 66845,
+          "endMs": 67228,
           "speaker": "narrator"
         },
         {
           "text": "tuşundan",
-          "startMs": 67238,
-          "endMs": 67856,
+          "startMs": 67242,
+          "endMs": 67860,
           "speaker": "narrator"
         },
         {
           "text": "elini",
-          "startMs": 67885,
-          "endMs": 68224,
+          "startMs": 67889,
+          "endMs": 68228,
           "speaker": "narrator"
         },
         {
           "text": "çekti",
-          "startMs": 68224,
-          "endMs": 68753,
+          "startMs": 68228,
+          "endMs": 68757,
           "speaker": "narrator"
         },
         {
           "text": "Kareyi",
-          "startMs": 70925,
-          "endMs": 71396,
+          "startMs": 70929,
+          "endMs": 71400,
           "speaker": "narrator"
         },
         {
           "text": "iletmedi",
-          "startMs": 71396,
-          "endMs": 72058,
+          "startMs": 71400,
+          "endMs": 72062,
           "speaker": "narrator"
         },
         {
           "text": "Ekranı",
-          "startMs": 74217,
-          "endMs": 74658,
+          "startMs": 74221,
+          "endMs": 74662,
           "speaker": "narrator"
         },
         {
           "text": "kapadı",
-          "startMs": 74659,
-          "endMs": 75173,
+          "startMs": 74663,
+          "endMs": 75177,
           "speaker": "narrator"
         },
         {
           "text": "telefonu",
-          "startMs": 76965,
-          "endMs": 77509,
+          "startMs": 76969,
+          "endMs": 77513,
           "speaker": "narrator"
         },
         {
           "text": "yüzüstü",
-          "startMs": 77509,
-          "endMs": 78024,
+          "startMs": 77513,
+          "endMs": 78028,
           "speaker": "narrator"
         },
         {
           "text": "masaya",
-          "startMs": 78024,
-          "endMs": 78495,
+          "startMs": 78028,
+          "endMs": 78499,
           "speaker": "narrator"
         },
         {
           "text": "koydu",
-          "startMs": 78509,
-          "endMs": 79009,
+          "startMs": 78513,
+          "endMs": 79013,
           "speaker": "narrator"
         },
         {
           "text": "ondan",
-          "startMs": 80841,
-          "endMs": 81297,
+          "startMs": 80845,
+          "endMs": 81301,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 81297,
-          "endMs": 81518,
+          "startMs": 81301,
+          "endMs": 81522,
           "speaker": "narrator"
         },
         {
           "text": "adım",
-          "startMs": 81518,
-          "endMs": 81797,
+          "startMs": 81522,
+          "endMs": 81801,
           "speaker": "narrator"
         },
         {
           "text": "çekildi",
-          "startMs": 81812,
-          "endMs": 82474,
+          "startMs": 81816,
+          "endMs": 82478,
           "speaker": "narrator"
         },
         {
           "text": "Yarın",
-          "startMs": 84637,
-          "endMs": 84990,
+          "startMs": 84641,
+          "endMs": 84994,
           "speaker": "narrator"
         },
         {
           "text": "gönderene",
-          "startMs": 84990,
-          "endMs": 85637,
+          "startMs": 84994,
+          "endMs": 85641,
           "speaker": "narrator"
         },
         {
           "text": "üç",
-          "startMs": 85637,
-          "endMs": 85858,
+          "startMs": 85641,
+          "endMs": 85862,
           "speaker": "narrator"
         },
         {
           "text": "kelime",
-          "startMs": 85917,
-          "endMs": 86314,
+          "startMs": 85921,
+          "endMs": 86318,
           "speaker": "narrator"
         },
         {
           "text": "söyleyeceğini",
-          "startMs": 86314,
-          "endMs": 87093,
+          "startMs": 86318,
+          "endMs": 87097,
           "speaker": "narrator"
         },
         {
           "text": "aklında",
-          "startMs": 87093,
-          "endMs": 87608,
+          "startMs": 87097,
+          "endMs": 87612,
           "speaker": "narrator"
         },
         {
           "text": "tuttu",
-          "startMs": 87608,
-          "endMs": 88093,
+          "startMs": 87612,
+          "endMs": 88097,
           "speaker": "narrator"
         },
         {
           "text": "bunu",
-          "startMs": 90029,
-          "endMs": 90353,
+          "startMs": 90033,
+          "endMs": 90357,
           "speaker": "narrator"
         },
         {
           "text": "gönderme",
-          "startMs": 90353,
-          "endMs": 91132,
+          "startMs": 90357,
+          "endMs": 91136,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

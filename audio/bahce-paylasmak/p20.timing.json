@@ -1,9 +1,11 @@
 {
   "pageNumber": 20,
-  "durationMs": 62736,
+  "durationMs": 62760,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Ahu annesine dönmüş, kavanozun durduğu rafa bakmış. Rafın üstünde küçük bir cam kavanoz varmış, içinde az leblebi kalmış, temiz ve bütün, camın arkasından sarı görünmüş.",
       "startMs": 0,
       "endMs": 23884,
+      "sentences": [
+        {
+          "text": "Ahu annesine dönmüş,",
+          "startMs": 0,
+          "endMs": 3144,
+          "kind": "narration"
+        },
+        {
+          "text": "kavanozun durduğu rafa bakmış.",
+          "startMs": 3564,
+          "endMs": 7140,
+          "kind": "narration"
+        },
+        {
+          "text": "Rafın üstünde küçük bir cam kavanoz varmış,",
+          "startMs": 7960,
+          "endMs": 12808,
+          "kind": "narration"
+        },
+        {
+          "text": "içinde az leblebi kalmış,",
+          "startMs": 13228,
+          "endMs": 16828,
+          "kind": "narration"
+        },
+        {
+          "text": "temiz ve bütün,",
+          "startMs": 17248,
+          "endMs": 19672,
+          "kind": "narration"
+        },
+        {
+          "text": "camın arkasından sarı görünmüş.",
+          "startMs": 20092,
+          "endMs": 23884,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ahu",
@@ -163,6 +203,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -170,233 +217,327 @@
       "speaker": "ahu",
       "text": "Anne, Akın’a verecek temiz var mı?",
       "startMs": 24434,
-      "endMs": 29867,
+      "endMs": 29900,
+      "sentences": [
+        {
+          "text": "Anne,",
+          "startMs": 24434,
+          "endMs": 26288,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Akın’a verecek temiz var mı?",
+          "startMs": 26708,
+          "endMs": 29820,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Anne",
-          "startMs": 24539,
-          "endMs": 24968,
+          "startMs": 24541,
+          "endMs": 24978,
           "speaker": "ahu"
         },
         {
           "text": "Akın’a",
-          "startMs": 26780,
-          "endMs": 27164,
+          "startMs": 26813,
+          "endMs": 27197,
           "speaker": "ahu"
         },
         {
           "text": "verecek",
-          "startMs": 27164,
-          "endMs": 27647,
+          "startMs": 27197,
+          "endMs": 27680,
           "speaker": "ahu"
         },
         {
           "text": "temiz",
-          "startMs": 27662,
-          "endMs": 28075,
+          "startMs": 27695,
+          "endMs": 28108,
           "speaker": "ahu"
         },
         {
           "text": "var",
-          "startMs": 28075,
-          "endMs": 28345,
+          "startMs": 28108,
+          "endMs": 28378,
           "speaker": "ahu"
         },
         {
           "text": "mı",
-          "startMs": 28345,
-          "endMs": 28573,
+          "startMs": 28378,
+          "endMs": 28606,
           "speaker": "ahu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.3
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "anne",
       "text": "Kavanozda biraz kaldı. Al, kuzum.",
-      "startMs": 30417,
-      "endMs": 38401,
+      "startMs": 30450,
+      "endMs": 38434,
+      "sentences": [
+        {
+          "text": "Kavanozda biraz kaldı.",
+          "startMs": 30450,
+          "endMs": 33450,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Al,",
+          "startMs": 34270,
+          "endMs": 36142,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 36562,
+          "endMs": 38434,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kavanozda",
-          "startMs": 30525,
-          "endMs": 31202,
+          "startMs": 30558,
+          "endMs": 31235,
           "speaker": "anne"
         },
         {
           "text": "biraz",
-          "startMs": 31202,
-          "endMs": 31658,
+          "startMs": 31235,
+          "endMs": 31691,
           "speaker": "anne"
         },
         {
           "text": "kaldı",
-          "startMs": 31658,
-          "endMs": 32158,
+          "startMs": 31691,
+          "endMs": 32191,
           "speaker": "anne"
         },
         {
           "text": "Al",
-          "startMs": 34345,
-          "endMs": 34610,
+          "startMs": 34378,
+          "endMs": 34643,
           "speaker": "anne"
         },
         {
           "text": "kuzum",
-          "startMs": 36637,
-          "endMs": 37137,
+          "startMs": 36670,
+          "endMs": 37170,
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Ahu iskemleye basmış, iskemle hafifçe sallanmış, kavanozu indirmiş. Kapağı ilk turda sıkıymış, ikinci turda cız diye açılmış, kavrulmuş koku bir kez daha yayılmış.",
-      "startMs": 38951,
-      "endMs": 62667,
+      "startMs": 38984,
+      "endMs": 62700,
+      "sentences": [
+        {
+          "text": "Ahu iskemleye basmış,",
+          "startMs": 38984,
+          "endMs": 42392,
+          "kind": "narration"
+        },
+        {
+          "text": "iskemle hafifçe sallanmış,",
+          "startMs": 42812,
+          "endMs": 46532,
+          "kind": "narration"
+        },
+        {
+          "text": "kavanozu indirmiş.",
+          "startMs": 46952,
+          "endMs": 49808,
+          "kind": "narration"
+        },
+        {
+          "text": "Kapağı ilk turda sıkıymış,",
+          "startMs": 50628,
+          "endMs": 54156,
+          "kind": "narration"
+        },
+        {
+          "text": "ikinci turda cız diye açılmış,",
+          "startMs": 54576,
+          "endMs": 58272,
+          "kind": "narration"
+        },
+        {
+          "text": "kavrulmuş koku bir kez daha yayılmış.",
+          "startMs": 58692,
+          "endMs": 62700,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ahu",
-          "startMs": 39059,
-          "endMs": 39559,
+          "startMs": 39092,
+          "endMs": 39592,
           "speaker": "narrator"
         },
         {
           "text": "iskemleye",
-          "startMs": 39574,
-          "endMs": 40295,
+          "startMs": 39607,
+          "endMs": 40328,
           "speaker": "narrator"
         },
         {
           "text": "basmış",
-          "startMs": 40295,
-          "endMs": 40956,
+          "startMs": 40328,
+          "endMs": 40989,
           "speaker": "narrator"
         },
         {
           "text": "iskemle",
-          "startMs": 42887,
-          "endMs": 43696,
+          "startMs": 42920,
+          "endMs": 43729,
           "speaker": "narrator"
         },
         {
           "text": "hafifçe",
-          "startMs": 43696,
-          "endMs": 44240,
+          "startMs": 43729,
+          "endMs": 44273,
           "speaker": "narrator"
         },
         {
           "text": "sallanmış",
-          "startMs": 44240,
-          "endMs": 45108,
+          "startMs": 44273,
+          "endMs": 45141,
           "speaker": "narrator"
         },
         {
           "text": "kavanozu",
-          "startMs": 47027,
-          "endMs": 47733,
+          "startMs": 47060,
+          "endMs": 47766,
           "speaker": "narrator"
         },
         {
           "text": "indirmiş",
-          "startMs": 47733,
-          "endMs": 48439,
+          "startMs": 47766,
+          "endMs": 48472,
           "speaker": "narrator"
         },
         {
           "text": "Kapağı",
-          "startMs": 50703,
-          "endMs": 51292,
+          "startMs": 50736,
+          "endMs": 51325,
           "speaker": "narrator"
         },
         {
           "text": "ilk",
-          "startMs": 51306,
-          "endMs": 51586,
+          "startMs": 51339,
+          "endMs": 51619,
           "speaker": "narrator"
         },
         {
           "text": "turda",
-          "startMs": 51600,
-          "endMs": 51983,
+          "startMs": 51633,
+          "endMs": 52016,
           "speaker": "narrator"
         },
         {
           "text": "sıkıymış",
-          "startMs": 51983,
-          "endMs": 52718,
+          "startMs": 52016,
+          "endMs": 52751,
           "speaker": "narrator"
         },
         {
           "text": "ikinci",
-          "startMs": 54651,
-          "endMs": 55240,
+          "startMs": 54684,
+          "endMs": 55273,
           "speaker": "narrator"
         },
         {
           "text": "turda",
-          "startMs": 55240,
-          "endMs": 55622,
+          "startMs": 55273,
+          "endMs": 55655,
           "speaker": "narrator"
         },
         {
           "text": "cız",
-          "startMs": 55622,
-          "endMs": 55931,
+          "startMs": 55655,
+          "endMs": 55964,
           "speaker": "narrator"
         },
         {
           "text": "diye",
-          "startMs": 55931,
-          "endMs": 56181,
+          "startMs": 55964,
+          "endMs": 56214,
           "speaker": "narrator"
         },
         {
           "text": "açılmış",
-          "startMs": 56181,
-          "endMs": 56843,
+          "startMs": 56214,
+          "endMs": 56876,
           "speaker": "narrator"
         },
         {
           "text": "kavrulmuş",
-          "startMs": 58767,
-          "endMs": 59561,
+          "startMs": 58800,
+          "endMs": 59594,
           "speaker": "narrator"
         },
         {
           "text": "koku",
-          "startMs": 59561,
-          "endMs": 59870,
+          "startMs": 59594,
+          "endMs": 59903,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 59870,
-          "endMs": 60076,
+          "startMs": 59903,
+          "endMs": 60109,
           "speaker": "narrator"
         },
         {
           "text": "kez",
-          "startMs": 60076,
-          "endMs": 60370,
+          "startMs": 60109,
+          "endMs": 60403,
           "speaker": "narrator"
         },
         {
           "text": "daha",
-          "startMs": 60370,
-          "endMs": 60650,
+          "startMs": 60403,
+          "endMs": 60683,
           "speaker": "narrator"
         },
         {
           "text": "yayılmış",
-          "startMs": 60650,
-          "endMs": 61297,
+          "startMs": 60683,
+          "endMs": 61330,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

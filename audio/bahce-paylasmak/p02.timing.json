@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,50 @@
       "text": "Annesi Ahu'nun omzuna dokunmuş, külahı elinde tutsun diye bakmasını istemiş. Ahu parmaklarını külahın kenarına geçirmiş, kâğıdın kıvrımı avucuna batmış, ilk leblebiyi almak üzereymiş. Külahın ağzı, parmağının altında hışırdayarak biraz açılmış.",
       "startMs": 0,
       "endMs": 31184,
+      "sentences": [
+        {
+          "text": "Annesi Ahu'nun omzuna dokunmuş,",
+          "startMs": 0,
+          "endMs": 3936,
+          "kind": "narration"
+        },
+        {
+          "text": "külahı elinde tutsun diye bakmasını istemiş.",
+          "startMs": 4356,
+          "endMs": 8892,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu parmaklarını külahın kenarına geçirmiş,",
+          "startMs": 9712,
+          "endMs": 14296,
+          "kind": "narration"
+        },
+        {
+          "text": "kâğıdın kıvrımı avucuna batmış,",
+          "startMs": 14716,
+          "endMs": 18460,
+          "kind": "narration"
+        },
+        {
+          "text": "ilk leblebiyi almak üzereymiş.",
+          "startMs": 18880,
+          "endMs": 22552,
+          "kind": "narration"
+        },
+        {
+          "text": "Külahın ağzı,",
+          "startMs": 23372,
+          "endMs": 25988,
+          "kind": "narration"
+        },
+        {
+          "text": "parmağının altında hışırdayarak biraz açılmış.",
+          "startMs": 26408,
+          "endMs": 31184,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Annesi",
@@ -193,6 +239,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -201,6 +254,44 @@
       "text": "Paylaşın, kuzum. Biri senin, biri abinin. Akın bahçede, birazdan gelir.",
       "startMs": 31734,
       "endMs": 47834,
+      "sentences": [
+        {
+          "text": "Paylaşın,",
+          "startMs": 31734,
+          "endMs": 33750,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 34170,
+          "endMs": 36042,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Biri senin,",
+          "startMs": 36862,
+          "endMs": 38998,
+          "kind": "dialogue"
+        },
+        {
+          "text": "biri abinin.",
+          "startMs": 39418,
+          "endMs": 41746,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Akın bahçede,",
+          "startMs": 42566,
+          "endMs": 44918,
+          "kind": "dialogue"
+        },
+        {
+          "text": "birazdan gelir.",
+          "startMs": 45338,
+          "endMs": 47834,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Paylaşın",
@@ -263,6 +354,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -270,7 +368,27 @@
       "speaker": "ahu",
       "text": "İkisini de ben tutayım, Anne? O gelene kadar.",
       "startMs": 48384,
-      "endMs": 56640,
+      "endMs": 56638,
+      "sentences": [
+        {
+          "text": "İkisini de ben tutayım,",
+          "startMs": 48384,
+          "endMs": 51161,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Anne?",
+          "startMs": 51581,
+          "endMs": 53405,
+          "kind": "dialogue"
+        },
+        {
+          "text": "O gelene kadar.",
+          "startMs": 54245,
+          "endMs": 56638,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İkisini",
@@ -304,277 +422,363 @@
         },
         {
           "text": "O",
-          "startMs": 54351,
-          "endMs": 54421,
+          "startMs": 54349,
+          "endMs": 54419,
           "speaker": "ahu"
         },
         {
           "text": "gelene",
-          "startMs": 54491,
-          "endMs": 54943,
+          "startMs": 54489,
+          "endMs": 54941,
           "speaker": "ahu"
         },
         {
           "text": "kadar",
-          "startMs": 54943,
-          "endMs": 55408,
+          "startMs": 54941,
+          "endMs": 55406,
           "speaker": "ahu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.3
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "anne",
       "text": "Tut, ama payını karıştırma.",
-      "startMs": 57190,
-      "endMs": 62290,
+      "startMs": 57188,
+      "endMs": 62288,
+      "sentences": [
+        {
+          "text": "Tut,",
+          "startMs": 57188,
+          "endMs": 59060,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ama payını karıştırma.",
+          "startMs": 59480,
+          "endMs": 62288,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Tut",
-          "startMs": 57298,
-          "endMs": 57607,
+          "startMs": 57296,
+          "endMs": 57605,
           "speaker": "anne"
         },
         {
           "text": "ama",
-          "startMs": 59590,
-          "endMs": 59855,
+          "startMs": 59588,
+          "endMs": 59853,
           "speaker": "anne"
         },
         {
           "text": "payını",
-          "startMs": 59870,
-          "endMs": 60252,
+          "startMs": 59868,
+          "endMs": 60250,
           "speaker": "anne"
         },
         {
           "text": "karıştırma",
-          "startMs": 60252,
-          "endMs": 61046,
+          "startMs": 60250,
+          "endMs": 61044,
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Ahu başını sallamış, eşiğin taşına oturmuş, taş altına serin gelmiş. Külah kucağında sıcak kalmış, kâğıt her kıpırdayışında ince bir ses çıkarmış. Bahçeden kürek bir kez daha taşa çarpmış. Ahu bahçeye bakmış, sonra külahın ağzına dönmüş.",
-      "startMs": 62840,
-      "endMs": 96740,
+      "startMs": 62838,
+      "endMs": 96738,
+      "sentences": [
+        {
+          "text": "Ahu başını sallamış,",
+          "startMs": 62838,
+          "endMs": 66006,
+          "kind": "narration"
+        },
+        {
+          "text": "eşiğin taşına oturmuş,",
+          "startMs": 66426,
+          "endMs": 69714,
+          "kind": "narration"
+        },
+        {
+          "text": "taş altına serin gelmiş.",
+          "startMs": 70134,
+          "endMs": 73446,
+          "kind": "narration"
+        },
+        {
+          "text": "Külah kucağında sıcak kalmış,",
+          "startMs": 74266,
+          "endMs": 78010,
+          "kind": "narration"
+        },
+        {
+          "text": "kâğıt her kıpırdayışında ince bir ses çıkarmış.",
+          "startMs": 78430,
+          "endMs": 83206,
+          "kind": "narration"
+        },
+        {
+          "text": "Bahçeden kürek bir kez daha taşa çarpmış.",
+          "startMs": 84026,
+          "endMs": 88730,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu bahçeye bakmış,",
+          "startMs": 89550,
+          "endMs": 92694,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra külahın ağzına dönmüş.",
+          "startMs": 93114,
+          "endMs": 96738,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ahu",
-          "startMs": 62948,
-          "endMs": 63375,
+          "startMs": 62946,
+          "endMs": 63373,
           "speaker": "narrator"
         },
         {
           "text": "başını",
-          "startMs": 63375,
-          "endMs": 63831,
+          "startMs": 63373,
+          "endMs": 63829,
           "speaker": "narrator"
         },
         {
           "text": "sallamış",
-          "startMs": 63831,
-          "endMs": 64610,
+          "startMs": 63829,
+          "endMs": 64608,
           "speaker": "narrator"
         },
         {
           "text": "eşiğin",
-          "startMs": 66536,
-          "endMs": 67125,
+          "startMs": 66534,
+          "endMs": 67123,
           "speaker": "narrator"
         },
         {
           "text": "taşına",
-          "startMs": 67139,
-          "endMs": 67610,
+          "startMs": 67137,
+          "endMs": 67608,
           "speaker": "narrator"
         },
         {
           "text": "oturmuş",
-          "startMs": 67610,
-          "endMs": 68272,
+          "startMs": 67608,
+          "endMs": 68270,
           "speaker": "narrator"
         },
         {
           "text": "taş",
-          "startMs": 70244,
-          "endMs": 70627,
+          "startMs": 70242,
+          "endMs": 70625,
           "speaker": "narrator"
         },
         {
           "text": "altına",
-          "startMs": 70686,
-          "endMs": 71156,
+          "startMs": 70684,
+          "endMs": 71154,
           "speaker": "narrator"
         },
         {
           "text": "serin",
-          "startMs": 71156,
-          "endMs": 71509,
+          "startMs": 71154,
+          "endMs": 71507,
           "speaker": "narrator"
         },
         {
           "text": "gelmiş",
-          "startMs": 71553,
-          "endMs": 72127,
+          "startMs": 71551,
+          "endMs": 72125,
           "speaker": "narrator"
         },
         {
           "text": "Külah",
-          "startMs": 74376,
-          "endMs": 74935,
+          "startMs": 74374,
+          "endMs": 74933,
           "speaker": "narrator"
         },
         {
           "text": "kucağında",
-          "startMs": 74935,
-          "endMs": 75553,
+          "startMs": 74933,
+          "endMs": 75551,
           "speaker": "narrator"
         },
         {
           "text": "sıcak",
-          "startMs": 75553,
-          "endMs": 76009,
+          "startMs": 75551,
+          "endMs": 76007,
           "speaker": "narrator"
         },
         {
           "text": "kalmış",
-          "startMs": 76023,
-          "endMs": 76597,
+          "startMs": 76021,
+          "endMs": 76595,
           "speaker": "narrator"
         },
         {
           "text": "kâğıt",
-          "startMs": 78540,
-          "endMs": 78996,
+          "startMs": 78538,
+          "endMs": 78994,
           "speaker": "narrator"
         },
         {
           "text": "her",
-          "startMs": 79011,
-          "endMs": 79305,
+          "startMs": 79009,
+          "endMs": 79303,
           "speaker": "narrator"
         },
         {
           "text": "kıpırdayışında",
-          "startMs": 79305,
-          "endMs": 80217,
+          "startMs": 79303,
+          "endMs": 80215,
           "speaker": "narrator"
         },
         {
           "text": "ince",
-          "startMs": 80217,
-          "endMs": 80599,
+          "startMs": 80215,
+          "endMs": 80597,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 80599,
-          "endMs": 80805,
+          "startMs": 80597,
+          "endMs": 80803,
           "speaker": "narrator"
         },
         {
           "text": "ses",
-          "startMs": 80805,
-          "endMs": 81084,
+          "startMs": 80803,
+          "endMs": 81082,
           "speaker": "narrator"
         },
         {
           "text": "çıkarmış",
-          "startMs": 81084,
-          "endMs": 81849,
+          "startMs": 81082,
+          "endMs": 81847,
           "speaker": "narrator"
         },
         {
           "text": "Bahçeden",
-          "startMs": 84136,
-          "endMs": 85122,
+          "startMs": 84134,
+          "endMs": 85120,
           "speaker": "narrator"
         },
         {
           "text": "kürek",
-          "startMs": 85122,
-          "endMs": 85519,
+          "startMs": 85120,
+          "endMs": 85517,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 85548,
-          "endMs": 85769,
+          "startMs": 85546,
+          "endMs": 85767,
           "speaker": "narrator"
         },
         {
           "text": "kez",
-          "startMs": 85769,
-          "endMs": 86063,
+          "startMs": 85767,
+          "endMs": 86061,
           "speaker": "narrator"
         },
         {
           "text": "daha",
-          "startMs": 86063,
-          "endMs": 86342,
+          "startMs": 86061,
+          "endMs": 86340,
           "speaker": "narrator"
         },
         {
           "text": "taşa",
-          "startMs": 86342,
-          "endMs": 86651,
+          "startMs": 86340,
+          "endMs": 86649,
           "speaker": "narrator"
         },
         {
           "text": "çarpmış",
-          "startMs": 86651,
-          "endMs": 87357,
+          "startMs": 86649,
+          "endMs": 87355,
           "speaker": "narrator"
         },
         {
           "text": "Ahu",
-          "startMs": 89660,
-          "endMs": 90146,
+          "startMs": 89658,
+          "endMs": 90144,
           "speaker": "narrator"
         },
         {
           "text": "bahçeye",
-          "startMs": 90146,
-          "endMs": 90719,
+          "startMs": 90144,
+          "endMs": 90717,
           "speaker": "narrator"
         },
         {
           "text": "bakmış",
-          "startMs": 90719,
-          "endMs": 91337,
+          "startMs": 90717,
+          "endMs": 91335,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 93224,
-          "endMs": 93827,
+          "startMs": 93222,
+          "endMs": 93825,
           "speaker": "narrator"
         },
         {
           "text": "külahın",
-          "startMs": 93842,
-          "endMs": 94342,
+          "startMs": 93840,
+          "endMs": 94340,
           "speaker": "narrator"
         },
         {
           "text": "ağzına",
-          "startMs": 94342,
-          "endMs": 94798,
+          "startMs": 94340,
+          "endMs": 94796,
           "speaker": "narrator"
         },
         {
           "text": "dönmüş",
-          "startMs": 94798,
-          "endMs": 95386,
+          "startMs": 94796,
+          "endMs": 95384,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

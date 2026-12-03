@@ -1,9 +1,11 @@
 {
   "pageNumber": 16,
-  "durationMs": 13248,
+  "durationMs": 13296,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Öğleden sonra Ada evde oyuncak fincanlarını dizdi. Her fincanın önüne bir taş koydu.",
       "startMs": 0,
       "endMs": 10012,
+      "sentences": [
+        {
+          "text": "Öğleden sonra Ada evde oyuncak fincanlarını dizdi.",
+          "startMs": 0,
+          "endMs": 5304,
+          "kind": "narration"
+        },
+        {
+          "text": "Her fincanın önüne bir taş koydu.",
+          "startMs": 6124,
+          "endMs": 10012,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Öğleden",
@@ -91,6 +107,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -98,33 +121,49 @@
       "speaker": "ada",
       "text": "Burada da sıra var.",
       "startMs": 10562,
-      "endMs": 13199,
+      "endMs": 13244,
+      "sentences": [
+        {
+          "text": "Burada da sıra var.",
+          "startMs": 10562,
+          "endMs": 13244,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Burada",
-          "startMs": 10666,
-          "endMs": 11135,
+          "startMs": 10668,
+          "endMs": 11144,
           "speaker": "ada"
         },
         {
           "text": "da",
-          "startMs": 11135,
-          "endMs": 11319,
+          "startMs": 11144,
+          "endMs": 11332,
           "speaker": "ada"
         },
         {
           "text": "sıra",
-          "startMs": 11319,
-          "endMs": 11630,
+          "startMs": 11332,
+          "endMs": 11648,
           "speaker": "ada"
         },
         {
           "text": "var",
-          "startMs": 11630,
-          "endMs": 11957,
+          "startMs": 11648,
+          "endMs": 11980,
           "speaker": "ada"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

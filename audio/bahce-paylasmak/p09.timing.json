@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,50 @@
       "text": "Ahu eşiğin taşında bir süre öylece oturmuş. Boş külah dizinin yanında yan yatmış, kâğıdın kenarı rüzgârda hafifçe kalkmış. İçeriden su sesi gelmiş, bardak tahtaya değince kısa bir tık çıkmış. Ahu o sese bakmış, taşın üstünde kalmış.",
       "startMs": 0,
       "endMs": 31560,
+      "sentences": [
+        {
+          "text": "Ahu eşiğin taşında bir süre öylece oturmuş.",
+          "startMs": 0,
+          "endMs": 4584,
+          "kind": "narration"
+        },
+        {
+          "text": "Boş külah dizinin yanında yan yatmış,",
+          "startMs": 5404,
+          "endMs": 9796,
+          "kind": "narration"
+        },
+        {
+          "text": "kâğıdın kenarı rüzgârda hafifçe kalkmış.",
+          "startMs": 10216,
+          "endMs": 14560,
+          "kind": "narration"
+        },
+        {
+          "text": "İçeriden su sesi gelmiş,",
+          "startMs": 15380,
+          "endMs": 18932,
+          "kind": "narration"
+        },
+        {
+          "text": "bardak tahtaya değince kısa bir tık çıkmış.",
+          "startMs": 19352,
+          "endMs": 24152,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu o sese bakmış,",
+          "startMs": 24972,
+          "endMs": 28068,
+          "kind": "narration"
+        },
+        {
+          "text": "taşın üstünde kalmış.",
+          "startMs": 28488,
+          "endMs": 31560,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ahu",
@@ -229,6 +275,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -237,6 +290,20 @@
       "text": "Bir tane çıkarırım, sonra.",
       "startMs": 32110,
       "endMs": 37058,
+      "sentences": [
+        {
+          "text": "Bir tane çıkarırım,",
+          "startMs": 32110,
+          "endMs": 34746,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sonra.",
+          "startMs": 35166,
+          "endMs": 37058,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -263,6 +330,14 @@
           "speaker": "ahu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.3
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -271,6 +346,56 @@
       "text": "Elini cebine indirmiş, bir taneyi tutmuş, sonra bırakmış. Kumaşın içi tuzlu ve ılık gelmiş. Ahu elini geri çekmiş, eteğini düzeltmiş. Külahın boş ağzını içe kıvırmış, kâğıt ince bir sesle buruşmuş.",
       "startMs": 37608,
       "endMs": 68508,
+      "sentences": [
+        {
+          "text": "Elini cebine indirmiş,",
+          "startMs": 37608,
+          "endMs": 40944,
+          "kind": "narration"
+        },
+        {
+          "text": "bir taneyi tutmuş,",
+          "startMs": 41364,
+          "endMs": 44628,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra bırakmış.",
+          "startMs": 45048,
+          "endMs": 47808,
+          "kind": "narration"
+        },
+        {
+          "text": "Kumaşın içi tuzlu ve ılık gelmiş.",
+          "startMs": 48628,
+          "endMs": 52396,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu elini geri çekmiş,",
+          "startMs": 53216,
+          "endMs": 56504,
+          "kind": "narration"
+        },
+        {
+          "text": "eteğini düzeltmiş.",
+          "startMs": 56924,
+          "endMs": 59780,
+          "kind": "narration"
+        },
+        {
+          "text": "Külahın boş ağzını içe kıvırmış,",
+          "startMs": 60600,
+          "endMs": 64416,
+          "kind": "narration"
+        },
+        {
+          "text": "kâğıt ince bir sesle buruşmuş.",
+          "startMs": 64836,
+          "endMs": 68508,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elini",
@@ -453,6 +578,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

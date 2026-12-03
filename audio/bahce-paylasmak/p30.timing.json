@@ -1,9 +1,11 @@
 {
   "pageNumber": 30,
-  "durationMs": 37968,
+  "durationMs": 37896,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Odanın eşiğinde Ahu yatağının kenarına oturmuş, yorganın ucunu avuçlamış. Akın yastığına başını koymuş, gözü Ahu’te kalmış. Ahu abisine bakmış, sesi alçak kalmış.",
       "startMs": 0,
       "endMs": 24356,
+      "sentences": [
+        {
+          "text": "Odanın eşiğinde Ahu yatağının kenarına oturmuş,",
+          "startMs": 0,
+          "endMs": 4920,
+          "kind": "narration"
+        },
+        {
+          "text": "yorganın ucunu avuçlamış.",
+          "startMs": 5340,
+          "endMs": 8892,
+          "kind": "narration"
+        },
+        {
+          "text": "Akın yastığına başını koymuş,",
+          "startMs": 9712,
+          "endMs": 13384,
+          "kind": "narration"
+        },
+        {
+          "text": "gözü Ahu’te kalmış.",
+          "startMs": 13804,
+          "endMs": 16924,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu abisine bakmış,",
+          "startMs": 17744,
+          "endMs": 20912,
+          "kind": "narration"
+        },
+        {
+          "text": "sesi alçak kalmış.",
+          "startMs": 21332,
+          "endMs": 24356,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Odanın",
@@ -145,6 +185,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -152,7 +199,21 @@
       "speaker": "ahu",
       "text": "Yarın da birlikte yeriz, Abiciğim.",
       "startMs": 24906,
-      "endMs": 30019,
+      "endMs": 30018,
+      "sentences": [
+        {
+          "text": "Yarın da birlikte yeriz,",
+          "startMs": 24906,
+          "endMs": 27704,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Abiciğim.",
+          "startMs": 28124,
+          "endMs": 30018,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yarın",
@@ -180,49 +241,95 @@
         },
         {
           "text": "Abiciğim",
-          "startMs": 28226,
+          "startMs": 28225,
           "endMs": 28889,
           "speaker": "ahu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.3
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "akin",
       "text": "Yeriz. Saklama.",
-      "startMs": 30569,
-      "endMs": 35356,
+      "startMs": 30568,
+      "endMs": 35269,
+      "sentences": [
+        {
+          "text": "Yeriz.",
+          "startMs": 30568,
+          "endMs": 32424,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Saklama.",
+          "startMs": 33244,
+          "endMs": 35269,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yeriz",
-          "startMs": 30671,
-          "endMs": 31294,
+          "startMs": 30667,
+          "endMs": 31277,
           "speaker": "akin"
         },
         {
           "text": "Saklama",
-          "startMs": 33389,
-          "endMs": 34142,
+          "startMs": 33344,
+          "endMs": 34080,
           "speaker": "akin"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "ahu",
       "text": "Saklamam.",
-      "startMs": 35906,
-      "endMs": 37915,
+      "startMs": 35819,
+      "endMs": 37828,
+      "sentences": [
+        {
+          "text": "Saklamam.",
+          "startMs": 35819,
+          "endMs": 37828,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Saklamam",
-          "startMs": 36009,
-          "endMs": 36736,
+          "startMs": 35922,
+          "endMs": 36649,
           "speaker": "ahu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.3
+      },
       "emotion": null,
       "kind": "dialogue"
     }

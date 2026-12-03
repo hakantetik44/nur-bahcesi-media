@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Dedesi onlara kısa bir tesbih öğretmiş: SübhânAllah. Bu, Allah'ın her türlü eksiklikten uzak olduğunu söylemekmiş.",
       "startMs": 0,
       "endMs": 16244,
+      "sentences": [
+        {
+          "text": "Dedesi onlara kısa bir tesbih öğretmiş:",
+          "startMs": 0,
+          "endMs": 4440,
+          "kind": "narration"
+        },
+        {
+          "text": "SübhânAllah.",
+          "startMs": 4960,
+          "endMs": 7336,
+          "kind": "narration"
+        },
+        {
+          "text": "Bu,",
+          "startMs": 8156,
+          "endMs": 10028,
+          "kind": "narration"
+        },
+        {
+          "text": "Allah'ın her türlü eksiklikten uzak olduğunu söylemekmiş.",
+          "startMs": 10448,
+          "endMs": 16184,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dedesi",
@@ -103,6 +131,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -111,6 +146,20 @@
       "text": "SübhânAllah. Allah her türlü eksiklikten uzaktır.",
       "startMs": 16794,
       "endMs": 24754,
+      "sentences": [
+        {
+          "text": "SübhânAllah.",
+          "startMs": 16794,
+          "endMs": 19242,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Allah her türlü eksiklikten uzaktır.",
+          "startMs": 20062,
+          "endMs": 24694,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "SübhânAllah",
@@ -149,6 +198,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -157,6 +213,14 @@
       "text": "SübhânAllah.",
       "startMs": 25304,
       "endMs": 27531,
+      "sentences": [
+        {
+          "text": "SübhânAllah.",
+          "startMs": 25304,
+          "endMs": 27531,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "SübhânAllah",
@@ -165,6 +229,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -173,6 +245,26 @@
       "text": "Tam o sırada çınarın dalına mavi tüylü küçük bir kuş konmuş. Elif ona Mavi derdi. Kuş başını yana eğip ötmüş.",
       "startMs": 28081,
       "endMs": 42153,
+      "sentences": [
+        {
+          "text": "Tam o sırada çınarın dalına mavi tüylü küçük bir kuş konmuş.",
+          "startMs": 28081,
+          "endMs": 33793,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif ona Mavi derdi.",
+          "startMs": 34613,
+          "endMs": 37805,
+          "kind": "narration"
+        },
+        {
+          "text": "Kuş başını yana eğip ötmüş.",
+          "startMs": 38625,
+          "endMs": 42153,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Tam",
@@ -295,6 +387,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -303,6 +402,14 @@
       "text": "Cik-cik.",
       "startMs": 42703,
       "endMs": 44695,
+      "sentences": [
+        {
+          "text": "Cik-cik.",
+          "startMs": 42703,
+          "endMs": 44695,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Cik-cik",
@@ -311,6 +418,13 @@
           "speaker": "kus"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "bird",
+      "voiceSettings": {
+        "rate": "+5%",
+        "pitch": "+34Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -319,6 +433,20 @@
       "text": "Elif kıkırdamış: Mavi de tesbih ediyormuş galiba!",
       "startMs": 45245,
       "endMs": 52773,
+      "sentences": [
+        {
+          "text": "Elif kıkırdamış:",
+          "startMs": 45245,
+          "endMs": 48221,
+          "kind": "narration"
+        },
+        {
+          "text": "Mavi de tesbih ediyormuş galiba!",
+          "startMs": 48741,
+          "endMs": 52773,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -363,6 +491,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -371,6 +506,14 @@
       "text": "SübhânAllah.",
       "startMs": 53973,
       "endMs": 56493,
+      "sentences": [
+        {
+          "text": "SübhânAllah.",
+          "startMs": 53973,
+          "endMs": 56493,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "SübhânAllah",
@@ -379,6 +522,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
@@ -387,6 +537,14 @@
       "text": "Allah her türlü eksiklikten uzaktır.",
       "startMs": 57693,
       "endMs": 62529,
+      "sentences": [
+        {
+          "text": "Allah her türlü eksiklikten uzaktır.",
+          "startMs": 57693,
+          "endMs": 62469,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Allah",
@@ -419,6 +577,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

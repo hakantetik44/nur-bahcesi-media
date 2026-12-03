@@ -1,9 +1,11 @@
 {
   "pageNumber": 7,
-  "durationMs": 97248,
+  "durationMs": 96984,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Çeşmeye giden patika ıslak çimenlerin arasından kıvrılıyordu. Yusuf'un ayakkabıları çimende koyu izler bıraktı. Yürürken aklındaki soruyu daha fazla tutamadı.",
       "startMs": 0,
       "endMs": 16448,
+      "sentences": [
+        {
+          "text": "Çeşmeye giden patika ıslak çimenlerin arasından kıvrılıyordu.",
+          "startMs": 0,
+          "endMs": 5664,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf'un ayakkabıları çimende koyu izler bıraktı.",
+          "startMs": 6484,
+          "endMs": 11068,
+          "kind": "narration"
+        },
+        {
+          "text": "Yürürken aklındaki soruyu daha fazla tutamadı.",
+          "startMs": 11888,
+          "endMs": 16448,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Çeşmeye",
@@ -127,6 +149,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -134,525 +163,717 @@
       "speaker": "yusuf",
       "text": "Baba, namaz neden beş vakit? Bir kere kılsak, hepsini bir arada?",
       "startMs": 16998,
-      "endMs": 29212,
+      "endMs": 29040,
+      "sentences": [
+        {
+          "text": "Baba,",
+          "startMs": 16998,
+          "endMs": 18782,
+          "kind": "dialogue"
+        },
+        {
+          "text": "namaz neden beş vakit?",
+          "startMs": 19202,
+          "endMs": 22333,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bir kere kılsak,",
+          "startMs": 23173,
+          "endMs": 25921,
+          "kind": "dialogue"
+        },
+        {
+          "text": "hepsini bir arada?",
+          "startMs": 26341,
+          "endMs": 28960,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Baba",
-          "startMs": 17103,
-          "endMs": 17589,
+          "startMs": 17101,
+          "endMs": 17577,
           "speaker": "yusuf"
         },
         {
           "text": "namaz",
-          "startMs": 19342,
-          "endMs": 20039,
+          "startMs": 19305,
+          "endMs": 19991,
           "speaker": "yusuf"
         },
         {
           "text": "neden",
-          "startMs": 20039,
-          "endMs": 20437,
+          "startMs": 19991,
+          "endMs": 20384,
           "speaker": "yusuf"
         },
         {
           "text": "beş",
-          "startMs": 20450,
-          "endMs": 20721,
+          "startMs": 20397,
+          "endMs": 20664,
           "speaker": "yusuf"
         },
         {
           "text": "vakit",
-          "startMs": 20721,
-          "endMs": 21119,
+          "startMs": 20664,
+          "endMs": 21056,
           "speaker": "yusuf"
         },
         {
           "text": "Bir",
-          "startMs": 23358,
-          "endMs": 23740,
+          "startMs": 23275,
+          "endMs": 23651,
           "speaker": "yusuf"
         },
         {
           "text": "kere",
-          "startMs": 23895,
-          "endMs": 24192,
+          "startMs": 23804,
+          "endMs": 24097,
           "speaker": "yusuf"
         },
         {
           "text": "kılsak",
-          "startMs": 24192,
-          "endMs": 24758,
+          "startMs": 24097,
+          "endMs": 24653,
           "speaker": "yusuf"
         },
         {
           "text": "hepsini",
-          "startMs": 26569,
-          "endMs": 27231,
+          "startMs": 26443,
+          "endMs": 27093,
           "speaker": "yusuf"
         },
         {
           "text": "bir",
-          "startMs": 27232,
-          "endMs": 27415,
+          "startMs": 27094,
+          "endMs": 27273,
           "speaker": "yusuf"
         },
         {
           "text": "arada",
-          "startMs": 27415,
-          "endMs": 27852,
+          "startMs": 27273,
+          "endMs": 27702,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "baba",
       "text": "Gün içinde insan beş kez dalar, unutur, yorulur. Beş kez hatırlarsa unutmak zorlaşır. Bahçeyi sularken de bütün suyu bir anda dökmeyiz, değil mi? Ölçülü ve vaktinde veririz.",
-      "startMs": 29762,
-      "endMs": 56878,
+      "startMs": 29590,
+      "endMs": 56706,
+      "sentences": [
+        {
+          "text": "Gün içinde insan beş kez dalar,",
+          "startMs": 29590,
+          "endMs": 33286,
+          "kind": "dialogue"
+        },
+        {
+          "text": "unutur,",
+          "startMs": 33706,
+          "endMs": 35866,
+          "kind": "dialogue"
+        },
+        {
+          "text": "yorulur.",
+          "startMs": 36286,
+          "endMs": 38398,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Beş kez hatırlarsa unutmak zorlaşır.",
+          "startMs": 39218,
+          "endMs": 43682,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bahçeyi sularken de bütün suyu bir anda dökmeyiz,",
+          "startMs": 44502,
+          "endMs": 49686,
+          "kind": "dialogue"
+        },
+        {
+          "text": "değil mi?",
+          "startMs": 50106,
+          "endMs": 52338,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ölçülü ve vaktinde veririz.",
+          "startMs": 53178,
+          "endMs": 56706,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Gün",
-          "startMs": 29870,
-          "endMs": 30150,
+          "startMs": 29698,
+          "endMs": 29978,
           "speaker": "baba"
         },
         {
           "text": "içinde",
-          "startMs": 30267,
-          "endMs": 30679,
+          "startMs": 30095,
+          "endMs": 30507,
           "speaker": "baba"
         },
         {
           "text": "insan",
-          "startMs": 30679,
-          "endMs": 31194,
+          "startMs": 30507,
+          "endMs": 31022,
           "speaker": "baba"
         },
         {
           "text": "beş",
-          "startMs": 31209,
-          "endMs": 31459,
+          "startMs": 31037,
+          "endMs": 31287,
           "speaker": "baba"
         },
         {
           "text": "kez",
-          "startMs": 31459,
-          "endMs": 31679,
+          "startMs": 31287,
+          "endMs": 31507,
           "speaker": "baba"
         },
         {
           "text": "dalar",
-          "startMs": 31679,
-          "endMs": 32091,
+          "startMs": 31507,
+          "endMs": 31919,
           "speaker": "baba"
         },
         {
           "text": "unutur",
-          "startMs": 33986,
-          "endMs": 34736,
+          "startMs": 33814,
+          "endMs": 34564,
           "speaker": "baba"
         },
         {
           "text": "yorulur",
-          "startMs": 36566,
-          "endMs": 37302,
+          "startMs": 36394,
+          "endMs": 37130,
           "speaker": "baba"
         },
         {
           "text": "Beş",
-          "startMs": 39498,
-          "endMs": 39925,
+          "startMs": 39326,
+          "endMs": 39753,
           "speaker": "baba"
         },
         {
           "text": "kez",
-          "startMs": 40145,
-          "endMs": 40425,
+          "startMs": 39973,
+          "endMs": 40253,
           "speaker": "baba"
         },
         {
           "text": "hatırlarsa",
-          "startMs": 40425,
-          "endMs": 41189,
+          "startMs": 40253,
+          "endMs": 41017,
           "speaker": "baba"
         },
         {
           "text": "unutmak",
-          "startMs": 41190,
-          "endMs": 41734,
+          "startMs": 41018,
+          "endMs": 41562,
           "speaker": "baba"
         },
         {
           "text": "zorlaşır",
-          "startMs": 41734,
-          "endMs": 42454,
+          "startMs": 41562,
+          "endMs": 42282,
           "speaker": "baba"
         },
         {
           "text": "Bahçeyi",
-          "startMs": 44782,
-          "endMs": 45679,
+          "startMs": 44610,
+          "endMs": 45507,
           "speaker": "baba"
         },
         {
           "text": "sularken",
-          "startMs": 45679,
-          "endMs": 46400,
+          "startMs": 45507,
+          "endMs": 46228,
           "speaker": "baba"
         },
         {
           "text": "de",
-          "startMs": 46415,
-          "endMs": 46532,
+          "startMs": 46243,
+          "endMs": 46360,
           "speaker": "baba"
         },
         {
           "text": "bütün",
-          "startMs": 46547,
-          "endMs": 46929,
+          "startMs": 46375,
+          "endMs": 46757,
           "speaker": "baba"
         },
         {
           "text": "suyu",
-          "startMs": 46929,
-          "endMs": 47253,
+          "startMs": 46757,
+          "endMs": 47081,
           "speaker": "baba"
         },
         {
           "text": "bir",
-          "startMs": 47253,
-          "endMs": 47444,
+          "startMs": 47081,
+          "endMs": 47272,
           "speaker": "baba"
         },
         {
           "text": "anda",
-          "startMs": 47444,
-          "endMs": 47753,
+          "startMs": 47272,
+          "endMs": 47581,
           "speaker": "baba"
         },
         {
           "text": "dökmeyiz",
-          "startMs": 47753,
-          "endMs": 48488,
+          "startMs": 47581,
+          "endMs": 48316,
           "speaker": "baba"
         },
         {
           "text": "değil",
-          "startMs": 50386,
-          "endMs": 51019,
+          "startMs": 50214,
+          "endMs": 50847,
           "speaker": "baba"
         },
         {
           "text": "mi",
-          "startMs": 51033,
-          "endMs": 51225,
+          "startMs": 50861,
+          "endMs": 51053,
           "speaker": "baba"
         },
         {
           "text": "Ölçülü",
-          "startMs": 53458,
-          "endMs": 54223,
+          "startMs": 53286,
+          "endMs": 54051,
           "speaker": "baba"
         },
         {
           "text": "ve",
-          "startMs": 54223,
-          "endMs": 54385,
+          "startMs": 54051,
+          "endMs": 54213,
           "speaker": "baba"
         },
         {
           "text": "vaktinde",
-          "startMs": 54385,
-          "endMs": 54988,
+          "startMs": 54213,
+          "endMs": 54816,
           "speaker": "baba"
         },
         {
           "text": "veririz",
-          "startMs": 54988,
-          "endMs": 55576,
+          "startMs": 54816,
+          "endMs": 55404,
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "yusuf",
       "text": "Peki ya bir vakti kaçırırsam?",
-      "startMs": 57428,
-      "endMs": 60919,
+      "startMs": 57256,
+      "endMs": 60702,
+      "sentences": [
+        {
+          "text": "Peki ya bir vakti kaçırırsam?",
+          "startMs": 57256,
+          "endMs": 60622,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Peki",
-          "startMs": 57532,
-          "endMs": 57903,
+          "startMs": 57359,
+          "endMs": 57724,
           "speaker": "yusuf"
         },
         {
           "text": "ya",
-          "startMs": 57916,
-          "endMs": 58073,
+          "startMs": 57738,
+          "endMs": 57892,
           "speaker": "yusuf"
         },
         {
           "text": "bir",
-          "startMs": 58087,
-          "endMs": 58287,
+          "startMs": 57907,
+          "endMs": 58103,
           "speaker": "yusuf"
         },
         {
           "text": "vakti",
-          "startMs": 58287,
-          "endMs": 58670,
+          "startMs": 58103,
+          "endMs": 58482,
           "speaker": "yusuf"
         },
         {
           "text": "kaçırırsam",
-          "startMs": 58670,
-          "endMs": 59580,
+          "startMs": 58482,
+          "endMs": 59380,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "baba",
       "text": "Kapı kapanmaz. Kazasını kılarsın, Allah'tan bağışlanma dilersin. Ama vaktinde kılmayı alışkanlık edinirsen, o kapı hep aralık kalır.",
-      "startMs": 61469,
-      "endMs": 81145,
+      "startMs": 61252,
+      "endMs": 80928,
+      "sentences": [
+        {
+          "text": "Kapı kapanmaz.",
+          "startMs": 61252,
+          "endMs": 63820,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Kazasını kılarsın,",
+          "startMs": 64640,
+          "endMs": 67544,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Allah'tan bağışlanma dilersin.",
+          "startMs": 67964,
+          "endMs": 71876,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ama vaktinde kılmayı alışkanlık edinirsen,",
+          "startMs": 72756,
+          "endMs": 77220,
+          "kind": "dialogue"
+        },
+        {
+          "text": "o kapı hep aralık kalır.",
+          "startMs": 77640,
+          "endMs": 80928,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kapı",
-          "startMs": 61577,
-          "endMs": 61886,
+          "startMs": 61360,
+          "endMs": 61669,
           "speaker": "baba"
         },
         {
           "text": "kapanmaz",
-          "startMs": 61916,
-          "endMs": 62739,
+          "startMs": 61699,
+          "endMs": 62522,
           "speaker": "baba"
         },
         {
           "text": "Kazasını",
-          "startMs": 64965,
-          "endMs": 65656,
+          "startMs": 64748,
+          "endMs": 65439,
           "speaker": "baba"
         },
         {
           "text": "kılarsın",
-          "startMs": 65657,
-          "endMs": 66465,
+          "startMs": 65440,
+          "endMs": 66248,
           "speaker": "baba"
         },
         {
           "text": "Allah'tan",
-          "startMs": 68291,
-          "endMs": 69221,
+          "startMs": 68074,
+          "endMs": 69004,
           "speaker": "baba"
         },
         {
           "text": "bağışlanma",
-          "startMs": 69221,
-          "endMs": 69968,
+          "startMs": 69004,
+          "endMs": 69751,
           "speaker": "baba"
         },
         {
           "text": "dilersin",
-          "startMs": 69968,
-          "endMs": 70730,
+          "startMs": 69751,
+          "endMs": 70513,
           "speaker": "baba"
         },
         {
           "text": "Ama",
-          "startMs": 73081,
-          "endMs": 73390,
+          "startMs": 72864,
+          "endMs": 73173,
           "speaker": "baba"
         },
         {
           "text": "vaktinde",
-          "startMs": 73581,
-          "endMs": 74155,
+          "startMs": 73364,
+          "endMs": 73938,
           "speaker": "baba"
         },
         {
           "text": "kılmayı",
-          "startMs": 74155,
-          "endMs": 74625,
+          "startMs": 73938,
+          "endMs": 74408,
           "speaker": "baba"
         },
         {
           "text": "alışkanlık",
-          "startMs": 74625,
-          "endMs": 75331,
+          "startMs": 74408,
+          "endMs": 75114,
           "speaker": "baba"
         },
         {
           "text": "edinirsen",
-          "startMs": 75331,
-          "endMs": 76140,
+          "startMs": 75114,
+          "endMs": 75923,
           "speaker": "baba"
         },
         {
           "text": "o",
-          "startMs": 77965,
-          "endMs": 78068,
+          "startMs": 77748,
+          "endMs": 77851,
           "speaker": "baba"
         },
         {
           "text": "kapı",
-          "startMs": 78318,
-          "endMs": 78715,
+          "startMs": 78101,
+          "endMs": 78498,
           "speaker": "baba"
         },
         {
           "text": "hep",
-          "startMs": 78715,
-          "endMs": 78965,
+          "startMs": 78498,
+          "endMs": 78748,
           "speaker": "baba"
         },
         {
           "text": "aralık",
-          "startMs": 78965,
-          "endMs": 79348,
+          "startMs": 78748,
+          "endMs": 79131,
           "speaker": "baba"
         },
         {
           "text": "kalır",
-          "startMs": 79362,
-          "endMs": 79789,
+          "startMs": 79145,
+          "endMs": 79572,
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Yusuf arkasına dönüp çimendeki izlerine baktı. Güneş çıkınca bu izler kuruyup kaybolacaktı.",
-      "startMs": 81695,
-      "endMs": 91251,
+      "startMs": 81478,
+      "endMs": 91034,
+      "sentences": [
+        {
+          "text": "Yusuf arkasına dönüp çimendeki izlerine baktı.",
+          "startMs": 81478,
+          "endMs": 85894,
+          "kind": "narration"
+        },
+        {
+          "text": "Güneş çıkınca bu izler kuruyup kaybolacaktı.",
+          "startMs": 86714,
+          "endMs": 91034,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
-          "startMs": 81803,
-          "endMs": 82215,
+          "startMs": 81586,
+          "endMs": 81998,
           "speaker": "narrator"
         },
         {
           "text": "arkasına",
-          "startMs": 82215,
-          "endMs": 82847,
+          "startMs": 81998,
+          "endMs": 82630,
           "speaker": "narrator"
         },
         {
           "text": "dönüp",
-          "startMs": 82847,
-          "endMs": 83186,
+          "startMs": 82630,
+          "endMs": 82969,
           "speaker": "narrator"
         },
         {
           "text": "çimendeki",
-          "startMs": 83230,
-          "endMs": 83803,
+          "startMs": 83013,
+          "endMs": 83586,
           "speaker": "narrator"
         },
         {
           "text": "izlerine",
-          "startMs": 83803,
-          "endMs": 84333,
+          "startMs": 83586,
+          "endMs": 84116,
           "speaker": "narrator"
         },
         {
           "text": "baktı",
-          "startMs": 84333,
-          "endMs": 84833,
+          "startMs": 84116,
+          "endMs": 84616,
           "speaker": "narrator"
         },
         {
           "text": "Güneş",
-          "startMs": 87039,
-          "endMs": 87422,
+          "startMs": 86822,
+          "endMs": 87205,
           "speaker": "narrator"
         },
         {
           "text": "çıkınca",
-          "startMs": 87422,
-          "endMs": 87995,
+          "startMs": 87205,
+          "endMs": 87778,
           "speaker": "narrator"
         },
         {
           "text": "bu",
-          "startMs": 87995,
-          "endMs": 88172,
+          "startMs": 87778,
+          "endMs": 87955,
           "speaker": "narrator"
         },
         {
           "text": "izler",
-          "startMs": 88172,
-          "endMs": 88628,
+          "startMs": 87955,
+          "endMs": 88411,
           "speaker": "narrator"
         },
         {
           "text": "kuruyup",
-          "startMs": 88628,
-          "endMs": 89010,
+          "startMs": 88411,
+          "endMs": 88793,
           "speaker": "narrator"
         },
         {
           "text": "kaybolacaktı",
-          "startMs": 89039,
-          "endMs": 89995,
+          "startMs": 88822,
+          "endMs": 89778,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "yusuf",
       "text": "Kalpteki iz kalsın,.",
-      "startMs": 91801,
-      "endMs": 94639,
+      "startMs": 91584,
+      "endMs": 94377,
+      "sentences": [
+        {
+          "text": "Kalpteki iz kalsın,.",
+          "startMs": 91584,
+          "endMs": 94377,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kalpteki",
-          "startMs": 91905,
-          "endMs": 92569,
+          "startMs": 91686,
+          "endMs": 92340,
           "speaker": "yusuf"
         },
         {
           "text": "iz",
-          "startMs": 92570,
-          "endMs": 92796,
+          "startMs": 92341,
+          "endMs": 92563,
           "speaker": "yusuf"
         },
         {
           "text": "kalsın",
-          "startMs": 92796,
-          "endMs": 93347,
+          "startMs": 92563,
+          "endMs": 93105,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Düşündü.",
-      "startMs": 95189,
-      "endMs": 97181,
+      "startMs": 94927,
+      "endMs": 96919,
+      "sentences": [
+        {
+          "text": "Düşündü.",
+          "startMs": 94927,
+          "endMs": 96919,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Düşündü",
-          "startMs": 95297,
-          "endMs": 95974,
+          "startMs": 95035,
+          "endMs": 95712,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Banu cümleyi sessizce dinledi. Dede, öğrendiğini iyi bir davranışta göstermek diye açıkladı.",
       "startMs": 0,
       "endMs": 12832,
+      "sentences": [
+        {
+          "text": "Banu cümleyi sessizce dinledi.",
+          "startMs": 0,
+          "endMs": 3936,
+          "kind": "narration"
+        },
+        {
+          "text": "Dede,",
+          "startMs": 4836,
+          "endMs": 6756,
+          "kind": "narration"
+        },
+        {
+          "text": "öğrendiğini iyi bir davranışta göstermek diye açıkladı.",
+          "startMs": 7256,
+          "endMs": 12752,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Banu",
@@ -85,6 +107,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "explain",
       "kind": null
     },
@@ -93,6 +122,14 @@
       "text": "Demek ki işin görünmesi şart değil.",
       "startMs": 13382,
       "endMs": 16927,
+      "sentences": [
+        {
+          "text": "Demek ki işin görünmesi şart değil.",
+          "startMs": 13382,
+          "endMs": 16927,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Demek",
@@ -131,6 +168,14 @@
           "speaker": "banu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.62
+      },
       "emotion": null,
       "kind": "dialogue"
     }

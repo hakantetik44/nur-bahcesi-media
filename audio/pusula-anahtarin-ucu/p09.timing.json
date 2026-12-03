@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Rüzgâr bankın yanına eğildiğinde cebinin fermuarını açık gördü. Avucu bir anda boşaldı.",
       "startMs": 0,
       "endMs": 9436,
+      "sentences": [
+        {
+          "text": "Rüzgâr bankın yanına eğildiğinde cebinin fermuarını açık gördü.",
+          "startMs": 0,
+          "endMs": 5592,
+          "kind": "narration"
+        },
+        {
+          "text": "Avucu bir anda boşaldı.",
+          "startMs": 6412,
+          "endMs": 9436,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Rüzgâr",
@@ -85,6 +101,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -93,6 +116,14 @@
       "text": "Anahtar yok.",
       "startMs": 9986,
       "endMs": 12370,
+      "sentences": [
+        {
+          "text": "Anahtar yok.",
+          "startMs": 9986,
+          "endMs": 12370,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Anahtar",
@@ -107,6 +138,14 @@
           "speaker": "ruzgar"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 13.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

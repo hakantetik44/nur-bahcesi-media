@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Kalemi bastırınca kâğıt buruşturuldu. Banu’nın yazdığı güçlü başlık çizgilerin içinde kayboldu.",
       "startMs": 0,
       "endMs": 10444,
+      "sentences": [
+        {
+          "text": "Kalemi bastırınca kâğıt buruşturuldu.",
+          "startMs": 0,
+          "endMs": 4008,
+          "kind": "narration"
+        },
+        {
+          "text": "Banu’nın yazdığı güçlü başlık çizgilerin içinde kayboldu.",
+          "startMs": 4828,
+          "endMs": 10444,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kalemi",
@@ -79,6 +95,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -87,6 +110,14 @@
       "text": "Şimdi yeniden başlamam gerek.",
       "startMs": 10994,
       "endMs": 14468,
+      "sentences": [
+        {
+          "text": "Şimdi yeniden başlamam gerek.",
+          "startMs": 10994,
+          "endMs": 14468,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Şimdi",
@@ -113,6 +144,14 @@
           "speaker": "banu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.62
+      },
       "emotion": null,
       "kind": "dialogue"
     }

@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,14 @@
       "text": "Mutfaktan Nehir’in annesinin sesi bir daha gelmiş.",
       "startMs": 0,
       "endMs": 5064,
+      "sentences": [
+        {
+          "text": "Mutfaktan Nehir’in annesinin sesi bir daha gelmiş.",
+          "startMs": 0,
+          "endMs": 5064,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Mutfaktan",
@@ -55,6 +65,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -63,6 +80,20 @@
       "text": "Nehir, gel kuzum!",
       "startMs": 5614,
       "endMs": 10090,
+      "sentences": [
+        {
+          "text": "Nehir,",
+          "startMs": 5614,
+          "endMs": 7534,
+          "kind": "dialogue"
+        },
+        {
+          "text": "gel kuzum!",
+          "startMs": 7954,
+          "endMs": 10090,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Nehir",
@@ -83,6 +114,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -91,6 +129,14 @@
       "text": "Nehir teknesine",
       "startMs": 10640,
       "endMs": 13472,
+      "sentences": [
+        {
+          "text": "Nehir teknesine",
+          "startMs": 10640,
+          "endMs": 13472,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nehir",
@@ -105,6 +151,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -113,6 +166,14 @@
       "text": "Sen burada bekle",
       "startMs": 14022,
       "endMs": 16662,
+      "sentences": [
+        {
+          "text": "Sen burada bekle",
+          "startMs": 14022,
+          "endMs": 16662,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Sen",
@@ -133,6 +194,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -141,6 +209,20 @@
       "text": "diye fısıldamış, sonra ayağa kalkmış.",
       "startMs": 17212,
       "endMs": 23488,
+      "sentences": [
+        {
+          "text": "diye fısıldamış,",
+          "startMs": 17212,
+          "endMs": 19972,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra ayağa kalkmış.",
+          "startMs": 20392,
+          "endMs": 23488,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "diye",
@@ -173,6 +255,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -180,7 +269,21 @@
       "speaker": "nehir",
       "text": "Geliyorum, Anne!",
       "startMs": 24038,
-      "endMs": 28281,
+      "endMs": 28275,
+      "sentences": [
+        {
+          "text": "Geliyorum,",
+          "startMs": 24038,
+          "endMs": 26024,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Anne!",
+          "startMs": 26444,
+          "endMs": 28275,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Geliyorum",
@@ -191,10 +294,18 @@
         {
           "text": "Anne",
           "startMs": 26550,
-          "endMs": 26954,
+          "endMs": 26953,
           "speaker": "nehir"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.18
+      },
       "emotion": null,
       "kind": "dialogue"
     }

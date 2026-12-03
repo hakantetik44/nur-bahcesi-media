@@ -1,9 +1,11 @@
 {
   "pageNumber": 7,
-  "durationMs": 65688,
+  "durationMs": 65592,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Akşam olunca dedesi eski el fenerini aldı, bahçenin karanlık köşesine doğru tuttu. Işık çimenlerin üstünde bir yol çizdi.",
       "startMs": 0,
       "endMs": 13360,
+      "sentences": [
+        {
+          "text": "Akşam olunca dedesi eski el fenerini aldı,",
+          "startMs": 0,
+          "endMs": 4344,
+          "kind": "narration"
+        },
+        {
+          "text": "bahçenin karanlık köşesine doğru tuttu.",
+          "startMs": 4764,
+          "endMs": 8676,
+          "kind": "narration"
+        },
+        {
+          "text": "Işık çimenlerin üstünde bir yol çizdi.",
+          "startMs": 9496,
+          "endMs": 13360,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Akşam",
@@ -121,6 +143,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -129,6 +158,38 @@
       "text": "Bak, ışık koşanın önünü gösterir. Güzel ahlâk da öyle. Hızlı koşarsın ama niyetin karanlıksa birini ayağının altında ezersin, görmezsin bile.",
       "startMs": 13910,
       "endMs": 34702,
+      "sentences": [
+        {
+          "text": "Bak,",
+          "startMs": 13910,
+          "endMs": 15806,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ışık koşanın önünü gösterir.",
+          "startMs": 16226,
+          "endMs": 19922,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Güzel ahlâk da öyle.",
+          "startMs": 20742,
+          "endMs": 23886,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Hızlı koşarsın ama niyetin karanlıksa birini ayağının altında ezersin,",
+          "startMs": 24706,
+          "endMs": 31378,
+          "kind": "dialogue"
+        },
+        {
+          "text": "görmezsin bile.",
+          "startMs": 31798,
+          "endMs": 34702,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bak",
@@ -251,6 +312,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -258,215 +326,285 @@
       "speaker": "yusuf",
       "text": "Yani… birinci olmasam da mı?",
       "startMs": 35252,
-      "endMs": 41626,
+      "endMs": 41521,
+      "sentences": [
+        {
+          "text": "Yani…",
+          "startMs": 35252,
+          "endMs": 37138,
+          "kind": "dialogue"
+        },
+        {
+          "text": "birinci olmasam da mı?",
+          "startMs": 38438,
+          "endMs": 41441,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yani",
-          "startMs": 35354,
-          "endMs": 36033,
+          "startMs": 35351,
+          "endMs": 36010,
           "speaker": "yusuf"
         },
         {
           "text": "birinci",
-          "startMs": 38600,
-          "endMs": 39280,
+          "startMs": 38540,
+          "endMs": 39210,
           "speaker": "yusuf"
         },
         {
           "text": "olmasam",
-          "startMs": 39280,
-          "endMs": 39917,
+          "startMs": 39210,
+          "endMs": 39837,
           "speaker": "yusuf"
         },
         {
           "text": "da",
-          "startMs": 39917,
-          "endMs": 40059,
+          "startMs": 39837,
+          "endMs": 39976,
           "speaker": "yusuf"
         },
         {
           "text": "mı",
-          "startMs": 40059,
-          "endMs": 40271,
+          "startMs": 39976,
+          "endMs": 40186,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "dede",
       "text": "Bazen birincilik, ikinci sırada durup birini ayağa kaldırmaktır.",
-      "startMs": 42176,
-      "endMs": 50468,
+      "startMs": 42071,
+      "endMs": 50363,
+      "sentences": [
+        {
+          "text": "Bazen birincilik,",
+          "startMs": 42071,
+          "endMs": 45167,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ikinci sırada durup birini ayağa kaldırmaktır.",
+          "startMs": 45587,
+          "endMs": 50363,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bazen",
-          "startMs": 42286,
-          "endMs": 43140,
+          "startMs": 42181,
+          "endMs": 43035,
           "speaker": "dede"
         },
         {
           "text": "birincilik",
-          "startMs": 43171,
-          "endMs": 43841,
+          "startMs": 43066,
+          "endMs": 43736,
           "speaker": "dede"
         },
         {
           "text": "ikinci",
-          "startMs": 45802,
-          "endMs": 46443,
+          "startMs": 45697,
+          "endMs": 46338,
           "speaker": "dede"
         },
         {
           "text": "sırada",
-          "startMs": 46443,
-          "endMs": 46900,
+          "startMs": 46338,
+          "endMs": 46795,
           "speaker": "dede"
         },
         {
           "text": "durup",
-          "startMs": 46900,
-          "endMs": 47266,
+          "startMs": 46795,
+          "endMs": 47161,
           "speaker": "dede"
         },
         {
           "text": "birini",
-          "startMs": 47296,
-          "endMs": 47647,
+          "startMs": 47191,
+          "endMs": 47542,
           "speaker": "dede"
         },
         {
           "text": "ayağa",
-          "startMs": 47647,
-          "endMs": 47998,
+          "startMs": 47542,
+          "endMs": 47893,
           "speaker": "dede"
         },
         {
           "text": "kaldırmaktır",
-          "startMs": 48013,
-          "endMs": 49049,
+          "startMs": 47908,
+          "endMs": 48944,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Yusuf fenerin ışığında kendi ayakkabılarına baktı. Bugün o ayakkabılar Can'ın yanından hızla geçmişti. Bir dahaki sefere ne yapacaktı?",
-      "startMs": 51018,
-      "endMs": 65626,
+      "startMs": 50913,
+      "endMs": 65521,
+      "sentences": [
+        {
+          "text": "Yusuf fenerin ışığında kendi ayakkabılarına baktı.",
+          "startMs": 50913,
+          "endMs": 55521,
+          "kind": "narration"
+        },
+        {
+          "text": "Bugün o ayakkabılar Can'ın yanından hızla geçmişti.",
+          "startMs": 56341,
+          "endMs": 61189,
+          "kind": "narration"
+        },
+        {
+          "text": "Bir dahaki sefere ne yapacaktı?",
+          "startMs": 62009,
+          "endMs": 65441,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
-          "startMs": 51126,
-          "endMs": 51523,
+          "startMs": 51021,
+          "endMs": 51418,
           "speaker": "narrator"
         },
         {
           "text": "fenerin",
-          "startMs": 51523,
-          "endMs": 52009,
+          "startMs": 51418,
+          "endMs": 51904,
           "speaker": "narrator"
         },
         {
           "text": "ışığında",
-          "startMs": 52023,
-          "endMs": 52538,
+          "startMs": 51918,
+          "endMs": 52433,
           "speaker": "narrator"
         },
         {
           "text": "kendi",
-          "startMs": 52538,
-          "endMs": 52950,
+          "startMs": 52433,
+          "endMs": 52845,
           "speaker": "narrator"
         },
         {
           "text": "ayakkabılarına",
-          "startMs": 52950,
-          "endMs": 53832,
+          "startMs": 52845,
+          "endMs": 53727,
           "speaker": "narrator"
         },
         {
           "text": "baktı",
-          "startMs": 53832,
-          "endMs": 54332,
+          "startMs": 53727,
+          "endMs": 54227,
           "speaker": "narrator"
         },
         {
           "text": "Bugün",
-          "startMs": 56554,
-          "endMs": 56951,
+          "startMs": 56449,
+          "endMs": 56846,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 57025,
-          "endMs": 57157,
+          "startMs": 56920,
+          "endMs": 57052,
           "speaker": "narrator"
         },
         {
           "text": "ayakkabılar",
-          "startMs": 57187,
-          "endMs": 58025,
+          "startMs": 57082,
+          "endMs": 57920,
           "speaker": "narrator"
         },
         {
           "text": "Can'ın",
-          "startMs": 58025,
-          "endMs": 58363,
+          "startMs": 57920,
+          "endMs": 58258,
           "speaker": "narrator"
         },
         {
           "text": "yanından",
-          "startMs": 58363,
-          "endMs": 58922,
+          "startMs": 58258,
+          "endMs": 58817,
           "speaker": "narrator"
         },
         {
           "text": "hızla",
-          "startMs": 58922,
-          "endMs": 59304,
+          "startMs": 58817,
+          "endMs": 59199,
           "speaker": "narrator"
         },
         {
           "text": "geçmişti",
-          "startMs": 59304,
-          "endMs": 60054,
+          "startMs": 59199,
+          "endMs": 59949,
           "speaker": "narrator"
         },
         {
           "text": "Bir",
-          "startMs": 62222,
-          "endMs": 62472,
+          "startMs": 62117,
+          "endMs": 62367,
           "speaker": "narrator"
         },
         {
           "text": "dahaki",
-          "startMs": 62472,
-          "endMs": 62869,
+          "startMs": 62367,
+          "endMs": 62764,
           "speaker": "narrator"
         },
         {
           "text": "sefere",
-          "startMs": 62869,
-          "endMs": 63355,
+          "startMs": 62764,
+          "endMs": 63250,
           "speaker": "narrator"
         },
         {
           "text": "ne",
-          "startMs": 63355,
-          "endMs": 63561,
+          "startMs": 63250,
+          "endMs": 63456,
           "speaker": "narrator"
         },
         {
           "text": "yapacaktı",
-          "startMs": 63561,
-          "endMs": 64281,
+          "startMs": 63456,
+          "endMs": 64176,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

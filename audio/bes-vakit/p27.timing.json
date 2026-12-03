@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "O gece kapı çalınınca Yusuf koşa koşa açtı. Karşısında dedesinin kasketi ve kocaman gülümsemesi vardı. Yusuf onu içeri bile almadan teneke kutuyu uzattı. Dedesi gözlüğünü burnunun ucuna indirip kutuya bakınca gözleri doldu.",
       "startMs": 0,
       "endMs": 24252,
+      "sentences": [
+        {
+          "text": "O gece kapı çalınınca Yusuf koşa koşa açtı.",
+          "startMs": 0,
+          "endMs": 4368,
+          "kind": "narration"
+        },
+        {
+          "text": "Karşısında dedesinin kasketi ve kocaman gülümsemesi vardı.",
+          "startMs": 5188,
+          "endMs": 10612,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf onu içeri bile almadan teneke kutuyu uzattı.",
+          "startMs": 11432,
+          "endMs": 16160,
+          "kind": "narration"
+        },
+        {
+          "text": "Dedesi gözlüğünü burnunun ucuna indirip kutuya bakınca gözleri doldu.",
+          "startMs": 16980,
+          "endMs": 24252,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "O",
@@ -205,6 +233,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -213,6 +248,62 @@
       "text": "Vay, bunu buldunuz demek! Ben bu kâğıdı senin yaşındayken yazdım, Yusuf. Benim de dedem bana söylemişti: Asıl pusula göğsündedir, torunum. Harita güzeldir. Kalp daha güzeldir.",
       "startMs": 24802,
       "endMs": 57122,
+      "sentences": [
+        {
+          "text": "Vay,",
+          "startMs": 24802,
+          "endMs": 26746,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bunu buldunuz demek!",
+          "startMs": 27166,
+          "endMs": 30310,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ben bu kâğıdı senin yaşındayken yazdım,",
+          "startMs": 31030,
+          "endMs": 35590,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yusuf.",
+          "startMs": 36010,
+          "endMs": 38026,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Benim de dedem bana söylemişti:",
+          "startMs": 38846,
+          "endMs": 42878,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Asıl pusula göğsündedir,",
+          "startMs": 43398,
+          "endMs": 46974,
+          "kind": "dialogue"
+        },
+        {
+          "text": "torunum.",
+          "startMs": 47394,
+          "endMs": 49506,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Harita güzeldir.",
+          "startMs": 50326,
+          "endMs": 53254,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Kalp daha güzeldir.",
+          "startMs": 54074,
+          "endMs": 57122,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Vay",
@@ -365,6 +456,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -373,6 +471,32 @@
       "text": "MaşAllah. Bu dua Kur'an'dan, İsrâ sûresinden. Anne babaya merhamet dilersin.",
       "startMs": 57362,
       "endMs": 72274,
+      "sentences": [
+        {
+          "text": "MaşAllah.",
+          "startMs": 57362,
+          "endMs": 59978,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bu dua Kur'an'dan,",
+          "startMs": 60858,
+          "endMs": 63930,
+          "kind": "dialogue"
+        },
+        {
+          "text": "İsrâ sûresinden.",
+          "startMs": 64410,
+          "endMs": 67386,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Anne babaya merhamet dilersin.",
+          "startMs": 68206,
+          "endMs": 72214,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "MaşAllah",
@@ -435,6 +559,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -442,7 +573,15 @@
       "speaker": "elif",
       "text": "Âmin!",
       "startMs": 72824,
-      "endMs": 74654,
+      "endMs": 74653,
+      "sentences": [
+        {
+          "text": "Âmin!",
+          "startMs": 72824,
+          "endMs": 74653,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Âmin",
@@ -451,222 +590,311 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Yusuf annesine baktı. Onun da gözleri parlıyordu. Lamba hemen sönmedi. Gün, şükürle ve duayla yatağa bırakıldı.",
-      "startMs": 75204,
-      "endMs": 92820,
+      "startMs": 75203,
+      "endMs": 92819,
+      "sentences": [
+        {
+          "text": "Yusuf annesine baktı.",
+          "startMs": 75203,
+          "endMs": 78107,
+          "kind": "narration"
+        },
+        {
+          "text": "Onun da gözleri parlıyordu.",
+          "startMs": 78927,
+          "endMs": 82143,
+          "kind": "narration"
+        },
+        {
+          "text": "Lamba hemen sönmedi.",
+          "startMs": 82963,
+          "endMs": 85987,
+          "kind": "narration"
+        },
+        {
+          "text": "Gün,",
+          "startMs": 86807,
+          "endMs": 88679,
+          "kind": "narration"
+        },
+        {
+          "text": "şükürle ve duayla yatağa bırakıldı.",
+          "startMs": 89099,
+          "endMs": 92819,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
-          "startMs": 75312,
-          "endMs": 75753,
+          "startMs": 75311,
+          "endMs": 75752,
           "speaker": "narrator"
         },
         {
           "text": "annesine",
-          "startMs": 75754,
-          "endMs": 76356,
+          "startMs": 75753,
+          "endMs": 76355,
           "speaker": "narrator"
         },
         {
           "text": "baktı",
-          "startMs": 76356,
-          "endMs": 76856,
+          "startMs": 76355,
+          "endMs": 76855,
           "speaker": "narrator"
         },
         {
           "text": "Onun",
-          "startMs": 79036,
-          "endMs": 79345,
+          "startMs": 79035,
+          "endMs": 79344,
           "speaker": "narrator"
         },
         {
           "text": "da",
-          "startMs": 79345,
-          "endMs": 79492,
+          "startMs": 79344,
+          "endMs": 79491,
           "speaker": "narrator"
         },
         {
           "text": "gözleri",
-          "startMs": 79492,
-          "endMs": 80036,
+          "startMs": 79491,
+          "endMs": 80035,
           "speaker": "narrator"
         },
         {
           "text": "parlıyordu",
-          "startMs": 80036,
-          "endMs": 80919,
+          "startMs": 80035,
+          "endMs": 80918,
           "speaker": "narrator"
         },
         {
           "text": "Lamba",
-          "startMs": 83072,
-          "endMs": 83602,
+          "startMs": 83071,
+          "endMs": 83601,
           "speaker": "narrator"
         },
         {
           "text": "hemen",
-          "startMs": 83602,
-          "endMs": 84058,
+          "startMs": 83601,
+          "endMs": 84057,
           "speaker": "narrator"
         },
         {
           "text": "sönmedi",
-          "startMs": 84058,
-          "endMs": 84734,
+          "startMs": 84057,
+          "endMs": 84733,
           "speaker": "narrator"
         },
         {
           "text": "Gün",
-          "startMs": 86916,
-          "endMs": 87284,
+          "startMs": 86915,
+          "endMs": 87283,
           "speaker": "narrator"
         },
         {
           "text": "şükürle",
-          "startMs": 89208,
-          "endMs": 89826,
+          "startMs": 89207,
+          "endMs": 89825,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 89826,
-          "endMs": 90002,
+          "startMs": 89825,
+          "endMs": 90001,
           "speaker": "narrator"
         },
         {
           "text": "duayla",
-          "startMs": 90017,
-          "endMs": 90488,
+          "startMs": 90016,
+          "endMs": 90487,
           "speaker": "narrator"
         },
         {
           "text": "yatağa",
-          "startMs": 90488,
-          "endMs": 90855,
+          "startMs": 90487,
+          "endMs": 90854,
           "speaker": "narrator"
         },
         {
           "text": "bırakıldı",
-          "startMs": 90870,
-          "endMs": 91576,
+          "startMs": 90869,
+          "endMs": 91575,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Rabbi’rhamhümâ kemâ rabbeyânî sagîrâ.",
-      "startMs": 94020,
-      "endMs": 98076,
+      "startMs": 94019,
+      "endMs": 98075,
+      "sentences": [
+        {
+          "text": "Rabbi’rhamhümâ kemâ rabbeyânî sagîrâ.",
+          "startMs": 94019,
+          "endMs": 98075,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Rabbi’rhamhümâ",
-          "startMs": 94132,
-          "endMs": 95148,
+          "startMs": 94131,
+          "endMs": 95147,
           "speaker": "narrator"
         },
         {
           "text": "kemâ",
-          "startMs": 95163,
-          "endMs": 95523,
+          "startMs": 95162,
+          "endMs": 95522,
           "speaker": "narrator"
         },
         {
           "text": "rabbeyânî",
-          "startMs": 95523,
-          "endMs": 96179,
+          "startMs": 95522,
+          "endMs": 96178,
           "speaker": "narrator"
         },
         {
           "text": "sagîrâ",
-          "startMs": 96179,
-          "endMs": 96741,
+          "startMs": 96178,
+          "endMs": 96740,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
     {
       "speaker": "narrator",
       "text": "Rabbim, anne ve babama merhamet et; onlar küçükken beni büyüttükleri gibi.",
-      "startMs": 99276,
-      "endMs": 109904,
+      "startMs": 99275,
+      "endMs": 109903,
+      "sentences": [
+        {
+          "text": "Rabbim,",
+          "startMs": 99275,
+          "endMs": 101411,
+          "kind": "narration"
+        },
+        {
+          "text": "anne ve babama merhamet et;",
+          "startMs": 101831,
+          "endMs": 105407,
+          "kind": "narration"
+        },
+        {
+          "text": "onlar küçükken beni büyüttükleri gibi.",
+          "startMs": 105967,
+          "endMs": 109903,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Rabbim",
-          "startMs": 99388,
-          "endMs": 100091,
+          "startMs": 99387,
+          "endMs": 100090,
           "speaker": "narrator"
         },
         {
           "text": "anne",
-          "startMs": 101947,
-          "endMs": 102358,
+          "startMs": 101946,
+          "endMs": 102357,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 102358,
-          "endMs": 102539,
+          "startMs": 102357,
+          "endMs": 102538,
           "speaker": "narrator"
         },
         {
           "text": "babama",
-          "startMs": 102539,
-          "endMs": 103016,
+          "startMs": 102538,
+          "endMs": 103015,
           "speaker": "narrator"
         },
         {
           "text": "merhamet",
-          "startMs": 103016,
-          "endMs": 103658,
+          "startMs": 103015,
+          "endMs": 103657,
           "speaker": "narrator"
         },
         {
           "text": "et",
-          "startMs": 103674,
-          "endMs": 103954,
+          "startMs": 103673,
+          "endMs": 103953,
           "speaker": "narrator"
         },
         {
           "text": "onlar",
-          "startMs": 106080,
-          "endMs": 106518,
+          "startMs": 106079,
+          "endMs": 106517,
           "speaker": "narrator"
         },
         {
           "text": "küçükken",
-          "startMs": 106518,
-          "endMs": 107221,
+          "startMs": 106517,
+          "endMs": 107220,
           "speaker": "narrator"
         },
         {
           "text": "beni",
-          "startMs": 107221,
-          "endMs": 107518,
+          "startMs": 107220,
+          "endMs": 107517,
           "speaker": "narrator"
         },
         {
           "text": "büyüttükleri",
-          "startMs": 107518,
-          "endMs": 108236,
+          "startMs": 107517,
+          "endMs": 108235,
           "speaker": "narrator"
         },
         {
           "text": "gibi",
-          "startMs": 108236,
-          "endMs": 108627,
+          "startMs": 108235,
+          "endMs": 108626,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,50 @@
       "text": "Selin yan evin bahçe yoluna inmiş, kâseyi göğsüne yakın tutmuş, çorba bezin altında hafifçe çalkalanmış. Kapının tokmağı güneşte mat duruyormuş. Selin bir adım geri almış, evinin eşiğine bakmış, sonra duraklamış.",
       "startMs": 0,
       "endMs": 29000,
+      "sentences": [
+        {
+          "text": "Selin yan evin bahçe yoluna inmiş,",
+          "startMs": 0,
+          "endMs": 3984,
+          "kind": "narration"
+        },
+        {
+          "text": "kâseyi göğsüne yakın tutmuş,",
+          "startMs": 4404,
+          "endMs": 8076,
+          "kind": "narration"
+        },
+        {
+          "text": "çorba bezin altında hafifçe çalkalanmış.",
+          "startMs": 8496,
+          "endMs": 12888,
+          "kind": "narration"
+        },
+        {
+          "text": "Kapının tokmağı güneşte mat duruyormuş.",
+          "startMs": 13708,
+          "endMs": 17860,
+          "kind": "narration"
+        },
+        {
+          "text": "Selin bir adım geri almış,",
+          "startMs": 18680,
+          "endMs": 22040,
+          "kind": "narration"
+        },
+        {
+          "text": "evinin eşiğine bakmış,",
+          "startMs": 22460,
+          "endMs": 25700,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra duraklamış.",
+          "startMs": 26120,
+          "endMs": 29000,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Selin",
@@ -193,6 +239,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -201,6 +254,14 @@
       "text": "Dökülmesin yeter.",
       "startMs": 29550,
       "endMs": 32204,
+      "sentences": [
+        {
+          "text": "Dökülmesin yeter.",
+          "startMs": 29550,
+          "endMs": 32204,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Dökülmesin",
@@ -215,6 +276,14 @@
           "speaker": "selin"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -223,6 +292,38 @@
       "text": "Kâsenin kulpları avucuna değmiş, bu kez ılık. Selin tokmağa uzanmış, parmakları metale değmeden bir nefes almış. Tın sesini ve yuttuğu sözü hatırlamış.",
       "startMs": 32754,
       "endMs": 53666,
+      "sentences": [
+        {
+          "text": "Kâsenin kulpları avucuna değmiş,",
+          "startMs": 32754,
+          "endMs": 36738,
+          "kind": "narration"
+        },
+        {
+          "text": "bu kez ılık.",
+          "startMs": 37158,
+          "endMs": 39582,
+          "kind": "narration"
+        },
+        {
+          "text": "Selin tokmağa uzanmış,",
+          "startMs": 40402,
+          "endMs": 43594,
+          "kind": "narration"
+        },
+        {
+          "text": "parmakları metale değmeden bir nefes almış.",
+          "startMs": 44014,
+          "endMs": 48742,
+          "kind": "narration"
+        },
+        {
+          "text": "Tın sesini ve yuttuğu sözü hatırlamış.",
+          "startMs": 49562,
+          "endMs": 53666,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kâsenin",
@@ -357,6 +458,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

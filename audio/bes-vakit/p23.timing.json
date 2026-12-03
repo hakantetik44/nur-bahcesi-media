@@ -1,9 +1,11 @@
 {
   "pageNumber": 23,
-  "durationMs": 82848,
+  "durationMs": 82536,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Yusuf derin bir nefes alıp kardeşine döndü. Elif ayakkabısının bağıyla oynuyordu.",
       "startMs": 0,
       "endMs": 8884,
+      "sentences": [
+        {
+          "text": "Yusuf derin bir nefes alıp kardeşine döndü.",
+          "startMs": 0,
+          "endMs": 4152,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif ayakkabısının bağıyla oynuyordu.",
+          "startMs": 4972,
+          "endMs": 8884,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
@@ -79,6 +95,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -86,455 +109,654 @@
       "speaker": "yusuf",
       "text": "Elif… Dikenlerin orada sana bağırdım. Haksızlık ettim. Özür dilerim.",
       "startMs": 9434,
-      "endMs": 23135,
+      "endMs": 22953,
+      "sentences": [
+        {
+          "text": "Elif…",
+          "startMs": 9434,
+          "endMs": 11310,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Dikenlerin orada sana bağırdım.",
+          "startMs": 12610,
+          "endMs": 16240,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Haksızlık ettim.",
+          "startMs": 17060,
+          "endMs": 19679,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Özür dilerim.",
+          "startMs": 20499,
+          "endMs": 22953,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
-          "startMs": 9536,
-          "endMs": 10145,
+          "startMs": 9533,
+          "endMs": 10128,
           "speaker": "yusuf"
         },
         {
           "text": "Dikenlerin",
-          "startMs": 12760,
-          "endMs": 13729,
+          "startMs": 12713,
+          "endMs": 13671,
           "speaker": "yusuf"
         },
         {
           "text": "orada",
-          "startMs": 13729,
-          "endMs": 14071,
+          "startMs": 13671,
+          "endMs": 14009,
           "speaker": "yusuf"
         },
         {
           "text": "sana",
-          "startMs": 14071,
-          "endMs": 14399,
+          "startMs": 14009,
+          "endMs": 14333,
           "speaker": "yusuf"
         },
         {
           "text": "bağırdım",
-          "startMs": 14399,
-          "endMs": 15026,
+          "startMs": 14333,
+          "endMs": 14952,
           "speaker": "yusuf"
         },
         {
           "text": "Haksızlık",
-          "startMs": 17253,
-          "endMs": 18057,
+          "startMs": 17162,
+          "endMs": 17951,
           "speaker": "yusuf"
         },
         {
           "text": "ettim",
-          "startMs": 18057,
-          "endMs": 18536,
+          "startMs": 17951,
+          "endMs": 18421,
           "speaker": "yusuf"
         },
         {
           "text": "Özür",
-          "startMs": 20739,
-          "endMs": 21386,
+          "startMs": 20600,
+          "endMs": 21235,
           "speaker": "yusuf"
         },
         {
           "text": "dilerim",
-          "startMs": 21386,
-          "endMs": 21906,
+          "startMs": 21235,
+          "endMs": 21746,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "elif",
       "text": "Ben de biraz yavaştım ama…",
-      "startMs": 23685,
-      "endMs": 27023,
+      "startMs": 23503,
+      "endMs": 26841,
+      "sentences": [
+        {
+          "text": "Ben de biraz yavaştım ama…",
+          "startMs": 23503,
+          "endMs": 26641,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 23790,
-          "endMs": 24089,
+          "startMs": 23608,
+          "endMs": 23907,
           "speaker": "elif"
         },
         {
           "text": "de",
-          "startMs": 24089,
-          "endMs": 24231,
+          "startMs": 23907,
+          "endMs": 24049,
           "speaker": "elif"
         },
         {
           "text": "biraz",
-          "startMs": 24231,
-          "endMs": 24673,
+          "startMs": 24049,
+          "endMs": 24491,
           "speaker": "elif"
         },
         {
           "text": "yavaştım",
-          "startMs": 24673,
-          "endMs": 25300,
+          "startMs": 24491,
+          "endMs": 25118,
           "speaker": "elif"
         },
         {
           "text": "ama",
-          "startMs": 25342,
-          "endMs": 25627,
+          "startMs": 25160,
+          "endMs": 25445,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "yusuf",
       "text": "Yine de bağırmamalıydım. Estağfirullâh.",
-      "startMs": 27573,
-      "endMs": 33971,
+      "startMs": 27391,
+      "endMs": 33698,
+      "sentences": [
+        {
+          "text": "Yine de bağırmamalıydım.",
+          "startMs": 27391,
+          "endMs": 30394,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Estağfirullâh.",
+          "startMs": 31214,
+          "endMs": 33698,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yine",
-          "startMs": 27677,
-          "endMs": 28130,
+          "startMs": 27493,
+          "endMs": 27940,
           "speaker": "yusuf"
         },
         {
           "text": "de",
-          "startMs": 28130,
-          "endMs": 28272,
+          "startMs": 27940,
+          "endMs": 28079,
           "speaker": "yusuf"
         },
         {
           "text": "bağırmamalıydım",
-          "startMs": 28272,
-          "endMs": 29348,
+          "startMs": 28079,
+          "endMs": 29139,
           "speaker": "yusuf"
         },
         {
           "text": "Estağfirullâh",
-          "startMs": 31546,
-          "endMs": 32829,
+          "startMs": 31316,
+          "endMs": 32575,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "baba",
       "text": "İstiğfar bir süpürge gibidir, oğlum. Günün tozunu süpürür. Ama birinin gönlünü kırdıysan önce onun gönlünü almak gerekir. Sen ikisini de yaptın.",
-      "startMs": 34521,
-      "endMs": 55041,
+      "startMs": 34248,
+      "endMs": 54768,
+      "sentences": [
+        {
+          "text": "İstiğfar bir süpürge gibidir,",
+          "startMs": 34248,
+          "endMs": 37992,
+          "kind": "dialogue"
+        },
+        {
+          "text": "oğlum.",
+          "startMs": 38412,
+          "endMs": 40380,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Günün tozunu süpürür.",
+          "startMs": 41200,
+          "endMs": 44296,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ama birinin gönlünü kırdıysan önce onun gönlünü almak gerekir.",
+          "startMs": 45116,
+          "endMs": 50924,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sen ikisini de yaptın.",
+          "startMs": 51744,
+          "endMs": 54768,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İstiğfar",
-          "startMs": 34629,
-          "endMs": 35526,
+          "startMs": 34356,
+          "endMs": 35253,
           "speaker": "baba"
         },
         {
           "text": "bir",
-          "startMs": 35526,
-          "endMs": 35732,
+          "startMs": 35253,
+          "endMs": 35459,
           "speaker": "baba"
         },
         {
           "text": "süpürge",
-          "startMs": 35732,
-          "endMs": 36306,
+          "startMs": 35459,
+          "endMs": 36033,
           "speaker": "baba"
         },
         {
           "text": "gibidir",
-          "startMs": 36306,
-          "endMs": 36850,
+          "startMs": 36033,
+          "endMs": 36577,
           "speaker": "baba"
         },
         {
           "text": "oğlum",
-          "startMs": 38793,
-          "endMs": 39440,
+          "startMs": 38520,
+          "endMs": 39167,
           "speaker": "baba"
         },
         {
           "text": "Günün",
-          "startMs": 41581,
-          "endMs": 42228,
+          "startMs": 41308,
+          "endMs": 41955,
           "speaker": "baba"
         },
         {
           "text": "tozunu",
-          "startMs": 42228,
-          "endMs": 42684,
+          "startMs": 41955,
+          "endMs": 42411,
           "speaker": "baba"
         },
         {
           "text": "süpürür",
-          "startMs": 42684,
-          "endMs": 43258,
+          "startMs": 42411,
+          "endMs": 42985,
           "speaker": "baba"
         },
         {
           "text": "Ama",
-          "startMs": 45497,
-          "endMs": 45762,
+          "startMs": 45224,
+          "endMs": 45489,
           "speaker": "baba"
         },
         {
           "text": "birinin",
-          "startMs": 46041,
-          "endMs": 46424,
+          "startMs": 45768,
+          "endMs": 46151,
           "speaker": "baba"
         },
         {
           "text": "gönlünü",
-          "startMs": 46424,
-          "endMs": 46953,
+          "startMs": 46151,
+          "endMs": 46680,
           "speaker": "baba"
         },
         {
           "text": "kırdıysan",
-          "startMs": 46953,
-          "endMs": 47688,
+          "startMs": 46680,
+          "endMs": 47415,
           "speaker": "baba"
         },
         {
           "text": "önce",
-          "startMs": 47689,
-          "endMs": 48012,
+          "startMs": 47416,
+          "endMs": 47739,
           "speaker": "baba"
         },
         {
           "text": "onun",
-          "startMs": 48027,
-          "endMs": 48380,
+          "startMs": 47754,
+          "endMs": 48107,
           "speaker": "baba"
         },
         {
           "text": "gönlünü",
-          "startMs": 48380,
-          "endMs": 48850,
+          "startMs": 48107,
+          "endMs": 48577,
           "speaker": "baba"
         },
         {
           "text": "almak",
-          "startMs": 48850,
-          "endMs": 49247,
+          "startMs": 48577,
+          "endMs": 48974,
           "speaker": "baba"
         },
         {
           "text": "gerekir",
-          "startMs": 49247,
-          "endMs": 49821,
+          "startMs": 48974,
+          "endMs": 49548,
           "speaker": "baba"
         },
         {
           "text": "Sen",
-          "startMs": 52125,
-          "endMs": 52449,
+          "startMs": 51852,
+          "endMs": 52176,
           "speaker": "baba"
         },
         {
           "text": "ikisini",
-          "startMs": 52522,
-          "endMs": 52978,
+          "startMs": 52249,
+          "endMs": 52705,
           "speaker": "baba"
         },
         {
           "text": "de",
-          "startMs": 52978,
-          "endMs": 53184,
+          "startMs": 52705,
+          "endMs": 52911,
           "speaker": "baba"
         },
         {
           "text": "yaptın",
-          "startMs": 53184,
-          "endMs": 53714,
+          "startMs": 52911,
+          "endMs": 53441,
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Elif abisinin boynuna sarıldı. Yusuf, kalbinde bir süpürgenin dolaştığını hayal edip güldü.",
-      "startMs": 55591,
-      "endMs": 67031,
+      "startMs": 55318,
+      "endMs": 66758,
+      "sentences": [
+        {
+          "text": "Elif abisinin boynuna sarıldı.",
+          "startMs": 55318,
+          "endMs": 58894,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf,",
+          "startMs": 59714,
+          "endMs": 61586,
+          "kind": "narration"
+        },
+        {
+          "text": "kalbinde bir süpürgenin dolaştığını hayal edip güldü.",
+          "startMs": 62006,
+          "endMs": 66758,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
-          "startMs": 55699,
-          "endMs": 56052,
+          "startMs": 55426,
+          "endMs": 55779,
           "speaker": "narrator"
         },
         {
           "text": "abisinin",
-          "startMs": 56067,
-          "endMs": 56743,
+          "startMs": 55794,
+          "endMs": 56470,
           "speaker": "narrator"
         },
         {
           "text": "boynuna",
-          "startMs": 56743,
-          "endMs": 57273,
+          "startMs": 56470,
+          "endMs": 57000,
           "speaker": "narrator"
         },
         {
           "text": "sarıldı",
-          "startMs": 57273,
-          "endMs": 57890,
+          "startMs": 57000,
+          "endMs": 57617,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf",
-          "startMs": 60095,
-          "endMs": 60669,
+          "startMs": 59822,
+          "endMs": 60396,
           "speaker": "narrator"
         },
         {
           "text": "kalbinde",
-          "startMs": 62387,
-          "endMs": 63005,
+          "startMs": 62114,
+          "endMs": 62732,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 63005,
-          "endMs": 63211,
+          "startMs": 62732,
+          "endMs": 62938,
           "speaker": "narrator"
         },
         {
           "text": "süpürgenin",
-          "startMs": 63211,
-          "endMs": 63931,
+          "startMs": 62938,
+          "endMs": 63658,
           "speaker": "narrator"
         },
         {
           "text": "dolaştığını",
-          "startMs": 63931,
-          "endMs": 64667,
+          "startMs": 63658,
+          "endMs": 64394,
           "speaker": "narrator"
         },
         {
           "text": "hayal",
-          "startMs": 64667,
-          "endMs": 65049,
+          "startMs": 64394,
+          "endMs": 64776,
           "speaker": "narrator"
         },
         {
           "text": "edip",
-          "startMs": 65049,
-          "endMs": 65270,
+          "startMs": 64776,
+          "endMs": 64997,
           "speaker": "narrator"
         },
         {
           "text": "güldü",
-          "startMs": 65299,
-          "endMs": 65784,
+          "startMs": 65026,
+          "endMs": 65511,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "happy",
       "kind": null
     },
     {
       "speaker": "yusuf",
       "text": "Kalp süpürgesi.",
-      "startMs": 67581,
-      "endMs": 70109,
+      "startMs": 67308,
+      "endMs": 69792,
+      "sentences": [
+        {
+          "text": "Kalp süpürgesi.",
+          "startMs": 67308,
+          "endMs": 69792,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kalp",
-          "startMs": 67684,
-          "endMs": 68022,
+          "startMs": 67410,
+          "endMs": 67742,
           "speaker": "yusuf"
         },
         {
           "text": "süpürgesi",
-          "startMs": 68051,
-          "endMs": 68854,
+          "startMs": 67770,
+          "endMs": 68558,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Batıda ilk yıldız belirmişti.",
-      "startMs": 70659,
-      "endMs": 73995,
+      "startMs": 70342,
+      "endMs": 73678,
+      "sentences": [
+        {
+          "text": "Batıda ilk yıldız belirmişti.",
+          "startMs": 70342,
+          "endMs": 73678,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Batıda",
-          "startMs": 70767,
-          "endMs": 71267,
+          "startMs": 70450,
+          "endMs": 70950,
           "speaker": "narrator"
         },
         {
           "text": "ilk",
-          "startMs": 71282,
-          "endMs": 71591,
+          "startMs": 70965,
+          "endMs": 71274,
           "speaker": "narrator"
         },
         {
           "text": "yıldız",
-          "startMs": 71606,
-          "endMs": 72047,
+          "startMs": 71289,
+          "endMs": 71730,
           "speaker": "narrator"
         },
         {
           "text": "belirmişti",
-          "startMs": 72047,
-          "endMs": 72797,
+          "startMs": 71730,
+          "endMs": 72480,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Estağfirullâh",
-      "startMs": 75195,
-      "endMs": 77811,
+      "startMs": 74878,
+      "endMs": 77494,
+      "sentences": [
+        {
+          "text": "Estağfirullâh",
+          "startMs": 74878,
+          "endMs": 77494,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Estağfirullâh",
-          "startMs": 75307,
-          "endMs": 76526,
+          "startMs": 74990,
+          "endMs": 76209,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
     {
       "speaker": "narrator",
       "text": "Allah’tan bağışlanma dilerim.",
-      "startMs": 79011,
-      "endMs": 82791,
+      "startMs": 78694,
+      "endMs": 82474,
+      "sentences": [
+        {
+          "text": "Allah’tan bağışlanma dilerim.",
+          "startMs": 78694,
+          "endMs": 82414,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Allah’tan",
-          "startMs": 79126,
-          "endMs": 79866,
+          "startMs": 78809,
+          "endMs": 79549,
           "speaker": "narrator"
         },
         {
           "text": "bağışlanma",
-          "startMs": 79866,
-          "endMs": 80722,
+          "startMs": 79549,
+          "endMs": 80405,
           "speaker": "narrator"
         },
         {
           "text": "dilerim",
-          "startMs": 80722,
-          "endMs": 81281,
+          "startMs": 80405,
+          "endMs": 80964,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

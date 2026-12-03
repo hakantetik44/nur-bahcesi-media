@@ -1,9 +1,11 @@
 {
   "pageNumber": 26,
-  "durationMs": 54720,
+  "durationMs": 54624,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "O akşam dedesi yine eski fenerini yaktı. Işık duvarlarda dolaştı, gölgeler küçüldü.",
       "startMs": 0,
       "endMs": 11224,
+      "sentences": [
+        {
+          "text": "O akşam dedesi yine eski fenerini yaktı.",
+          "startMs": 0,
+          "endMs": 4272,
+          "kind": "narration"
+        },
+        {
+          "text": "Işık duvarlarda dolaştı,",
+          "startMs": 5092,
+          "endMs": 8164,
+          "kind": "narration"
+        },
+        {
+          "text": "gölgeler küçüldü.",
+          "startMs": 8584,
+          "endMs": 11224,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "O",
@@ -85,6 +107,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -93,6 +122,26 @@
       "text": "Peygamberimiz en güzel ahlâk sahibiydi. İnsanlar onun izini \"hız\" diye değil, \"rahmet\" diye okurdu.",
       "startMs": 11774,
       "endMs": 25890,
+      "sentences": [
+        {
+          "text": "Peygamberimiz en güzel ahlâk sahibiydi.",
+          "startMs": 11774,
+          "endMs": 16502,
+          "kind": "dialogue"
+        },
+        {
+          "text": "İnsanlar onun izini \"hız\" diye değil,",
+          "startMs": 17322,
+          "endMs": 22050,
+          "kind": "dialogue"
+        },
+        {
+          "text": "\"rahmet\" diye okurdu.",
+          "startMs": 22470,
+          "endMs": 25830,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Peygamberimiz",
@@ -179,6 +228,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -186,221 +242,291 @@
       "speaker": "yusuf",
       "text": "Ben de küçük bir izim, dedeciğim.",
       "startMs": 26440,
-      "endMs": 31887,
+      "endMs": 31798,
+      "sentences": [
+        {
+          "text": "Ben de küçük bir izim,",
+          "startMs": 26440,
+          "endMs": 29377,
+          "kind": "dialogue"
+        },
+        {
+          "text": "dedeciğim.",
+          "startMs": 29797,
+          "endMs": 31798,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 26544,
-          "endMs": 26870,
+          "startMs": 26542,
+          "endMs": 26864,
           "speaker": "yusuf"
         },
         {
           "text": "de",
-          "startMs": 27040,
-          "endMs": 27111,
+          "startMs": 27031,
+          "endMs": 27101,
           "speaker": "yusuf"
         },
         {
           "text": "küçük",
-          "startMs": 27153,
-          "endMs": 27549,
+          "startMs": 27143,
+          "endMs": 27533,
           "speaker": "yusuf"
         },
         {
           "text": "bir",
-          "startMs": 27549,
-          "endMs": 27762,
+          "startMs": 27533,
+          "endMs": 27742,
           "speaker": "yusuf"
         },
         {
           "text": "izim",
-          "startMs": 27762,
-          "endMs": 28159,
+          "startMs": 27742,
+          "endMs": 28133,
           "speaker": "yusuf"
         },
         {
           "text": "dedeciğim",
-          "startMs": 29943,
-          "endMs": 30793,
+          "startMs": 29897,
+          "endMs": 30728,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "dede",
       "text": "Küçük iz doğru yöne giderse büyür, torunum.",
-      "startMs": 32437,
-      "endMs": 39001,
+      "startMs": 32348,
+      "endMs": 38912,
+      "sentences": [
+        {
+          "text": "Küçük iz doğru yöne giderse büyür,",
+          "startMs": 32348,
+          "endMs": 36380,
+          "kind": "dialogue"
+        },
+        {
+          "text": "torunum.",
+          "startMs": 36800,
+          "endMs": 38912,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Küçük",
-          "startMs": 32547,
-          "endMs": 33096,
+          "startMs": 32458,
+          "endMs": 33007,
           "speaker": "dede"
         },
         {
           "text": "iz",
-          "startMs": 33096,
-          "endMs": 33325,
+          "startMs": 33007,
+          "endMs": 33236,
           "speaker": "dede"
         },
         {
           "text": "doğru",
-          "startMs": 33325,
-          "endMs": 33706,
+          "startMs": 33236,
+          "endMs": 33617,
           "speaker": "dede"
         },
         {
           "text": "yöne",
-          "startMs": 33706,
-          "endMs": 33965,
+          "startMs": 33617,
+          "endMs": 33876,
           "speaker": "dede"
         },
         {
           "text": "giderse",
-          "startMs": 33965,
-          "endMs": 34590,
+          "startMs": 33876,
+          "endMs": 34501,
           "speaker": "dede"
         },
         {
           "text": "büyür",
-          "startMs": 34590,
-          "endMs": 34986,
+          "startMs": 34501,
+          "endMs": 34897,
           "speaker": "dede"
         },
         {
           "text": "torunum",
-          "startMs": 36999,
-          "endMs": 37670,
+          "startMs": 36910,
+          "endMs": 37581,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Yusuf fenerin ışığında kendi gölgesine baktı. Gölgesi duvarda olduğundan daha uzun görünüyordu. Belki bir gün gerçekten o kadar büyüyecekti.",
-      "startMs": 39551,
-      "endMs": 54655,
+      "startMs": 39462,
+      "endMs": 54566,
+      "sentences": [
+        {
+          "text": "Yusuf fenerin ışığında kendi gölgesine baktı.",
+          "startMs": 39462,
+          "endMs": 43806,
+          "kind": "narration"
+        },
+        {
+          "text": "Gölgesi duvarda olduğundan daha uzun görünüyordu.",
+          "startMs": 44626,
+          "endMs": 49354,
+          "kind": "narration"
+        },
+        {
+          "text": "Belki bir gün gerçekten o kadar büyüyecekti.",
+          "startMs": 50174,
+          "endMs": 54566,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
-          "startMs": 39659,
-          "endMs": 40056,
+          "startMs": 39570,
+          "endMs": 39967,
           "speaker": "narrator"
         },
         {
           "text": "fenerin",
-          "startMs": 40056,
-          "endMs": 40542,
+          "startMs": 39967,
+          "endMs": 40453,
           "speaker": "narrator"
         },
         {
           "text": "ışığında",
-          "startMs": 40556,
-          "endMs": 41056,
+          "startMs": 40467,
+          "endMs": 40967,
           "speaker": "narrator"
         },
         {
           "text": "kendi",
-          "startMs": 41056,
-          "endMs": 41453,
+          "startMs": 40967,
+          "endMs": 41364,
           "speaker": "narrator"
         },
         {
           "text": "gölgesine",
-          "startMs": 41453,
-          "endMs": 42100,
+          "startMs": 41364,
+          "endMs": 42011,
           "speaker": "narrator"
         },
         {
           "text": "baktı",
-          "startMs": 42101,
-          "endMs": 42615,
+          "startMs": 42012,
+          "endMs": 42526,
           "speaker": "narrator"
         },
         {
           "text": "Gölgesi",
-          "startMs": 44823,
-          "endMs": 45397,
+          "startMs": 44734,
+          "endMs": 45308,
           "speaker": "narrator"
         },
         {
           "text": "duvarda",
-          "startMs": 45397,
-          "endMs": 45912,
+          "startMs": 45308,
+          "endMs": 45823,
           "speaker": "narrator"
         },
         {
           "text": "olduğundan",
-          "startMs": 45912,
-          "endMs": 46632,
+          "startMs": 45823,
+          "endMs": 46543,
           "speaker": "narrator"
         },
         {
           "text": "daha",
-          "startMs": 46632,
-          "endMs": 46956,
+          "startMs": 46543,
+          "endMs": 46867,
           "speaker": "narrator"
         },
         {
           "text": "uzun",
-          "startMs": 46956,
-          "endMs": 47294,
+          "startMs": 46867,
+          "endMs": 47205,
           "speaker": "narrator"
         },
         {
           "text": "görünüyordu",
-          "startMs": 47309,
-          "endMs": 48162,
+          "startMs": 47220,
+          "endMs": 48073,
           "speaker": "narrator"
         },
         {
           "text": "Belki",
-          "startMs": 50371,
-          "endMs": 50798,
+          "startMs": 50282,
+          "endMs": 50709,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 50813,
-          "endMs": 50960,
+          "startMs": 50724,
+          "endMs": 50871,
           "speaker": "narrator"
         },
         {
           "text": "gün",
-          "startMs": 50960,
-          "endMs": 51165,
+          "startMs": 50871,
+          "endMs": 51076,
           "speaker": "narrator"
         },
         {
           "text": "gerçekten",
-          "startMs": 51180,
-          "endMs": 52004,
+          "startMs": 51091,
+          "endMs": 51915,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 52018,
-          "endMs": 52121,
+          "startMs": 51929,
+          "endMs": 52032,
           "speaker": "narrator"
         },
         {
           "text": "kadar",
-          "startMs": 52136,
-          "endMs": 52562,
+          "startMs": 52047,
+          "endMs": 52473,
           "speaker": "narrator"
         },
         {
           "text": "büyüyecekti",
-          "startMs": 52563,
-          "endMs": 53401,
+          "startMs": 52474,
+          "endMs": 53312,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

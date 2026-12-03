@@ -1,9 +1,11 @@
 {
   "pageNumber": 28,
-  "durationMs": 54288,
+  "durationMs": 54000,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Türkçe dersinde kompozisyon konusu \"Kahramanım\" oldu. Yusuf kalemi eline alınca hiç düşünmeden yazmaya başladı.",
       "startMs": 0,
       "endMs": 11764,
+      "sentences": [
+        {
+          "text": "Türkçe dersinde kompozisyon konusu \"Kahramanım\" oldu.",
+          "startMs": 0,
+          "endMs": 5712,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf kalemi eline alınca hiç düşünmeden yazmaya başladı.",
+          "startMs": 6532,
+          "endMs": 11764,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Türkçe",
@@ -97,6 +113,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -104,291 +127,388 @@
       "speaker": "yusuf",
       "text": "Kahramanım, yüzünü hiç görmediğim bir ışıktır. Ben ona salavat getiririm. Onun ahlâkından bir damla almak isterim: düşeni ezmemek, yanındakini görmek.",
       "startMs": 12314,
-      "endMs": 34548,
+      "endMs": 34274,
+      "sentences": [
+        {
+          "text": "Kahramanım,",
+          "startMs": 12314,
+          "endMs": 14504,
+          "kind": "dialogue"
+        },
+        {
+          "text": "yüzünü hiç görmediğim bir ışıktır.",
+          "startMs": 14924,
+          "endMs": 18674,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ben ona salavat getiririm.",
+          "startMs": 19494,
+          "endMs": 22716,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Onun ahlâkından bir damla almak isterim:",
+          "startMs": 23536,
+          "endMs": 27843,
+          "kind": "dialogue"
+        },
+        {
+          "text": "düşeni ezmemek,",
+          "startMs": 28363,
+          "endMs": 31061,
+          "kind": "dialogue"
+        },
+        {
+          "text": "yanındakini görmek.",
+          "startMs": 31481,
+          "endMs": 34274,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kahramanım",
-          "startMs": 12417,
-          "endMs": 13269,
+          "startMs": 12415,
+          "endMs": 13250,
           "speaker": "yusuf"
         },
         {
           "text": "yüzünü",
-          "startMs": 15075,
-          "endMs": 15702,
+          "startMs": 15028,
+          "endMs": 15648,
           "speaker": "yusuf"
         },
         {
           "text": "hiç",
-          "startMs": 15702,
-          "endMs": 16002,
+          "startMs": 15648,
+          "endMs": 15944,
           "speaker": "yusuf"
         },
         {
           "text": "görmediğim",
-          "startMs": 16002,
-          "endMs": 16644,
+          "startMs": 15944,
+          "endMs": 16579,
           "speaker": "yusuf"
         },
         {
           "text": "bir",
-          "startMs": 16659,
-          "endMs": 16830,
+          "startMs": 16593,
+          "endMs": 16762,
           "speaker": "yusuf"
         },
         {
           "text": "ışıktır",
-          "startMs": 16830,
-          "endMs": 17457,
+          "startMs": 16762,
+          "endMs": 17382,
           "speaker": "yusuf"
         },
         {
           "text": "Ben",
-          "startMs": 19689,
-          "endMs": 19988,
+          "startMs": 19597,
+          "endMs": 19891,
           "speaker": "yusuf"
         },
         {
           "text": "ona",
-          "startMs": 20187,
-          "endMs": 20414,
+          "startMs": 20087,
+          "endMs": 20311,
           "speaker": "yusuf"
         },
         {
           "text": "salavat",
-          "startMs": 20414,
-          "endMs": 20953,
+          "startMs": 20311,
+          "endMs": 20843,
           "speaker": "yusuf"
         },
         {
           "text": "getiririm",
-          "startMs": 20982,
-          "endMs": 21593,
+          "startMs": 20872,
+          "endMs": 21473,
           "speaker": "yusuf"
         },
         {
           "text": "Onun",
-          "startMs": 23778,
-          "endMs": 24338,
+          "startMs": 23640,
+          "endMs": 24194,
           "speaker": "yusuf"
         },
         {
           "text": "ahlâkından",
-          "startMs": 24338,
-          "endMs": 25212,
+          "startMs": 24194,
+          "endMs": 25059,
           "speaker": "yusuf"
         },
         {
           "text": "bir",
-          "startMs": 25240,
-          "endMs": 25413,
+          "startMs": 25087,
+          "endMs": 25258,
           "speaker": "yusuf"
         },
         {
           "text": "damla",
-          "startMs": 25413,
-          "endMs": 25814,
+          "startMs": 25258,
+          "endMs": 25656,
           "speaker": "yusuf"
         },
         {
           "text": "almak",
-          "startMs": 25814,
-          "endMs": 26157,
+          "startMs": 25656,
+          "endMs": 25995,
           "speaker": "yusuf"
         },
         {
           "text": "isterim",
-          "startMs": 26158,
-          "endMs": 26717,
+          "startMs": 25996,
+          "endMs": 26549,
           "speaker": "yusuf"
         },
         {
           "text": "düşeni",
-          "startMs": 28648,
-          "endMs": 29383,
+          "startMs": 28465,
+          "endMs": 29188,
           "speaker": "yusuf"
         },
         {
           "text": "ezmemek",
-          "startMs": 29383,
-          "endMs": 30020,
+          "startMs": 29188,
+          "endMs": 29813,
           "speaker": "yusuf"
         },
         {
           "text": "yanındakini",
-          "startMs": 31814,
-          "endMs": 32691,
+          "startMs": 31583,
+          "endMs": 32446,
           "speaker": "yusuf"
         },
         {
           "text": "görmek",
-          "startMs": 32691,
-          "endMs": 33228,
+          "startMs": 32446,
+          "endMs": 32975,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Öğretmeni kompozisyonu sınıfa okurken sesi titredi.",
-      "startMs": 35098,
-      "endMs": 40018,
+      "startMs": 34824,
+      "endMs": 39744,
+      "sentences": [
+        {
+          "text": "Öğretmeni kompozisyonu sınıfa okurken sesi titredi.",
+          "startMs": 34824,
+          "endMs": 39744,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Öğretmeni",
-          "startMs": 35206,
-          "endMs": 35795,
+          "startMs": 34932,
+          "endMs": 35521,
           "speaker": "narrator"
         },
         {
           "text": "kompozisyonu",
-          "startMs": 35809,
-          "endMs": 36721,
+          "startMs": 35535,
+          "endMs": 36447,
           "speaker": "narrator"
         },
         {
           "text": "sınıfa",
-          "startMs": 36721,
-          "endMs": 37192,
+          "startMs": 36447,
+          "endMs": 36918,
           "speaker": "narrator"
         },
         {
           "text": "okurken",
-          "startMs": 37206,
-          "endMs": 37853,
+          "startMs": 36932,
+          "endMs": 37579,
           "speaker": "narrator"
         },
         {
           "text": "sesi",
-          "startMs": 37853,
-          "endMs": 38192,
+          "startMs": 37579,
+          "endMs": 37918,
           "speaker": "narrator"
         },
         {
           "text": "titredi",
-          "startMs": 38192,
-          "endMs": 38795,
+          "startMs": 37918,
+          "endMs": 38521,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "sema",
       "text": "Bu kompozisyon birincilikten daha değerli.",
-      "startMs": 40568,
-      "endMs": 44720,
+      "startMs": 40294,
+      "endMs": 44446,
+      "sentences": [
+        {
+          "text": "Bu kompozisyon birincilikten daha değerli.",
+          "startMs": 40294,
+          "endMs": 44446,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
-          "startMs": 40676,
-          "endMs": 40838,
+          "startMs": 40402,
+          "endMs": 40564,
           "speaker": "sema"
         },
         {
           "text": "kompozisyon",
-          "startMs": 40838,
-          "endMs": 41765,
+          "startMs": 40564,
+          "endMs": 41491,
           "speaker": "sema"
         },
         {
           "text": "birincilikten",
-          "startMs": 41765,
-          "endMs": 42617,
+          "startMs": 41491,
+          "endMs": 42343,
           "speaker": "sema"
         },
         {
           "text": "daha",
-          "startMs": 42618,
-          "endMs": 42897,
+          "startMs": 42344,
+          "endMs": 42623,
           "speaker": "sema"
         },
         {
           "text": "değerli",
-          "startMs": 42897,
-          "endMs": 43441,
+          "startMs": 42623,
+          "endMs": 43167,
           "speaker": "sema"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+10Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Yusuf kulakları kızararak sırasına büzüldü. Defterinin köşesine küçük bir fener çizdi.",
-      "startMs": 45270,
-      "endMs": 54226,
+      "startMs": 44996,
+      "endMs": 53952,
+      "sentences": [
+        {
+          "text": "Yusuf kulakları kızararak sırasına büzüldü.",
+          "startMs": 44996,
+          "endMs": 49004,
+          "kind": "narration"
+        },
+        {
+          "text": "Defterinin köşesine küçük bir fener çizdi.",
+          "startMs": 49824,
+          "endMs": 53952,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
-          "startMs": 45378,
-          "endMs": 45746,
+          "startMs": 45104,
+          "endMs": 45472,
           "speaker": "narrator"
         },
         {
           "text": "kulakları",
-          "startMs": 45746,
-          "endMs": 46319,
+          "startMs": 45472,
+          "endMs": 46045,
           "speaker": "narrator"
         },
         {
           "text": "kızararak",
-          "startMs": 46334,
-          "endMs": 46937,
+          "startMs": 46060,
+          "endMs": 46663,
           "speaker": "narrator"
         },
         {
           "text": "sırasına",
-          "startMs": 46937,
-          "endMs": 47481,
+          "startMs": 46663,
+          "endMs": 47207,
           "speaker": "narrator"
         },
         {
           "text": "büzüldü",
-          "startMs": 47481,
-          "endMs": 48084,
+          "startMs": 47207,
+          "endMs": 47810,
           "speaker": "narrator"
         },
         {
           "text": "Defterinin",
-          "startMs": 50206,
-          "endMs": 50868,
+          "startMs": 49932,
+          "endMs": 50594,
           "speaker": "narrator"
         },
         {
           "text": "köşesine",
-          "startMs": 50868,
-          "endMs": 51515,
+          "startMs": 50594,
+          "endMs": 51241,
           "speaker": "narrator"
         },
         {
           "text": "küçük",
-          "startMs": 51530,
-          "endMs": 51883,
+          "startMs": 51256,
+          "endMs": 51609,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 51883,
-          "endMs": 52015,
+          "startMs": 51609,
+          "endMs": 51741,
           "speaker": "narrator"
         },
         {
           "text": "fener",
-          "startMs": 52015,
-          "endMs": 52456,
+          "startMs": 51741,
+          "endMs": 52182,
           "speaker": "narrator"
         },
         {
           "text": "çizdi",
-          "startMs": 52456,
-          "endMs": 53000,
+          "startMs": 52182,
+          "endMs": 52726,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

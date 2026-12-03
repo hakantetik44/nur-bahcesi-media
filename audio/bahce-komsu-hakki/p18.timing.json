@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "İki kardeş bahçenin ortasına geçmiş, duvarla aralarında bir gül dibi ve bir taş yolu kalmış. Eren topu orada tutmuş, Selin de orada karşılamış, bu kez vuruşu alçak kalmış.",
       "startMs": 0,
       "endMs": 22504,
+      "sentences": [
+        {
+          "text": "İki kardeş bahçenin ortasına geçmiş,",
+          "startMs": 0,
+          "endMs": 4296,
+          "kind": "narration"
+        },
+        {
+          "text": "duvarla aralarında bir gül dibi ve bir taş yolu kalmış.",
+          "startMs": 4716,
+          "endMs": 10116,
+          "kind": "narration"
+        },
+        {
+          "text": "Eren topu orada tutmuş,",
+          "startMs": 10936,
+          "endMs": 14464,
+          "kind": "narration"
+        },
+        {
+          "text": "Selin de orada karşılamış,",
+          "startMs": 14884,
+          "endMs": 18316,
+          "kind": "narration"
+        },
+        {
+          "text": "bu kez vuruşu alçak kalmış.",
+          "startMs": 18736,
+          "endMs": 22504,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İki",
@@ -181,6 +215,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -189,6 +230,20 @@
       "text": "Burada kalalım, Abiciğim.",
       "startMs": 23054,
       "endMs": 27703,
+      "sentences": [
+        {
+          "text": "Burada kalalım,",
+          "startMs": 23054,
+          "endMs": 25324,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Abiciğim.",
+          "startMs": 25744,
+          "endMs": 27703,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Burada",
@@ -209,6 +264,14 @@
           "speaker": "selin"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -217,6 +280,14 @@
       "text": "Burada.",
       "startMs": 28253,
       "endMs": 30209,
+      "sentences": [
+        {
+          "text": "Burada.",
+          "startMs": 28253,
+          "endMs": 30209,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Burada",
@@ -225,6 +296,14 @@
           "speaker": "eren"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-3%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 14.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -233,6 +312,44 @@
       "text": "Top toprakta kısa zıplamış, toz dizlerine sıçramış, ikisi de alçak sesle gülmüş. Yan evin penceresi kapalıymış, bahçe yalnızca top sesiyle kalmış. Rüzgâr asmanın yaprağını oynatmış.",
       "startMs": 30759,
       "endMs": 56579,
+      "sentences": [
+        {
+          "text": "Top toprakta kısa zıplamış,",
+          "startMs": 30759,
+          "endMs": 34359,
+          "kind": "narration"
+        },
+        {
+          "text": "toz dizlerine sıçramış,",
+          "startMs": 34779,
+          "endMs": 38067,
+          "kind": "narration"
+        },
+        {
+          "text": "ikisi de alçak sesle gülmüş.",
+          "startMs": 38487,
+          "endMs": 42183,
+          "kind": "narration"
+        },
+        {
+          "text": "Yan evin penceresi kapalıymış,",
+          "startMs": 43003,
+          "endMs": 46915,
+          "kind": "narration"
+        },
+        {
+          "text": "bahçe yalnızca top sesiyle kalmış.",
+          "startMs": 47335,
+          "endMs": 51607,
+          "kind": "narration"
+        },
+        {
+          "text": "Rüzgâr asmanın yaprağını oynatmış.",
+          "startMs": 52427,
+          "endMs": 56579,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Top",
@@ -385,6 +502,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

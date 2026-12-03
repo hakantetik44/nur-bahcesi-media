@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Öğle ezanı okununca annesi ekmeği ve suyu Aleyna'nın önüne koymuş. Aleyna ekmeğe bakmış ama elini uzatmamış.",
       "startMs": 0,
       "endMs": 11860,
+      "sentences": [
+        {
+          "text": "Öğle ezanı okununca annesi ekmeği ve suyu Aleyna'nın önüne koymuş.",
+          "startMs": 0,
+          "endMs": 6264,
+          "kind": "narration"
+        },
+        {
+          "text": "Aleyna ekmeğe bakmış ama elini uzatmamış.",
+          "startMs": 7084,
+          "endMs": 11860,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Öğle",
@@ -109,6 +125,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -117,6 +140,32 @@
       "text": "Yiyebilirsin, kuzum. Öğle oldu. Seni kimse tutmuyor.",
       "startMs": 12410,
       "endMs": 23710,
+      "sentences": [
+        {
+          "text": "Yiyebilirsin,",
+          "startMs": 12410,
+          "endMs": 14690,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 15110,
+          "endMs": 16982,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Öğle oldu.",
+          "startMs": 17802,
+          "endMs": 19986,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Seni kimse tutmuyor.",
+          "startMs": 20806,
+          "endMs": 23710,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yiyebilirsin",
@@ -161,6 +210,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -169,6 +225,26 @@
       "text": "Biraz daha dayanmak istiyorum. İkindiye kadar. Kendim istiyorum.",
       "startMs": 24260,
       "endMs": 34068,
+      "sentences": [
+        {
+          "text": "Biraz daha dayanmak istiyorum.",
+          "startMs": 24260,
+          "endMs": 27595,
+          "kind": "dialogue"
+        },
+        {
+          "text": "İkindiye kadar.",
+          "startMs": 28415,
+          "endMs": 30762,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Kendim istiyorum.",
+          "startMs": 31582,
+          "endMs": 34068,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Biraz",
@@ -219,6 +295,14 @@
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -227,6 +311,20 @@
       "text": "Başın dönerse hemen ye. Yanındayım.",
       "startMs": 34618,
       "endMs": 40718,
+      "sentences": [
+        {
+          "text": "Başın dönerse hemen ye.",
+          "startMs": 34618,
+          "endMs": 37786,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yanındayım.",
+          "startMs": 38606,
+          "endMs": 40718,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Başın",
@@ -259,6 +357,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -266,7 +371,21 @@
       "speaker": "altan",
       "text": "Ben de yanında otururum. Ne kaba vururum ne de şarkı söylerim.",
       "startMs": 41268,
-      "endMs": 49139,
+      "endMs": 49136,
+      "sentences": [
+        {
+          "text": "Ben de yanında otururum.",
+          "startMs": 41268,
+          "endMs": 44204,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ne kaba vururum ne de şarkı söylerim.",
+          "startMs": 45024,
+          "endMs": 49136,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ben",
@@ -283,146 +402,175 @@
         {
           "text": "yanında",
           "startMs": 42040,
-          "endMs": 42404,
+          "endMs": 42403,
           "speaker": "altan"
         },
         {
           "text": "otururum",
-          "startMs": 42404,
+          "startMs": 42403,
           "endMs": 42961,
           "speaker": "altan"
         },
         {
           "text": "Ne",
-          "startMs": 45129,
-          "endMs": 45313,
+          "startMs": 45128,
+          "endMs": 45312,
           "speaker": "altan"
         },
         {
           "text": "kaba",
-          "startMs": 45583,
-          "endMs": 45923,
+          "startMs": 45581,
+          "endMs": 45921,
           "speaker": "altan"
         },
         {
           "text": "vururum",
-          "startMs": 45923,
-          "endMs": 46404,
+          "startMs": 45921,
+          "endMs": 46402,
           "speaker": "altan"
         },
         {
           "text": "ne",
-          "startMs": 46418,
-          "endMs": 46616,
+          "startMs": 46417,
+          "endMs": 46614,
           "speaker": "altan"
         },
         {
           "text": "de",
-          "startMs": 46616,
-          "endMs": 46772,
+          "startMs": 46614,
+          "endMs": 46770,
           "speaker": "altan"
         },
         {
           "text": "şarkı",
-          "startMs": 46772,
-          "endMs": 47225,
+          "startMs": 46770,
+          "endMs": 47223,
           "speaker": "altan"
         },
         {
           "text": "söylerim",
-          "startMs": 47225,
-          "endMs": 47876,
+          "startMs": 47223,
+          "endMs": 47874,
           "speaker": "altan"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Ekmek masada öylece beklemiş. Aleyna ellerini masanın altında birleştirip ezanın sonuna kadar dinlemiş.",
-      "startMs": 49689,
-      "endMs": 60949,
+      "startMs": 49686,
+      "endMs": 60946,
+      "sentences": [
+        {
+          "text": "Ekmek masada öylece beklemiş.",
+          "startMs": 49686,
+          "endMs": 53598,
+          "kind": "narration"
+        },
+        {
+          "text": "Aleyna ellerini masanın altında birleştirip ezanın sonuna kadar dinlemiş.",
+          "startMs": 54418,
+          "endMs": 60946,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ekmek",
-          "startMs": 49797,
-          "endMs": 50533,
+          "startMs": 49794,
+          "endMs": 50530,
           "speaker": "narrator"
         },
         {
           "text": "masada",
-          "startMs": 50547,
-          "endMs": 51033,
+          "startMs": 50544,
+          "endMs": 51030,
           "speaker": "narrator"
         },
         {
           "text": "öylece",
-          "startMs": 51047,
-          "endMs": 51591,
+          "startMs": 51044,
+          "endMs": 51588,
           "speaker": "narrator"
         },
         {
           "text": "beklemiş",
-          "startMs": 51591,
-          "endMs": 52268,
+          "startMs": 51588,
+          "endMs": 52265,
           "speaker": "narrator"
         },
         {
           "text": "Aleyna",
-          "startMs": 54529,
-          "endMs": 55294,
+          "startMs": 54526,
+          "endMs": 55291,
           "speaker": "narrator"
         },
         {
           "text": "ellerini",
-          "startMs": 55294,
-          "endMs": 55853,
+          "startMs": 55291,
+          "endMs": 55850,
           "speaker": "narrator"
         },
         {
           "text": "masanın",
-          "startMs": 55853,
-          "endMs": 56397,
+          "startMs": 55850,
+          "endMs": 56394,
           "speaker": "narrator"
         },
         {
           "text": "altında",
-          "startMs": 56397,
-          "endMs": 56912,
+          "startMs": 56394,
+          "endMs": 56909,
           "speaker": "narrator"
         },
         {
           "text": "birleştirip",
-          "startMs": 56912,
-          "endMs": 57618,
+          "startMs": 56909,
+          "endMs": 57615,
           "speaker": "narrator"
         },
         {
           "text": "ezanın",
-          "startMs": 57647,
-          "endMs": 58132,
+          "startMs": 57644,
+          "endMs": 58129,
           "speaker": "narrator"
         },
         {
           "text": "sonuna",
-          "startMs": 58132,
-          "endMs": 58544,
+          "startMs": 58129,
+          "endMs": 58541,
           "speaker": "narrator"
         },
         {
           "text": "kadar",
-          "startMs": 58544,
-          "endMs": 58956,
+          "startMs": 58541,
+          "endMs": 58953,
           "speaker": "narrator"
         },
         {
           "text": "dinlemiş",
-          "startMs": 58956,
-          "endMs": 59588,
+          "startMs": 58953,
+          "endMs": 59585,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

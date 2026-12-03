@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Öğretmen masaya renkli kâğıtları koydu. Rüzgâr anahtarı nereye bırakacağını sormadı; sahibine verdiği için işi bitmişti.",
       "startMs": 0,
       "endMs": 13536,
+      "sentences": [
+        {
+          "text": "Öğretmen masaya renkli kâğıtları koydu.",
+          "startMs": 0,
+          "endMs": 4080,
+          "kind": "narration"
+        },
+        {
+          "text": "Rüzgâr anahtarı nereye bırakacağını sormadı;",
+          "startMs": 4900,
+          "endMs": 9196,
+          "kind": "narration"
+        },
+        {
+          "text": "sahibine verdiği için işi bitmişti.",
+          "startMs": 9696,
+          "endMs": 13536,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Öğretmen",
@@ -103,6 +125,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -111,6 +140,14 @@
       "text": "Anahtar artık öğretmenin masasındaydı.",
       "startMs": 13776,
       "endMs": 17856,
+      "sentences": [
+        {
+          "text": "Anahtar artık öğretmenin masasındaydı.",
+          "startMs": 13776,
+          "endMs": 17856,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Anahtar",
@@ -137,6 +174,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

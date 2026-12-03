@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Banu ayracı kitabın arasına koydu. Kitabın kapağında eski bir hikâyenin adı yazıyordu.",
       "startMs": 0,
       "endMs": 9868,
+      "sentences": [
+        {
+          "text": "Banu ayracı kitabın arasına koydu.",
+          "startMs": 0,
+          "endMs": 4152,
+          "kind": "narration"
+        },
+        {
+          "text": "Kitabın kapağında eski bir hikâyenin adı yazıyordu.",
+          "startMs": 4972,
+          "endMs": 9868,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Banu",
@@ -85,6 +101,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -93,6 +116,14 @@
       "text": "Yarın bir işi sessizce tamamlayacağım.",
       "startMs": 10418,
       "endMs": 14300,
+      "sentences": [
+        {
+          "text": "Yarın bir işi sessizce tamamlayacağım.",
+          "startMs": 10418,
+          "endMs": 14300,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yarın",
@@ -125,6 +156,14 @@
           "speaker": "banu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.62
+      },
       "emotion": null,
       "kind": "dialogue"
     }

@@ -1,9 +1,11 @@
 {
   "pageNumber": 20,
-  "durationMs": 81696,
+  "durationMs": 81600,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Akşam yemeğinde annesi Yusuf'un tabağına bir kepçe daha mercimek çorbası koydu. Yusuf annesinin bunu sadece özel günlerde yaptığını bilirdi.",
       "startMs": 0,
       "endMs": 14332,
+      "sentences": [
+        {
+          "text": "Akşam yemeğinde annesi Yusuf'un tabağına bir kepçe daha mercimek çorbası koydu.",
+          "startMs": 0,
+          "endMs": 8016,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf annesinin bunu sadece özel günlerde yaptığını bilirdi.",
+          "startMs": 8836,
+          "endMs": 14332,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Akşam",
@@ -127,6 +143,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -135,6 +158,38 @@
       "text": "Bazı kupalar rafta durur. Bazıları kalpte. Senin bugünkü kupan kalbinde, kuzum. O daha zor paslanır.",
       "startMs": 14882,
       "endMs": 31658,
+      "sentences": [
+        {
+          "text": "Bazı kupalar rafta durur.",
+          "startMs": 14882,
+          "endMs": 18050,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bazıları kalpte.",
+          "startMs": 18870,
+          "endMs": 21438,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Senin bugünkü kupan kalbinde,",
+          "startMs": 22258,
+          "endMs": 25690,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 26110,
+          "endMs": 27982,
+          "kind": "dialogue"
+        },
+        {
+          "text": "O daha zor paslanır.",
+          "startMs": 28802,
+          "endMs": 31658,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bazı",
@@ -227,6 +282,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -235,6 +297,20 @@
       "text": "Yusuf kahkahayla güldü. Babası ise kaşığını bırakıp ciddileşti.",
       "startMs": 32208,
       "endMs": 39916,
+      "sentences": [
+        {
+          "text": "Yusuf kahkahayla güldü.",
+          "startMs": 32208,
+          "endMs": 35160,
+          "kind": "narration"
+        },
+        {
+          "text": "Babası ise kaşığını bırakıp ciddileşti.",
+          "startMs": 35980,
+          "endMs": 39916,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
@@ -285,6 +361,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "happy",
       "kind": null
     },
@@ -293,6 +376,44 @@
       "text": "Okulda seni kıskanan olabilir, oğlum. Belki alay eden de çıkar. Aldırma. Işık gölgeyi de gösterir. Sen ışıkta kal.",
       "startMs": 40466,
       "endMs": 61638,
+      "sentences": [
+        {
+          "text": "Okulda seni kıskanan olabilir,",
+          "startMs": 40466,
+          "endMs": 44330,
+          "kind": "dialogue"
+        },
+        {
+          "text": "oğlum.",
+          "startMs": 44750,
+          "endMs": 46718,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Belki alay eden de çıkar.",
+          "startMs": 47538,
+          "endMs": 51066,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Aldırma.",
+          "startMs": 51886,
+          "endMs": 54070,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Işık gölgeyi de gösterir.",
+          "startMs": 54890,
+          "endMs": 58250,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sen ışıkta kal.",
+          "startMs": 59070,
+          "endMs": 61638,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Okulda",
@@ -403,6 +524,13 @@
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -410,139 +538,188 @@
       "speaker": "yusuf",
       "text": "Peki ya ben kıskanırsam? Birinci olanı mesela?",
       "startMs": 62188,
-      "endMs": 69185,
+      "endMs": 69093,
+      "sentences": [
+        {
+          "text": "Peki ya ben kıskanırsam?",
+          "startMs": 62188,
+          "endMs": 65260,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Birinci olanı mesela?",
+          "startMs": 66100,
+          "endMs": 69013,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Peki",
-          "startMs": 62292,
-          "endMs": 62661,
+          "startMs": 62290,
+          "endMs": 62654,
           "speaker": "yusuf"
         },
         {
           "text": "ya",
-          "startMs": 62674,
-          "endMs": 62802,
+          "startMs": 62667,
+          "endMs": 62793,
           "speaker": "yusuf"
         },
         {
           "text": "ben",
-          "startMs": 62802,
-          "endMs": 63071,
+          "startMs": 62793,
+          "endMs": 63057,
           "speaker": "yusuf"
         },
         {
           "text": "kıskanırsam",
-          "startMs": 63071,
-          "endMs": 64048,
+          "startMs": 63057,
+          "endMs": 64020,
           "speaker": "yusuf"
         },
         {
           "text": "Birinci",
-          "startMs": 66251,
-          "endMs": 66903,
+          "startMs": 66202,
+          "endMs": 66844,
           "speaker": "yusuf"
         },
         {
           "text": "olanı",
-          "startMs": 66903,
-          "endMs": 67271,
+          "startMs": 66844,
+          "endMs": 67207,
           "speaker": "yusuf"
         },
         {
           "text": "mesela",
-          "startMs": 67271,
-          "endMs": 67823,
+          "startMs": 67207,
+          "endMs": 67751,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "anne",
       "text": "O zaman dua edip sakin kalırsın. Sonra kendi işine bakarsın. Koşmaya devam edersin.",
-      "startMs": 69735,
-      "endMs": 81635,
+      "startMs": 69643,
+      "endMs": 81543,
+      "sentences": [
+        {
+          "text": "O zaman dua edip sakin kalırsın.",
+          "startMs": 69643,
+          "endMs": 73387,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sonra kendi işine bakarsın.",
+          "startMs": 74267,
+          "endMs": 77747,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Koşmaya devam edersin.",
+          "startMs": 78567,
+          "endMs": 81543,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "O",
-          "startMs": 69844,
-          "endMs": 69904,
+          "startMs": 69752,
+          "endMs": 69812,
           "speaker": "anne"
         },
         {
           "text": "zaman",
-          "startMs": 69978,
-          "endMs": 70395,
+          "startMs": 69886,
+          "endMs": 70303,
           "speaker": "anne"
         },
         {
           "text": "dua",
-          "startMs": 70410,
-          "endMs": 70737,
+          "startMs": 70318,
+          "endMs": 70645,
           "speaker": "anne"
         },
         {
           "text": "edip",
-          "startMs": 70782,
-          "endMs": 71034,
+          "startMs": 70690,
+          "endMs": 70942,
           "speaker": "anne"
         },
         {
           "text": "sakin",
-          "startMs": 71035,
-          "endMs": 71540,
+          "startMs": 70943,
+          "endMs": 71448,
           "speaker": "anne"
         },
         {
           "text": "kalırsın",
-          "startMs": 71555,
-          "endMs": 72225,
+          "startMs": 71463,
+          "endMs": 72133,
           "speaker": "anne"
         },
         {
           "text": "Sonra",
-          "startMs": 74467,
-          "endMs": 74953,
+          "startMs": 74375,
+          "endMs": 74861,
           "speaker": "anne"
         },
         {
           "text": "kendi",
-          "startMs": 74953,
-          "endMs": 75394,
+          "startMs": 74861,
+          "endMs": 75302,
           "speaker": "anne"
         },
         {
           "text": "işine",
-          "startMs": 75394,
-          "endMs": 75806,
+          "startMs": 75302,
+          "endMs": 75714,
           "speaker": "anne"
         },
         {
           "text": "bakarsın",
-          "startMs": 75806,
-          "endMs": 76570,
+          "startMs": 75714,
+          "endMs": 76478,
           "speaker": "anne"
         },
         {
           "text": "Koşmaya",
-          "startMs": 78767,
-          "endMs": 79326,
+          "startMs": 78675,
+          "endMs": 79234,
           "speaker": "anne"
         },
         {
           "text": "devam",
-          "startMs": 79326,
-          "endMs": 79767,
+          "startMs": 79234,
+          "endMs": 79675,
           "speaker": "anne"
         },
         {
           "text": "edersin",
-          "startMs": 79782,
-          "endMs": 80429,
+          "startMs": 79690,
+          "endMs": 80337,
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     }

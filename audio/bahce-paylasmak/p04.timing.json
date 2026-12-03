@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Ahu üsttekilerden birini almış, çiğnemiş. Kabuğu çıtırdamış, tuzu diline yayılmış.",
       "startMs": 0,
       "endMs": 13300,
+      "sentences": [
+        {
+          "text": "Ahu üsttekilerden birini almış,",
+          "startMs": 0,
+          "endMs": 3936,
+          "kind": "narration"
+        },
+        {
+          "text": "çiğnemiş.",
+          "startMs": 4356,
+          "endMs": 6444,
+          "kind": "narration"
+        },
+        {
+          "text": "Kabuğu çıtırdamış,",
+          "startMs": 7264,
+          "endMs": 9976,
+          "kind": "narration"
+        },
+        {
+          "text": "tuzu diline yayılmış.",
+          "startMs": 10396,
+          "endMs": 13300,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ahu",
@@ -73,6 +101,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -81,6 +116,14 @@
       "text": "Yuvarlak olanlar güzel.",
       "startMs": 13850,
       "endMs": 16778,
+      "sentences": [
+        {
+          "text": "Yuvarlak olanlar güzel.",
+          "startMs": 13850,
+          "endMs": 16778,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yuvarlak",
@@ -101,6 +144,14 @@
           "speaker": "ahu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.3
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -109,6 +160,68 @@
       "text": "Bir tane daha almış, bir tane daha. Külahın üstü giderek çukurlaşmış, kâğıt içe doğru buruşmuş. Kırıklar dibe toplanmış, her alışında hışırtı biraz azalmış. Elini bir kez daha üste uzatmış, tuz dudağının kenarına bulaşmış. Külahın kenarı avucuna batmış, kâğıt ince bir sesle buruşmuş.",
       "startMs": 17328,
       "endMs": 58540,
+      "sentences": [
+        {
+          "text": "Bir tane daha almış,",
+          "startMs": 17328,
+          "endMs": 20688,
+          "kind": "narration"
+        },
+        {
+          "text": "bir tane daha.",
+          "startMs": 21108,
+          "endMs": 23892,
+          "kind": "narration"
+        },
+        {
+          "text": "Külahın üstü giderek çukurlaşmış,",
+          "startMs": 24712,
+          "endMs": 28600,
+          "kind": "narration"
+        },
+        {
+          "text": "kâğıt içe doğru buruşmuş.",
+          "startMs": 29020,
+          "endMs": 32308,
+          "kind": "narration"
+        },
+        {
+          "text": "Kırıklar dibe toplanmış,",
+          "startMs": 33128,
+          "endMs": 36464,
+          "kind": "narration"
+        },
+        {
+          "text": "her alışında hışırtı biraz azalmış.",
+          "startMs": 36884,
+          "endMs": 40940,
+          "kind": "narration"
+        },
+        {
+          "text": "Elini bir kez daha üste uzatmış,",
+          "startMs": 41760,
+          "endMs": 45768,
+          "kind": "narration"
+        },
+        {
+          "text": "tuz dudağının kenarına bulaşmış.",
+          "startMs": 46188,
+          "endMs": 49884,
+          "kind": "narration"
+        },
+        {
+          "text": "Külahın kenarı avucuna batmış,",
+          "startMs": 50704,
+          "endMs": 54448,
+          "kind": "narration"
+        },
+        {
+          "text": "kâğıt ince bir sesle buruşmuş.",
+          "startMs": 54868,
+          "endMs": 58540,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -363,6 +476,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

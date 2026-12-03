@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Dere kenarında Nisan iki küçük dalı yan yana koydu. Aralarından su sessizce geçti.",
       "startMs": 0,
       "endMs": 9868,
+      "sentences": [
+        {
+          "text": "Dere kenarında Nisan iki küçük dalı yan yana koydu.",
+          "startMs": 0,
+          "endMs": 5064,
+          "kind": "narration"
+        },
+        {
+          "text": "Aralarından su sessizce geçti.",
+          "startMs": 5884,
+          "endMs": 9868,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dere",
@@ -91,6 +107,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -99,6 +122,14 @@
       "text": "Birlikte olunca yol açılıyor.",
       "startMs": 10418,
       "endMs": 13729,
+      "sentences": [
+        {
+          "text": "Birlikte olunca yol açılıyor.",
+          "startMs": 10418,
+          "endMs": 13729,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Birlikte",
@@ -125,6 +156,14 @@
           "speaker": "nisan"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-7%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

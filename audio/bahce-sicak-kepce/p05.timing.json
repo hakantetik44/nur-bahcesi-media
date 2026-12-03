@@ -1,9 +1,11 @@
 {
   "pageNumber": 5,
-  "durationMs": 15888,
+  "durationMs": 15936,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Yelda boş kasesini uzattı. Ada, kepçeyi tek eliyle kaldırmaya çalışınca bileği yoruldu.",
       "startMs": 0,
       "endMs": 11968,
+      "sentences": [
+        {
+          "text": "Yelda boş kasesini uzattı.",
+          "startMs": 0,
+          "endMs": 3696,
+          "kind": "narration"
+        },
+        {
+          "text": "Ada,",
+          "startMs": 4516,
+          "endMs": 6388,
+          "kind": "narration"
+        },
+        {
+          "text": "kepçeyi tek eliyle kaldırmaya çalışınca bileği yoruldu.",
+          "startMs": 6808,
+          "endMs": 11968,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yelda",
@@ -85,6 +107,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -92,33 +121,49 @@
       "speaker": "yelda",
       "text": "İstersen kaseyi ben tutarım.",
       "startMs": 12518,
-      "endMs": 15831,
+      "endMs": 15872,
+      "sentences": [
+        {
+          "text": "İstersen kaseyi ben tutarım.",
+          "startMs": 12518,
+          "endMs": 15872,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İstersen",
-          "startMs": 12623,
-          "endMs": 13338,
+          "startMs": 12624,
+          "endMs": 13349,
           "speaker": "yelda"
         },
         {
           "text": "kaseyi",
-          "startMs": 13338,
-          "endMs": 13838,
+          "startMs": 13349,
+          "endMs": 13854,
           "speaker": "yelda"
         },
         {
           "text": "ben",
-          "startMs": 13838,
-          "endMs": 14096,
+          "startMs": 13854,
+          "endMs": 14115,
           "speaker": "yelda"
         },
         {
           "text": "tutarım",
-          "startMs": 14096,
-          "endMs": 14582,
+          "startMs": 14115,
+          "endMs": 14607,
           "speaker": "yelda"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 5.5
+      },
       "emotion": null,
       "kind": "dialogue"
     }

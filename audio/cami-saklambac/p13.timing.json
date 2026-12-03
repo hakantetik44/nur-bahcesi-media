@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Allah en büyüktür. Şimdi oyun da durur, kalp de durur.",
       "startMs": 0,
       "endMs": 8804,
+      "sentences": [
+        {
+          "text": "Allah en büyüktür.",
+          "startMs": 0,
+          "endMs": 2661,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Şimdi oyun da durur,",
+          "startMs": 3541,
+          "endMs": 6224,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kalp de durur.",
+          "startMs": 6644,
+          "endMs": 8804,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Allah",
@@ -73,6 +95,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -81,6 +111,44 @@
       "text": "Elif bu kelimeyi söylerken içinde bir şeyin yerine oturduğunu hissetmiş. Saklambaç da güzelmiş, ama Allah her şeyden büyükmüş. Bu kelime oyunu bozmamış. Ona güzel bir çerçeve olmuş, tıpkı bir resmin etrafındaki altın yaldızlı çerçeve gibi.",
       "startMs": 9354,
       "endMs": 39090,
+      "sentences": [
+        {
+          "text": "Elif bu kelimeyi söylerken içinde bir şeyin yerine oturduğunu hissetmiş.",
+          "startMs": 9354,
+          "endMs": 15690,
+          "kind": "narration"
+        },
+        {
+          "text": "Saklambaç da güzelmiş,",
+          "startMs": 16510,
+          "endMs": 19846,
+          "kind": "narration"
+        },
+        {
+          "text": "ama Allah her şeyden büyükmüş.",
+          "startMs": 20266,
+          "endMs": 24202,
+          "kind": "narration"
+        },
+        {
+          "text": "Bu kelime oyunu bozmamış.",
+          "startMs": 25082,
+          "endMs": 28634,
+          "kind": "narration"
+        },
+        {
+          "text": "Ona güzel bir çerçeve olmuş,",
+          "startMs": 29454,
+          "endMs": 33246,
+          "kind": "narration"
+        },
+        {
+          "text": "tıpkı bir resmin etrafındaki altın yaldızlı çerçeve gibi.",
+          "startMs": 33666,
+          "endMs": 39090,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -293,6 +361,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -301,6 +376,14 @@
       "text": "Allahu ekber.",
       "startMs": 40290,
       "endMs": 43398,
+      "sentences": [
+        {
+          "text": "Allahu ekber.",
+          "startMs": 40290,
+          "endMs": 43338,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Allahu",
@@ -315,6 +398,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
@@ -323,6 +413,14 @@
       "text": "Allah en büyüktür.",
       "startMs": 44598,
       "endMs": 47970,
+      "sentences": [
+        {
+          "text": "Allah en büyüktür.",
+          "startMs": 44598,
+          "endMs": 47910,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Allah",
@@ -343,6 +441,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

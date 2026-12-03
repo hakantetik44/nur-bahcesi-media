@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "O gece Yusuf defterine bir cümle daha ekledi. Bu kez yazarken gözleri doldu, ama bu sevinç gözyaşıydı:",
       "startMs": 0,
       "endMs": 12304,
+      "sentences": [
+        {
+          "text": "O gece Yusuf defterine bir cümle daha ekledi.",
+          "startMs": 0,
+          "endMs": 4320,
+          "kind": "narration"
+        },
+        {
+          "text": "Bu kez yazarken gözleri doldu,",
+          "startMs": 5140,
+          "endMs": 8740,
+          "kind": "narration"
+        },
+        {
+          "text": "ama bu sevinç gözyaşıydı:",
+          "startMs": 9160,
+          "endMs": 12304,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "O",
@@ -115,6 +137,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -123,6 +152,38 @@
       "text": "Defteri kapayıp yüzünü yastığa gömdü. Rüyasında pist ışıkla çizilmişti. Her adımda küçük bir gülümseme bırakıyordu. Kimse düşmedi. Düşen olursa birçok el birden uzanıyordu.",
       "startMs": 12544,
       "endMs": 34208,
+      "sentences": [
+        {
+          "text": "Defteri kapayıp yüzünü yastığa gömdü.",
+          "startMs": 12544,
+          "endMs": 16336,
+          "kind": "narration"
+        },
+        {
+          "text": "Rüyasında pist ışıkla çizilmişti.",
+          "startMs": 17156,
+          "endMs": 20900,
+          "kind": "narration"
+        },
+        {
+          "text": "Her adımda küçük bir gülümseme bırakıyordu.",
+          "startMs": 21720,
+          "endMs": 25776,
+          "kind": "narration"
+        },
+        {
+          "text": "Kimse düşmedi.",
+          "startMs": 26596,
+          "endMs": 29044,
+          "kind": "narration"
+        },
+        {
+          "text": "Düşen olursa birçok el birden uzanıyordu.",
+          "startMs": 29864,
+          "endMs": 34208,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Defteri",
@@ -263,6 +324,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

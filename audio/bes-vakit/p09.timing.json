@@ -1,9 +1,11 @@
 {
   "pageNumber": 9,
-  "durationMs": 79248,
+  "durationMs": 79104,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Elif o sırada koşa koşa yetişmiş, elbisesinin eteğini toplayıp çeşmenin kenarına çömelmişti. Su, taşların üzerinden ince bir ip gibi kayıp gidiyordu.",
       "startMs": 0,
       "endMs": 16900,
+      "sentences": [
+        {
+          "text": "Elif o sırada koşa koşa yetişmiş,",
+          "startMs": 0,
+          "endMs": 3744,
+          "kind": "narration"
+        },
+        {
+          "text": "elbisesinin eteğini toplayıp çeşmenin kenarına çömelmişti.",
+          "startMs": 4164,
+          "endMs": 9252,
+          "kind": "narration"
+        },
+        {
+          "text": "Su,",
+          "startMs": 10072,
+          "endMs": 11944,
+          "kind": "narration"
+        },
+        {
+          "text": "taşların üzerinden ince bir ip gibi kayıp gidiyordu.",
+          "startMs": 12364,
+          "endMs": 16900,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -139,6 +167,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -147,6 +182,20 @@
       "text": "Bu durak ne söylüyor, abi?",
       "startMs": 17450,
       "endMs": 22459,
+      "sentences": [
+        {
+          "text": "Bu durak ne söylüyor,",
+          "startMs": 17450,
+          "endMs": 20133,
+          "kind": "dialogue"
+        },
+        {
+          "text": "abi?",
+          "startMs": 20553,
+          "endMs": 22379,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
@@ -179,6 +228,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -186,377 +243,517 @@
       "speaker": "yusuf",
       "text": "Bence \"SübhânAllah\" diyor. Bak, su ne kadar temiz, hiç acele etmeden akıyor.",
       "startMs": 23009,
-      "endMs": 36306,
+      "endMs": 36145,
+      "sentences": [
+        {
+          "text": "Bence \"SübhânAllah\" diyor.",
+          "startMs": 23009,
+          "endMs": 26569,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bak,",
+          "startMs": 27389,
+          "endMs": 29191,
+          "kind": "dialogue"
+        },
+        {
+          "text": "su ne kadar temiz,",
+          "startMs": 29611,
+          "endMs": 32404,
+          "kind": "dialogue"
+        },
+        {
+          "text": "hiç acele etmeden akıyor.",
+          "startMs": 32824,
+          "endMs": 36145,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bence",
-          "startMs": 23114,
-          "endMs": 23784,
+          "startMs": 23112,
+          "endMs": 23774,
           "speaker": "yusuf"
         },
         {
           "text": "SübhânAllah",
-          "startMs": 23941,
-          "endMs": 24839,
+          "startMs": 23929,
+          "endMs": 24816,
           "speaker": "yusuf"
         },
         {
           "text": "diyor",
-          "startMs": 24882,
-          "endMs": 25238,
+          "startMs": 24858,
+          "endMs": 25209,
           "speaker": "yusuf"
         },
         {
           "text": "Bak",
-          "startMs": 27540,
-          "endMs": 27957,
+          "startMs": 27493,
+          "endMs": 27904,
           "speaker": "yusuf"
         },
         {
           "text": "su",
-          "startMs": 29787,
-          "endMs": 30042,
+          "startMs": 29713,
+          "endMs": 29964,
           "speaker": "yusuf"
         },
         {
           "text": "ne",
-          "startMs": 30098,
-          "endMs": 30268,
+          "startMs": 30020,
+          "endMs": 30186,
           "speaker": "yusuf"
         },
         {
           "text": "kadar",
-          "startMs": 30282,
-          "endMs": 30706,
+          "startMs": 30200,
+          "endMs": 30618,
           "speaker": "yusuf"
         },
         {
           "text": "temiz",
-          "startMs": 30720,
-          "endMs": 31201,
+          "startMs": 30632,
+          "endMs": 31105,
           "speaker": "yusuf"
         },
         {
           "text": "hiç",
-          "startMs": 33045,
-          "endMs": 33458,
+          "startMs": 32927,
+          "endMs": 33335,
           "speaker": "yusuf"
         },
         {
           "text": "acele",
-          "startMs": 33486,
-          "endMs": 33885,
+          "startMs": 33362,
+          "endMs": 33755,
           "speaker": "yusuf"
         },
         {
           "text": "etmeden",
-          "startMs": 33885,
-          "endMs": 34482,
+          "startMs": 33755,
+          "endMs": 34345,
           "speaker": "yusuf"
         },
         {
           "text": "akıyor",
-          "startMs": 34482,
-          "endMs": 34937,
+          "startMs": 34345,
+          "endMs": 34794,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "baba",
       "text": "SübhânAllah, \"Allah her türlü eksiklikten uzaktır\" demek. Tesbih dilin suyu gibidir. Az akar ama çok temizler.",
-      "startMs": 36856,
-      "endMs": 53064,
+      "startMs": 36695,
+      "endMs": 52903,
+      "sentences": [
+        {
+          "text": "SübhânAllah,",
+          "startMs": 36695,
+          "endMs": 39119,
+          "kind": "dialogue"
+        },
+        {
+          "text": "\"Allah her türlü eksiklikten uzaktır\" demek.",
+          "startMs": 39539,
+          "endMs": 44459,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Tesbih dilin suyu gibidir.",
+          "startMs": 45339,
+          "endMs": 48651,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Az akar ama çok temizler.",
+          "startMs": 49471,
+          "endMs": 52903,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "SübhânAllah",
-          "startMs": 36964,
-          "endMs": 38097,
+          "startMs": 36803,
+          "endMs": 37936,
           "speaker": "baba"
         },
         {
           "text": "Allah",
-          "startMs": 39810,
-          "endMs": 40557,
+          "startMs": 39649,
+          "endMs": 40396,
           "speaker": "baba"
         },
         {
           "text": "her",
-          "startMs": 40557,
-          "endMs": 40832,
+          "startMs": 40396,
+          "endMs": 40671,
           "speaker": "baba"
         },
         {
           "text": "türlü",
-          "startMs": 40832,
-          "endMs": 41182,
+          "startMs": 40671,
+          "endMs": 41021,
           "speaker": "baba"
         },
         {
           "text": "eksiklikten",
-          "startMs": 41182,
-          "endMs": 42006,
+          "startMs": 41021,
+          "endMs": 41845,
           "speaker": "baba"
         },
         {
           "text": "uzaktır",
-          "startMs": 42006,
-          "endMs": 42631,
+          "startMs": 41845,
+          "endMs": 42470,
           "speaker": "baba"
         },
         {
           "text": "demek",
-          "startMs": 42753,
-          "endMs": 43195,
+          "startMs": 42592,
+          "endMs": 43034,
           "speaker": "baba"
         },
         {
           "text": "Tesbih",
-          "startMs": 45608,
-          "endMs": 46241,
+          "startMs": 45447,
+          "endMs": 46080,
           "speaker": "baba"
         },
         {
           "text": "dilin",
-          "startMs": 46241,
-          "endMs": 46579,
+          "startMs": 46080,
+          "endMs": 46418,
           "speaker": "baba"
         },
         {
           "text": "suyu",
-          "startMs": 46579,
-          "endMs": 46888,
+          "startMs": 46418,
+          "endMs": 46727,
           "speaker": "baba"
         },
         {
           "text": "gibidir",
-          "startMs": 46888,
-          "endMs": 47447,
+          "startMs": 46727,
+          "endMs": 47286,
           "speaker": "baba"
         },
         {
           "text": "Az",
-          "startMs": 49740,
-          "endMs": 50034,
+          "startMs": 49579,
+          "endMs": 49873,
           "speaker": "baba"
         },
         {
           "text": "akar",
-          "startMs": 50167,
-          "endMs": 50505,
+          "startMs": 50006,
+          "endMs": 50344,
           "speaker": "baba"
         },
         {
           "text": "ama",
-          "startMs": 50505,
-          "endMs": 50755,
+          "startMs": 50344,
+          "endMs": 50594,
           "speaker": "baba"
         },
         {
           "text": "çok",
-          "startMs": 50755,
-          "endMs": 51049,
+          "startMs": 50594,
+          "endMs": 50888,
           "speaker": "baba"
         },
         {
           "text": "temizler",
-          "startMs": 51049,
-          "endMs": 51726,
+          "startMs": 50888,
+          "endMs": 51565,
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "elif",
       "text": "SübhânAllah.",
-      "startMs": 53614,
-      "endMs": 55841,
+      "startMs": 53453,
+      "endMs": 55680,
+      "sentences": [
+        {
+          "text": "SübhânAllah.",
+          "startMs": 53453,
+          "endMs": 55680,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "SübhânAllah",
-          "startMs": 53717,
-          "endMs": 54661,
+          "startMs": 53556,
+          "endMs": 54500,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Üç küçük tesbih suyun şırıltısına karıştı. Bir serçe çeşmenin kenarına konup başını yana eğdi, sanki o da dinliyordu.",
-      "startMs": 56391,
-      "endMs": 69871,
+      "startMs": 56230,
+      "endMs": 69710,
+      "sentences": [
+        {
+          "text": "Üç küçük tesbih suyun şırıltısına karıştı.",
+          "startMs": 56230,
+          "endMs": 60478,
+          "kind": "narration"
+        },
+        {
+          "text": "Bir serçe çeşmenin kenarına konup başını yana eğdi,",
+          "startMs": 61298,
+          "endMs": 66074,
+          "kind": "narration"
+        },
+        {
+          "text": "sanki o da dinliyordu.",
+          "startMs": 66494,
+          "endMs": 69710,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Üç",
-          "startMs": 56499,
-          "endMs": 56646,
+          "startMs": 56338,
+          "endMs": 56485,
           "speaker": "narrator"
         },
         {
           "text": "küçük",
-          "startMs": 56749,
-          "endMs": 57117,
+          "startMs": 56588,
+          "endMs": 56956,
           "speaker": "narrator"
         },
         {
           "text": "tesbih",
-          "startMs": 57132,
-          "endMs": 57632,
+          "startMs": 56971,
+          "endMs": 57471,
           "speaker": "narrator"
         },
         {
           "text": "suyun",
-          "startMs": 57632,
-          "endMs": 57999,
+          "startMs": 57471,
+          "endMs": 57838,
           "speaker": "narrator"
         },
         {
           "text": "şırıltısına",
-          "startMs": 57999,
-          "endMs": 58749,
+          "startMs": 57838,
+          "endMs": 58588,
           "speaker": "narrator"
         },
         {
           "text": "karıştı",
-          "startMs": 58749,
-          "endMs": 59396,
+          "startMs": 58588,
+          "endMs": 59235,
           "speaker": "narrator"
         },
         {
           "text": "Bir",
-          "startMs": 61567,
-          "endMs": 61803,
+          "startMs": 61406,
+          "endMs": 61642,
           "speaker": "narrator"
         },
         {
           "text": "serçe",
-          "startMs": 61803,
-          "endMs": 62259,
+          "startMs": 61642,
+          "endMs": 62098,
           "speaker": "narrator"
         },
         {
           "text": "çeşmenin",
-          "startMs": 62273,
-          "endMs": 62876,
+          "startMs": 62112,
+          "endMs": 62715,
           "speaker": "narrator"
         },
         {
           "text": "kenarına",
-          "startMs": 62876,
-          "endMs": 63406,
+          "startMs": 62715,
+          "endMs": 63245,
           "speaker": "narrator"
         },
         {
           "text": "konup",
-          "startMs": 63420,
-          "endMs": 63759,
+          "startMs": 63259,
+          "endMs": 63598,
           "speaker": "narrator"
         },
         {
           "text": "başını",
-          "startMs": 63773,
-          "endMs": 64200,
+          "startMs": 63612,
+          "endMs": 64039,
           "speaker": "narrator"
         },
         {
           "text": "yana",
-          "startMs": 64200,
-          "endMs": 64479,
+          "startMs": 64039,
+          "endMs": 64318,
           "speaker": "narrator"
         },
         {
           "text": "eğdi",
-          "startMs": 64479,
-          "endMs": 64891,
+          "startMs": 64318,
+          "endMs": 64730,
           "speaker": "narrator"
         },
         {
           "text": "sanki",
-          "startMs": 66763,
-          "endMs": 67352,
+          "startMs": 66602,
+          "endMs": 67191,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 67425,
-          "endMs": 67616,
+          "startMs": 67264,
+          "endMs": 67455,
           "speaker": "narrator"
         },
         {
           "text": "da",
-          "startMs": 67631,
-          "endMs": 67793,
+          "startMs": 67470,
+          "endMs": 67632,
           "speaker": "narrator"
         },
         {
           "text": "dinliyordu",
-          "startMs": 67793,
-          "endMs": 68660,
+          "startMs": 67632,
+          "endMs": 68499,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "SübhânAllah.",
-      "startMs": 71071,
-      "endMs": 73543,
+      "startMs": 70910,
+      "endMs": 73382,
+      "sentences": [
+        {
+          "text": "SübhânAllah.",
+          "startMs": 70910,
+          "endMs": 73382,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "SübhânAllah",
-          "startMs": 71183,
-          "endMs": 72230,
+          "startMs": 71022,
+          "endMs": 72069,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
     {
       "speaker": "narrator",
       "text": "Allah her türlü eksiklikten uzaktır.",
-      "startMs": 74743,
-      "endMs": 79195,
+      "startMs": 74582,
+      "endMs": 79034,
+      "sentences": [
+        {
+          "text": "Allah her türlü eksiklikten uzaktır.",
+          "startMs": 74582,
+          "endMs": 78974,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Allah",
-          "startMs": 74858,
-          "endMs": 75352,
+          "startMs": 74697,
+          "endMs": 75191,
           "speaker": "narrator"
         },
         {
           "text": "her",
-          "startMs": 75352,
-          "endMs": 75681,
+          "startMs": 75191,
+          "endMs": 75520,
           "speaker": "narrator"
         },
         {
           "text": "türlü",
-          "startMs": 75697,
-          "endMs": 76075,
+          "startMs": 75536,
+          "endMs": 75914,
           "speaker": "narrator"
         },
         {
           "text": "eksiklikten",
-          "startMs": 76075,
-          "endMs": 77013,
+          "startMs": 75914,
+          "endMs": 76852,
           "speaker": "narrator"
         },
         {
           "text": "uzaktır",
-          "startMs": 77013,
-          "endMs": 77753,
+          "startMs": 76852,
+          "endMs": 77592,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

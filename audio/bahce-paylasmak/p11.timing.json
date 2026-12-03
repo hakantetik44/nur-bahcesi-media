@@ -1,9 +1,11 @@
 {
   "pageNumber": 11,
-  "durationMs": 59928,
+  "durationMs": 59904,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Akif çitin aralığından bir süre daha bakmış, kaşı hafifçe çatılmış. Ahu külahı dizinin altına çekmiş, kâğıt taşın üstünde ezilmesin diye kenara almış. İkisi de susmuş, yalnızca çitin tahtası Akif’in elinin altında gıcırdamış.",
       "startMs": 0,
       "endMs": 28100,
+      "sentences": [
+        {
+          "text": "Akif çitin aralığından bir süre daha bakmış,",
+          "startMs": 0,
+          "endMs": 4728,
+          "kind": "narration"
+        },
+        {
+          "text": "kaşı hafifçe çatılmış.",
+          "startMs": 5148,
+          "endMs": 8244,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu külahı dizinin altına çekmiş,",
+          "startMs": 9064,
+          "endMs": 13216,
+          "kind": "narration"
+        },
+        {
+          "text": "kâğıt taşın üstünde ezilmesin diye kenara almış.",
+          "startMs": 13636,
+          "endMs": 18412,
+          "kind": "narration"
+        },
+        {
+          "text": "İkisi de susmuş,",
+          "startMs": 19232,
+          "endMs": 21992,
+          "kind": "narration"
+        },
+        {
+          "text": "yalnızca çitin tahtası Akif’in elinin altında gıcırdamış.",
+          "startMs": 22412,
+          "endMs": 28100,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Akif",
@@ -205,6 +245,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -212,199 +259,266 @@
       "speaker": "akif",
       "text": "Peki.",
       "startMs": 28650,
-      "endMs": 30471,
+      "endMs": 30449,
+      "sentences": [
+        {
+          "text": "Peki.",
+          "startMs": 28650,
+          "endMs": 30449,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Peki",
-          "startMs": 28755,
-          "endMs": 29170,
+          "startMs": 28754,
+          "endMs": 29164,
           "speaker": "akif"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-3%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Akif elini çitten çekmiş, bahçe yoluna dönmüş, birkaç adım gidip duraklamış. Ahu ayağa kalkacak gibi olmuş, sonra taşın üstünde kalmış. Cebindeki tuzlu kumaş avucuna yapışmış, o elini orada tutmuş.",
-      "startMs": 31021,
-      "endMs": 59877,
+      "startMs": 30999,
+      "endMs": 59855,
+      "sentences": [
+        {
+          "text": "Akif elini çitten çekmiş,",
+          "startMs": 30999,
+          "endMs": 34671,
+          "kind": "narration"
+        },
+        {
+          "text": "bahçe yoluna dönmüş,",
+          "startMs": 35091,
+          "endMs": 38187,
+          "kind": "narration"
+        },
+        {
+          "text": "birkaç adım gidip duraklamış.",
+          "startMs": 38607,
+          "endMs": 42351,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu ayağa kalkacak gibi olmuş,",
+          "startMs": 43171,
+          "endMs": 47059,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra taşın üstünde kalmış.",
+          "startMs": 47479,
+          "endMs": 51079,
+          "kind": "narration"
+        },
+        {
+          "text": "Cebindeki tuzlu kumaş avucuna yapışmış,",
+          "startMs": 51899,
+          "endMs": 56147,
+          "kind": "narration"
+        },
+        {
+          "text": "o elini orada tutmuş.",
+          "startMs": 56567,
+          "endMs": 59855,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Akif",
-          "startMs": 31129,
-          "endMs": 31820,
+          "startMs": 31107,
+          "endMs": 31798,
           "speaker": "narrator"
         },
         {
           "text": "elini",
-          "startMs": 31821,
-          "endMs": 32144,
+          "startMs": 31799,
+          "endMs": 32122,
           "speaker": "narrator"
         },
         {
           "text": "çitten",
-          "startMs": 32144,
-          "endMs": 32688,
+          "startMs": 32122,
+          "endMs": 32666,
           "speaker": "narrator"
         },
         {
           "text": "çekmiş",
-          "startMs": 32688,
-          "endMs": 33320,
+          "startMs": 32666,
+          "endMs": 33298,
           "speaker": "narrator"
         },
         {
           "text": "bahçe",
-          "startMs": 35221,
-          "endMs": 35912,
+          "startMs": 35199,
+          "endMs": 35890,
           "speaker": "narrator"
         },
         {
           "text": "yoluna",
-          "startMs": 35913,
-          "endMs": 36295,
+          "startMs": 35891,
+          "endMs": 36273,
           "speaker": "narrator"
         },
         {
           "text": "dönmüş",
-          "startMs": 36295,
-          "endMs": 36868,
+          "startMs": 36273,
+          "endMs": 36846,
           "speaker": "narrator"
         },
         {
           "text": "birkaç",
-          "startMs": 38737,
-          "endMs": 39590,
+          "startMs": 38715,
+          "endMs": 39568,
           "speaker": "narrator"
         },
         {
           "text": "adım",
-          "startMs": 39590,
-          "endMs": 39870,
+          "startMs": 39568,
+          "endMs": 39848,
           "speaker": "narrator"
         },
         {
           "text": "gidip",
-          "startMs": 39870,
-          "endMs": 40193,
+          "startMs": 39848,
+          "endMs": 40171,
           "speaker": "narrator"
         },
         {
           "text": "duraklamış",
-          "startMs": 40223,
-          "endMs": 41017,
+          "startMs": 40201,
+          "endMs": 40995,
           "speaker": "narrator"
         },
         {
           "text": "Ahu",
-          "startMs": 43301,
-          "endMs": 43757,
+          "startMs": 43279,
+          "endMs": 43735,
           "speaker": "narrator"
         },
         {
           "text": "ayağa",
-          "startMs": 43772,
-          "endMs": 44140,
+          "startMs": 43750,
+          "endMs": 44118,
           "speaker": "narrator"
         },
         {
           "text": "kalkacak",
-          "startMs": 44154,
-          "endMs": 44860,
+          "startMs": 44132,
+          "endMs": 44838,
           "speaker": "narrator"
         },
         {
           "text": "gibi",
-          "startMs": 44860,
-          "endMs": 45125,
+          "startMs": 44838,
+          "endMs": 45103,
           "speaker": "narrator"
         },
         {
           "text": "olmuş",
-          "startMs": 45125,
-          "endMs": 45610,
+          "startMs": 45103,
+          "endMs": 45588,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 47609,
-          "endMs": 48198,
+          "startMs": 47587,
+          "endMs": 48176,
           "speaker": "narrator"
         },
         {
           "text": "taşın",
-          "startMs": 48212,
-          "endMs": 48609,
+          "startMs": 48190,
+          "endMs": 48587,
           "speaker": "narrator"
         },
         {
           "text": "üstünde",
-          "startMs": 48609,
-          "endMs": 49095,
+          "startMs": 48587,
+          "endMs": 49073,
           "speaker": "narrator"
         },
         {
           "text": "kalmış",
-          "startMs": 49095,
-          "endMs": 49712,
+          "startMs": 49073,
+          "endMs": 49690,
           "speaker": "narrator"
         },
         {
           "text": "Cebindeki",
-          "startMs": 52029,
-          "endMs": 52765,
+          "startMs": 52007,
+          "endMs": 52743,
           "speaker": "narrator"
         },
         {
           "text": "tuzlu",
-          "startMs": 52765,
-          "endMs": 53147,
+          "startMs": 52743,
+          "endMs": 53125,
           "speaker": "narrator"
         },
         {
           "text": "kumaş",
-          "startMs": 53147,
-          "endMs": 53603,
+          "startMs": 53125,
+          "endMs": 53581,
           "speaker": "narrator"
         },
         {
           "text": "avucuna",
-          "startMs": 53603,
-          "endMs": 54059,
+          "startMs": 53581,
+          "endMs": 54037,
           "speaker": "narrator"
         },
         {
           "text": "yapışmış",
-          "startMs": 54059,
-          "endMs": 54779,
+          "startMs": 54037,
+          "endMs": 54757,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 56697,
-          "endMs": 56830,
+          "startMs": 56675,
+          "endMs": 56808,
           "speaker": "narrator"
         },
         {
           "text": "elini",
-          "startMs": 57153,
-          "endMs": 57477,
+          "startMs": 57131,
+          "endMs": 57455,
           "speaker": "narrator"
         },
         {
           "text": "orada",
-          "startMs": 57477,
-          "endMs": 57903,
+          "startMs": 57455,
+          "endMs": 57881,
           "speaker": "narrator"
         },
         {
           "text": "tutmuş",
-          "startMs": 57903,
-          "endMs": 58506,
+          "startMs": 57881,
+          "endMs": 58484,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

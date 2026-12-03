@@ -1,9 +1,11 @@
 {
   "pageNumber": 40,
-  "durationMs": 86616,
+  "durationMs": 86496,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,80 @@
       "text": "Ve sen, bu kitabı dinleyen güzel çocuk… Bazen gün dağılır, oyunlar, ödevler, ekranlar araya girer. O zaman bu bahçeyi hatırla: Dur. Allah'ı an. Şükret. Bağışlanma dile. Sonra huzurla uyu.",
       "startMs": 0,
       "endMs": 37612,
+      "sentences": [
+        {
+          "text": "Ve sen,",
+          "startMs": 0,
+          "endMs": 1992,
+          "kind": "narration"
+        },
+        {
+          "text": "bu kitabı dinleyen güzel çocuk…",
+          "startMs": 2412,
+          "endMs": 6060,
+          "kind": "narration"
+        },
+        {
+          "text": "Bazen gün dağılır,",
+          "startMs": 7360,
+          "endMs": 10096,
+          "kind": "narration"
+        },
+        {
+          "text": "oyunlar,",
+          "startMs": 10516,
+          "endMs": 12484,
+          "kind": "narration"
+        },
+        {
+          "text": "ödevler,",
+          "startMs": 12904,
+          "endMs": 14896,
+          "kind": "narration"
+        },
+        {
+          "text": "ekranlar araya girer.",
+          "startMs": 15316,
+          "endMs": 18196,
+          "kind": "narration"
+        },
+        {
+          "text": "O zaman bu bahçeyi hatırla:",
+          "startMs": 19016,
+          "endMs": 22160,
+          "kind": "narration"
+        },
+        {
+          "text": "Dur.",
+          "startMs": 22680,
+          "endMs": 24552,
+          "kind": "narration"
+        },
+        {
+          "text": "Allah'ı an.",
+          "startMs": 25372,
+          "endMs": 27676,
+          "kind": "narration"
+        },
+        {
+          "text": "Şükret.",
+          "startMs": 28556,
+          "endMs": 30596,
+          "kind": "narration"
+        },
+        {
+          "text": "Bağışlanma dile.",
+          "startMs": 31416,
+          "endMs": 33864,
+          "kind": "narration"
+        },
+        {
+          "text": "Sonra huzurla uyu.",
+          "startMs": 34684,
+          "endMs": 37612,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ve",
@@ -187,6 +263,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -195,6 +278,44 @@
       "text": "Bir gül zorla açılmaz, namaz da yarış değildir. Senin pusulan da göğsünde. Yusuf'un dedesinin dediği gibi: harita güzeldir, kalp daha güzeldir.",
       "startMs": 37852,
       "endMs": 58420,
+      "sentences": [
+        {
+          "text": "Bir gül zorla açılmaz,",
+          "startMs": 37852,
+          "endMs": 40756,
+          "kind": "narration"
+        },
+        {
+          "text": "namaz da yarış değildir.",
+          "startMs": 41176,
+          "endMs": 44152,
+          "kind": "narration"
+        },
+        {
+          "text": "Senin pusulan da göğsünde.",
+          "startMs": 44972,
+          "endMs": 48116,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf'un dedesinin dediği gibi:",
+          "startMs": 48936,
+          "endMs": 52176,
+          "kind": "narration"
+        },
+        {
+          "text": "harita güzeldir,",
+          "startMs": 52696,
+          "endMs": 55264,
+          "kind": "narration"
+        },
+        {
+          "text": "kalp daha güzeldir.",
+          "startMs": 55684,
+          "endMs": 58420,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -323,6 +444,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -330,209 +458,286 @@
       "speaker": "yusuf",
       "text": "Pusulam vakit, kalbim de şükür. Yarın yine durak durak!",
       "startMs": 58970,
-      "endMs": 68462,
+      "endMs": 68325,
+      "sentences": [
+        {
+          "text": "Pusulam vakit,",
+          "startMs": 58970,
+          "endMs": 61424,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kalbim de şükür.",
+          "startMs": 61844,
+          "endMs": 64418,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yarın yine durak durak!",
+          "startMs": 65298,
+          "endMs": 68325,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Pusulam",
-          "startMs": 59073,
-          "endMs": 59733,
+          "startMs": 59071,
+          "endMs": 59720,
           "speaker": "yusuf"
         },
         {
           "text": "vakit",
-          "startMs": 59734,
-          "endMs": 60141,
+          "startMs": 59720,
+          "endMs": 60120,
           "speaker": "yusuf"
         },
         {
           "text": "kalbim",
-          "startMs": 61992,
-          "endMs": 62570,
+          "startMs": 61946,
+          "endMs": 62513,
           "speaker": "yusuf"
         },
         {
           "text": "de",
-          "startMs": 62599,
-          "endMs": 62725,
+          "startMs": 62541,
+          "endMs": 62665,
           "speaker": "yusuf"
         },
         {
           "text": "şükür",
-          "startMs": 62725,
-          "endMs": 63204,
+          "startMs": 62665,
+          "endMs": 63136,
           "speaker": "yusuf"
         },
         {
           "text": "Yarın",
-          "startMs": 65493,
-          "endMs": 66073,
+          "startMs": 65400,
+          "endMs": 65972,
           "speaker": "yusuf"
         },
         {
           "text": "yine",
-          "startMs": 66073,
-          "endMs": 66371,
+          "startMs": 65972,
+          "endMs": 66265,
           "speaker": "yusuf"
         },
         {
           "text": "durak",
-          "startMs": 66371,
-          "endMs": 66768,
+          "startMs": 66265,
+          "endMs": 66656,
           "speaker": "yusuf"
         },
         {
           "text": "durak",
-          "startMs": 66782,
-          "endMs": 67192,
+          "startMs": 66670,
+          "endMs": 67074,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "elif",
       "text": "Bir de merhamet! İyi ki bu bahçe var.",
-      "startMs": 69012,
-      "endMs": 75055,
+      "startMs": 68875,
+      "endMs": 74918,
+      "sentences": [
+        {
+          "text": "Bir de merhamet!",
+          "startMs": 68875,
+          "endMs": 71268,
+          "kind": "dialogue"
+        },
+        {
+          "text": "İyi ki bu bahçe var.",
+          "startMs": 72048,
+          "endMs": 74918,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
-          "startMs": 69116,
-          "endMs": 69355,
+          "startMs": 68979,
+          "endMs": 69218,
           "speaker": "elif"
         },
         {
           "text": "de",
-          "startMs": 69355,
-          "endMs": 69525,
+          "startMs": 69218,
+          "endMs": 69388,
           "speaker": "elif"
         },
         {
           "text": "merhamet",
-          "startMs": 69525,
-          "endMs": 70160,
+          "startMs": 69388,
+          "endMs": 70023,
           "speaker": "elif"
         },
         {
           "text": "İyi",
-          "startMs": 72289,
-          "endMs": 72616,
+          "startMs": 72152,
+          "endMs": 72479,
           "speaker": "elif"
         },
         {
           "text": "ki",
-          "startMs": 72630,
-          "endMs": 72814,
+          "startMs": 72493,
+          "endMs": 72677,
           "speaker": "elif"
         },
         {
           "text": "bu",
-          "startMs": 72828,
-          "endMs": 73012,
+          "startMs": 72691,
+          "endMs": 72875,
           "speaker": "elif"
         },
         {
           "text": "bahçe",
-          "startMs": 73012,
-          "endMs": 73467,
+          "startMs": 72875,
+          "endMs": 73330,
           "speaker": "elif"
         },
         {
           "text": "var",
-          "startMs": 73467,
-          "endMs": 73793,
+          "startMs": 73330,
+          "endMs": 73656,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Onlar muradına ermiş. Bu masal da senin günlerine bereket olsun, küçük vakit bekçisi.",
-      "startMs": 75605,
-      "endMs": 86565,
+      "startMs": 75468,
+      "endMs": 86428,
+      "sentences": [
+        {
+          "text": "Onlar muradına ermiş.",
+          "startMs": 75468,
+          "endMs": 78348,
+          "kind": "narration"
+        },
+        {
+          "text": "Bu masal da senin günlerine bereket olsun,",
+          "startMs": 79168,
+          "endMs": 83248,
+          "kind": "narration"
+        },
+        {
+          "text": "küçük vakit bekçisi.",
+          "startMs": 83668,
+          "endMs": 86428,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Onlar",
-          "startMs": 75713,
-          "endMs": 76169,
+          "startMs": 75576,
+          "endMs": 76032,
           "speaker": "narrator"
         },
         {
           "text": "muradına",
-          "startMs": 76169,
-          "endMs": 76684,
+          "startMs": 76032,
+          "endMs": 76547,
           "speaker": "narrator"
         },
         {
           "text": "ermiş",
-          "startMs": 76684,
-          "endMs": 77257,
+          "startMs": 76547,
+          "endMs": 77120,
           "speaker": "narrator"
         },
         {
           "text": "Bu",
-          "startMs": 79413,
-          "endMs": 79575,
+          "startMs": 79276,
+          "endMs": 79438,
           "speaker": "narrator"
         },
         {
           "text": "masal",
-          "startMs": 79590,
-          "endMs": 80060,
+          "startMs": 79453,
+          "endMs": 79923,
           "speaker": "narrator"
         },
         {
           "text": "da",
-          "startMs": 80060,
-          "endMs": 80207,
+          "startMs": 79923,
+          "endMs": 80070,
           "speaker": "narrator"
         },
         {
           "text": "senin",
-          "startMs": 80207,
-          "endMs": 80575,
+          "startMs": 80070,
+          "endMs": 80438,
           "speaker": "narrator"
         },
         {
           "text": "günlerine",
-          "startMs": 80590,
-          "endMs": 81178,
+          "startMs": 80453,
+          "endMs": 81041,
           "speaker": "narrator"
         },
         {
           "text": "bereket",
-          "startMs": 81178,
-          "endMs": 81604,
+          "startMs": 81041,
+          "endMs": 81467,
           "speaker": "narrator"
         },
         {
           "text": "olsun",
-          "startMs": 81605,
-          "endMs": 82075,
+          "startMs": 81468,
+          "endMs": 81938,
           "speaker": "narrator"
         },
         {
           "text": "küçük",
-          "startMs": 83913,
-          "endMs": 84310,
+          "startMs": 83776,
+          "endMs": 84173,
           "speaker": "narrator"
         },
         {
           "text": "vakit",
-          "startMs": 84310,
-          "endMs": 84722,
+          "startMs": 84173,
+          "endMs": 84585,
           "speaker": "narrator"
         },
         {
           "text": "bekçisi",
-          "startMs": 84722,
-          "endMs": 85384,
+          "startMs": 84585,
+          "endMs": 85247,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

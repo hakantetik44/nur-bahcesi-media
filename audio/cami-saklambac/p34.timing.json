@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "O gece Elif yatağına uzanınca bütün gün gözlerinin önünden geçmiş: sıcak taşlar, burnundaki arı, ezan, sessiz halılar, kediyle gül yaprağı…",
       "startMs": 0,
       "endMs": 21768,
+      "sentences": [
+        {
+          "text": "O gece Elif yatağına uzanınca bütün gün gözlerinin önünden geçmiş:",
+          "startMs": 0,
+          "endMs": 6216,
+          "kind": "narration"
+        },
+        {
+          "text": "sıcak taşlar,",
+          "startMs": 6736,
+          "endMs": 9376,
+          "kind": "narration"
+        },
+        {
+          "text": "burnundaki arı,",
+          "startMs": 9796,
+          "endMs": 12556,
+          "kind": "narration"
+        },
+        {
+          "text": "ezan,",
+          "startMs": 12976,
+          "endMs": 14968,
+          "kind": "narration"
+        },
+        {
+          "text": "sessiz halılar,",
+          "startMs": 15388,
+          "endMs": 18076,
+          "kind": "narration"
+        },
+        {
+          "text": "kediyle gül yaprağı…",
+          "startMs": 18496,
+          "endMs": 21568,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "O",
@@ -133,6 +173,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -141,6 +188,14 @@
       "text": "Pencereden bakan aya fısıldamış:",
       "startMs": 22008,
       "endMs": 26016,
+      "sentences": [
+        {
+          "text": "Pencereden bakan aya fısıldamış:",
+          "startMs": 22008,
+          "endMs": 26016,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Pencereden",
@@ -167,6 +222,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -175,6 +237,32 @@
       "text": "Cami sadece taş değil. Kalbin yavaşladığı yer. Ezan sadece ses değil. Davet.",
       "startMs": 26566,
       "endMs": 40077,
+      "sentences": [
+        {
+          "text": "Cami sadece taş değil.",
+          "startMs": 26566,
+          "endMs": 29633,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Kalbin yavaşladığı yer.",
+          "startMs": 30453,
+          "endMs": 33474,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ezan sadece ses değil.",
+          "startMs": 34294,
+          "endMs": 37386,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Davet.",
+          "startMs": 38206,
+          "endMs": 40077,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Cami",
@@ -249,6 +337,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -257,6 +353,32 @@
       "text": "Annesi kapıda durup bu sözleri duymuş, gözleri dolmuş. Hiçbir şey söylememiş, sadece ışığı kısmış.",
       "startMs": 40627,
       "endMs": 56255,
+      "sentences": [
+        {
+          "text": "Annesi kapıda durup bu sözleri duymuş,",
+          "startMs": 40627,
+          "endMs": 45019,
+          "kind": "narration"
+        },
+        {
+          "text": "gözleri dolmuş.",
+          "startMs": 45439,
+          "endMs": 48367,
+          "kind": "narration"
+        },
+        {
+          "text": "Hiçbir şey söylememiş,",
+          "startMs": 49187,
+          "endMs": 52595,
+          "kind": "narration"
+        },
+        {
+          "text": "sadece ışığı kısmış.",
+          "startMs": 53015,
+          "endMs": 56255,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Annesi",
@@ -343,6 +465,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

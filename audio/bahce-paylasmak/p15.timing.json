@@ -1,9 +1,11 @@
 {
   "pageNumber": 15,
-  "durationMs": 59136,
+  "durationMs": 59088,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Teyzesi külahı eşiğin taşına bırakmış, Ahu'nun yüzüne bakmış, kaşları bir an yaklaşmış. Ahu eteğinin cebini biraz daha bastırmış, kumaşın altı boğuk bir ses çıkarmış.",
       "startMs": 0,
       "endMs": 21592,
+      "sentences": [
+        {
+          "text": "Teyzesi külahı eşiğin taşına bırakmış,",
+          "startMs": 0,
+          "endMs": 4320,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu'nun yüzüne bakmış,",
+          "startMs": 4740,
+          "endMs": 7980,
+          "kind": "narration"
+        },
+        {
+          "text": "kaşları bir an yaklaşmış.",
+          "startMs": 8400,
+          "endMs": 11808,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu eteğinin cebini biraz daha bastırmış,",
+          "startMs": 12628,
+          "endMs": 17164,
+          "kind": "narration"
+        },
+        {
+          "text": "kumaşın altı boğuk bir ses çıkarmış.",
+          "startMs": 17584,
+          "endMs": 21592,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Teyzesi",
@@ -157,6 +191,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -165,6 +206,20 @@
       "text": "Akın’a da kalmalıydı, kuzum.",
       "startMs": 22142,
       "endMs": 27122,
+      "sentences": [
+        {
+          "text": "Akın’a da kalmalıydı,",
+          "startMs": 22142,
+          "endMs": 24830,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 25250,
+          "endMs": 27122,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Akın’a",
@@ -191,6 +246,13 @@
           "speaker": "teyze"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+5Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -198,175 +260,248 @@
       "speaker": "ahu",
       "text": "Bitti, Teyze. Gerçekten.",
       "startMs": 27672,
-      "endMs": 34712,
+      "endMs": 34678,
+      "sentences": [
+        {
+          "text": "Bitti,",
+          "startMs": 27672,
+          "endMs": 29486,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Teyze.",
+          "startMs": 29906,
+          "endMs": 31732,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Gerçekten.",
+          "startMs": 32552,
+          "endMs": 34678,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bitti",
-          "startMs": 27779,
-          "endMs": 28316,
+          "startMs": 27777,
+          "endMs": 28304,
           "speaker": "ahu"
         },
         {
           "text": "Teyze",
-          "startMs": 30045,
-          "endMs": 30591,
+          "startMs": 30011,
+          "endMs": 30557,
           "speaker": "ahu"
         },
         {
           "text": "Gerçekten",
-          "startMs": 32689,
-          "endMs": 33599,
+          "startMs": 32655,
+          "endMs": 33565,
           "speaker": "ahu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.3
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Teyzesi başını sallamış, içeri dönmüş, kapının kanadı yumuşak kapanmış. Ahu eşiğin taşında kalmış, ikinci ‘Bitti’ sözü ağzında tuz gibi duruyormuş, sonra ayağa kalkmış.",
-      "startMs": 35262,
-      "endMs": 59074,
+      "startMs": 35228,
+      "endMs": 59040,
+      "sentences": [
+        {
+          "text": "Teyzesi başını sallamış,",
+          "startMs": 35228,
+          "endMs": 38612,
+          "kind": "narration"
+        },
+        {
+          "text": "içeri dönmüş,",
+          "startMs": 39032,
+          "endMs": 41696,
+          "kind": "narration"
+        },
+        {
+          "text": "kapının kanadı yumuşak kapanmış.",
+          "startMs": 42116,
+          "endMs": 45788,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu eşiğin taşında kalmış,",
+          "startMs": 46608,
+          "endMs": 50112,
+          "kind": "narration"
+        },
+        {
+          "text": "ikinci ‘Bitti’ sözü ağzında tuz gibi duruyormuş,",
+          "startMs": 50532,
+          "endMs": 55524,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra ayağa kalkmış.",
+          "startMs": 55944,
+          "endMs": 59040,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Teyzesi",
-          "startMs": 35370,
-          "endMs": 36047,
+          "startMs": 35336,
+          "endMs": 36013,
           "speaker": "narrator"
         },
         {
           "text": "başını",
-          "startMs": 36047,
-          "endMs": 36473,
+          "startMs": 36013,
+          "endMs": 36439,
           "speaker": "narrator"
         },
         {
           "text": "sallamış",
-          "startMs": 36473,
-          "endMs": 37238,
+          "startMs": 36439,
+          "endMs": 37204,
           "speaker": "narrator"
         },
         {
           "text": "içeri",
-          "startMs": 39174,
-          "endMs": 39807,
+          "startMs": 39140,
+          "endMs": 39773,
           "speaker": "narrator"
         },
         {
           "text": "dönmüş",
-          "startMs": 39807,
-          "endMs": 40380,
+          "startMs": 39773,
+          "endMs": 40346,
           "speaker": "narrator"
         },
         {
           "text": "kapının",
-          "startMs": 42258,
-          "endMs": 42802,
+          "startMs": 42224,
+          "endMs": 42768,
           "speaker": "narrator"
         },
         {
           "text": "kanadı",
-          "startMs": 42802,
-          "endMs": 43258,
+          "startMs": 42768,
+          "endMs": 43224,
           "speaker": "narrator"
         },
         {
           "text": "yumuşak",
-          "startMs": 43258,
-          "endMs": 43758,
+          "startMs": 43224,
+          "endMs": 43724,
           "speaker": "narrator"
         },
         {
           "text": "kapanmış",
-          "startMs": 43758,
-          "endMs": 44479,
+          "startMs": 43724,
+          "endMs": 44445,
           "speaker": "narrator"
         },
         {
           "text": "Ahu",
-          "startMs": 46750,
-          "endMs": 47221,
+          "startMs": 46716,
+          "endMs": 47187,
           "speaker": "narrator"
         },
         {
           "text": "eşiğin",
-          "startMs": 47221,
-          "endMs": 47633,
+          "startMs": 47187,
+          "endMs": 47599,
           "speaker": "narrator"
         },
         {
           "text": "taşında",
-          "startMs": 47647,
-          "endMs": 48133,
+          "startMs": 47613,
+          "endMs": 48099,
           "speaker": "narrator"
         },
         {
           "text": "kalmış",
-          "startMs": 48133,
-          "endMs": 48765,
+          "startMs": 48099,
+          "endMs": 48731,
           "speaker": "narrator"
         },
         {
           "text": "ikinci",
-          "startMs": 50674,
-          "endMs": 51365,
+          "startMs": 50640,
+          "endMs": 51331,
           "speaker": "narrator"
         },
         {
           "text": "Bitti",
-          "startMs": 51454,
-          "endMs": 51851,
+          "startMs": 51420,
+          "endMs": 51817,
           "speaker": "narrator"
         },
         {
           "text": "sözü",
-          "startMs": 51924,
-          "endMs": 52307,
+          "startMs": 51890,
+          "endMs": 52273,
           "speaker": "narrator"
         },
         {
           "text": "ağzında",
-          "startMs": 52307,
-          "endMs": 52807,
+          "startMs": 52273,
+          "endMs": 52773,
           "speaker": "narrator"
         },
         {
           "text": "tuz",
-          "startMs": 52807,
-          "endMs": 53101,
+          "startMs": 52773,
+          "endMs": 53067,
           "speaker": "narrator"
         },
         {
           "text": "gibi",
-          "startMs": 53101,
-          "endMs": 53336,
+          "startMs": 53067,
+          "endMs": 53302,
           "speaker": "narrator"
         },
         {
           "text": "duruyormuş",
-          "startMs": 53336,
-          "endMs": 54071,
+          "startMs": 53302,
+          "endMs": 54037,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 56086,
-          "endMs": 56689,
+          "startMs": 56052,
+          "endMs": 56655,
           "speaker": "narrator"
         },
         {
           "text": "ayağa",
-          "startMs": 56689,
-          "endMs": 57028,
+          "startMs": 56655,
+          "endMs": 56994,
           "speaker": "narrator"
         },
         {
           "text": "kalkmış",
-          "startMs": 57042,
-          "endMs": 57733,
+          "startMs": 57008,
+          "endMs": 57699,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     }

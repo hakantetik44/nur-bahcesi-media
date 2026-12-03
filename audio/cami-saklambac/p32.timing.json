@@ -1,9 +1,11 @@
 {
   "pageNumber": 32,
-  "durationMs": 111408,
+  "durationMs": 111312,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Yemek bitince Elif ellerini açıp dedesinin öğrettiği yemek duasını okumuş. Uzun bir duaymış, ama Elif'in dili artık dolaşmıyormuş.",
       "startMs": 0,
       "endMs": 15088,
+      "sentences": [
+        {
+          "text": "Yemek bitince Elif ellerini açıp dedesinin öğrettiği yemek duasını okumuş.",
+          "startMs": 0,
+          "endMs": 6672,
+          "kind": "narration"
+        },
+        {
+          "text": "Uzun bir duaymış,",
+          "startMs": 7492,
+          "endMs": 10468,
+          "kind": "narration"
+        },
+        {
+          "text": "ama Elif'in dili artık dolaşmıyormuş.",
+          "startMs": 10888,
+          "endMs": 15088,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yemek",
@@ -121,6 +143,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -129,6 +158,20 @@
       "text": "Elhamdü lillâhi kesîran tayyiben mübâreken fîh, gayra mekfiyyin ve lâ müvedda‘in ve lâ müstağnen anhü Rabbenâ.",
       "startMs": 15638,
       "endMs": 26707,
+      "sentences": [
+        {
+          "text": "Elhamdü lillâhi kesîran tayyiben mübâreken fîh,",
+          "startMs": 15638,
+          "endMs": 20601,
+          "kind": "dialogue"
+        },
+        {
+          "text": "gayra mekfiyyin ve lâ müvedda‘in ve lâ müstağnen anhü Rabbenâ.",
+          "startMs": 21021,
+          "endMs": 26707,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Elhamdü",
@@ -227,6 +270,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -235,6 +286,50 @@
       "text": "Bu duanın anlamı, Allah’a çok çok, tertemiz, bereketli hamd olsun demekmiş. Sonra Elif kalkıp kapının önündeki ayakkabıları tek tek düzeltmiş, topuklarını birleştirmiş. Annesi şaşkınlıkla bakmış.",
       "startMs": 27257,
       "endMs": 55621,
+      "sentences": [
+        {
+          "text": "Bu duanın anlamı,",
+          "startMs": 27257,
+          "endMs": 30281,
+          "kind": "narration"
+        },
+        {
+          "text": "Allah’a çok çok,",
+          "startMs": 30701,
+          "endMs": 33437,
+          "kind": "narration"
+        },
+        {
+          "text": "tertemiz,",
+          "startMs": 33917,
+          "endMs": 36221,
+          "kind": "narration"
+        },
+        {
+          "text": "bereketli hamd olsun demekmiş.",
+          "startMs": 36641,
+          "endMs": 40505,
+          "kind": "narration"
+        },
+        {
+          "text": "Sonra Elif kalkıp kapının önündeki ayakkabıları tek tek düzeltmiş,",
+          "startMs": 41325,
+          "endMs": 47493,
+          "kind": "narration"
+        },
+        {
+          "text": "topuklarını birleştirmiş.",
+          "startMs": 47913,
+          "endMs": 51129,
+          "kind": "narration"
+        },
+        {
+          "text": "Annesi şaşkınlıkla bakmış.",
+          "startMs": 51949,
+          "endMs": 55621,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
@@ -387,6 +482,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -394,357 +496,466 @@
       "speaker": "yusuf",
       "text": "Ayakkabıları da düzgün koyalım. Rahmet kapısını hatırlarız.",
       "startMs": 56171,
-      "endMs": 63930,
+      "endMs": 63842,
+      "sentences": [
+        {
+          "text": "Ayakkabıları da düzgün koyalım.",
+          "startMs": 56171,
+          "endMs": 59686,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Rahmet kapısını hatırlarız.",
+          "startMs": 60506,
+          "endMs": 63782,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ayakkabıları",
-          "startMs": 56276,
-          "endMs": 57274,
+          "startMs": 56274,
+          "endMs": 57260,
           "speaker": "yusuf"
         },
         {
           "text": "da",
-          "startMs": 57274,
-          "endMs": 57402,
+          "startMs": 57260,
+          "endMs": 57387,
           "speaker": "yusuf"
         },
         {
           "text": "düzgün",
-          "startMs": 57402,
-          "endMs": 57844,
+          "startMs": 57387,
+          "endMs": 57823,
           "speaker": "yusuf"
         },
         {
           "text": "koyalım",
-          "startMs": 57844,
-          "endMs": 58429,
+          "startMs": 57823,
+          "endMs": 58400,
           "speaker": "yusuf"
         },
         {
           "text": "Rahmet",
-          "startMs": 60655,
-          "endMs": 61296,
+          "startMs": 60609,
+          "endMs": 61241,
           "speaker": "yusuf"
         },
         {
           "text": "kapısını",
-          "startMs": 61310,
-          "endMs": 61822,
+          "startMs": 61255,
+          "endMs": 61760,
           "speaker": "yusuf"
         },
         {
           "text": "hatırlarız",
-          "startMs": 61822,
-          "endMs": 62619,
+          "startMs": 61760,
+          "endMs": 62547,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Küçük bir alışkanlık, evin içine bir parça cami edebi getirmiş.",
-      "startMs": 64480,
-      "endMs": 72580,
+      "startMs": 64392,
+      "endMs": 72492,
+      "sentences": [
+        {
+          "text": "Küçük bir alışkanlık,",
+          "startMs": 64392,
+          "endMs": 67416,
+          "kind": "narration"
+        },
+        {
+          "text": "evin içine bir parça cami edebi getirmiş.",
+          "startMs": 67836,
+          "endMs": 72492,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Küçük",
-          "startMs": 64588,
-          "endMs": 65118,
+          "startMs": 64500,
+          "endMs": 65030,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 65118,
-          "endMs": 65324,
+          "startMs": 65030,
+          "endMs": 65236,
           "speaker": "narrator"
         },
         {
           "text": "alışkanlık",
-          "startMs": 65324,
-          "endMs": 66118,
+          "startMs": 65236,
+          "endMs": 66030,
           "speaker": "narrator"
         },
         {
           "text": "evin",
-          "startMs": 68032,
-          "endMs": 68635,
+          "startMs": 67944,
+          "endMs": 68547,
           "speaker": "narrator"
         },
         {
           "text": "içine",
-          "startMs": 68635,
-          "endMs": 69018,
+          "startMs": 68547,
+          "endMs": 68930,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 69032,
-          "endMs": 69238,
+          "startMs": 68944,
+          "endMs": 69150,
           "speaker": "narrator"
         },
         {
           "text": "parça",
-          "startMs": 69238,
-          "endMs": 69694,
+          "startMs": 69150,
+          "endMs": 69606,
           "speaker": "narrator"
         },
         {
           "text": "cami",
-          "startMs": 69694,
-          "endMs": 70135,
+          "startMs": 69606,
+          "endMs": 70047,
           "speaker": "narrator"
         },
         {
           "text": "edebi",
-          "startMs": 70135,
-          "endMs": 70503,
+          "startMs": 70047,
+          "endMs": 70415,
           "speaker": "narrator"
         },
         {
           "text": "getirmiş",
-          "startMs": 70518,
-          "endMs": 71238,
+          "startMs": 70430,
+          "endMs": 71150,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Elhamdü lillâhi kesîran tayyiben mübâreken fîh, gayra mekfiyyin ve lâ müvedda‘in ve lâ müstağnen anhü Rabbenâ.",
-      "startMs": 73780,
-      "endMs": 86536,
+      "startMs": 73692,
+      "endMs": 86448,
+      "sentences": [
+        {
+          "text": "Elhamdü lillâhi kesîran tayyiben mübâreken fîh,",
+          "startMs": 73692,
+          "endMs": 79476,
+          "kind": "narration"
+        },
+        {
+          "text": "gayra mekfiyyin ve lâ müvedda‘in ve lâ müstağnen anhü Rabbenâ.",
+          "startMs": 79896,
+          "endMs": 86448,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elhamdü",
-          "startMs": 73892,
-          "endMs": 74814,
+          "startMs": 73804,
+          "endMs": 74726,
           "speaker": "narrator"
         },
         {
           "text": "lillâhi",
-          "startMs": 74814,
-          "endMs": 75392,
+          "startMs": 74726,
+          "endMs": 75304,
           "speaker": "narrator"
         },
         {
           "text": "kesîran",
-          "startMs": 75392,
-          "endMs": 76033,
+          "startMs": 75304,
+          "endMs": 75945,
           "speaker": "narrator"
         },
         {
           "text": "tayyiben",
-          "startMs": 76048,
-          "endMs": 76720,
+          "startMs": 75960,
+          "endMs": 76632,
           "speaker": "narrator"
         },
         {
           "text": "mübâreken",
-          "startMs": 76720,
-          "endMs": 77486,
+          "startMs": 76632,
+          "endMs": 77398,
           "speaker": "narrator"
         },
         {
           "text": "fîh",
-          "startMs": 77486,
-          "endMs": 78080,
+          "startMs": 77398,
+          "endMs": 77992,
           "speaker": "narrator"
         },
         {
           "text": "gayra",
-          "startMs": 80096,
-          "endMs": 80815,
+          "startMs": 80008,
+          "endMs": 80727,
           "speaker": "narrator"
         },
         {
           "text": "mekfiyyin",
-          "startMs": 80846,
-          "endMs": 81580,
+          "startMs": 80758,
+          "endMs": 81492,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 81612,
-          "endMs": 81768,
+          "startMs": 81524,
+          "endMs": 81680,
           "speaker": "narrator"
         },
         {
           "text": "lâ",
-          "startMs": 81768,
-          "endMs": 82034,
+          "startMs": 81680,
+          "endMs": 81946,
           "speaker": "narrator"
         },
         {
           "text": "müvedda‘in",
-          "startMs": 82049,
-          "endMs": 82893,
+          "startMs": 81961,
+          "endMs": 82805,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 83034,
-          "endMs": 83190,
+          "startMs": 82946,
+          "endMs": 83102,
           "speaker": "narrator"
         },
         {
           "text": "lâ",
-          "startMs": 83190,
-          "endMs": 83455,
+          "startMs": 83102,
+          "endMs": 83367,
           "speaker": "narrator"
         },
         {
           "text": "müstağnen",
-          "startMs": 83471,
-          "endMs": 84174,
+          "startMs": 83383,
+          "endMs": 84086,
           "speaker": "narrator"
         },
         {
           "text": "anhü",
-          "startMs": 84174,
-          "endMs": 84487,
+          "startMs": 84086,
+          "endMs": 84399,
           "speaker": "narrator"
         },
         {
           "text": "Rabbenâ",
-          "startMs": 84487,
-          "endMs": 85112,
+          "startMs": 84399,
+          "endMs": 85024,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
     {
       "speaker": "narrator",
       "text": "Allah’a çok çok, tertemiz ve bereketli hamd olsun. Rabbimiz, Sana hamdımız hiç bitmez. Sana her zaman muhtacız, Senden hiç vazgeçmeyiz.",
-      "startMs": 87736,
-      "endMs": 111336,
+      "startMs": 87648,
+      "endMs": 111248,
+      "sentences": [
+        {
+          "text": "Allah’a çok çok,",
+          "startMs": 87648,
+          "endMs": 90600,
+          "kind": "narration"
+        },
+        {
+          "text": "tertemiz ve bereketli hamd olsun.",
+          "startMs": 91080,
+          "endMs": 95376,
+          "kind": "narration"
+        },
+        {
+          "text": "Rabbimiz,",
+          "startMs": 96196,
+          "endMs": 98644,
+          "kind": "narration"
+        },
+        {
+          "text": "Sana hamdımız hiç bitmez.",
+          "startMs": 99064,
+          "endMs": 102760,
+          "kind": "narration"
+        },
+        {
+          "text": "Sana her zaman muhtacız,",
+          "startMs": 103580,
+          "endMs": 107276,
+          "kind": "narration"
+        },
+        {
+          "text": "Senden hiç vazgeçmeyiz.",
+          "startMs": 107696,
+          "endMs": 111248,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Allah’a",
-          "startMs": 87851,
-          "endMs": 88559,
+          "startMs": 87763,
+          "endMs": 88471,
           "speaker": "narrator"
         },
         {
           "text": "çok",
-          "startMs": 88559,
-          "endMs": 88904,
+          "startMs": 88471,
+          "endMs": 88816,
           "speaker": "narrator"
         },
         {
           "text": "çok",
-          "startMs": 88904,
-          "endMs": 89266,
+          "startMs": 88816,
+          "endMs": 89178,
           "speaker": "narrator"
         },
         {
           "text": "tertemiz",
-          "startMs": 91280,
-          "endMs": 92218,
+          "startMs": 91192,
+          "endMs": 92130,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 92233,
-          "endMs": 92389,
+          "startMs": 92145,
+          "endMs": 92301,
           "speaker": "narrator"
         },
         {
           "text": "bereketli",
-          "startMs": 92405,
-          "endMs": 93093,
+          "startMs": 92317,
+          "endMs": 93005,
           "speaker": "narrator"
         },
         {
           "text": "hamd",
-          "startMs": 93093,
-          "endMs": 93468,
+          "startMs": 93005,
+          "endMs": 93380,
           "speaker": "narrator"
         },
         {
           "text": "olsun",
-          "startMs": 93468,
-          "endMs": 94030,
+          "startMs": 93380,
+          "endMs": 93942,
           "speaker": "narrator"
         },
         {
           "text": "Rabbimiz",
-          "startMs": 96396,
-          "endMs": 97302,
+          "startMs": 96308,
+          "endMs": 97214,
           "speaker": "narrator"
         },
         {
           "text": "Sana",
-          "startMs": 99264,
-          "endMs": 99764,
+          "startMs": 99176,
+          "endMs": 99676,
           "speaker": "narrator"
         },
         {
           "text": "hamdımız",
-          "startMs": 99795,
-          "endMs": 100498,
+          "startMs": 99707,
+          "endMs": 100410,
           "speaker": "narrator"
         },
         {
           "text": "hiç",
-          "startMs": 100498,
-          "endMs": 100780,
+          "startMs": 100410,
+          "endMs": 100692,
           "speaker": "narrator"
         },
         {
           "text": "bitmez",
-          "startMs": 100780,
-          "endMs": 101467,
+          "startMs": 100692,
+          "endMs": 101379,
           "speaker": "narrator"
         },
         {
           "text": "Sana",
-          "startMs": 103780,
-          "endMs": 104280,
+          "startMs": 103692,
+          "endMs": 104192,
           "speaker": "narrator"
         },
         {
           "text": "her",
-          "startMs": 104311,
-          "endMs": 104624,
+          "startMs": 104223,
+          "endMs": 104536,
           "speaker": "narrator"
         },
         {
           "text": "zaman",
-          "startMs": 104624,
-          "endMs": 105108,
+          "startMs": 104536,
+          "endMs": 105020,
           "speaker": "narrator"
         },
         {
           "text": "muhtacız",
-          "startMs": 105108,
-          "endMs": 105936,
+          "startMs": 105020,
+          "endMs": 105848,
           "speaker": "narrator"
         },
         {
           "text": "Senden",
-          "startMs": 107896,
-          "endMs": 108599,
+          "startMs": 107808,
+          "endMs": 108511,
           "speaker": "narrator"
         },
         {
           "text": "hiç",
-          "startMs": 108599,
-          "endMs": 108865,
+          "startMs": 108511,
+          "endMs": 108777,
           "speaker": "narrator"
         },
         {
           "text": "vazgeçmeyiz",
-          "startMs": 108865,
-          "endMs": 109943,
+          "startMs": 108777,
+          "endMs": 109855,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

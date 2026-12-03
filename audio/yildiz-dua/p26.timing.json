@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Babası Elif'in kapısının aralık olduğunu görünce başını içeri uzatmış. Kısa sakalı lambanın ışığında parlamış.",
       "startMs": 0,
       "endMs": 11284,
+      "sentences": [
+        {
+          "text": "Babası Elif'in kapısının aralık olduğunu görünce başını içeri uzatmış.",
+          "startMs": 0,
+          "endMs": 6360,
+          "kind": "narration"
+        },
+        {
+          "text": "Kısa sakalı lambanın ışığında parlamış.",
+          "startMs": 7180,
+          "endMs": 11284,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Babası",
@@ -97,6 +113,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -105,6 +128,14 @@
       "text": "Elif'in uyanık olduğunu görünce fısıldamış:",
       "startMs": 11524,
       "endMs": 16036,
+      "sentences": [
+        {
+          "text": "Elif'in uyanık olduğunu görünce fısıldamış:",
+          "startMs": 11524,
+          "endMs": 16036,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif'in",
@@ -137,6 +168,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -145,6 +183,26 @@
       "text": "Ev uyanıkmış, kalpler uyanıkmış. Allah da onları hiç unutmazmış.",
       "startMs": 16586,
       "endMs": 26122,
+      "sentences": [
+        {
+          "text": "Ev uyanıkmış,",
+          "startMs": 16586,
+          "endMs": 18813,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kalpler uyanıkmış.",
+          "startMs": 19233,
+          "endMs": 21719,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Allah da onları hiç unutmazmış.",
+          "startMs": 22539,
+          "endMs": 26062,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ev",
@@ -201,6 +259,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -209,6 +275,20 @@
       "text": "Babacığım, sen de dua eder misin?",
       "startMs": 26362,
       "endMs": 31857,
+      "sentences": [
+        {
+          "text": "Babacığım,",
+          "startMs": 26362,
+          "endMs": 28371,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sen de dua eder misin?",
+          "startMs": 28791,
+          "endMs": 31717,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Babacığım",
@@ -247,6 +327,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -255,6 +343,38 @@
       "text": "Allah’ım, kızımı, oğlumu, evimizi koru. Âmin.",
       "startMs": 32407,
       "endMs": 45419,
+      "sentences": [
+        {
+          "text": "Allah’ım,",
+          "startMs": 32407,
+          "endMs": 34687,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kızımı,",
+          "startMs": 35167,
+          "endMs": 37159,
+          "kind": "dialogue"
+        },
+        {
+          "text": "oğlumu,",
+          "startMs": 37579,
+          "endMs": 39643,
+          "kind": "dialogue"
+        },
+        {
+          "text": "evimizi koru.",
+          "startMs": 40063,
+          "endMs": 42727,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Âmin.",
+          "startMs": 43547,
+          "endMs": 45419,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Allah’ım",
@@ -293,6 +413,13 @@
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -300,39 +427,67 @@
       "speaker": "elif",
       "text": "Âmin, babacığım. Şimdi daha sıcacık.",
       "startMs": 45969,
-      "endMs": 53808,
+      "endMs": 53796,
+      "sentences": [
+        {
+          "text": "Âmin,",
+          "startMs": 45969,
+          "endMs": 47794,
+          "kind": "dialogue"
+        },
+        {
+          "text": "babacığım.",
+          "startMs": 48214,
+          "endMs": 50198,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Şimdi daha sıcacık.",
+          "startMs": 51018,
+          "endMs": 53796,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Âmin",
-          "startMs": 46075,
-          "endMs": 46537,
+          "startMs": 46074,
+          "endMs": 46533,
           "speaker": "elif"
         },
         {
           "text": "babacığım",
-          "startMs": 48329,
-          "endMs": 49014,
+          "startMs": 48317,
+          "endMs": 49002,
           "speaker": "elif"
         },
         {
           "text": "Şimdi",
-          "startMs": 51134,
-          "endMs": 51588,
+          "startMs": 51122,
+          "endMs": 51576,
           "speaker": "elif"
         },
         {
           "text": "daha",
-          "startMs": 51588,
-          "endMs": 51915,
+          "startMs": 51576,
+          "endMs": 51903,
           "speaker": "elif"
         },
         {
           "text": "sıcacık",
-          "startMs": 51915,
-          "endMs": 52482,
+          "startMs": 51903,
+          "endMs": 52470,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

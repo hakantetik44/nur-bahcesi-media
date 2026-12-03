@@ -1,96 +1,119 @@
 {
   "pageNumber": 6,
-  "durationMs": 10008,
+  "durationMs": 10824,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
       "speaker": "narrator",
       "text": "Teneffüste Başak kitaplıkta kalan bir kitabı aldı. İçinden düşen iade kartını öğretmene götürdü.",
       "startMs": 0,
-      "endMs": 9940,
+      "endMs": 10756,
+      "sentences": [
+        {
+          "text": "Teneffüste Başak kitaplıkta kalan bir kitabı aldı.",
+          "startMs": 0,
+          "endMs": 5088,
+          "kind": "narration"
+        },
+        {
+          "text": "İçinden düşen iade kartını öğretmene götürdü.",
+          "startMs": 5908,
+          "endMs": 10756,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Teneffüste",
           "startMs": 108,
-          "endMs": 829,
+          "endMs": 1108,
           "speaker": "narrator"
         },
         {
           "text": "Başak",
-          "startMs": 829,
-          "endMs": 1211,
+          "startMs": 1108,
+          "endMs": 1549,
           "speaker": "narrator"
         },
         {
           "text": "kitaplıkta",
-          "startMs": 1211,
-          "endMs": 1888,
+          "startMs": 1550,
+          "endMs": 2255,
           "speaker": "narrator"
         },
         {
           "text": "kalan",
-          "startMs": 1888,
-          "endMs": 2285,
+          "startMs": 2255,
+          "endMs": 2638,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 2285,
-          "endMs": 2447,
+          "startMs": 2638,
+          "endMs": 2814,
           "speaker": "narrator"
         },
         {
           "text": "kitabı",
-          "startMs": 2447,
-          "endMs": 2858,
+          "startMs": 2814,
+          "endMs": 3285,
           "speaker": "narrator"
         },
         {
           "text": "aldı",
-          "startMs": 2858,
-          "endMs": 3329,
+          "startMs": 3285,
+          "endMs": 3682,
           "speaker": "narrator"
         },
         {
           "text": "İçinden",
-          "startMs": 5536,
-          "endMs": 6095,
+          "startMs": 6016,
+          "endMs": 6884,
           "speaker": "narrator"
         },
         {
           "text": "düşen",
-          "startMs": 6095,
-          "endMs": 6507,
+          "startMs": 6884,
+          "endMs": 7296,
           "speaker": "narrator"
         },
         {
           "text": "iade",
-          "startMs": 6507,
-          "endMs": 6948,
+          "startMs": 7296,
+          "endMs": 7678,
           "speaker": "narrator"
         },
         {
           "text": "kartını",
-          "startMs": 6963,
-          "endMs": 7507,
+          "startMs": 7678,
+          "endMs": 8222,
           "speaker": "narrator"
         },
         {
           "text": "öğretmene",
-          "startMs": 7507,
-          "endMs": 8110,
+          "startMs": 8222,
+          "endMs": 8825,
           "speaker": "narrator"
         },
         {
           "text": "götürdü",
-          "startMs": 8110,
-          "endMs": 8713,
+          "startMs": 8825,
+          "endMs": 9384,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

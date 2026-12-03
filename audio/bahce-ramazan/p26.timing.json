@@ -1,9 +1,11 @@
 {
   "pageNumber": 26,
-  "durationMs": 69792,
+  "durationMs": 69768,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "İkindiye doğru saatler sanki hiç geçmek bilmemiş. Aleyna pencerenin önüne oturup alnını serin cama dayamış. Altan ise katlanmış bir hırka getirip hiçbir şey söylemeden yanına bırakmış.",
       "startMs": 0,
       "endMs": 19136,
+      "sentences": [
+        {
+          "text": "İkindiye doğru saatler sanki hiç geçmek bilmemiş.",
+          "startMs": 0,
+          "endMs": 5064,
+          "kind": "narration"
+        },
+        {
+          "text": "Aleyna pencerenin önüne oturup alnını serin cama dayamış.",
+          "startMs": 5884,
+          "endMs": 11428,
+          "kind": "narration"
+        },
+        {
+          "text": "Altan ise katlanmış bir hırka getirip hiçbir şey söylemeden yanına bırakmış.",
+          "startMs": 12248,
+          "endMs": 19136,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İkindiye",
@@ -169,6 +191,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -177,6 +206,26 @@
       "text": "Teşekkür ederim. Şimdi konuşmasam olur mu? Ama sözümü tutuyorum.",
       "startMs": 19686,
       "endMs": 29375,
+      "sentences": [
+        {
+          "text": "Teşekkür ederim.",
+          "startMs": 19686,
+          "endMs": 22033,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Şimdi konuşmasam olur mu?",
+          "startMs": 22853,
+          "endMs": 25851,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ama sözümü tutuyorum.",
+          "startMs": 26691,
+          "endMs": 29375,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Teşekkür",
@@ -233,6 +282,14 @@
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -240,243 +297,347 @@
       "speaker": "altan",
       "text": "Biliyorum. Ben de sessiz dururum.",
       "startMs": 29925,
-      "endMs": 35753,
+      "endMs": 35748,
+      "sentences": [
+        {
+          "text": "Biliyorum.",
+          "startMs": 29925,
+          "endMs": 31992,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ben de sessiz dururum.",
+          "startMs": 32812,
+          "endMs": 35748,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Biliyorum",
           "startMs": 30025,
-          "endMs": 30858,
+          "endMs": 30856,
           "speaker": "altan"
         },
         {
           "text": "Ben",
-          "startMs": 32918,
-          "endMs": 33268,
+          "startMs": 32914,
+          "endMs": 33263,
           "speaker": "altan"
         },
         {
           "text": "de",
-          "startMs": 33435,
-          "endMs": 33519,
+          "startMs": 33430,
+          "endMs": 33515,
           "speaker": "altan"
         },
         {
           "text": "sessiz",
-          "startMs": 33561,
-          "endMs": 34035,
+          "startMs": 33556,
+          "endMs": 34031,
           "speaker": "altan"
         },
         {
           "text": "dururum",
-          "startMs": 34035,
-          "endMs": 34509,
+          "startMs": 34031,
+          "endMs": 34505,
           "speaker": "altan"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "anne",
       "text": "İstersen bir yudum su vereyim, kuzum. Orucun bozulur, ama başın rahatlar.",
-      "startMs": 36303,
-      "endMs": 48595,
+      "startMs": 36298,
+      "endMs": 48590,
+      "sentences": [
+        {
+          "text": "İstersen bir yudum su vereyim,",
+          "startMs": 36298,
+          "endMs": 39778,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 40198,
+          "endMs": 42070,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Orucun bozulur,",
+          "startMs": 42890,
+          "endMs": 45386,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ama başın rahatlar.",
+          "startMs": 45806,
+          "endMs": 48590,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İstersen",
-          "startMs": 36411,
-          "endMs": 37161,
+          "startMs": 36406,
+          "endMs": 37156,
           "speaker": "anne"
         },
         {
           "text": "bir",
-          "startMs": 37161,
-          "endMs": 37382,
+          "startMs": 37156,
+          "endMs": 37377,
           "speaker": "anne"
         },
         {
           "text": "yudum",
-          "startMs": 37382,
-          "endMs": 37764,
+          "startMs": 37377,
+          "endMs": 37759,
           "speaker": "anne"
         },
         {
           "text": "su",
-          "startMs": 37794,
-          "endMs": 38014,
+          "startMs": 37789,
+          "endMs": 38009,
           "speaker": "anne"
         },
         {
           "text": "vereyim",
-          "startMs": 38014,
-          "endMs": 38500,
+          "startMs": 38009,
+          "endMs": 38495,
           "speaker": "anne"
         },
         {
           "text": "kuzum",
-          "startMs": 40311,
-          "endMs": 40811,
+          "startMs": 40306,
+          "endMs": 40806,
           "speaker": "anne"
         },
         {
           "text": "Orucun",
-          "startMs": 43003,
-          "endMs": 43474,
+          "startMs": 42998,
+          "endMs": 43469,
           "speaker": "anne"
         },
         {
           "text": "bozulur",
-          "startMs": 43489,
-          "endMs": 44106,
+          "startMs": 43484,
+          "endMs": 44101,
           "speaker": "anne"
         },
         {
           "text": "ama",
-          "startMs": 45919,
-          "endMs": 46184,
+          "startMs": 45914,
+          "endMs": 46179,
           "speaker": "anne"
         },
         {
           "text": "başın",
-          "startMs": 46184,
-          "endMs": 46581,
+          "startMs": 46179,
+          "endMs": 46576,
           "speaker": "anne"
         },
         {
           "text": "rahatlar",
-          "startMs": 46581,
-          "endMs": 47272,
+          "startMs": 46576,
+          "endMs": 47267,
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "aleyna",
       "text": "İkindiyi bekleyeceğim. Çok az kaldı galiba.",
-      "startMs": 49145,
-      "endMs": 55426,
+      "startMs": 49140,
+      "endMs": 55421,
+      "sentences": [
+        {
+          "text": "İkindiyi bekleyeceğim.",
+          "startMs": 49140,
+          "endMs": 51824,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Çok az kaldı galiba.",
+          "startMs": 52644,
+          "endMs": 55421,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İkindiyi",
-          "startMs": 49249,
-          "endMs": 49817,
+          "startMs": 49244,
+          "endMs": 49812,
           "speaker": "aleyna"
         },
         {
           "text": "bekleyeceğim",
-          "startMs": 49817,
-          "endMs": 50610,
+          "startMs": 49812,
+          "endMs": 50605,
           "speaker": "aleyna"
         },
         {
           "text": "Çok",
-          "startMs": 52753,
-          "endMs": 52981,
+          "startMs": 52748,
+          "endMs": 52976,
           "speaker": "aleyna"
         },
         {
           "text": "az",
-          "startMs": 52981,
-          "endMs": 53235,
+          "startMs": 52976,
+          "endMs": 53230,
           "speaker": "aleyna"
         },
         {
           "text": "kaldı",
-          "startMs": 53235,
-          "endMs": 53605,
+          "startMs": 53230,
+          "endMs": 53600,
           "speaker": "aleyna"
         },
         {
           "text": "galiba",
-          "startMs": 53605,
-          "endMs": 54228,
+          "startMs": 53600,
+          "endMs": 54223,
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Pencerenin kenarında gölgeler uzadıkça uzamış. Aleyna hırkaya yaslanmış, gözleri kapanacak gibi olmuş.",
-      "startMs": 55976,
-      "endMs": 69720,
+      "startMs": 55971,
+      "endMs": 69715,
+      "sentences": [
+        {
+          "text": "Pencerenin kenarında gölgeler uzadıkça uzamış.",
+          "startMs": 55971,
+          "endMs": 60891,
+          "kind": "narration"
+        },
+        {
+          "text": "Aleyna hırkaya yaslanmış,",
+          "startMs": 61711,
+          "endMs": 65335,
+          "kind": "narration"
+        },
+        {
+          "text": "gözleri kapanacak gibi olmuş.",
+          "startMs": 65755,
+          "endMs": 69715,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Pencerenin",
-          "startMs": 56084,
-          "endMs": 56996,
+          "startMs": 56079,
+          "endMs": 56991,
           "speaker": "narrator"
         },
         {
           "text": "kenarında",
-          "startMs": 56996,
-          "endMs": 57658,
+          "startMs": 56991,
+          "endMs": 57653,
           "speaker": "narrator"
         },
         {
           "text": "gölgeler",
-          "startMs": 57658,
-          "endMs": 58320,
+          "startMs": 57653,
+          "endMs": 58315,
           "speaker": "narrator"
         },
         {
           "text": "uzadıkça",
-          "startMs": 58320,
-          "endMs": 58923,
+          "startMs": 58315,
+          "endMs": 58918,
           "speaker": "narrator"
         },
         {
           "text": "uzamış",
-          "startMs": 58923,
-          "endMs": 59525,
+          "startMs": 58918,
+          "endMs": 59520,
           "speaker": "narrator"
         },
         {
           "text": "Aleyna",
-          "startMs": 61824,
-          "endMs": 62574,
+          "startMs": 61819,
+          "endMs": 62569,
           "speaker": "narrator"
         },
         {
           "text": "hırkaya",
-          "startMs": 62574,
-          "endMs": 63118,
+          "startMs": 62569,
+          "endMs": 63113,
           "speaker": "narrator"
         },
         {
           "text": "yaslanmış",
-          "startMs": 63118,
-          "endMs": 63927,
+          "startMs": 63113,
+          "endMs": 63922,
           "speaker": "narrator"
         },
         {
           "text": "gözleri",
-          "startMs": 65868,
-          "endMs": 66809,
+          "startMs": 65863,
+          "endMs": 66804,
           "speaker": "narrator"
         },
         {
           "text": "kapanacak",
-          "startMs": 66810,
-          "endMs": 67560,
+          "startMs": 66805,
+          "endMs": 67555,
           "speaker": "narrator"
         },
         {
           "text": "gibi",
-          "startMs": 67560,
-          "endMs": 67824,
+          "startMs": 67555,
+          "endMs": 67819,
           "speaker": "narrator"
         },
         {
           "text": "olmuş",
-          "startMs": 67824,
-          "endMs": 68324,
+          "startMs": 67819,
+          "endMs": 68319,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

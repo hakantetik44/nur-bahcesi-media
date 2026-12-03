@@ -1,9 +1,11 @@
 {
   "pageNumber": 25,
-  "durationMs": 57192,
+  "durationMs": 57120,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Oyuna başlamadan dedesi çocukları bir kez daha ağacın altına çağırmış. Peygamberimizin güzel bir sözünü anlatmış: Müslüman, elinden ve dilinden başkalarının emin olduğu kimseymiş.",
       "startMs": 0,
       "endMs": 20552,
+      "sentences": [
+        {
+          "text": "Oyuna başlamadan dedesi çocukları bir kez daha ağacın altına çağırmış.",
+          "startMs": 0,
+          "endMs": 6264,
+          "kind": "narration"
+        },
+        {
+          "text": "Peygamberimizin güzel bir sözünü anlatmış:",
+          "startMs": 7084,
+          "endMs": 11860,
+          "kind": "narration"
+        },
+        {
+          "text": "Müslüman,",
+          "startMs": 12380,
+          "endMs": 14684,
+          "kind": "narration"
+        },
+        {
+          "text": "elinden ve dilinden başkalarının emin olduğu kimseymiş.",
+          "startMs": 15104,
+          "endMs": 20552,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Oyuna",
@@ -151,6 +179,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -159,6 +194,26 @@
       "text": "Elinden ve dilinden başkaları emin olsun. Bu, oyunun da kuralıdır.",
       "startMs": 21102,
       "endMs": 31990,
+      "sentences": [
+        {
+          "text": "Elinden ve dilinden başkaları emin olsun.",
+          "startMs": 21102,
+          "endMs": 25734,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bu,",
+          "startMs": 26554,
+          "endMs": 28426,
+          "kind": "dialogue"
+        },
+        {
+          "text": "oyunun da kuralıdır.",
+          "startMs": 28846,
+          "endMs": 31990,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Elinden",
@@ -221,6 +276,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -229,6 +291,26 @@
       "text": "Elif düşünmüş: Saklambaçta kimseyi itmemek, kimseyle alay etmemek demekmiş bu.",
       "startMs": 32540,
       "endMs": 44256,
+      "sentences": [
+        {
+          "text": "Elif düşünmüş:",
+          "startMs": 32540,
+          "endMs": 35324,
+          "kind": "narration"
+        },
+        {
+          "text": "Saklambaçta kimseyi itmemek,",
+          "startMs": 35844,
+          "endMs": 39756,
+          "kind": "narration"
+        },
+        {
+          "text": "kimseyle alay etmemek demekmiş bu.",
+          "startMs": 40176,
+          "endMs": 44256,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -291,6 +373,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -299,6 +388,26 @@
       "text": "İtmem. Alay etmem. Söz.",
       "startMs": 44806,
       "endMs": 52292,
+      "sentences": [
+        {
+          "text": "İtmem.",
+          "startMs": 44806,
+          "endMs": 46661,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Alay etmem.",
+          "startMs": 47481,
+          "endMs": 49641,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Söz.",
+          "startMs": 50461,
+          "endMs": 52292,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İtmem",
@@ -325,6 +434,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -332,21 +449,43 @@
       "speaker": "yusuf",
       "text": "Söz, dedeciğim.",
       "startMs": 52842,
-      "endMs": 57128,
+      "endMs": 57062,
+      "sentences": [
+        {
+          "text": "Söz,",
+          "startMs": 52842,
+          "endMs": 54641,
+          "kind": "dialogue"
+        },
+        {
+          "text": "dedeciğim.",
+          "startMs": 55061,
+          "endMs": 57062,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Söz",
-          "startMs": 52947,
-          "endMs": 53462,
+          "startMs": 52946,
+          "endMs": 53455,
           "speaker": "yusuf"
         },
         {
           "text": "dedeciğim",
-          "startMs": 55184,
-          "endMs": 56034,
+          "startMs": 55161,
+          "endMs": 55992,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,62 @@
       "text": "Birlikte yıldızları saymaya başlamışlar: bir, iki, üç, dört, beş… Elif ondan sonra şaşırmış, dokuzu iki kere saymış. Annesi gülmüş.",
       "startMs": 0,
       "endMs": 28836,
+      "sentences": [
+        {
+          "text": "Birlikte yıldızları saymaya başlamışlar:",
+          "startMs": 0,
+          "endMs": 4560,
+          "kind": "narration"
+        },
+        {
+          "text": "bir,",
+          "startMs": 5080,
+          "endMs": 6952,
+          "kind": "narration"
+        },
+        {
+          "text": "iki,",
+          "startMs": 7372,
+          "endMs": 9244,
+          "kind": "narration"
+        },
+        {
+          "text": "üç,",
+          "startMs": 9664,
+          "endMs": 11536,
+          "kind": "narration"
+        },
+        {
+          "text": "dört,",
+          "startMs": 11956,
+          "endMs": 13876,
+          "kind": "narration"
+        },
+        {
+          "text": "beş…",
+          "startMs": 14296,
+          "endMs": 16240,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif ondan sonra şaşırmış,",
+          "startMs": 17540,
+          "endMs": 21356,
+          "kind": "narration"
+        },
+        {
+          "text": "dokuzu iki kere saymış.",
+          "startMs": 21776,
+          "endMs": 25304,
+          "kind": "narration"
+        },
+        {
+          "text": "Annesi gülmüş.",
+          "startMs": 26124,
+          "endMs": 28836,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Birlikte",
@@ -127,6 +185,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -135,6 +200,20 @@
       "text": "Önemli olan sayı değil. Nefes.",
       "startMs": 29386,
       "endMs": 34982,
+      "sentences": [
+        {
+          "text": "Önemli olan sayı değil.",
+          "startMs": 29386,
+          "endMs": 32266,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Nefes.",
+          "startMs": 33086,
+          "endMs": 34982,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Önemli",
@@ -167,6 +246,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -175,6 +261,20 @@
       "text": "Elif'in nefesi yavaşlamış, omuzları gevşemiş.",
       "startMs": 35532,
       "endMs": 42576,
+      "sentences": [
+        {
+          "text": "Elif'in nefesi yavaşlamış,",
+          "startMs": 35532,
+          "endMs": 39084,
+          "kind": "narration"
+        },
+        {
+          "text": "omuzları gevşemiş.",
+          "startMs": 39504,
+          "endMs": 42576,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif'in",
@@ -207,6 +307,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -215,6 +322,14 @@
       "text": "En parlak hangisi?",
       "startMs": 43126,
       "endMs": 45843,
+      "sentences": [
+        {
+          "text": "En parlak hangisi?",
+          "startMs": 43126,
+          "endMs": 45763,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "En",
@@ -235,6 +350,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -243,6 +366,26 @@
       "text": "Belki de senin için parlıyor. Belki herkes için. Allah’ın gökyüzüne koyduğu küçük lambalar.",
       "startMs": 46393,
       "endMs": 58605,
+      "sentences": [
+        {
+          "text": "Belki de senin için parlıyor.",
+          "startMs": 46393,
+          "endMs": 49825,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Belki herkes için.",
+          "startMs": 50645,
+          "endMs": 53453,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Allah’ın gökyüzüne koyduğu küçük lambalar.",
+          "startMs": 54273,
+          "endMs": 58545,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Belki",
@@ -323,6 +466,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     }

@@ -1,9 +1,11 @@
 {
   "pageNumber": 21,
-  "durationMs": 44568,
+  "durationMs": 44496,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Bir öğleden sonra bahçede tuhaf izler buldular: minik pati izleri ve kenara itilmiş yapraklar. Yusuf'un yüreği ağzına geldi. Bir hayvan filizi mi yemişti?",
       "startMs": 0,
       "endMs": 18032,
+      "sentences": [
+        {
+          "text": "Bir öğleden sonra bahçede tuhaf izler buldular:",
+          "startMs": 0,
+          "endMs": 4584,
+          "kind": "narration"
+        },
+        {
+          "text": "minik pati izleri ve kenara itilmiş yapraklar.",
+          "startMs": 5104,
+          "endMs": 9616,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf'un yüreği ağzına geldi.",
+          "startMs": 10436,
+          "endMs": 13844,
+          "kind": "narration"
+        },
+        {
+          "text": "Bir hayvan filizi mi yemişti?",
+          "startMs": 14664,
+          "endMs": 17952,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -151,6 +179,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -159,6 +194,38 @@
       "text": "Çalılığın arasından bir miyav duyuldu. Bu sesi tanıyordu: kendi kedileri Mırmır! Bahçe kapısı aralık kalınca gezmeye çıkmış, filizin yanına kıvrılmıştı.",
       "startMs": 18272,
       "endMs": 37504,
+      "sentences": [
+        {
+          "text": "Çalılığın arasından bir miyav duyuldu.",
+          "startMs": 18272,
+          "endMs": 22112,
+          "kind": "narration"
+        },
+        {
+          "text": "Bu sesi tanıyordu:",
+          "startMs": 22932,
+          "endMs": 25644,
+          "kind": "narration"
+        },
+        {
+          "text": "kendi kedileri Mırmır!",
+          "startMs": 26164,
+          "endMs": 28900,
+          "kind": "narration"
+        },
+        {
+          "text": "Bahçe kapısı aralık kalınca gezmeye çıkmış,",
+          "startMs": 29620,
+          "endMs": 33796,
+          "kind": "narration"
+        },
+        {
+          "text": "filizin yanına kıvrılmıştı.",
+          "startMs": 34216,
+          "endMs": 37504,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Çalılığın",
@@ -281,6 +348,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -288,39 +362,61 @@
       "speaker": "yusuf",
       "text": "Sakın ısırma… ve sakın çiğneme.",
       "startMs": 38054,
-      "endMs": 44519,
+      "endMs": 44427,
+      "sentences": [
+        {
+          "text": "Sakın ısırma…",
+          "startMs": 38054,
+          "endMs": 40483,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ve sakın çiğneme.",
+          "startMs": 41783,
+          "endMs": 44427,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Sakın",
-          "startMs": 38157,
-          "endMs": 38649,
+          "startMs": 38155,
+          "endMs": 38638,
           "speaker": "yusuf"
         },
         {
           "text": "ısırma",
-          "startMs": 38649,
-          "endMs": 39197,
+          "startMs": 38638,
+          "endMs": 39176,
           "speaker": "yusuf"
         },
         {
           "text": "ve",
-          "startMs": 41933,
-          "endMs": 42187,
+          "startMs": 41885,
+          "endMs": 42134,
           "speaker": "yusuf"
         },
         {
           "text": "sakın",
-          "startMs": 42215,
-          "endMs": 42638,
+          "startMs": 42162,
+          "endMs": 42578,
           "speaker": "yusuf"
         },
         {
           "text": "çiğneme",
-          "startMs": 42652,
-          "endMs": 43216,
+          "startMs": 42591,
+          "endMs": 43145,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

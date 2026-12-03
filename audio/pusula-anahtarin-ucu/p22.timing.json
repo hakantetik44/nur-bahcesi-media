@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Bora biraz sonra geldi. Islak topunu kapının yanına bıraktı.",
       "startMs": 0,
       "endMs": 7588,
+      "sentences": [
+        {
+          "text": "Bora biraz sonra geldi.",
+          "startMs": 0,
+          "endMs": 3120,
+          "kind": "narration"
+        },
+        {
+          "text": "Islak topunu kapının yanına bıraktı.",
+          "startMs": 3940,
+          "endMs": 7588,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bora",
@@ -67,6 +83,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -74,7 +97,15 @@
       "speaker": "bora",
       "text": "Dün topu unuttun.",
       "startMs": 8138,
-      "endMs": 10841,
+      "endMs": 10840,
+      "sentences": [
+        {
+          "text": "Dün topu unuttun.",
+          "startMs": 8138,
+          "endMs": 10840,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Dün",
@@ -91,10 +122,18 @@
         {
           "text": "unuttun",
           "startMs": 9006,
-          "endMs": 9604,
+          "endMs": 9603,
           "speaker": "bora"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     }

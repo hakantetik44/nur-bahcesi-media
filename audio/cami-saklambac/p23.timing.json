@@ -1,9 +1,11 @@
 {
   "pageNumber": 23,
-  "durationMs": 51768,
+  "durationMs": 51624,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Tam o sırada çeşmenin öbür ucundan tanıdık bir ses gelmiş. Elif başını kaldırmış: babası! Cuma namazından çıkmış, onları almaya gelmiş.",
       "startMs": 0,
       "endMs": 20360,
+      "sentences": [
+        {
+          "text": "Tam o sırada çeşmenin öbür ucundan tanıdık bir ses gelmiş.",
+          "startMs": 0,
+          "endMs": 5664,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif başını kaldırmış:",
+          "startMs": 6484,
+          "endMs": 9892,
+          "kind": "narration"
+        },
+        {
+          "text": "babası!",
+          "startMs": 10412,
+          "endMs": 12572,
+          "kind": "narration"
+        },
+        {
+          "text": "Cuma namazından çıkmış,",
+          "startMs": 13292,
+          "endMs": 16724,
+          "kind": "narration"
+        },
+        {
+          "text": "onları almaya gelmiş.",
+          "startMs": 17144,
+          "endMs": 20360,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Tam",
@@ -133,6 +167,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -141,6 +182,20 @@
       "text": "Babası kısa sakalını sıvazlayıp gülümsemiş, azarlamadan sormuş.",
       "startMs": 20600,
       "endMs": 28940,
+      "sentences": [
+        {
+          "text": "Babası kısa sakalını sıvazlayıp gülümsemiş,",
+          "startMs": 20600,
+          "endMs": 25280,
+          "kind": "narration"
+        },
+        {
+          "text": "azarlamadan sormuş.",
+          "startMs": 25700,
+          "endMs": 28940,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Babası",
@@ -185,6 +240,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -193,6 +255,14 @@
       "text": "Elleriniz temiz mi bakalım?",
       "startMs": 29490,
       "endMs": 33050,
+      "sentences": [
+        {
+          "text": "Elleriniz temiz mi bakalım?",
+          "startMs": 29490,
+          "endMs": 32970,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Elleriniz",
@@ -219,6 +289,13 @@
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -227,6 +304,26 @@
       "text": "Allah temizlenenleri sever. Gelin, ellerinizi yıkayın.",
       "startMs": 33290,
       "endMs": 43398,
+      "sentences": [
+        {
+          "text": "Allah temizlenenleri sever.",
+          "startMs": 33290,
+          "endMs": 36986,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Gelin,",
+          "startMs": 37866,
+          "endMs": 39978,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ellerinizi yıkayın.",
+          "startMs": 40398,
+          "endMs": 43398,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Allah",
@@ -265,6 +362,13 @@
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -272,33 +376,61 @@
       "speaker": "yusuf",
       "text": "Yıkadık, babacığım. Serin oldu.",
       "startMs": 43948,
-      "endMs": 51706,
+      "endMs": 51573,
+      "sentences": [
+        {
+          "text": "Yıkadık,",
+          "startMs": 43948,
+          "endMs": 45973,
+          "kind": "dialogue"
+        },
+        {
+          "text": "babacığım.",
+          "startMs": 46393,
+          "endMs": 48538,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Serin oldu.",
+          "startMs": 49358,
+          "endMs": 51573,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yıkadık",
-          "startMs": 44050,
-          "endMs": 44748,
+          "startMs": 44048,
+          "endMs": 44731,
           "speaker": "yusuf"
         },
         {
           "text": "babacığım",
-          "startMs": 46540,
-          "endMs": 47463,
+          "startMs": 46494,
+          "endMs": 47398,
           "speaker": "yusuf"
         },
         {
           "text": "Serin",
-          "startMs": 49550,
-          "endMs": 50054,
+          "startMs": 49459,
+          "endMs": 49953,
           "speaker": "yusuf"
         },
         {
           "text": "oldu",
-          "startMs": 50054,
-          "endMs": 50417,
+          "startMs": 49953,
+          "endMs": 50309,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

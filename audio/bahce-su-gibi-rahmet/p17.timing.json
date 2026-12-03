@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Nehir çamurlu kabuğu leğenin suyunda bir kez çalkalayıp bırakmış. Tekne ortada sakin sakin dönmüş.",
       "startMs": 0,
       "endMs": 10756,
+      "sentences": [
+        {
+          "text": "Nehir çamurlu kabuğu leğenin suyunda bir kez çalkalayıp bırakmış.",
+          "startMs": 0,
+          "endMs": 5880,
+          "kind": "narration"
+        },
+        {
+          "text": "Tekne ortada sakin sakin dönmüş.",
+          "startMs": 6700,
+          "endMs": 10756,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nehir",
@@ -97,6 +113,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -105,6 +128,26 @@
       "text": "Tamam, Nail. Tekne burada yüzsün.",
       "startMs": 11306,
       "endMs": 18913,
+      "sentences": [
+        {
+          "text": "Tamam,",
+          "startMs": 11306,
+          "endMs": 13133,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Nail.",
+          "startMs": 13553,
+          "endMs": 15386,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Tekne burada yüzsün.",
+          "startMs": 16206,
+          "endMs": 18913,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Tamam",
@@ -137,6 +180,14 @@
           "speaker": "nehir"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.18
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -144,109 +195,146 @@
       "speaker": "nail",
       "text": "Kaçmıyor artık!",
       "startMs": 19463,
-      "endMs": 22062,
+      "endMs": 22061,
+      "sentences": [
+        {
+          "text": "Kaçmıyor artık!",
+          "startMs": 19463,
+          "endMs": 22061,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kaçmıyor",
           "startMs": 19565,
-          "endMs": 20341,
+          "endMs": 20340,
           "speaker": "nail"
         },
         {
           "text": "artık",
-          "startMs": 20341,
-          "endMs": 20839,
+          "startMs": 20340,
+          "endMs": 20838,
           "speaker": "nail"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Nehir’in içi rahatlamış. Yelken diye taktığı yaprak bu kez suyun üstünde dimdik kalmış.",
-      "startMs": 22612,
-      "endMs": 32600,
+      "startMs": 22611,
+      "endMs": 32599,
+      "sentences": [
+        {
+          "text": "Nehir’in içi rahatlamış.",
+          "startMs": 22611,
+          "endMs": 25899,
+          "kind": "narration"
+        },
+        {
+          "text": "Yelken diye taktığı yaprak bu kez suyun üstünde dimdik kalmış.",
+          "startMs": 26719,
+          "endMs": 32599,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nehir’in",
-          "startMs": 22720,
-          "endMs": 23470,
+          "startMs": 22719,
+          "endMs": 23469,
           "speaker": "narrator"
         },
         {
           "text": "içi",
-          "startMs": 23470,
-          "endMs": 23706,
+          "startMs": 23469,
+          "endMs": 23705,
           "speaker": "narrator"
         },
         {
           "text": "rahatlamış",
-          "startMs": 23706,
-          "endMs": 24529,
+          "startMs": 23705,
+          "endMs": 24528,
           "speaker": "narrator"
         },
         {
           "text": "Yelken",
-          "startMs": 26828,
-          "endMs": 27740,
+          "startMs": 26827,
+          "endMs": 27739,
           "speaker": "narrator"
         },
         {
           "text": "diye",
-          "startMs": 27770,
-          "endMs": 27961,
+          "startMs": 27769,
+          "endMs": 27960,
           "speaker": "narrator"
         },
         {
           "text": "taktığı",
-          "startMs": 27961,
-          "endMs": 28402,
+          "startMs": 27960,
+          "endMs": 28401,
           "speaker": "narrator"
         },
         {
           "text": "yaprak",
-          "startMs": 28417,
-          "endMs": 28961,
+          "startMs": 28416,
+          "endMs": 28960,
           "speaker": "narrator"
         },
         {
           "text": "bu",
-          "startMs": 29020,
-          "endMs": 29181,
+          "startMs": 29019,
+          "endMs": 29180,
           "speaker": "narrator"
         },
         {
           "text": "kez",
-          "startMs": 29181,
-          "endMs": 29431,
+          "startMs": 29180,
+          "endMs": 29430,
           "speaker": "narrator"
         },
         {
           "text": "suyun",
-          "startMs": 29431,
-          "endMs": 29784,
+          "startMs": 29430,
+          "endMs": 29783,
           "speaker": "narrator"
         },
         {
           "text": "üstünde",
-          "startMs": 29784,
-          "endMs": 30240,
+          "startMs": 29783,
+          "endMs": 30239,
           "speaker": "narrator"
         },
         {
           "text": "dimdik",
-          "startMs": 30240,
-          "endMs": 30622,
+          "startMs": 30239,
+          "endMs": 30621,
           "speaker": "narrator"
         },
         {
           "text": "kalmış",
-          "startMs": 30622,
-          "endMs": 31225,
+          "startMs": 30621,
+          "endMs": 31224,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

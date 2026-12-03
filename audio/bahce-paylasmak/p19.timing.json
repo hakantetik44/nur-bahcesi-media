@@ -1,9 +1,11 @@
 {
   "pageNumber": 19,
-  "durationMs": 79392,
+  "durationMs": 79296,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Akın önce yığına, sonra Ahu'nun gözlerine bakmış. Masanın tahtasında tuz ve kumaş havı kalmış, bir ezik tane tahtanın damarına yapışmış, orada kalmış.",
       "startMs": 0,
       "endMs": 20584,
+      "sentences": [
+        {
+          "text": "Akın önce yığına,",
+          "startMs": 0,
+          "endMs": 2760,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra Ahu'nun gözlerine bakmış.",
+          "startMs": 3180,
+          "endMs": 7020,
+          "kind": "narration"
+        },
+        {
+          "text": "Masanın tahtasında tuz ve kumaş havı kalmış,",
+          "startMs": 7840,
+          "endMs": 12496,
+          "kind": "narration"
+        },
+        {
+          "text": "bir ezik tane tahtanın damarına yapışmış,",
+          "startMs": 12916,
+          "endMs": 17476,
+          "kind": "narration"
+        },
+        {
+          "text": "orada kalmış.",
+          "startMs": 17896,
+          "endMs": 20584,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Akın",
@@ -145,6 +179,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -152,7 +193,39 @@
       "speaker": "ahu",
       "text": "Özür dilerim, Abiciğim. Güzelini ben yedim. Cebe de koydum. Bunlar bozulmuş.",
       "startMs": 21134,
-      "endMs": 35577,
+      "endMs": 35557,
+      "sentences": [
+        {
+          "text": "Özür dilerim,",
+          "startMs": 21134,
+          "endMs": 23340,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Abiciğim.",
+          "startMs": 23760,
+          "endMs": 25654,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Güzelini ben yedim.",
+          "startMs": 26474,
+          "endMs": 29085,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Cebe de koydum.",
+          "startMs": 29905,
+          "endMs": 32298,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bunlar bozulmuş.",
+          "startMs": 33118,
+          "endMs": 35557,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Özür",
@@ -168,277 +241,376 @@
         },
         {
           "text": "Abiciğim",
-          "startMs": 23863,
-          "endMs": 24533,
+          "startMs": 23861,
+          "endMs": 24525,
           "speaker": "ahu"
         },
         {
           "text": "Güzelini",
-          "startMs": 26598,
-          "endMs": 27165,
+          "startMs": 26578,
+          "endMs": 27145,
           "speaker": "ahu"
         },
         {
           "text": "ben",
-          "startMs": 27165,
-          "endMs": 27462,
+          "startMs": 27145,
+          "endMs": 27442,
           "speaker": "ahu"
         },
         {
           "text": "yedim",
-          "startMs": 27462,
-          "endMs": 27887,
+          "startMs": 27442,
+          "endMs": 27867,
           "speaker": "ahu"
         },
         {
           "text": "Cebe",
-          "startMs": 30029,
-          "endMs": 30367,
+          "startMs": 30009,
+          "endMs": 30347,
           "speaker": "ahu"
         },
         {
           "text": "de",
-          "startMs": 30367,
-          "endMs": 30522,
+          "startMs": 30347,
+          "endMs": 30502,
           "speaker": "ahu"
         },
         {
           "text": "koydum",
-          "startMs": 30537,
-          "endMs": 31058,
+          "startMs": 30517,
+          "endMs": 31038,
           "speaker": "ahu"
         },
         {
           "text": "Bunlar",
-          "startMs": 33242,
-          "endMs": 33735,
+          "startMs": 33222,
+          "endMs": 33715,
           "speaker": "ahu"
         },
         {
           "text": "bozulmuş",
-          "startMs": 33735,
-          "endMs": 34440,
+          "startMs": 33715,
+          "endMs": 34420,
           "speaker": "ahu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.3
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "akin",
       "text": "Tamam, Ahu. Ama acıktım.",
-      "startMs": 36127,
-      "endMs": 43341,
+      "startMs": 36107,
+      "endMs": 43260,
+      "sentences": [
+        {
+          "text": "Tamam,",
+          "startMs": 36107,
+          "endMs": 37922,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ahu.",
+          "startMs": 38342,
+          "endMs": 40160,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ama acıktım.",
+          "startMs": 40980,
+          "endMs": 43260,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Tamam",
-          "startMs": 36231,
-          "endMs": 36812,
+          "startMs": 36210,
+          "endMs": 36788,
           "speaker": "akin"
         },
         {
           "text": "Ahu",
-          "startMs": 38479,
-          "endMs": 38979,
+          "startMs": 38447,
+          "endMs": 38947,
           "speaker": "akin"
         },
         {
           "text": "Ama",
-          "startMs": 41116,
-          "endMs": 41466,
+          "startMs": 41081,
+          "endMs": 41423,
           "speaker": "akin"
         },
         {
           "text": "acıktım",
-          "startMs": 41480,
-          "endMs": 42095,
+          "startMs": 41437,
+          "endMs": 42040,
           "speaker": "akin"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Akın eziklere bakmış, elini dizinde tutmuş. Ahu onları avucuna geri süpürmüş. Kirliymiş, cebi artık boşmuş; Ahu mahcubiyetle yüzünü kızartmış. Akın parmağını masadaki tuza uzatmış, sonra çekmiş, bardağının kenarını tutmuş.",
-      "startMs": 43891,
-      "endMs": 79323,
+      "startMs": 43810,
+      "endMs": 79242,
+      "sentences": [
+        {
+          "text": "Akın eziklere bakmış,",
+          "startMs": 43810,
+          "endMs": 47098,
+          "kind": "narration"
+        },
+        {
+          "text": "elini dizinde tutmuş.",
+          "startMs": 47518,
+          "endMs": 50710,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu onları avucuna geri süpürmüş.",
+          "startMs": 51530,
+          "endMs": 55538,
+          "kind": "narration"
+        },
+        {
+          "text": "Kirliymiş,",
+          "startMs": 56358,
+          "endMs": 58590,
+          "kind": "narration"
+        },
+        {
+          "text": "cebi artık boşmuş;",
+          "startMs": 59010,
+          "endMs": 62106,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu mahcubiyetle yüzünü kızartmış.",
+          "startMs": 62606,
+          "endMs": 66734,
+          "kind": "narration"
+        },
+        {
+          "text": "Akın parmağını masadaki tuza uzatmış,",
+          "startMs": 67554,
+          "endMs": 72018,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra çekmiş,",
+          "startMs": 72438,
+          "endMs": 75150,
+          "kind": "narration"
+        },
+        {
+          "text": "bardağının kenarını tutmuş.",
+          "startMs": 75570,
+          "endMs": 79242,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Akın",
-          "startMs": 43999,
-          "endMs": 44573,
+          "startMs": 43918,
+          "endMs": 44492,
           "speaker": "narrator"
         },
         {
           "text": "eziklere",
-          "startMs": 44573,
-          "endMs": 45146,
+          "startMs": 44492,
+          "endMs": 45065,
           "speaker": "narrator"
         },
         {
           "text": "bakmış",
-          "startMs": 45146,
-          "endMs": 45764,
+          "startMs": 45065,
+          "endMs": 45683,
           "speaker": "narrator"
         },
         {
           "text": "elini",
-          "startMs": 47707,
-          "endMs": 48340,
+          "startMs": 47626,
+          "endMs": 48259,
           "speaker": "narrator"
         },
         {
           "text": "dizinde",
-          "startMs": 48340,
-          "endMs": 48854,
+          "startMs": 48259,
+          "endMs": 48773,
           "speaker": "narrator"
         },
         {
           "text": "tutmuş",
-          "startMs": 48854,
-          "endMs": 49457,
+          "startMs": 48773,
+          "endMs": 49376,
           "speaker": "narrator"
         },
         {
           "text": "Ahu",
-          "startMs": 51719,
-          "endMs": 52175,
+          "startMs": 51638,
+          "endMs": 52094,
           "speaker": "narrator"
         },
         {
           "text": "onları",
-          "startMs": 52175,
-          "endMs": 52660,
+          "startMs": 52094,
+          "endMs": 52579,
           "speaker": "narrator"
         },
         {
           "text": "avucuna",
-          "startMs": 52661,
-          "endMs": 53234,
+          "startMs": 52580,
+          "endMs": 53153,
           "speaker": "narrator"
         },
         {
           "text": "geri",
-          "startMs": 53234,
-          "endMs": 53528,
+          "startMs": 53153,
+          "endMs": 53447,
           "speaker": "narrator"
         },
         {
           "text": "süpürmüş",
-          "startMs": 53528,
-          "endMs": 54278,
+          "startMs": 53447,
+          "endMs": 54197,
           "speaker": "narrator"
         },
         {
           "text": "Kirliymiş",
-          "startMs": 56547,
-          "endMs": 57400,
+          "startMs": 56466,
+          "endMs": 57319,
           "speaker": "narrator"
         },
         {
           "text": "cebi",
-          "startMs": 59199,
-          "endMs": 59655,
+          "startMs": 59118,
+          "endMs": 59574,
           "speaker": "narrator"
         },
         {
           "text": "artık",
-          "startMs": 59655,
-          "endMs": 60126,
+          "startMs": 59574,
+          "endMs": 60045,
           "speaker": "narrator"
         },
         {
           "text": "boşmuş",
-          "startMs": 60126,
-          "endMs": 60773,
+          "startMs": 60045,
+          "endMs": 60692,
           "speaker": "narrator"
         },
         {
           "text": "Ahu",
-          "startMs": 62795,
-          "endMs": 63281,
+          "startMs": 62714,
+          "endMs": 63200,
           "speaker": "narrator"
         },
         {
           "text": "mahcubiyetle",
-          "startMs": 63281,
-          "endMs": 64251,
+          "startMs": 63200,
+          "endMs": 64170,
           "speaker": "narrator"
         },
         {
           "text": "yüzünü",
-          "startMs": 64251,
-          "endMs": 64619,
+          "startMs": 64170,
+          "endMs": 64538,
           "speaker": "narrator"
         },
         {
           "text": "kızartmış",
-          "startMs": 64619,
-          "endMs": 65457,
+          "startMs": 64538,
+          "endMs": 65376,
           "speaker": "narrator"
         },
         {
           "text": "Akın",
-          "startMs": 67743,
-          "endMs": 68332,
+          "startMs": 67662,
+          "endMs": 68251,
           "speaker": "narrator"
         },
         {
           "text": "parmağını",
-          "startMs": 68376,
-          "endMs": 69008,
+          "startMs": 68295,
+          "endMs": 68927,
           "speaker": "narrator"
         },
         {
           "text": "masadaki",
-          "startMs": 69008,
-          "endMs": 69611,
+          "startMs": 68927,
+          "endMs": 69530,
           "speaker": "narrator"
         },
         {
           "text": "tuza",
-          "startMs": 69611,
-          "endMs": 69934,
+          "startMs": 69530,
+          "endMs": 69853,
           "speaker": "narrator"
         },
         {
           "text": "uzatmış",
-          "startMs": 69935,
-          "endMs": 70685,
+          "startMs": 69854,
+          "endMs": 70604,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 72627,
-          "endMs": 73230,
+          "startMs": 72546,
+          "endMs": 73149,
           "speaker": "narrator"
         },
         {
           "text": "çekmiş",
-          "startMs": 73230,
-          "endMs": 73877,
+          "startMs": 73149,
+          "endMs": 73796,
           "speaker": "narrator"
         },
         {
           "text": "bardağının",
-          "startMs": 75759,
-          "endMs": 76774,
+          "startMs": 75678,
+          "endMs": 76693,
           "speaker": "narrator"
         },
         {
           "text": "kenarını",
-          "startMs": 76774,
-          "endMs": 77362,
+          "startMs": 76693,
+          "endMs": 77281,
           "speaker": "narrator"
         },
         {
           "text": "tutmuş",
-          "startMs": 77362,
-          "endMs": 77951,
+          "startMs": 77281,
+          "endMs": 77870,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

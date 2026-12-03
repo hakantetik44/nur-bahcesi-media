@@ -1,9 +1,11 @@
 {
   "pageNumber": 37,
-  "durationMs": 79968,
+  "durationMs": 79608,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Bir hafta sonu Elif'in arkadaşları misafir geldi. Hepsi bahçeyi görmek için sabırsızlanıyordu. Yusuf bu kez onları koşturmadı. Ömer'den öğrendiği dersi unutmamıştı.",
       "startMs": 0,
       "endMs": 19116,
+      "sentences": [
+        {
+          "text": "Bir hafta sonu Elif'in arkadaşları misafir geldi.",
+          "startMs": 0,
+          "endMs": 4752,
+          "kind": "narration"
+        },
+        {
+          "text": "Hepsi bahçeyi görmek için sabırsızlanıyordu.",
+          "startMs": 5572,
+          "endMs": 9988,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf bu kez onları koşturmadı.",
+          "startMs": 10808,
+          "endMs": 14288,
+          "kind": "narration"
+        },
+        {
+          "text": "Ömer'den öğrendiği dersi unutmamıştı.",
+          "startMs": 15108,
+          "endMs": 19116,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -139,6 +167,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -146,383 +181,542 @@
       "speaker": "yusuf",
       "text": "Sabah Gülü, Kuşluk Çeşmesi, Öğle Gölgesi, İkindi Taşı, Akşam Kapısı. Sonra evde yatsı.",
       "startMs": 19666,
-      "endMs": 37381,
+      "endMs": 37105,
+      "sentences": [
+        {
+          "text": "Sabah Gülü,",
+          "startMs": 19666,
+          "endMs": 21881,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Kuşluk Çeşmesi,",
+          "startMs": 22301,
+          "endMs": 24920,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Öğle Gölgesi,",
+          "startMs": 25340,
+          "endMs": 27724,
+          "kind": "dialogue"
+        },
+        {
+          "text": "İkindi Taşı,",
+          "startMs": 28144,
+          "endMs": 30424,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Akşam Kapısı.",
+          "startMs": 30844,
+          "endMs": 33397,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sonra evde yatsı.",
+          "startMs": 34217,
+          "endMs": 37105,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Sabah",
-          "startMs": 19769,
-          "endMs": 20329,
+          "startMs": 19767,
+          "endMs": 20316,
           "speaker": "yusuf"
         },
         {
           "text": "Gülü",
-          "startMs": 20329,
-          "endMs": 20692,
+          "startMs": 20316,
+          "endMs": 20672,
           "speaker": "yusuf"
         },
         {
           "text": "Kuşluk",
-          "startMs": 22448,
-          "endMs": 22998,
+          "startMs": 22403,
+          "endMs": 22943,
           "speaker": "yusuf"
         },
         {
           "text": "Çeşmesi",
-          "startMs": 22998,
-          "endMs": 23758,
+          "startMs": 22943,
+          "endMs": 23690,
           "speaker": "yusuf"
         },
         {
           "text": "Öğle",
-          "startMs": 25534,
-          "endMs": 25871,
+          "startMs": 25441,
+          "endMs": 25772,
           "speaker": "yusuf"
         },
         {
           "text": "Gölgesi",
-          "startMs": 25900,
-          "endMs": 26616,
+          "startMs": 25800,
+          "endMs": 26503,
           "speaker": "yusuf"
         },
         {
           "text": "İkindi",
-          "startMs": 28384,
-          "endMs": 28915,
+          "startMs": 28245,
+          "endMs": 28765,
           "speaker": "yusuf"
         },
         {
           "text": "Taşı",
-          "startMs": 28915,
-          "endMs": 29391,
+          "startMs": 28765,
+          "endMs": 29231,
           "speaker": "yusuf"
         },
         {
           "text": "Akşam",
-          "startMs": 31132,
-          "endMs": 31823,
+          "startMs": 30946,
+          "endMs": 31624,
           "speaker": "yusuf"
         },
         {
           "text": "Kapısı",
-          "startMs": 31823,
-          "endMs": 32386,
+          "startMs": 31624,
+          "endMs": 32178,
           "speaker": "yusuf"
         },
         {
           "text": "Sonra",
-          "startMs": 34550,
-          "endMs": 35145,
+          "startMs": 34319,
+          "endMs": 34905,
           "speaker": "yusuf"
         },
         {
           "text": "evde",
-          "startMs": 35160,
-          "endMs": 35542,
+          "startMs": 34919,
+          "endMs": 35295,
           "speaker": "yusuf"
         },
         {
           "text": "yatsı",
-          "startMs": 35542,
-          "endMs": 36051,
+          "startMs": 35295,
+          "endMs": 35796,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "elif",
       "text": "Koşa koşa değil. Dinleye dinleye.",
-      "startMs": 37931,
-      "endMs": 43716,
+      "startMs": 37655,
+      "endMs": 43440,
+      "sentences": [
+        {
+          "text": "Koşa koşa değil.",
+          "startMs": 37655,
+          "endMs": 40116,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Dinleye dinleye.",
+          "startMs": 41016,
+          "endMs": 43360,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Koşa",
-          "startMs": 38035,
-          "endMs": 38444,
+          "startMs": 37759,
+          "endMs": 38168,
           "speaker": "elif"
         },
         {
           "text": "koşa",
-          "startMs": 38444,
-          "endMs": 38824,
+          "startMs": 38168,
+          "endMs": 38548,
           "speaker": "elif"
         },
         {
           "text": "değil",
-          "startMs": 38824,
-          "endMs": 39261,
+          "startMs": 38548,
+          "endMs": 38985,
           "speaker": "elif"
         },
         {
           "text": "Dinleye",
-          "startMs": 41395,
-          "endMs": 41931,
+          "startMs": 41119,
+          "endMs": 41655,
           "speaker": "elif"
         },
         {
           "text": "dinleye",
-          "startMs": 41931,
-          "endMs": 42494,
+          "startMs": 41655,
+          "endMs": 42218,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": "question",
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Çocuklardan biri sordu: \"Bu bir oyun mu?\" Yusuf gülümsedi:",
-      "startMs": 44266,
-      "endMs": 52722,
+      "startMs": 43990,
+      "endMs": 52446,
+      "sentences": [
+        {
+          "text": "Çocuklardan biri sordu:",
+          "startMs": 43990,
+          "endMs": 47062,
+          "kind": "narration"
+        },
+        {
+          "text": "\"Bu bir oyun mu?\" Yusuf gülümsedi:",
+          "startMs": 47662,
+          "endMs": 52366,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Çocuklardan",
-          "startMs": 44374,
-          "endMs": 45242,
+          "startMs": 44098,
+          "endMs": 44966,
           "speaker": "narrator"
         },
         {
           "text": "biri",
-          "startMs": 45242,
-          "endMs": 45507,
+          "startMs": 44966,
+          "endMs": 45231,
           "speaker": "narrator"
         },
         {
           "text": "sordu",
-          "startMs": 45507,
-          "endMs": 46065,
+          "startMs": 45231,
+          "endMs": 45789,
           "speaker": "narrator"
         },
         {
           "text": "Bu",
-          "startMs": 48046,
-          "endMs": 48193,
+          "startMs": 47770,
+          "endMs": 47917,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 48223,
-          "endMs": 48414,
+          "startMs": 47947,
+          "endMs": 48138,
           "speaker": "narrator"
         },
         {
           "text": "oyun",
-          "startMs": 48414,
-          "endMs": 48752,
+          "startMs": 48138,
+          "endMs": 48476,
           "speaker": "narrator"
         },
         {
           "text": "mu",
-          "startMs": 48752,
-          "endMs": 49002,
+          "startMs": 48476,
+          "endMs": 48726,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf",
-          "startMs": 50173,
-          "endMs": 50614,
+          "startMs": 49897,
+          "endMs": 50338,
           "speaker": "narrator"
         },
         {
           "text": "gülümsedi",
-          "startMs": 50614,
-          "endMs": 51349,
+          "startMs": 50338,
+          "endMs": 51073,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "question",
       "kind": "tag"
     },
     {
       "speaker": "yusuf",
       "text": "Oyun gibi, ama kalbin oyunu.",
-      "startMs": 53272,
-      "endMs": 58788,
+      "startMs": 52996,
+      "endMs": 58424,
+      "sentences": [
+        {
+          "text": "Oyun gibi,",
+          "startMs": 52996,
+          "endMs": 55096,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ama kalbin oyunu.",
+          "startMs": 55596,
+          "endMs": 58344,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Oyun",
-          "startMs": 53375,
-          "endMs": 53850,
+          "startMs": 53097,
+          "endMs": 53562,
           "speaker": "yusuf"
         },
         {
           "text": "gibi",
-          "startMs": 53878,
-          "endMs": 54200,
+          "startMs": 53590,
+          "endMs": 53905,
           "speaker": "yusuf"
         },
         {
           "text": "ama",
-          "startMs": 56020,
-          "endMs": 56388,
+          "startMs": 55698,
+          "endMs": 56061,
           "speaker": "yusuf"
         },
         {
           "text": "kalbin",
-          "startMs": 56543,
-          "endMs": 57010,
+          "startMs": 56213,
+          "endMs": 56673,
           "speaker": "yusuf"
         },
         {
           "text": "oyunu",
-          "startMs": 57010,
-          "endMs": 57377,
+          "startMs": 56673,
+          "endMs": 57034,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": "question",
       "kind": "dialogue"
     },
     {
       "speaker": "baba",
       "text": "Aferin size. Öğrettiğiniz şey bir yarış değil, bir merhamet.",
-      "startMs": 59338,
-      "endMs": 69902,
+      "startMs": 58974,
+      "endMs": 69538,
+      "sentences": [
+        {
+          "text": "Aferin size.",
+          "startMs": 58974,
+          "endMs": 61662,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Öğrettiğiniz şey bir yarış değil,",
+          "startMs": 62482,
+          "endMs": 66226,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bir merhamet.",
+          "startMs": 66646,
+          "endMs": 69478,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Aferin",
-          "startMs": 59446,
-          "endMs": 60255,
+          "startMs": 59082,
+          "endMs": 59891,
           "speaker": "baba"
         },
         {
           "text": "size",
-          "startMs": 60255,
-          "endMs": 60711,
+          "startMs": 59891,
+          "endMs": 60347,
           "speaker": "baba"
         },
         {
           "text": "Öğrettiğiniz",
-          "startMs": 62954,
-          "endMs": 63881,
+          "startMs": 62590,
+          "endMs": 63517,
           "speaker": "baba"
         },
         {
           "text": "şey",
-          "startMs": 63881,
-          "endMs": 64204,
+          "startMs": 63517,
+          "endMs": 63840,
           "speaker": "baba"
         },
         {
           "text": "bir",
-          "startMs": 64204,
-          "endMs": 64410,
+          "startMs": 63840,
+          "endMs": 64046,
           "speaker": "baba"
         },
         {
           "text": "yarış",
-          "startMs": 64410,
-          "endMs": 64778,
+          "startMs": 64046,
+          "endMs": 64414,
           "speaker": "baba"
         },
         {
           "text": "değil",
-          "startMs": 64778,
-          "endMs": 65204,
+          "startMs": 64414,
+          "endMs": 64840,
           "speaker": "baba"
         },
         {
           "text": "bir",
-          "startMs": 67120,
-          "endMs": 67547,
+          "startMs": 66756,
+          "endMs": 67183,
           "speaker": "baba"
         },
         {
           "text": "merhamet",
-          "startMs": 67776,
-          "endMs": 68447,
+          "startMs": 67412,
+          "endMs": 68083,
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Çocuklar yavaşladı. Bahçe de onları ödüllendirmek ister gibi mis gibi gül kokusu saldı.",
-      "startMs": 70452,
-      "endMs": 79912,
+      "startMs": 70088,
+      "endMs": 79548,
+      "sentences": [
+        {
+          "text": "Çocuklar yavaşladı.",
+          "startMs": 70088,
+          "endMs": 72800,
+          "kind": "narration"
+        },
+        {
+          "text": "Bahçe de onları ödüllendirmek ister gibi mis gibi gül kokusu saldı.",
+          "startMs": 73620,
+          "endMs": 79548,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Çocuklar",
-          "startMs": 70560,
-          "endMs": 71149,
+          "startMs": 70196,
+          "endMs": 70785,
           "speaker": "narrator"
         },
         {
           "text": "yavaşladı",
-          "startMs": 71149,
-          "endMs": 71928,
+          "startMs": 70785,
+          "endMs": 71564,
           "speaker": "narrator"
         },
         {
           "text": "Bahçe",
-          "startMs": 74092,
-          "endMs": 74519,
+          "startMs": 73728,
+          "endMs": 74155,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 74534,
-          "endMs": 74710,
+          "startMs": 74170,
+          "endMs": 74346,
           "speaker": "narrator"
         },
         {
           "text": "onları",
-          "startMs": 74739,
-          "endMs": 75181,
+          "startMs": 74375,
+          "endMs": 74817,
           "speaker": "narrator"
         },
         {
           "text": "ödüllendirmek",
-          "startMs": 75181,
-          "endMs": 76107,
+          "startMs": 74817,
+          "endMs": 75743,
           "speaker": "narrator"
         },
         {
           "text": "ister",
-          "startMs": 76122,
-          "endMs": 76563,
+          "startMs": 75758,
+          "endMs": 76199,
           "speaker": "narrator"
         },
         {
           "text": "gibi",
-          "startMs": 76563,
-          "endMs": 76813,
+          "startMs": 76199,
+          "endMs": 76449,
           "speaker": "narrator"
         },
         {
           "text": "mis",
-          "startMs": 76813,
-          "endMs": 77063,
+          "startMs": 76449,
+          "endMs": 76699,
           "speaker": "narrator"
         },
         {
           "text": "gibi",
-          "startMs": 77063,
-          "endMs": 77283,
+          "startMs": 76699,
+          "endMs": 76919,
           "speaker": "narrator"
         },
         {
           "text": "gül",
-          "startMs": 77284,
-          "endMs": 77504,
+          "startMs": 76920,
+          "endMs": 77140,
           "speaker": "narrator"
         },
         {
           "text": "kokusu",
-          "startMs": 77504,
-          "endMs": 77916,
+          "startMs": 77140,
+          "endMs": 77552,
           "speaker": "narrator"
         },
         {
           "text": "saldı",
-          "startMs": 77916,
-          "endMs": 78475,
+          "startMs": 77552,
+          "endMs": 78111,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Pencerenin önüne gidince kavanoz boş kaldı. Nisan boşluğa bakınca taşın yerini düşündü.",
       "startMs": 0,
       "endMs": 10108,
+      "sentences": [
+        {
+          "text": "Pencerenin önüne gidince kavanoz boş kaldı.",
+          "startMs": 0,
+          "endMs": 4584,
+          "kind": "narration"
+        },
+        {
+          "text": "Nisan boşluğa bakınca taşın yerini düşündü.",
+          "startMs": 5404,
+          "endMs": 10108,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Pencerenin",
@@ -85,6 +101,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -93,6 +116,14 @@
       "text": "Taşı yine koyacağım.",
       "startMs": 10658,
       "endMs": 13436,
+      "sentences": [
+        {
+          "text": "Taşı yine koyacağım.",
+          "startMs": 10658,
+          "endMs": 13436,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Taşı",
@@ -113,6 +144,14 @@
           "speaker": "nisan"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-7%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

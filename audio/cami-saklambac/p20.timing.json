@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,14 @@
       "text": "Elif'in yanında oturan Yusuf eğilip kardeşinin kulağına fısıldamış.",
       "startMs": 0,
       "endMs": 5952,
+      "sentences": [
+        {
+          "text": "Elif'in yanında oturan Yusuf eğilip kardeşinin kulağına fısıldamış.",
+          "startMs": 0,
+          "endMs": 5952,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif'in",
@@ -61,6 +71,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -69,6 +86,20 @@
       "text": "Korkmuyor musun, burası çok büyük?",
       "startMs": 6502,
       "endMs": 12079,
+      "sentences": [
+        {
+          "text": "Korkmuyor musun,",
+          "startMs": 6502,
+          "endMs": 8911,
+          "kind": "dialogue"
+        },
+        {
+          "text": "burası çok büyük?",
+          "startMs": 9331,
+          "endMs": 11999,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Korkmuyor",
@@ -101,6 +132,14 @@
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -109,6 +148,20 @@
       "text": "Burada korku yok. Burada yer var.",
       "startMs": 12629,
       "endMs": 18433,
+      "sentences": [
+        {
+          "text": "Burada korku yok.",
+          "startMs": 12629,
+          "endMs": 15220,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Burada yer var.",
+          "startMs": 16040,
+          "endMs": 18433,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Burada",
@@ -147,6 +200,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -155,6 +216,14 @@
       "text": "Ömer de usulca katılmış:",
       "startMs": 18983,
       "endMs": 22631,
+      "sentences": [
+        {
+          "text": "Ömer de usulca katılmış:",
+          "startMs": 18983,
+          "endMs": 22631,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ömer",
@@ -181,6 +250,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -189,6 +265,20 @@
       "text": "Oyun yerinden farklı. Ama ikisini de seviyorum.",
       "startMs": 23181,
       "endMs": 30232,
+      "sentences": [
+        {
+          "text": "Oyun yerinden farklı.",
+          "startMs": 23181,
+          "endMs": 26211,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ama ikisini de seviyorum.",
+          "startMs": 27031,
+          "endMs": 30232,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Oyun",
@@ -233,6 +323,14 @@
           "speaker": "omer"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 14.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -241,6 +339,26 @@
       "text": "Elif başını sallamış. Kalbinde hâlâ ezanın yankısı varmış. Sanki bahçedeki ağaçlar da dinleyip yapraklarıyla.",
       "startMs": 30782,
       "endMs": 44974,
+      "sentences": [
+        {
+          "text": "Elif başını sallamış.",
+          "startMs": 30782,
+          "endMs": 33998,
+          "kind": "narration"
+        },
+        {
+          "text": "Kalbinde hâlâ ezanın yankısı varmış.",
+          "startMs": 34818,
+          "endMs": 39210,
+          "kind": "narration"
+        },
+        {
+          "text": "Sanki bahçedeki ağaçlar da dinleyip yapraklarıyla.",
+          "startMs": 40030,
+          "endMs": 44974,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -327,6 +445,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -335,6 +460,14 @@
       "text": "âmin.",
       "startMs": 45524,
       "endMs": 47353,
+      "sentences": [
+        {
+          "text": "âmin.",
+          "startMs": 45524,
+          "endMs": 47353,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "âmin",
@@ -343,6 +476,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -351,6 +492,14 @@
       "text": "Demiş.",
       "startMs": 47903,
       "endMs": 49919,
+      "sentences": [
+        {
+          "text": "Demiş.",
+          "startMs": 47903,
+          "endMs": 49919,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Demiş",
@@ -359,6 +508,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

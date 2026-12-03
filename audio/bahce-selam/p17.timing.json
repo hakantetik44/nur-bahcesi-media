@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,50 @@
       "text": "Rüzgâr güçlenmiş, incir yaprakları gürültüyle dönmüş, toz bahçe yolunda kısa bir çizgi çekmiş. Bahçe kapısı kanadını biraz daha açmış, menteşe kalın bir ses vermiş. Alya irkilmiş, Aras da ayağa kalkmış.",
       "startMs": 0,
       "endMs": 29192,
+      "sentences": [
+        {
+          "text": "Rüzgâr güçlenmiş,",
+          "startMs": 0,
+          "endMs": 3072,
+          "kind": "narration"
+        },
+        {
+          "text": "incir yaprakları gürültüyle dönmüş,",
+          "startMs": 3492,
+          "endMs": 7620,
+          "kind": "narration"
+        },
+        {
+          "text": "toz bahçe yolunda kısa bir çizgi çekmiş.",
+          "startMs": 8040,
+          "endMs": 12432,
+          "kind": "narration"
+        },
+        {
+          "text": "Bahçe kapısı kanadını biraz daha açmış,",
+          "startMs": 13252,
+          "endMs": 17788,
+          "kind": "narration"
+        },
+        {
+          "text": "menteşe kalın bir ses vermiş.",
+          "startMs": 18208,
+          "endMs": 21952,
+          "kind": "narration"
+        },
+        {
+          "text": "Alya irkilmiş,",
+          "startMs": 22772,
+          "endMs": 25532,
+          "kind": "narration"
+        },
+        {
+          "text": "Aras da ayağa kalkmış.",
+          "startMs": 25952,
+          "endMs": 29192,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Rüzgâr",
@@ -193,6 +239,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -200,7 +253,15 @@
       "speaker": "alya",
       "text": "Kapı!",
       "startMs": 29742,
-      "endMs": 31582,
+      "endMs": 31580,
+      "sentences": [
+        {
+          "text": "Kapı!",
+          "startMs": 29742,
+          "endMs": 31580,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kapı",
@@ -209,166 +270,207 @@
           "speaker": "alya"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "İçeride evin kapısı da aralık kalmış, rüzgâr oradan da geçmek istemiş gibi eşiğin süpürgesini oynatmış. Alya bahçe yoluna bir adım atmış, Aras evin eşiğine bakmış.",
-      "startMs": 32132,
-      "endMs": 51672,
+      "startMs": 32130,
+      "endMs": 51670,
+      "sentences": [
+        {
+          "text": "İçeride evin kapısı da aralık kalmış,",
+          "startMs": 32130,
+          "endMs": 36378,
+          "kind": "narration"
+        },
+        {
+          "text": "rüzgâr oradan da geçmek istemiş gibi eşiğin süpürgesini oynatmış.",
+          "startMs": 36798,
+          "endMs": 42942,
+          "kind": "narration"
+        },
+        {
+          "text": "Alya bahçe yoluna bir adım atmış,",
+          "startMs": 43762,
+          "endMs": 47698,
+          "kind": "narration"
+        },
+        {
+          "text": "Aras evin eşiğine bakmış.",
+          "startMs": 48118,
+          "endMs": 51670,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İçeride",
-          "startMs": 32240,
-          "endMs": 33020,
+          "startMs": 32238,
+          "endMs": 33018,
           "speaker": "narrator"
         },
         {
           "text": "evin",
-          "startMs": 33020,
-          "endMs": 33299,
+          "startMs": 33018,
+          "endMs": 33297,
           "speaker": "narrator"
         },
         {
           "text": "kapısı",
-          "startMs": 33299,
-          "endMs": 33799,
+          "startMs": 33297,
+          "endMs": 33797,
           "speaker": "narrator"
         },
         {
           "text": "da",
-          "startMs": 33799,
-          "endMs": 33931,
+          "startMs": 33797,
+          "endMs": 33929,
           "speaker": "narrator"
         },
         {
           "text": "aralık",
-          "startMs": 33932,
-          "endMs": 34358,
+          "startMs": 33930,
+          "endMs": 34356,
           "speaker": "narrator"
         },
         {
           "text": "kalmış",
-          "startMs": 34373,
-          "endMs": 34961,
+          "startMs": 34371,
+          "endMs": 34959,
           "speaker": "narrator"
         },
         {
           "text": "rüzgâr",
-          "startMs": 36908,
-          "endMs": 37688,
+          "startMs": 36906,
+          "endMs": 37686,
           "speaker": "narrator"
         },
         {
           "text": "oradan",
-          "startMs": 37688,
-          "endMs": 38202,
+          "startMs": 37686,
+          "endMs": 38200,
           "speaker": "narrator"
         },
         {
           "text": "da",
-          "startMs": 38202,
-          "endMs": 38349,
+          "startMs": 38200,
+          "endMs": 38347,
           "speaker": "narrator"
         },
         {
           "text": "geçmek",
-          "startMs": 38350,
-          "endMs": 38850,
+          "startMs": 38348,
+          "endMs": 38848,
           "speaker": "narrator"
         },
         {
           "text": "istemiş",
-          "startMs": 38850,
-          "endMs": 39408,
+          "startMs": 38848,
+          "endMs": 39406,
           "speaker": "narrator"
         },
         {
           "text": "gibi",
-          "startMs": 39408,
-          "endMs": 39614,
+          "startMs": 39406,
+          "endMs": 39612,
           "speaker": "narrator"
         },
         {
           "text": "eşiğin",
-          "startMs": 39614,
-          "endMs": 40041,
+          "startMs": 39612,
+          "endMs": 40039,
           "speaker": "narrator"
         },
         {
           "text": "süpürgesini",
-          "startMs": 40041,
-          "endMs": 40835,
+          "startMs": 40039,
+          "endMs": 40833,
           "speaker": "narrator"
         },
         {
           "text": "oynatmış",
-          "startMs": 40835,
-          "endMs": 41585,
+          "startMs": 40833,
+          "endMs": 41583,
           "speaker": "narrator"
         },
         {
           "text": "Alya",
-          "startMs": 43872,
-          "endMs": 44328,
+          "startMs": 43870,
+          "endMs": 44326,
           "speaker": "narrator"
         },
         {
           "text": "bahçe",
-          "startMs": 44461,
-          "endMs": 44916,
+          "startMs": 44459,
+          "endMs": 44914,
           "speaker": "narrator"
         },
         {
           "text": "yoluna",
-          "startMs": 44916,
-          "endMs": 45313,
+          "startMs": 44914,
+          "endMs": 45311,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 45314,
-          "endMs": 45505,
+          "startMs": 45312,
+          "endMs": 45503,
           "speaker": "narrator"
         },
         {
           "text": "adım",
-          "startMs": 45505,
-          "endMs": 45799,
+          "startMs": 45503,
+          "endMs": 45797,
           "speaker": "narrator"
         },
         {
           "text": "atmış",
-          "startMs": 45799,
-          "endMs": 46313,
+          "startMs": 45797,
+          "endMs": 46311,
           "speaker": "narrator"
         },
         {
           "text": "Aras",
-          "startMs": 48228,
-          "endMs": 48919,
+          "startMs": 48226,
+          "endMs": 48917,
           "speaker": "narrator"
         },
         {
           "text": "evin",
-          "startMs": 48949,
-          "endMs": 49243,
+          "startMs": 48947,
+          "endMs": 49241,
           "speaker": "narrator"
         },
         {
           "text": "eşiğine",
-          "startMs": 49243,
-          "endMs": 49669,
+          "startMs": 49241,
+          "endMs": 49667,
           "speaker": "narrator"
         },
         {
           "text": "bakmış",
-          "startMs": 49670,
-          "endMs": 50302,
+          "startMs": 49668,
+          "endMs": 50300,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

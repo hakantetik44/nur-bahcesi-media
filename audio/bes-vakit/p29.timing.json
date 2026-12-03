@@ -1,9 +1,11 @@
 {
   "pageNumber": 29,
-  "durationMs": 72120,
+  "durationMs": 72048,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Yusuf iyileşince her gün okuldan dönüşte İkindi Taşı'na uğramayı alışkanlık edindi. Bazen orada iki rekât namaz kıldı, bazen sadece oturup birkaç kez tekbir getirdi ve gün batımını seyretti.",
       "startMs": 0,
       "endMs": 18304,
+      "sentences": [
+        {
+          "text": "Yusuf iyileşince her gün okuldan dönüşte İkindi Taşı'na uğramayı alışkanlık edindi.",
+          "startMs": 0,
+          "endMs": 6768,
+          "kind": "narration"
+        },
+        {
+          "text": "Bazen orada iki rekât namaz kıldı,",
+          "startMs": 7588,
+          "endMs": 11476,
+          "kind": "narration"
+        },
+        {
+          "text": "bazen sadece oturup birkaç kez tekbir getirdi ve gün batımını seyretti.",
+          "startMs": 11896,
+          "endMs": 18304,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
@@ -181,6 +203,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -189,6 +218,32 @@
       "text": "Bir öğleden sonra taşa yaklaşırken bir baston gölgesi gördü: dedesi bastonuna yaslanmış, yosunlu taşa bakıyordu. Yusuf'un içi sevinçle doldu.",
       "startMs": 18544,
       "endMs": 35520,
+      "sentences": [
+        {
+          "text": "Bir öğleden sonra taşa yaklaşırken bir baston gölgesi gördü:",
+          "startMs": 18544,
+          "endMs": 24160,
+          "kind": "narration"
+        },
+        {
+          "text": "dedesi bastonuna yaslanmış,",
+          "startMs": 24680,
+          "endMs": 27968,
+          "kind": "narration"
+        },
+        {
+          "text": "yosunlu taşa bakıyordu.",
+          "startMs": 28388,
+          "endMs": 31460,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf'un içi sevinçle doldu.",
+          "startMs": 32280,
+          "endMs": 35520,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -305,6 +360,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -313,6 +375,26 @@
       "text": "Ben de çocukken bu taşa gelirdim. Bahçe değişti, ağaçlar büyüdü ama taş hep aynı yerde.",
       "startMs": 36070,
       "endMs": 48614,
+      "sentences": [
+        {
+          "text": "Ben de çocukken bu taşa gelirdim.",
+          "startMs": 36070,
+          "endMs": 40150,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bahçe değişti,",
+          "startMs": 40970,
+          "endMs": 43682,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ağaçlar büyüdü ama taş hep aynı yerde.",
+          "startMs": 44102,
+          "endMs": 48614,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ben",
@@ -405,6 +487,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -412,145 +501,200 @@
       "speaker": "yusuf",
       "text": "Dede, senin sabrından biraz ödünç alabilir miyim?",
       "startMs": 49164,
-      "endMs": 55822,
+      "endMs": 55757,
+      "sentences": [
+        {
+          "text": "Dede,",
+          "startMs": 49164,
+          "endMs": 50950,
+          "kind": "dialogue"
+        },
+        {
+          "text": "senin sabrından biraz ödünç alabilir miyim?",
+          "startMs": 51370,
+          "endMs": 55677,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Dede",
-          "startMs": 49268,
-          "endMs": 49780,
+          "startMs": 49267,
+          "endMs": 49773,
           "speaker": "yusuf"
         },
         {
           "text": "senin",
-          "startMs": 51496,
-          "endMs": 52013,
+          "startMs": 51474,
+          "endMs": 51986,
           "speaker": "yusuf"
         },
         {
           "text": "sabrından",
-          "startMs": 52013,
-          "endMs": 52758,
+          "startMs": 51986,
+          "endMs": 52723,
           "speaker": "yusuf"
         },
         {
           "text": "biraz",
-          "startMs": 52801,
-          "endMs": 53202,
+          "startMs": 52766,
+          "endMs": 53163,
           "speaker": "yusuf"
         },
         {
           "text": "ödünç",
-          "startMs": 53231,
-          "endMs": 53575,
+          "startMs": 53192,
+          "endMs": 53532,
           "speaker": "yusuf"
         },
         {
           "text": "alabilir",
-          "startMs": 53575,
-          "endMs": 54033,
+          "startMs": 53532,
+          "endMs": 53986,
           "speaker": "yusuf"
         },
         {
           "text": "miyim",
-          "startMs": 54033,
-          "endMs": 54450,
+          "startMs": 53986,
+          "endMs": 54398,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "dede",
       "text": "Sabır benim değil ki ödünç vereyim, evladım. Allah'ın kapısından istenir. O kapı hep açıktır.",
-      "startMs": 56372,
-      "endMs": 72064,
+      "startMs": 56307,
+      "endMs": 71999,
+      "sentences": [
+        {
+          "text": "Sabır benim değil ki ödünç vereyim,",
+          "startMs": 56307,
+          "endMs": 60531,
+          "kind": "dialogue"
+        },
+        {
+          "text": "evladım.",
+          "startMs": 61011,
+          "endMs": 63387,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Allah'ın kapısından istenir.",
+          "startMs": 64207,
+          "endMs": 67927,
+          "kind": "dialogue"
+        },
+        {
+          "text": "O kapı hep açıktır.",
+          "startMs": 68807,
+          "endMs": 71999,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Sabır",
-          "startMs": 56486,
-          "endMs": 57062,
+          "startMs": 56421,
+          "endMs": 56997,
           "speaker": "dede"
         },
         {
           "text": "benim",
-          "startMs": 57063,
-          "endMs": 57479,
+          "startMs": 56998,
+          "endMs": 57414,
           "speaker": "dede"
         },
         {
           "text": "değil",
-          "startMs": 57495,
-          "endMs": 57880,
+          "startMs": 57430,
+          "endMs": 57815,
           "speaker": "dede"
         },
         {
           "text": "ki",
-          "startMs": 57880,
-          "endMs": 58072,
+          "startMs": 57815,
+          "endMs": 58007,
           "speaker": "dede"
         },
         {
           "text": "ödünç",
-          "startMs": 58072,
-          "endMs": 58521,
+          "startMs": 58007,
+          "endMs": 58456,
           "speaker": "dede"
         },
         {
           "text": "vereyim",
-          "startMs": 58537,
-          "endMs": 59114,
+          "startMs": 58472,
+          "endMs": 59049,
           "speaker": "dede"
         },
         {
           "text": "evladım",
-          "startMs": 61186,
-          "endMs": 62116,
+          "startMs": 61121,
+          "endMs": 62051,
           "speaker": "dede"
         },
         {
           "text": "Allah'ın",
-          "startMs": 64386,
-          "endMs": 65139,
+          "startMs": 64321,
+          "endMs": 65074,
           "speaker": "dede"
         },
         {
           "text": "kapısından",
-          "startMs": 65155,
-          "endMs": 65908,
+          "startMs": 65090,
+          "endMs": 65843,
           "speaker": "dede"
         },
         {
           "text": "istenir",
-          "startMs": 65908,
-          "endMs": 66501,
+          "startMs": 65843,
+          "endMs": 66436,
           "speaker": "dede"
         },
         {
           "text": "O",
-          "startMs": 68982,
-          "endMs": 69074,
+          "startMs": 68917,
+          "endMs": 69009,
           "speaker": "dede"
         },
         {
           "text": "kapı",
-          "startMs": 69333,
-          "endMs": 69729,
+          "startMs": 69268,
+          "endMs": 69664,
           "speaker": "dede"
         },
         {
           "text": "hep",
-          "startMs": 69729,
-          "endMs": 70004,
+          "startMs": 69664,
+          "endMs": 69939,
           "speaker": "dede"
         },
         {
           "text": "açıktır",
-          "startMs": 70004,
-          "endMs": 70644,
+          "startMs": 69939,
+          "endMs": 70579,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     }

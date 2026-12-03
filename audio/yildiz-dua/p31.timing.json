@@ -1,9 +1,11 @@
 {
   "pageNumber": 31,
-  "durationMs": 57840,
+  "durationMs": 57600,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Tam o sırada yerdeki yorganın içinden uykulu bir ses gelmiş. Yusuf uyanmış, kardeşinin mırıldandığını duymuş.",
       "startMs": 0,
       "endMs": 13432,
+      "sentences": [
+        {
+          "text": "Tam o sırada yerdeki yorganın içinden uykulu bir ses gelmiş.",
+          "startMs": 0,
+          "endMs": 5760,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf uyanmış,",
+          "startMs": 6580,
+          "endMs": 9268,
+          "kind": "narration"
+        },
+        {
+          "text": "kardeşinin mırıldandığını duymuş.",
+          "startMs": 9688,
+          "endMs": 13432,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Tam",
@@ -103,6 +125,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -110,279 +139,383 @@
       "speaker": "yusuf",
       "text": "Ahyânâ… ba'de mâ… dur, ben de unuttum!",
       "startMs": 13982,
-      "endMs": 25679,
+      "endMs": 25515,
+      "sentences": [
+        {
+          "text": "Ahyânâ…",
+          "startMs": 13982,
+          "endMs": 16052,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ba'de mâ…",
+          "startMs": 17352,
+          "endMs": 19353,
+          "kind": "dialogue"
+        },
+        {
+          "text": "dur,",
+          "startMs": 20653,
+          "endMs": 22451,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ben de unuttum!",
+          "startMs": 22871,
+          "endMs": 25515,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ahyânâ",
-          "startMs": 14084,
-          "endMs": 14879,
+          "startMs": 14082,
+          "endMs": 14860,
           "speaker": "yusuf"
         },
         {
           "text": "ba'de",
-          "startMs": 17499,
-          "endMs": 18043,
+          "startMs": 17452,
+          "endMs": 17984,
           "speaker": "yusuf"
         },
         {
           "text": "mâ",
-          "startMs": 18057,
-          "endMs": 18336,
+          "startMs": 17998,
+          "endMs": 18270,
           "speaker": "yusuf"
         },
         {
           "text": "dur",
-          "startMs": 20848,
-          "endMs": 21236,
+          "startMs": 20757,
+          "endMs": 21138,
           "speaker": "yusuf"
         },
         {
           "text": "ben",
-          "startMs": 23093,
-          "endMs": 23516,
+          "startMs": 22973,
+          "endMs": 23388,
           "speaker": "yusuf"
         },
         {
           "text": "de",
-          "startMs": 23657,
-          "endMs": 23742,
+          "startMs": 23527,
+          "endMs": 23610,
           "speaker": "yusuf"
         },
         {
           "text": "unuttum",
-          "startMs": 23784,
-          "endMs": 24418,
+          "startMs": 23652,
+          "endMs": 24275,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "İkisi birbirine bakıp gülmeye başlamışlar. Gülerken Elif'in gözündeki yaşlar da kurumuş. Yusuf saçları dimdik, yüzünde yastık izleriyle öyle komik görünüyormuş ki Elif gülmekten yatağa yığılmış.",
-      "startMs": 26229,
-      "endMs": 47753,
+      "startMs": 26065,
+      "endMs": 47589,
+      "sentences": [
+        {
+          "text": "İkisi birbirine bakıp gülmeye başlamışlar.",
+          "startMs": 26065,
+          "endMs": 30505,
+          "kind": "narration"
+        },
+        {
+          "text": "Gülerken Elif'in gözündeki yaşlar da kurumuş.",
+          "startMs": 31325,
+          "endMs": 36101,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf saçları dimdik,",
+          "startMs": 36921,
+          "endMs": 40113,
+          "kind": "narration"
+        },
+        {
+          "text": "yüzünde yastık izleriyle öyle komik görünüyormuş ki Elif gülmekten yatağa yığılmış.",
+          "startMs": 40533,
+          "endMs": 47589,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İkisi",
-          "startMs": 26337,
-          "endMs": 26926,
+          "startMs": 26173,
+          "endMs": 26762,
           "speaker": "narrator"
         },
         {
           "text": "birbirine",
-          "startMs": 26926,
-          "endMs": 27543,
+          "startMs": 26762,
+          "endMs": 27379,
           "speaker": "narrator"
         },
         {
           "text": "bakıp",
-          "startMs": 27543,
-          "endMs": 27940,
+          "startMs": 27379,
+          "endMs": 27776,
           "speaker": "narrator"
         },
         {
           "text": "gülmeye",
-          "startMs": 27999,
-          "endMs": 28426,
+          "startMs": 27835,
+          "endMs": 28262,
           "speaker": "narrator"
         },
         {
           "text": "başlamışlar",
-          "startMs": 28426,
-          "endMs": 29323,
+          "startMs": 28262,
+          "endMs": 29159,
           "speaker": "narrator"
         },
         {
           "text": "Gülerken",
-          "startMs": 31597,
-          "endMs": 32568,
+          "startMs": 31433,
+          "endMs": 32404,
           "speaker": "narrator"
         },
         {
           "text": "Elif'in",
-          "startMs": 32568,
-          "endMs": 32950,
+          "startMs": 32404,
+          "endMs": 32786,
           "speaker": "narrator"
         },
         {
           "text": "gözündeki",
-          "startMs": 32980,
-          "endMs": 33671,
+          "startMs": 32816,
+          "endMs": 33507,
           "speaker": "narrator"
         },
         {
           "text": "yaşlar",
-          "startMs": 33671,
-          "endMs": 34156,
+          "startMs": 33507,
+          "endMs": 33992,
           "speaker": "narrator"
         },
         {
           "text": "da",
-          "startMs": 34156,
-          "endMs": 34259,
+          "startMs": 33992,
+          "endMs": 34095,
           "speaker": "narrator"
         },
         {
           "text": "kurumuş",
-          "startMs": 34259,
-          "endMs": 34833,
+          "startMs": 34095,
+          "endMs": 34669,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf",
-          "startMs": 37193,
-          "endMs": 37767,
+          "startMs": 37029,
+          "endMs": 37603,
           "speaker": "narrator"
         },
         {
           "text": "saçları",
-          "startMs": 37767,
-          "endMs": 38370,
+          "startMs": 37603,
+          "endMs": 38206,
           "speaker": "narrator"
         },
         {
           "text": "dimdik",
-          "startMs": 38370,
-          "endMs": 38884,
+          "startMs": 38206,
+          "endMs": 38720,
           "speaker": "narrator"
         },
         {
           "text": "yüzünde",
-          "startMs": 40805,
-          "endMs": 41555,
+          "startMs": 40641,
+          "endMs": 41391,
           "speaker": "narrator"
         },
         {
           "text": "yastık",
-          "startMs": 41555,
-          "endMs": 41996,
+          "startMs": 41391,
+          "endMs": 41832,
           "speaker": "narrator"
         },
         {
           "text": "izleriyle",
-          "startMs": 41997,
-          "endMs": 42629,
+          "startMs": 41833,
+          "endMs": 42465,
           "speaker": "narrator"
         },
         {
           "text": "öyle",
-          "startMs": 42644,
-          "endMs": 43011,
+          "startMs": 42480,
+          "endMs": 42847,
           "speaker": "narrator"
         },
         {
           "text": "komik",
-          "startMs": 43011,
-          "endMs": 43394,
+          "startMs": 42847,
+          "endMs": 43230,
           "speaker": "narrator"
         },
         {
           "text": "görünüyormuş",
-          "startMs": 43394,
-          "endMs": 44232,
+          "startMs": 43230,
+          "endMs": 44068,
           "speaker": "narrator"
         },
         {
           "text": "ki",
-          "startMs": 44232,
-          "endMs": 44379,
+          "startMs": 44068,
+          "endMs": 44215,
           "speaker": "narrator"
         },
         {
           "text": "Elif",
-          "startMs": 44379,
-          "endMs": 44702,
+          "startMs": 44215,
+          "endMs": 44538,
           "speaker": "narrator"
         },
         {
           "text": "gülmekten",
-          "startMs": 44702,
-          "endMs": 45394,
+          "startMs": 44538,
+          "endMs": 45230,
           "speaker": "narrator"
         },
         {
           "text": "yatağa",
-          "startMs": 45394,
-          "endMs": 45820,
+          "startMs": 45230,
+          "endMs": 45656,
           "speaker": "narrator"
         },
         {
           "text": "yığılmış",
-          "startMs": 45820,
-          "endMs": 46364,
+          "startMs": 45656,
+          "endMs": 46200,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Sonunda Yusuf demiş:",
-      "startMs": 47993,
-      "endMs": 51017,
+      "startMs": 47829,
+      "endMs": 50853,
+      "sentences": [
+        {
+          "text": "Sonunda Yusuf demiş:",
+          "startMs": 47829,
+          "endMs": 50853,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Sonunda",
-          "startMs": 48101,
-          "endMs": 48719,
+          "startMs": 47937,
+          "endMs": 48555,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf",
-          "startMs": 48719,
-          "endMs": 49131,
+          "startMs": 48555,
+          "endMs": 48967,
           "speaker": "narrator"
         },
         {
           "text": "demiş",
-          "startMs": 49131,
-          "endMs": 49631,
+          "startMs": 48967,
+          "endMs": 49467,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "yusuf",
       "text": "Annemi çağıralım. O hepsini bilir!",
-      "startMs": 51567,
-      "endMs": 57788,
+      "startMs": 51403,
+      "endMs": 57535,
+      "sentences": [
+        {
+          "text": "Annemi çağıralım.",
+          "startMs": 51403,
+          "endMs": 54071,
+          "kind": "dialogue"
+        },
+        {
+          "text": "O hepsini bilir!",
+          "startMs": 54891,
+          "endMs": 57535,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Annemi",
-          "startMs": 51670,
-          "endMs": 52319,
+          "startMs": 51505,
+          "endMs": 52143,
           "speaker": "yusuf"
         },
         {
           "text": "çağıralım",
-          "startMs": 52319,
-          "endMs": 53023,
+          "startMs": 52143,
+          "endMs": 52835,
           "speaker": "yusuf"
         },
         {
           "text": "O",
-          "startMs": 55202,
-          "endMs": 55315,
+          "startMs": 54993,
+          "endMs": 55104,
           "speaker": "yusuf"
         },
         {
           "text": "hepsini",
-          "startMs": 55555,
-          "endMs": 56118,
+          "startMs": 55339,
+          "endMs": 55893,
           "speaker": "yusuf"
         },
         {
           "text": "bilir",
-          "startMs": 56118,
-          "endMs": 56527,
+          "startMs": 55893,
+          "endMs": 56295,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

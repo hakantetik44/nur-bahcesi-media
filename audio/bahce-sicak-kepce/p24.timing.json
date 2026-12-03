@@ -1,9 +1,11 @@
 {
   "pageNumber": 24,
-  "durationMs": 13584,
+  "durationMs": 13656,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Ada kepçeyi kaldırırken Yelda kasesini yaklaştırdı. İlk damla yine görünse de masa bu kez hazırdı.",
       "startMs": 0,
       "endMs": 10852,
+      "sentences": [
+        {
+          "text": "Ada kepçeyi kaldırırken Yelda kasesini yaklaştırdı.",
+          "startMs": 0,
+          "endMs": 5304,
+          "kind": "narration"
+        },
+        {
+          "text": "İlk damla yine görünse de masa bu kez hazırdı.",
+          "startMs": 6124,
+          "endMs": 10852,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ada",
@@ -103,6 +119,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -110,21 +133,37 @@
       "speaker": "ada",
       "text": "Bez burada.",
       "startMs": 11402,
-      "endMs": 13527,
+      "endMs": 13586,
+      "sentences": [
+        {
+          "text": "Bez burada.",
+          "startMs": 11402,
+          "endMs": 13586,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bez",
-          "startMs": 11505,
-          "endMs": 11841,
+          "startMs": 11508,
+          "endMs": 11853,
           "speaker": "ada"
         },
         {
           "text": "burada",
-          "startMs": 11841,
-          "endMs": 12359,
+          "startMs": 11853,
+          "endMs": 12385,
           "speaker": "ada"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

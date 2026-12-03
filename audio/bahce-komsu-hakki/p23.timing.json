@@ -1,9 +1,11 @@
 {
   "pageNumber": 23,
-  "durationMs": 56928,
+  "durationMs": 56880,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,50 @@
       "text": "Oyun bahçenin tam ortasında kalmış, gül dibine ve duvara eşit uzaklıkta. Selin topu oraya bırakmış. Eren orada tutmuş, atışları alçak kalmış. Top toprakta kalmış, taşlardan uzakta.",
       "startMs": 0,
       "endMs": 28032,
+      "sentences": [
+        {
+          "text": "Oyun bahçenin tam ortasında kalmış,",
+          "startMs": 0,
+          "endMs": 4200,
+          "kind": "narration"
+        },
+        {
+          "text": "gül dibine ve duvara eşit uzaklıkta.",
+          "startMs": 4620,
+          "endMs": 8772,
+          "kind": "narration"
+        },
+        {
+          "text": "Selin topu oraya bırakmış.",
+          "startMs": 9592,
+          "endMs": 12976,
+          "kind": "narration"
+        },
+        {
+          "text": "Eren orada tutmuş,",
+          "startMs": 13796,
+          "endMs": 16868,
+          "kind": "narration"
+        },
+        {
+          "text": "atışları alçak kalmış.",
+          "startMs": 17288,
+          "endMs": 20648,
+          "kind": "narration"
+        },
+        {
+          "text": "Top toprakta kalmış,",
+          "startMs": 21468,
+          "endMs": 24612,
+          "kind": "narration"
+        },
+        {
+          "text": "taşlardan uzakta.",
+          "startMs": 25032,
+          "endMs": 28032,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Oyun",
@@ -169,6 +215,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -177,6 +230,20 @@
       "text": "Bu sefer burada, Abiciğim.",
       "startMs": 28582,
       "endMs": 33423,
+      "sentences": [
+        {
+          "text": "Bu sefer burada,",
+          "startMs": 28582,
+          "endMs": 31044,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Abiciğim.",
+          "startMs": 31464,
+          "endMs": 33423,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
@@ -203,6 +270,14 @@
           "speaker": "selin"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -210,163 +285,212 @@
       "speaker": "eren",
       "text": "Burada iyi.",
       "startMs": 33973,
-      "endMs": 36263,
+      "endMs": 36211,
+      "sentences": [
+        {
+          "text": "Burada iyi.",
+          "startMs": 33973,
+          "endMs": 36211,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Burada",
-          "startMs": 34076,
-          "endMs": 34693,
+          "startMs": 34074,
+          "endMs": 34677,
           "speaker": "eren"
         },
         {
           "text": "iyi",
-          "startMs": 34693,
-          "endMs": 35030,
+          "startMs": 34677,
+          "endMs": 35006,
           "speaker": "eren"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-3%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 14.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "İkindi güneşi duvarın taşlarını ısıtmış, asmanın yaprağı gölge düşürmüş. Selin topu yakalayınca top elinde sıcacık gelmiş. Yalnızca kendi bahçelerinin top sesi duyulmuş.",
-      "startMs": 36813,
-      "endMs": 56873,
+      "startMs": 36761,
+      "endMs": 56821,
+      "sentences": [
+        {
+          "text": "İkindi güneşi duvarın taşlarını ısıtmış,",
+          "startMs": 36761,
+          "endMs": 41009,
+          "kind": "narration"
+        },
+        {
+          "text": "asmanın yaprağı gölge düşürmüş.",
+          "startMs": 41429,
+          "endMs": 45365,
+          "kind": "narration"
+        },
+        {
+          "text": "Selin topu yakalayınca top elinde sıcacık gelmiş.",
+          "startMs": 46185,
+          "endMs": 51009,
+          "kind": "narration"
+        },
+        {
+          "text": "Yalnızca kendi bahçelerinin top sesi duyulmuş.",
+          "startMs": 51829,
+          "endMs": 56821,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İkindi",
-          "startMs": 36921,
-          "endMs": 37524,
+          "startMs": 36869,
+          "endMs": 37472,
           "speaker": "narrator"
         },
         {
           "text": "güneşi",
-          "startMs": 37524,
-          "endMs": 37951,
+          "startMs": 37472,
+          "endMs": 37899,
           "speaker": "narrator"
         },
         {
           "text": "duvarın",
-          "startMs": 37951,
-          "endMs": 38392,
+          "startMs": 37899,
+          "endMs": 38340,
           "speaker": "narrator"
         },
         {
           "text": "taşlarını",
-          "startMs": 38392,
-          "endMs": 39024,
+          "startMs": 38340,
+          "endMs": 38972,
           "speaker": "narrator"
         },
         {
           "text": "ısıtmış",
-          "startMs": 39024,
-          "endMs": 39686,
+          "startMs": 38972,
+          "endMs": 39634,
           "speaker": "narrator"
         },
         {
           "text": "asmanın",
-          "startMs": 41589,
-          "endMs": 42369,
+          "startMs": 41537,
+          "endMs": 42317,
           "speaker": "narrator"
         },
         {
           "text": "yaprağı",
-          "startMs": 42369,
-          "endMs": 42898,
+          "startMs": 42317,
+          "endMs": 42846,
           "speaker": "narrator"
         },
         {
           "text": "gölge",
-          "startMs": 42898,
-          "endMs": 43325,
+          "startMs": 42846,
+          "endMs": 43273,
           "speaker": "narrator"
         },
         {
           "text": "düşürmüş",
-          "startMs": 43325,
-          "endMs": 44045,
+          "startMs": 43273,
+          "endMs": 43993,
           "speaker": "narrator"
         },
         {
           "text": "Selin",
-          "startMs": 46345,
-          "endMs": 46875,
+          "startMs": 46293,
+          "endMs": 46823,
           "speaker": "narrator"
         },
         {
           "text": "topu",
-          "startMs": 46875,
-          "endMs": 47228,
+          "startMs": 46823,
+          "endMs": 47176,
           "speaker": "narrator"
         },
         {
           "text": "yakalayınca",
-          "startMs": 47228,
-          "endMs": 47948,
+          "startMs": 47176,
+          "endMs": 47896,
           "speaker": "narrator"
         },
         {
           "text": "top",
-          "startMs": 47948,
-          "endMs": 48213,
+          "startMs": 47896,
+          "endMs": 48161,
           "speaker": "narrator"
         },
         {
           "text": "elinde",
-          "startMs": 48228,
-          "endMs": 48595,
+          "startMs": 48176,
+          "endMs": 48543,
           "speaker": "narrator"
         },
         {
           "text": "sıcacık",
-          "startMs": 48595,
-          "endMs": 49110,
+          "startMs": 48543,
+          "endMs": 49058,
           "speaker": "narrator"
         },
         {
           "text": "gelmiş",
-          "startMs": 49125,
-          "endMs": 49713,
+          "startMs": 49073,
+          "endMs": 49661,
           "speaker": "narrator"
         },
         {
           "text": "Yalnızca",
-          "startMs": 51989,
-          "endMs": 53048,
+          "startMs": 51937,
+          "endMs": 52996,
           "speaker": "narrator"
         },
         {
           "text": "kendi",
-          "startMs": 53048,
-          "endMs": 53445,
+          "startMs": 52996,
+          "endMs": 53393,
           "speaker": "narrator"
         },
         {
           "text": "bahçelerinin",
-          "startMs": 53445,
-          "endMs": 54225,
+          "startMs": 53393,
+          "endMs": 54173,
           "speaker": "narrator"
         },
         {
           "text": "top",
-          "startMs": 54225,
-          "endMs": 54519,
+          "startMs": 54173,
+          "endMs": 54467,
           "speaker": "narrator"
         },
         {
           "text": "sesi",
-          "startMs": 54519,
-          "endMs": 54842,
+          "startMs": 54467,
+          "endMs": 54790,
           "speaker": "narrator"
         },
         {
           "text": "duyulmuş",
-          "startMs": 54842,
-          "endMs": 55475,
+          "startMs": 54790,
+          "endMs": 55423,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

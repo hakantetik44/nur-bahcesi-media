@@ -1,9 +1,11 @@
 {
   "pageNumber": 30,
-  "durationMs": 83592,
+  "durationMs": 83616,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Bir akşam mahallede öyle bir fırtına çıkmış ki camlar zangırdamış. Elektrikler yine kesilmiş. Merdivenden komşu çocuklarının ağlama sesleri gelmiş.",
       "startMs": 0,
       "endMs": 16904,
+      "sentences": [
+        {
+          "text": "Bir akşam mahallede öyle bir fırtına çıkmış ki camlar zangırdamış.",
+          "startMs": 0,
+          "endMs": 6216,
+          "kind": "narration"
+        },
+        {
+          "text": "Elektrikler yine kesilmiş.",
+          "startMs": 7036,
+          "endMs": 10708,
+          "kind": "narration"
+        },
+        {
+          "text": "Merdivenden komşu çocuklarının ağlama sesleri gelmiş.",
+          "startMs": 11528,
+          "endMs": 16904,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -127,6 +149,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -135,6 +164,32 @@
       "text": "Elif hiç düşünmeden ninesinin lambasını kapmış, merdivene çıkmış. Alt kattaki küçük Zeynep annesinin eteğine yapışmış, hıçkırıyormuş.",
       "startMs": 17144,
       "endMs": 34524,
+      "sentences": [
+        {
+          "text": "Elif hiç düşünmeden ninesinin lambasını kapmış,",
+          "startMs": 17144,
+          "endMs": 22064,
+          "kind": "narration"
+        },
+        {
+          "text": "merdivene çıkmış.",
+          "startMs": 22484,
+          "endMs": 25436,
+          "kind": "narration"
+        },
+        {
+          "text": "Alt kattaki küçük Zeynep annesinin eteğine yapışmış,",
+          "startMs": 26256,
+          "endMs": 31512,
+          "kind": "narration"
+        },
+        {
+          "text": "hıçkırıyormuş.",
+          "startMs": 31932,
+          "endMs": 34524,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -233,6 +288,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -240,7 +302,39 @@
       "speaker": "elif",
       "text": "Korkma Zeynep! Bak, bizde bal rengi bir ışık var. Sana bir kıssa anlatayım mı? Mağaraya sığınan gençlerin kıssası…",
       "startMs": 35074,
-      "endMs": 52136,
+      "endMs": 52144,
+      "sentences": [
+        {
+          "text": "Korkma Zeynep!",
+          "startMs": 35074,
+          "endMs": 37372,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bak,",
+          "startMs": 38092,
+          "endMs": 39927,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bizde bal rengi bir ışık var.",
+          "startMs": 40347,
+          "endMs": 43577,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sana bir kıssa anlatayım mı?",
+          "startMs": 44397,
+          "endMs": 47535,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Mağaraya sığınan gençlerin kıssası…",
+          "startMs": 48375,
+          "endMs": 51944,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Korkma",
@@ -256,321 +350,408 @@
         },
         {
           "text": "Bak",
-          "startMs": 38197,
-          "endMs": 38557,
+          "startMs": 38198,
+          "endMs": 38559,
           "speaker": "elif"
         },
         {
           "text": "bizde",
-          "startMs": 40444,
-          "endMs": 40871,
+          "startMs": 40452,
+          "endMs": 40879,
           "speaker": "elif"
         },
         {
           "text": "bal",
-          "startMs": 40872,
-          "endMs": 41199,
+          "startMs": 40880,
+          "endMs": 41207,
           "speaker": "elif"
         },
         {
           "text": "rengi",
-          "startMs": 41199,
-          "endMs": 41583,
+          "startMs": 41207,
+          "endMs": 41591,
           "speaker": "elif"
         },
         {
           "text": "bir",
-          "startMs": 41583,
-          "endMs": 41711,
+          "startMs": 41591,
+          "endMs": 41719,
           "speaker": "elif"
         },
         {
           "text": "ışık",
-          "startMs": 41711,
-          "endMs": 42038,
+          "startMs": 41719,
+          "endMs": 42046,
           "speaker": "elif"
         },
         {
           "text": "var",
-          "startMs": 42038,
-          "endMs": 42352,
+          "startMs": 42046,
+          "endMs": 42360,
           "speaker": "elif"
         },
         {
           "text": "Sana",
-          "startMs": 44494,
-          "endMs": 44822,
+          "startMs": 44502,
+          "endMs": 44830,
           "speaker": "elif"
         },
         {
           "text": "bir",
-          "startMs": 44822,
-          "endMs": 45007,
+          "startMs": 44830,
+          "endMs": 45015,
           "speaker": "elif"
         },
         {
           "text": "kıssa",
-          "startMs": 45020,
-          "endMs": 45434,
+          "startMs": 45028,
+          "endMs": 45442,
           "speaker": "elif"
         },
         {
           "text": "anlatayım",
-          "startMs": 45434,
-          "endMs": 46103,
+          "startMs": 45442,
+          "endMs": 46111,
           "speaker": "elif"
         },
         {
           "text": "mı",
-          "startMs": 46118,
-          "endMs": 46331,
+          "startMs": 46126,
+          "endMs": 46339,
           "speaker": "elif"
         },
         {
           "text": "Mağaraya",
-          "startMs": 48472,
-          "endMs": 49015,
+          "startMs": 48480,
+          "endMs": 49023,
           "speaker": "elif"
         },
         {
           "text": "sığınan",
-          "startMs": 49015,
-          "endMs": 49473,
+          "startMs": 49023,
+          "endMs": 49481,
           "speaker": "elif"
         },
         {
           "text": "gençlerin",
-          "startMs": 49487,
-          "endMs": 50073,
+          "startMs": 49495,
+          "endMs": 50081,
           "speaker": "elif"
         },
         {
           "text": "kıssası",
-          "startMs": 50087,
-          "endMs": 50688,
+          "startMs": 50095,
+          "endMs": 50696,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Elif anlattıkça Zeynep'in hıçkırıkları azalmış. Zeynep'in annesi Elif'e minnetle bakmış.",
-      "startMs": 52686,
-      "endMs": 62866,
+      "startMs": 52694,
+      "endMs": 62874,
+      "sentences": [
+        {
+          "text": "Elif anlattıkça Zeynep'in hıçkırıkları azalmış.",
+          "startMs": 52694,
+          "endMs": 57590,
+          "kind": "narration"
+        },
+        {
+          "text": "Zeynep'in annesi Elif'e minnetle bakmış.",
+          "startMs": 58410,
+          "endMs": 62874,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
-          "startMs": 52794,
-          "endMs": 53412,
+          "startMs": 52802,
+          "endMs": 53420,
           "speaker": "narrator"
         },
         {
           "text": "anlattıkça",
-          "startMs": 53412,
-          "endMs": 54177,
+          "startMs": 53420,
+          "endMs": 54185,
           "speaker": "narrator"
         },
         {
           "text": "Zeynep'in",
-          "startMs": 54177,
-          "endMs": 54780,
+          "startMs": 54185,
+          "endMs": 54788,
           "speaker": "narrator"
         },
         {
           "text": "hıçkırıkları",
-          "startMs": 54780,
-          "endMs": 55486,
+          "startMs": 54788,
+          "endMs": 55494,
           "speaker": "narrator"
         },
         {
           "text": "azalmış",
-          "startMs": 55486,
-          "endMs": 56221,
+          "startMs": 55494,
+          "endMs": 56229,
           "speaker": "narrator"
         },
         {
           "text": "Zeynep'in",
-          "startMs": 58510,
-          "endMs": 59422,
+          "startMs": 58518,
+          "endMs": 59430,
           "speaker": "narrator"
         },
         {
           "text": "annesi",
-          "startMs": 59422,
-          "endMs": 59937,
+          "startMs": 59430,
+          "endMs": 59945,
           "speaker": "narrator"
         },
         {
           "text": "Elif'e",
-          "startMs": 59937,
-          "endMs": 60363,
+          "startMs": 59945,
+          "endMs": 60371,
           "speaker": "narrator"
         },
         {
           "text": "minnetle",
-          "startMs": 60363,
-          "endMs": 60893,
+          "startMs": 60371,
+          "endMs": 60901,
           "speaker": "narrator"
         },
         {
           "text": "bakmış",
-          "startMs": 60893,
-          "endMs": 61510,
+          "startMs": 60901,
+          "endMs": 61518,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "halime",
       "text": "MaşAllah, sen ne kadar büyümüşsün!",
-      "startMs": 63416,
-      "endMs": 69104,
+      "startMs": 63424,
+      "endMs": 69112,
+      "sentences": [
+        {
+          "text": "MaşAllah,",
+          "startMs": 63424,
+          "endMs": 65584,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sen ne kadar büyümüşsün!",
+          "startMs": 66064,
+          "endMs": 69112,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "MaşAllah",
-          "startMs": 63525,
-          "endMs": 64373,
+          "startMs": 63533,
+          "endMs": 64381,
           "speaker": "halime"
         },
         {
           "text": "sen",
-          "startMs": 66164,
-          "endMs": 66517,
+          "startMs": 66172,
+          "endMs": 66525,
           "speaker": "halime"
         },
         {
           "text": "ne",
-          "startMs": 66532,
-          "endMs": 66679,
+          "startMs": 66540,
+          "endMs": 66687,
           "speaker": "halime"
         },
         {
           "text": "kadar",
-          "startMs": 66679,
-          "endMs": 67120,
+          "startMs": 66687,
+          "endMs": 67128,
           "speaker": "halime"
         },
         {
           "text": "büyümüşsün",
-          "startMs": 67120,
-          "endMs": 67855,
+          "startMs": 67128,
+          "endMs": 67863,
           "speaker": "halime"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+4Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "elif",
       "text": "Kıssa büyüttü beni.",
-      "startMs": 69654,
-      "endMs": 72199,
+      "startMs": 69662,
+      "endMs": 72207,
+      "sentences": [
+        {
+          "text": "Kıssa büyüttü beni.",
+          "startMs": 69662,
+          "endMs": 72207,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kıssa",
-          "startMs": 69758,
-          "endMs": 70141,
+          "startMs": 69766,
+          "endMs": 70149,
           "speaker": "elif"
         },
         {
           "text": "büyüttü",
-          "startMs": 70141,
-          "endMs": 70637,
+          "startMs": 70149,
+          "endMs": 70645,
           "speaker": "elif"
         },
         {
           "text": "beni",
-          "startMs": 70637,
-          "endMs": 71020,
+          "startMs": 70645,
+          "endMs": 71028,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Dışarıda fırtına bağırıyormuş ama merdivenin başında, bal rengi ışığın etrafında herkes sakinmiş.",
-      "startMs": 72749,
-      "endMs": 83537,
+      "startMs": 72757,
+      "endMs": 83545,
+      "sentences": [
+        {
+          "text": "Dışarıda fırtına bağırıyormuş ama merdivenin başında,",
+          "startMs": 72757,
+          "endMs": 78181,
+          "kind": "narration"
+        },
+        {
+          "text": "bal rengi ışığın etrafında herkes sakinmiş.",
+          "startMs": 78601,
+          "endMs": 83545,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dışarıda",
-          "startMs": 72857,
-          "endMs": 73754,
+          "startMs": 72865,
+          "endMs": 73762,
           "speaker": "narrator"
         },
         {
           "text": "fırtına",
-          "startMs": 73754,
-          "endMs": 74284,
+          "startMs": 73762,
+          "endMs": 74292,
           "speaker": "narrator"
         },
         {
           "text": "bağırıyormuş",
-          "startMs": 74284,
-          "endMs": 75137,
+          "startMs": 74292,
+          "endMs": 75145,
           "speaker": "narrator"
         },
         {
           "text": "ama",
-          "startMs": 75181,
-          "endMs": 75446,
+          "startMs": 75189,
+          "endMs": 75454,
           "speaker": "narrator"
         },
         {
           "text": "merdivenin",
-          "startMs": 75446,
-          "endMs": 76093,
+          "startMs": 75454,
+          "endMs": 76101,
           "speaker": "narrator"
         },
         {
           "text": "başında",
-          "startMs": 76093,
-          "endMs": 76725,
+          "startMs": 76101,
+          "endMs": 76733,
           "speaker": "narrator"
         },
         {
           "text": "bal",
-          "startMs": 78701,
-          "endMs": 79157,
+          "startMs": 78709,
+          "endMs": 79165,
           "speaker": "narrator"
         },
         {
           "text": "rengi",
-          "startMs": 79378,
-          "endMs": 79731,
+          "startMs": 79386,
+          "endMs": 79739,
           "speaker": "narrator"
         },
         {
           "text": "ışığın",
-          "startMs": 79731,
-          "endMs": 80172,
+          "startMs": 79739,
+          "endMs": 80180,
           "speaker": "narrator"
         },
         {
           "text": "etrafında",
-          "startMs": 80172,
-          "endMs": 80907,
+          "startMs": 80180,
+          "endMs": 80915,
           "speaker": "narrator"
         },
         {
           "text": "herkes",
-          "startMs": 80907,
-          "endMs": 81437,
+          "startMs": 80915,
+          "endMs": 81445,
           "speaker": "narrator"
         },
         {
           "text": "sakinmiş",
-          "startMs": 81437,
-          "endMs": 82187,
+          "startMs": 81445,
+          "endMs": 82195,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

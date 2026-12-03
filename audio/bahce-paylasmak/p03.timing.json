@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,62 @@
       "text": "Ahu külahın ağzını kendine çevirmiş. Üstte duran leblebiler iri, yuvarlak, kabukları düzgünmüş. Dibinde kırık, küçük olanlar kalmış, birbirine çarparak tıkırdamış. Bahçeden kürek sesi gelmiş, Ahu başını kaldırıp yolun başına bakmış.",
       "startMs": 0,
       "endMs": 35160,
+      "sentences": [
+        {
+          "text": "Ahu külahın ağzını kendine çevirmiş.",
+          "startMs": 0,
+          "endMs": 4128,
+          "kind": "narration"
+        },
+        {
+          "text": "Üstte duran leblebiler iri,",
+          "startMs": 4948,
+          "endMs": 8380,
+          "kind": "narration"
+        },
+        {
+          "text": "yuvarlak,",
+          "startMs": 8800,
+          "endMs": 11104,
+          "kind": "narration"
+        },
+        {
+          "text": "kabukları düzgünmüş.",
+          "startMs": 11524,
+          "endMs": 14500,
+          "kind": "narration"
+        },
+        {
+          "text": "Dibinde kırık,",
+          "startMs": 15320,
+          "endMs": 17888,
+          "kind": "narration"
+        },
+        {
+          "text": "küçük olanlar kalmış,",
+          "startMs": 18308,
+          "endMs": 21548,
+          "kind": "narration"
+        },
+        {
+          "text": "birbirine çarparak tıkırdamış.",
+          "startMs": 21968,
+          "endMs": 25880,
+          "kind": "narration"
+        },
+        {
+          "text": "Bahçeden kürek sesi gelmiş,",
+          "startMs": 26700,
+          "endMs": 30468,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu başını kaldırıp yolun başına bakmış.",
+          "startMs": 30888,
+          "endMs": 35160,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ahu",
@@ -193,6 +251,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -201,6 +266,14 @@
       "text": "Gelir şimdi.",
       "startMs": 35710,
       "endMs": 37916,
+      "sentences": [
+        {
+          "text": "Gelir şimdi.",
+          "startMs": 35710,
+          "endMs": 37916,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Gelir",
@@ -215,6 +288,14 @@
           "speaker": "ahu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.3
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -223,6 +304,62 @@
       "text": "Kürek bir süre susmuş, bahçe yolu boş kalmış. Ahu külaha dönmüş, bir yuvarlak taneyi parmaklarının arasına almış. Kokusunu çekmiş, taneyi çevirmiş. Kâğıt kucağında hışırdamış, tuzun kokusu burnuna gelmiş, parmağı terlemiş.",
       "startMs": 38466,
       "endMs": 72810,
+      "sentences": [
+        {
+          "text": "Kürek bir süre susmuş,",
+          "startMs": 38466,
+          "endMs": 41730,
+          "kind": "narration"
+        },
+        {
+          "text": "bahçe yolu boş kalmış.",
+          "startMs": 42150,
+          "endMs": 45462,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu külaha dönmüş,",
+          "startMs": 46282,
+          "endMs": 49234,
+          "kind": "narration"
+        },
+        {
+          "text": "bir yuvarlak taneyi parmaklarının arasına almış.",
+          "startMs": 49654,
+          "endMs": 54718,
+          "kind": "narration"
+        },
+        {
+          "text": "Kokusunu çekmiş,",
+          "startMs": 55538,
+          "endMs": 58154,
+          "kind": "narration"
+        },
+        {
+          "text": "taneyi çevirmiş.",
+          "startMs": 58574,
+          "endMs": 61286,
+          "kind": "narration"
+        },
+        {
+          "text": "Kâğıt kucağında hışırdamış,",
+          "startMs": 62106,
+          "endMs": 65610,
+          "kind": "narration"
+        },
+        {
+          "text": "tuzun kokusu burnuna gelmiş,",
+          "startMs": 66030,
+          "endMs": 69510,
+          "kind": "narration"
+        },
+        {
+          "text": "parmağı terlemiş.",
+          "startMs": 69930,
+          "endMs": 72810,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kürek",
@@ -405,6 +542,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

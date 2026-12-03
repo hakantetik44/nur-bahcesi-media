@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Sokak sessizmiş. Çocuklar bayramlıklarını kirletmemek için usul usul yürümüşler. Aleyna zarfı sımsıkı tutmuş. Köşeyi dönünce sokağın sonundaki ev görünmüş, boyası solmuş, eşiği tertemiz silinmiş.",
       "startMs": 0,
       "endMs": 26652,
+      "sentences": [
+        {
+          "text": "Sokak sessizmiş.",
+          "startMs": 0,
+          "endMs": 2880,
+          "kind": "narration"
+        },
+        {
+          "text": "Çocuklar bayramlıklarını kirletmemek için usul usul yürümüşler.",
+          "startMs": 3700,
+          "endMs": 9388,
+          "kind": "narration"
+        },
+        {
+          "text": "Aleyna zarfı sımsıkı tutmuş.",
+          "startMs": 10208,
+          "endMs": 14024,
+          "kind": "narration"
+        },
+        {
+          "text": "Köşeyi dönünce sokağın sonundaki ev görünmüş,",
+          "startMs": 14844,
+          "endMs": 19620,
+          "kind": "narration"
+        },
+        {
+          "text": "boyası solmuş,",
+          "startMs": 20040,
+          "endMs": 22872,
+          "kind": "narration"
+        },
+        {
+          "text": "eşiği tertemiz silinmiş.",
+          "startMs": 23292,
+          "endMs": 26652,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Sokak",
@@ -157,6 +197,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -164,7 +211,21 @@
       "speaker": "aleyna",
       "text": "Burası mı, Altan?",
       "startMs": 27202,
-      "endMs": 31540,
+      "endMs": 31541,
+      "sentences": [
+        {
+          "text": "Burası mı,",
+          "startMs": 27202,
+          "endMs": 29210,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Altan?",
+          "startMs": 29630,
+          "endMs": 31461,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Burası",
@@ -185,216 +246,312 @@
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "altan",
       "text": "Burası. Tokmağı sen vur, zarf sende.",
-      "startMs": 32090,
-      "endMs": 40195,
+      "startMs": 32091,
+      "endMs": 40187,
+      "sentences": [
+        {
+          "text": "Burası.",
+          "startMs": 32091,
+          "endMs": 34113,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Tokmağı sen vur,",
+          "startMs": 34933,
+          "endMs": 37486,
+          "kind": "dialogue"
+        },
+        {
+          "text": "zarf sende.",
+          "startMs": 37906,
+          "endMs": 40187,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Burası",
-          "startMs": 32190,
-          "endMs": 32914,
+          "startMs": 32191,
+          "endMs": 32913,
           "speaker": "altan"
         },
         {
           "text": "Tokmağı",
-          "startMs": 35038,
-          "endMs": 35606,
+          "startMs": 35035,
+          "endMs": 35602,
           "speaker": "altan"
         },
         {
           "text": "sen",
-          "startMs": 35606,
-          "endMs": 35938,
+          "startMs": 35602,
+          "endMs": 35935,
           "speaker": "altan"
         },
         {
           "text": "vur",
-          "startMs": 35938,
-          "endMs": 36188,
+          "startMs": 35935,
+          "endMs": 36184,
           "speaker": "altan"
         },
         {
           "text": "zarf",
-          "startMs": 38011,
-          "endMs": 38464,
+          "startMs": 38007,
+          "endMs": 38459,
           "speaker": "altan"
         },
         {
           "text": "sende",
-          "startMs": 38464,
-          "endMs": 38944,
+          "startMs": 38459,
+          "endMs": 38938,
           "speaker": "altan"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "anne",
       "text": "Yavaş vur, kuzum. Bekleyin, açılır.",
-      "startMs": 40745,
-      "endMs": 50349,
+      "startMs": 40737,
+      "endMs": 50341,
+      "sentences": [
+        {
+          "text": "Yavaş vur,",
+          "startMs": 40737,
+          "endMs": 42945,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 43365,
+          "endMs": 45237,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bekleyin,",
+          "startMs": 46057,
+          "endMs": 48049,
+          "kind": "dialogue"
+        },
+        {
+          "text": "açılır.",
+          "startMs": 48469,
+          "endMs": 50341,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yavaş",
-          "startMs": 40853,
-          "endMs": 41427,
+          "startMs": 40845,
+          "endMs": 41419,
           "speaker": "anne"
         },
         {
           "text": "vur",
-          "startMs": 41427,
-          "endMs": 41750,
+          "startMs": 41419,
+          "endMs": 41742,
           "speaker": "anne"
         },
         {
           "text": "kuzum",
-          "startMs": 43481,
-          "endMs": 43981,
+          "startMs": 43473,
+          "endMs": 43973,
           "speaker": "anne"
         },
         {
           "text": "Bekleyin",
-          "startMs": 46173,
-          "endMs": 46894,
+          "startMs": 46165,
+          "endMs": 46886,
           "speaker": "anne"
         },
         {
           "text": "açılır",
-          "startMs": 48585,
-          "endMs": 49159,
+          "startMs": 48577,
+          "endMs": 49151,
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Aleyna tokmağı bir kez, yavaşça vurmuş ve zarfı göğsüne bastırarak beklemiş. Az sonra kapının arkasından küçük ayak sesleri duyulmuş.",
-      "startMs": 50899,
-      "endMs": 68639,
+      "startMs": 50891,
+      "endMs": 68631,
+      "sentences": [
+        {
+          "text": "Aleyna tokmağı bir kez,",
+          "startMs": 50891,
+          "endMs": 54563,
+          "kind": "narration"
+        },
+        {
+          "text": "yavaşça vurmuş ve zarfı göğsüne bastırarak beklemiş.",
+          "startMs": 55203,
+          "endMs": 61155,
+          "kind": "narration"
+        },
+        {
+          "text": "Az sonra kapının arkasından küçük ayak sesleri duyulmuş.",
+          "startMs": 62195,
+          "endMs": 68411,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Aleyna",
-          "startMs": 51013,
-          "endMs": 51814,
+          "startMs": 51005,
+          "endMs": 51806,
           "speaker": "narrator"
         },
         {
           "text": "tokmağı",
-          "startMs": 51814,
-          "endMs": 52407,
+          "startMs": 51806,
+          "endMs": 52399,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 52407,
-          "endMs": 52647,
+          "startMs": 52399,
+          "endMs": 52639,
           "speaker": "narrator"
         },
         {
           "text": "kez",
-          "startMs": 52647,
-          "endMs": 53096,
+          "startMs": 52639,
+          "endMs": 53088,
           "speaker": "narrator"
         },
         {
           "text": "yavaşça",
-          "startMs": 55325,
-          "endMs": 56270,
+          "startMs": 55317,
+          "endMs": 56262,
           "speaker": "narrator"
         },
         {
           "text": "vurmuş",
-          "startMs": 56270,
-          "endMs": 56831,
+          "startMs": 56262,
+          "endMs": 56823,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 56911,
-          "endMs": 57071,
+          "startMs": 56903,
+          "endMs": 57063,
           "speaker": "narrator"
         },
         {
           "text": "zarfı",
-          "startMs": 57071,
-          "endMs": 57600,
+          "startMs": 57063,
+          "endMs": 57592,
           "speaker": "narrator"
         },
         {
           "text": "göğsüne",
-          "startMs": 57600,
-          "endMs": 58145,
+          "startMs": 57592,
+          "endMs": 58137,
           "speaker": "narrator"
         },
         {
           "text": "bastırarak",
-          "startMs": 58145,
-          "endMs": 58962,
+          "startMs": 58137,
+          "endMs": 58954,
           "speaker": "narrator"
         },
         {
           "text": "beklemiş",
-          "startMs": 58978,
-          "endMs": 59700,
+          "startMs": 58970,
+          "endMs": 59692,
           "speaker": "narrator"
         },
         {
           "text": "Az",
-          "startMs": 62317,
-          "endMs": 62589,
+          "startMs": 62309,
+          "endMs": 62581,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 62894,
-          "endMs": 63390,
+          "startMs": 62886,
+          "endMs": 63382,
           "speaker": "narrator"
         },
         {
           "text": "kapının",
-          "startMs": 63390,
-          "endMs": 63935,
+          "startMs": 63382,
+          "endMs": 63927,
           "speaker": "narrator"
         },
         {
           "text": "arkasından",
-          "startMs": 63935,
-          "endMs": 64833,
+          "startMs": 63927,
+          "endMs": 64825,
           "speaker": "narrator"
         },
         {
           "text": "küçük",
-          "startMs": 64849,
-          "endMs": 65265,
+          "startMs": 64841,
+          "endMs": 65257,
           "speaker": "narrator"
         },
         {
           "text": "ayak",
-          "startMs": 65265,
-          "endMs": 65634,
+          "startMs": 65257,
+          "endMs": 65626,
           "speaker": "narrator"
         },
         {
           "text": "sesleri",
-          "startMs": 65634,
-          "endMs": 66211,
+          "startMs": 65626,
+          "endMs": 66203,
           "speaker": "narrator"
         },
         {
           "text": "duyulmuş",
-          "startMs": 66211,
-          "endMs": 66900,
+          "startMs": 66203,
+          "endMs": 66892,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "whisper",
       "kind": null
     }

@@ -1,9 +1,11 @@
 {
   "pageNumber": 6,
-  "durationMs": 89208,
+  "durationMs": 89136,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Yusuf zikri bir kez daha tekrar ederken aklına bir şey takıldı. Kaşlarını çattı.",
       "startMs": 0,
       "endMs": 8740,
+      "sentences": [
+        {
+          "text": "Yusuf zikri bir kez daha tekrar ederken aklına bir şey takıldı.",
+          "startMs": 0,
+          "endMs": 5424,
+          "kind": "narration"
+        },
+        {
+          "text": "Kaşlarını çattı.",
+          "startMs": 6244,
+          "endMs": 8740,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
@@ -91,6 +107,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -98,617 +121,821 @@
       "speaker": "yusuf",
       "text": "Mülk Allah'ın… O zaman bisikletim de benim değil mi?",
       "startMs": 9290,
-      "endMs": 17173,
+      "endMs": 17082,
+      "sentences": [
+        {
+          "text": "Mülk Allah'ın…",
+          "startMs": 9290,
+          "endMs": 11674,
+          "kind": "dialogue"
+        },
+        {
+          "text": "O zaman bisikletim de benim değil mi?",
+          "startMs": 13034,
+          "endMs": 17002,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Mülk",
-          "startMs": 9393,
-          "endMs": 9829,
+          "startMs": 9391,
+          "endMs": 9819,
           "speaker": "yusuf"
         },
         {
           "text": "Allah'ın",
-          "startMs": 9843,
-          "endMs": 10475,
+          "startMs": 9833,
+          "endMs": 10453,
           "speaker": "yusuf"
         },
         {
           "text": "O",
-          "startMs": 13185,
-          "endMs": 13328,
+          "startMs": 13138,
+          "endMs": 13279,
           "speaker": "yusuf"
         },
         {
           "text": "zaman",
-          "startMs": 13485,
-          "endMs": 14014,
+          "startMs": 13435,
+          "endMs": 13958,
           "speaker": "yusuf"
         },
         {
           "text": "bisikletim",
-          "startMs": 14043,
-          "endMs": 14715,
+          "startMs": 13987,
+          "endMs": 14651,
           "speaker": "yusuf"
         },
         {
           "text": "de",
-          "startMs": 14743,
-          "endMs": 14858,
+          "startMs": 14679,
+          "endMs": 14792,
           "speaker": "yusuf"
         },
         {
           "text": "benim",
-          "startMs": 14858,
-          "endMs": 15201,
+          "startMs": 14792,
+          "endMs": 15131,
           "speaker": "yusuf"
         },
         {
           "text": "değil",
-          "startMs": 15216,
-          "endMs": 15558,
+          "startMs": 15146,
+          "endMs": 15484,
           "speaker": "yusuf"
         },
         {
           "text": "mi",
-          "startMs": 15587,
-          "endMs": 15773,
+          "startMs": 15513,
+          "endMs": 15697,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "baba",
       "text": "Bisikletini sana Allah emanet etti. Sen ona iyi bakarsın, paylaşırsın, ama asıl sahibinin O olduğunu unutmazsın. Bu zikir göze gözlük takar gibidir. Sahip sandığımız her şeyin emanet olduğunu gösterir.",
-      "startMs": 17723,
-      "endMs": 45275,
+      "startMs": 17632,
+      "endMs": 45184,
+      "sentences": [
+        {
+          "text": "Bisikletini sana Allah emanet etti.",
+          "startMs": 17632,
+          "endMs": 22072,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sen ona iyi bakarsın,",
+          "startMs": 22952,
+          "endMs": 26096,
+          "kind": "dialogue"
+        },
+        {
+          "text": "paylaşırsın,",
+          "startMs": 26516,
+          "endMs": 29060,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ama asıl sahibinin O olduğunu unutmazsın.",
+          "startMs": 29480,
+          "endMs": 34016,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bu zikir göze gözlük takar gibidir.",
+          "startMs": 34836,
+          "endMs": 38988,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sahip sandığımız her şeyin emanet olduğunu gösterir.",
+          "startMs": 39808,
+          "endMs": 45184,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bisikletini",
-          "startMs": 17833,
-          "endMs": 18916,
+          "startMs": 17742,
+          "endMs": 18825,
           "speaker": "baba"
         },
         {
           "text": "sana",
-          "startMs": 18916,
-          "endMs": 19282,
+          "startMs": 18825,
+          "endMs": 19191,
           "speaker": "baba"
         },
         {
           "text": "Allah",
-          "startMs": 19282,
-          "endMs": 19785,
+          "startMs": 19191,
+          "endMs": 19694,
           "speaker": "baba"
         },
         {
           "text": "emanet",
-          "startMs": 19785,
-          "endMs": 20364,
+          "startMs": 19694,
+          "endMs": 20273,
           "speaker": "baba"
         },
         {
           "text": "etti",
-          "startMs": 20364,
-          "endMs": 20776,
+          "startMs": 20273,
+          "endMs": 20685,
           "speaker": "baba"
         },
         {
           "text": "Sen",
-          "startMs": 23151,
-          "endMs": 23490,
+          "startMs": 23060,
+          "endMs": 23399,
           "speaker": "baba"
         },
         {
           "text": "ona",
-          "startMs": 23622,
-          "endMs": 23857,
+          "startMs": 23531,
+          "endMs": 23766,
           "speaker": "baba"
         },
         {
           "text": "iyi",
-          "startMs": 23857,
-          "endMs": 24063,
+          "startMs": 23766,
+          "endMs": 23972,
           "speaker": "baba"
         },
         {
           "text": "bakarsın",
-          "startMs": 24063,
-          "endMs": 24857,
+          "startMs": 23972,
+          "endMs": 24766,
           "speaker": "baba"
         },
         {
           "text": "paylaşırsın",
-          "startMs": 26715,
-          "endMs": 27862,
+          "startMs": 26624,
+          "endMs": 27771,
           "speaker": "baba"
         },
         {
           "text": "ama",
-          "startMs": 29679,
-          "endMs": 29973,
+          "startMs": 29588,
+          "endMs": 29882,
           "speaker": "baba"
         },
         {
           "text": "asıl",
-          "startMs": 30194,
-          "endMs": 30547,
+          "startMs": 30103,
+          "endMs": 30456,
           "speaker": "baba"
         },
         {
           "text": "sahibinin",
-          "startMs": 30547,
-          "endMs": 31253,
+          "startMs": 30456,
+          "endMs": 31162,
           "speaker": "baba"
         },
         {
           "text": "O",
-          "startMs": 31268,
-          "endMs": 31400,
+          "startMs": 31177,
+          "endMs": 31309,
           "speaker": "baba"
         },
         {
           "text": "olduğunu",
-          "startMs": 31400,
-          "endMs": 31870,
+          "startMs": 31309,
+          "endMs": 31779,
           "speaker": "baba"
         },
         {
           "text": "unutmazsın",
-          "startMs": 31871,
-          "endMs": 32768,
+          "startMs": 31780,
+          "endMs": 32677,
           "speaker": "baba"
         },
         {
           "text": "Bu",
-          "startMs": 35035,
-          "endMs": 35374,
+          "startMs": 34944,
+          "endMs": 35283,
           "speaker": "baba"
         },
         {
           "text": "zikir",
-          "startMs": 35462,
-          "endMs": 35888,
+          "startMs": 35371,
+          "endMs": 35797,
           "speaker": "baba"
         },
         {
           "text": "göze",
-          "startMs": 35888,
-          "endMs": 36256,
+          "startMs": 35797,
+          "endMs": 36165,
           "speaker": "baba"
         },
         {
           "text": "gözlük",
-          "startMs": 36256,
-          "endMs": 36712,
+          "startMs": 36165,
+          "endMs": 36621,
           "speaker": "baba"
         },
         {
           "text": "takar",
-          "startMs": 36712,
-          "endMs": 37153,
+          "startMs": 36621,
+          "endMs": 37062,
           "speaker": "baba"
         },
         {
           "text": "gibidir",
-          "startMs": 37153,
-          "endMs": 37697,
+          "startMs": 37062,
+          "endMs": 37606,
           "speaker": "baba"
         },
         {
           "text": "Sahip",
-          "startMs": 40007,
-          "endMs": 40698,
+          "startMs": 39916,
+          "endMs": 40607,
           "speaker": "baba"
         },
         {
           "text": "sandığımız",
-          "startMs": 40699,
-          "endMs": 41478,
+          "startMs": 40608,
+          "endMs": 41387,
           "speaker": "baba"
         },
         {
           "text": "her",
-          "startMs": 41478,
-          "endMs": 41772,
+          "startMs": 41387,
+          "endMs": 41681,
           "speaker": "baba"
         },
         {
           "text": "şeyin",
-          "startMs": 41772,
-          "endMs": 42154,
+          "startMs": 41681,
+          "endMs": 42063,
           "speaker": "baba"
         },
         {
           "text": "emanet",
-          "startMs": 42184,
-          "endMs": 42772,
+          "startMs": 42093,
+          "endMs": 42681,
           "speaker": "baba"
         },
         {
           "text": "olduğunu",
-          "startMs": 42787,
-          "endMs": 43228,
+          "startMs": 42696,
+          "endMs": 43137,
           "speaker": "baba"
         },
         {
           "text": "gösterir",
-          "startMs": 43228,
-          "endMs": 43904,
+          "startMs": 43137,
+          "endMs": 43813,
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "elif",
       "text": "Benim Pamuk da mı emanet?",
-      "startMs": 45825,
-      "endMs": 48797,
+      "startMs": 45734,
+      "endMs": 48706,
+      "sentences": [
+        {
+          "text": "Benim Pamuk da mı emanet?",
+          "startMs": 45734,
+          "endMs": 48626,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Benim",
-          "startMs": 45929,
-          "endMs": 46256,
+          "startMs": 45838,
+          "endMs": 46165,
           "speaker": "elif"
         },
         {
           "text": "Pamuk",
-          "startMs": 46269,
-          "endMs": 46610,
+          "startMs": 46178,
+          "endMs": 46519,
           "speaker": "elif"
         },
         {
           "text": "da",
-          "startMs": 46624,
-          "endMs": 46794,
+          "startMs": 46533,
+          "endMs": 46703,
           "speaker": "elif"
         },
         {
           "text": "mı",
-          "startMs": 46794,
-          "endMs": 46936,
+          "startMs": 46703,
+          "endMs": 46845,
           "speaker": "elif"
         },
         {
           "text": "emanet",
-          "startMs": 46936,
-          "endMs": 47474,
+          "startMs": 46845,
+          "endMs": 47383,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "baba",
       "text": "Pamuk da, sen de, ben de.",
-      "startMs": 49347,
-      "endMs": 56139,
+      "startMs": 49256,
+      "endMs": 56048,
+      "sentences": [
+        {
+          "text": "Pamuk da,",
+          "startMs": 49256,
+          "endMs": 51320,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sen de,",
+          "startMs": 51740,
+          "endMs": 53684,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ben de.",
+          "startMs": 54104,
+          "endMs": 56048,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Pamuk",
-          "startMs": 49455,
-          "endMs": 49911,
+          "startMs": 49364,
+          "endMs": 49820,
           "speaker": "baba"
         },
         {
           "text": "da",
-          "startMs": 49926,
-          "endMs": 50161,
+          "startMs": 49835,
+          "endMs": 50070,
           "speaker": "baba"
         },
         {
           "text": "sen",
-          "startMs": 51939,
-          "endMs": 52366,
+          "startMs": 51848,
+          "endMs": 52275,
           "speaker": "baba"
         },
         {
           "text": "de",
-          "startMs": 52381,
-          "endMs": 52572,
+          "startMs": 52290,
+          "endMs": 52481,
           "speaker": "baba"
         },
         {
           "text": "ben",
-          "startMs": 54303,
-          "endMs": 54715,
+          "startMs": 54212,
+          "endMs": 54624,
           "speaker": "baba"
         },
         {
           "text": "de",
-          "startMs": 54818,
-          "endMs": 54980,
+          "startMs": 54727,
+          "endMs": 54889,
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Tam o anda hafif bir rüzgâr esti ve gül goncası başını sallar gibi eğildi. Elif kıkırdadı:",
-      "startMs": 56689,
-      "endMs": 66269,
+      "startMs": 56598,
+      "endMs": 66178,
+      "sentences": [
+        {
+          "text": "Tam o anda hafif bir rüzgâr esti ve gül goncası başını sallar gibi eğildi.",
+          "startMs": 56598,
+          "endMs": 63054,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif kıkırdadı:",
+          "startMs": 63874,
+          "endMs": 66178,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Tam",
-          "startMs": 56797,
-          "endMs": 57062,
+          "startMs": 56706,
+          "endMs": 56971,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 57121,
-          "endMs": 57268,
+          "startMs": 57030,
+          "endMs": 57177,
           "speaker": "narrator"
         },
         {
           "text": "anda",
-          "startMs": 57268,
-          "endMs": 57650,
+          "startMs": 57177,
+          "endMs": 57559,
           "speaker": "narrator"
         },
         {
           "text": "hafif",
-          "startMs": 57650,
-          "endMs": 58062,
+          "startMs": 57559,
+          "endMs": 57971,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 58077,
-          "endMs": 58194,
+          "startMs": 57986,
+          "endMs": 58103,
           "speaker": "narrator"
         },
         {
           "text": "rüzgâr",
-          "startMs": 58194,
-          "endMs": 58680,
+          "startMs": 58103,
+          "endMs": 58589,
           "speaker": "narrator"
         },
         {
           "text": "esti",
-          "startMs": 58680,
-          "endMs": 59165,
+          "startMs": 58589,
+          "endMs": 59074,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 59180,
-          "endMs": 59356,
+          "startMs": 59089,
+          "endMs": 59265,
           "speaker": "narrator"
         },
         {
           "text": "gül",
-          "startMs": 59356,
-          "endMs": 59606,
+          "startMs": 59265,
+          "endMs": 59515,
           "speaker": "narrator"
         },
         {
           "text": "goncası",
-          "startMs": 59606,
-          "endMs": 60150,
+          "startMs": 59515,
+          "endMs": 60059,
           "speaker": "narrator"
         },
         {
           "text": "başını",
-          "startMs": 60150,
-          "endMs": 60533,
+          "startMs": 60059,
+          "endMs": 60442,
           "speaker": "narrator"
         },
         {
           "text": "sallar",
-          "startMs": 60533,
-          "endMs": 61047,
+          "startMs": 60442,
+          "endMs": 60956,
           "speaker": "narrator"
         },
         {
           "text": "gibi",
-          "startMs": 61047,
-          "endMs": 61312,
+          "startMs": 60956,
+          "endMs": 61221,
           "speaker": "narrator"
         },
         {
           "text": "eğildi",
-          "startMs": 61312,
-          "endMs": 61856,
+          "startMs": 61221,
+          "endMs": 61765,
           "speaker": "narrator"
         },
         {
           "text": "Elif",
-          "startMs": 64073,
-          "endMs": 64382,
+          "startMs": 63982,
+          "endMs": 64291,
           "speaker": "narrator"
         },
         {
           "text": "kıkırdadı",
-          "startMs": 64382,
-          "endMs": 65088,
+          "startMs": 64291,
+          "endMs": 64997,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "elif",
       "text": "Bak, o da âmin diyor!",
-      "startMs": 66819,
-      "endMs": 71461,
+      "startMs": 66728,
+      "endMs": 71375,
+      "sentences": [
+        {
+          "text": "Bak,",
+          "startMs": 66728,
+          "endMs": 68562,
+          "kind": "dialogue"
+        },
+        {
+          "text": "o da âmin diyor!",
+          "startMs": 68982,
+          "endMs": 71375,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bak",
-          "startMs": 66925,
-          "endMs": 67284,
+          "startMs": 66834,
+          "endMs": 67194,
           "speaker": "elif"
         },
         {
           "text": "o",
-          "startMs": 69172,
-          "endMs": 69228,
+          "startMs": 69086,
+          "endMs": 69142,
           "speaker": "elif"
         },
         {
           "text": "da",
-          "startMs": 69327,
-          "endMs": 69497,
+          "startMs": 69241,
+          "endMs": 69411,
           "speaker": "elif"
         },
         {
           "text": "âmin",
-          "startMs": 69510,
-          "endMs": 69848,
+          "startMs": 69424,
+          "endMs": 69762,
           "speaker": "elif"
         },
         {
           "text": "diyor",
-          "startMs": 69848,
-          "endMs": 70243,
+          "startMs": 69762,
+          "endMs": 70157,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Yusuf haritadaki ilk yıldızın yanına bir tik attı.",
-      "startMs": 72011,
-      "endMs": 76547,
+      "startMs": 71925,
+      "endMs": 76461,
+      "sentences": [
+        {
+          "text": "Yusuf haritadaki ilk yıldızın yanına bir tik attı.",
+          "startMs": 71925,
+          "endMs": 76461,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
-          "startMs": 72119,
-          "endMs": 72516,
+          "startMs": 72033,
+          "endMs": 72430,
           "speaker": "narrator"
         },
         {
           "text": "haritadaki",
-          "startMs": 72516,
-          "endMs": 73163,
+          "startMs": 72430,
+          "endMs": 73077,
           "speaker": "narrator"
         },
         {
           "text": "ilk",
-          "startMs": 73178,
-          "endMs": 73472,
+          "startMs": 73092,
+          "endMs": 73386,
           "speaker": "narrator"
         },
         {
           "text": "yıldızın",
-          "startMs": 73487,
-          "endMs": 74046,
+          "startMs": 73401,
+          "endMs": 73960,
           "speaker": "narrator"
         },
         {
           "text": "yanına",
-          "startMs": 74046,
-          "endMs": 74428,
+          "startMs": 73960,
+          "endMs": 74342,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 74428,
-          "endMs": 74619,
+          "startMs": 74342,
+          "endMs": 74533,
           "speaker": "narrator"
         },
         {
           "text": "tik",
-          "startMs": 74619,
-          "endMs": 74840,
+          "startMs": 74533,
+          "endMs": 74754,
           "speaker": "narrator"
         },
         {
           "text": "attı",
-          "startMs": 74840,
-          "endMs": 75296,
+          "startMs": 74754,
+          "endMs": 75210,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Asbahnâ ve asbeha’l-mülkü lillâh",
-      "startMs": 77747,
-      "endMs": 81611,
+      "startMs": 77661,
+      "endMs": 81525,
+      "sentences": [
+        {
+          "text": "Asbahnâ ve asbeha’l-mülkü lillâh",
+          "startMs": 77661,
+          "endMs": 81525,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Asbahnâ",
-          "startMs": 77859,
-          "endMs": 78484,
+          "startMs": 77773,
+          "endMs": 78398,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 78515,
-          "endMs": 78703,
+          "startMs": 78429,
+          "endMs": 78617,
           "speaker": "narrator"
         },
         {
           "text": "asbeha’l-mülkü",
-          "startMs": 78734,
-          "endMs": 79812,
+          "startMs": 78648,
+          "endMs": 79726,
           "speaker": "narrator"
         },
         {
           "text": "lillâh",
-          "startMs": 79812,
-          "endMs": 80359,
+          "startMs": 79726,
+          "endMs": 80273,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
     {
       "speaker": "narrator",
       "text": "Biz sabaha erdik; mülk de Allah’ındır.",
-      "startMs": 82811,
-      "endMs": 89155,
+      "startMs": 82725,
+      "endMs": 89069,
+      "sentences": [
+        {
+          "text": "Biz sabaha erdik;",
+          "startMs": 82725,
+          "endMs": 85557,
+          "kind": "narration"
+        },
+        {
+          "text": "mülk de Allah’ındır.",
+          "startMs": 86057,
+          "endMs": 89009,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Biz",
-          "startMs": 82923,
-          "endMs": 83236,
+          "startMs": 82837,
+          "endMs": 83150,
           "speaker": "narrator"
         },
         {
           "text": "sabaha",
-          "startMs": 83236,
-          "endMs": 83798,
+          "startMs": 83150,
+          "endMs": 83712,
           "speaker": "narrator"
         },
         {
           "text": "erdik",
-          "startMs": 83798,
-          "endMs": 84298,
+          "startMs": 83712,
+          "endMs": 84212,
           "speaker": "narrator"
         },
         {
           "text": "mülk",
-          "startMs": 86258,
-          "endMs": 86571,
+          "startMs": 86172,
+          "endMs": 86485,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 86587,
-          "endMs": 86768,
+          "startMs": 86501,
+          "endMs": 86682,
           "speaker": "narrator"
         },
         {
           "text": "Allah’ındır",
-          "startMs": 86768,
-          "endMs": 87722,
+          "startMs": 86682,
+          "endMs": 87636,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

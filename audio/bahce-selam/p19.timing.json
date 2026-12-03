@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Alya bahçe yolunun taşlarında hızlanmış, bir taşın ıslak kenarı ayağının altından kaymış, incir yapışkanı avucuna sürtünmüş. Bu kez incir yokmuş, o yine de dengesini tutmuş, elini yere değdirmeden doğrulmuş.",
       "startMs": 0,
       "endMs": 27124,
+      "sentences": [
+        {
+          "text": "Alya bahçe yolunun taşlarında hızlanmış,",
+          "startMs": 0,
+          "endMs": 4440,
+          "kind": "narration"
+        },
+        {
+          "text": "bir taşın ıslak kenarı ayağının altından kaymış,",
+          "startMs": 4860,
+          "endMs": 10020,
+          "kind": "narration"
+        },
+        {
+          "text": "incir yapışkanı avucuna sürtünmüş.",
+          "startMs": 10440,
+          "endMs": 14568,
+          "kind": "narration"
+        },
+        {
+          "text": "Bu kez incir yokmuş,",
+          "startMs": 15388,
+          "endMs": 18580,
+          "kind": "narration"
+        },
+        {
+          "text": "o yine de dengesini tutmuş,",
+          "startMs": 19000,
+          "endMs": 22744,
+          "kind": "narration"
+        },
+        {
+          "text": "elini yere değdirmeden doğrulmuş.",
+          "startMs": 23164,
+          "endMs": 27124,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya",
@@ -187,6 +227,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -195,6 +242,14 @@
       "text": "Bu kez düşmem.",
       "startMs": 27674,
       "endMs": 30019,
+      "sentences": [
+        {
+          "text": "Bu kez düşmem.",
+          "startMs": 27674,
+          "endMs": 30019,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
@@ -215,6 +270,14 @@
           "speaker": "alya"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -223,6 +286,44 @@
       "text": "Bahçe kapısı bir kez daha salınmış, kanat direğe vurmuş, toz kalkmış. Alya mandala uzanmış, tahta avucuna sert değmiş, rüzgâr saçındaki bukleleri alnına yapıştırmış.",
       "startMs": 30569,
       "endMs": 54357,
+      "sentences": [
+        {
+          "text": "Bahçe kapısı bir kez daha salınmış,",
+          "startMs": 30569,
+          "endMs": 34769,
+          "kind": "narration"
+        },
+        {
+          "text": "kanat direğe vurmuş,",
+          "startMs": 35189,
+          "endMs": 38093,
+          "kind": "narration"
+        },
+        {
+          "text": "toz kalkmış.",
+          "startMs": 38513,
+          "endMs": 41033,
+          "kind": "narration"
+        },
+        {
+          "text": "Alya mandala uzanmış,",
+          "startMs": 41853,
+          "endMs": 45141,
+          "kind": "narration"
+        },
+        {
+          "text": "tahta avucuna sert değmiş,",
+          "startMs": 45561,
+          "endMs": 49113,
+          "kind": "narration"
+        },
+        {
+          "text": "rüzgâr saçındaki bukleleri alnına yapıştırmış.",
+          "startMs": 49533,
+          "endMs": 54357,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bahçe",
@@ -363,6 +464,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

@@ -1,9 +1,11 @@
 {
   "pageNumber": 27,
-  "durationMs": 56928,
+  "durationMs": 56880,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Holde top bankın altında yuvarlak kalmış, lastiği tozlu, Selin ona bakmış, bu gece orada dursun demiş gibi geçmiş. Eren önden odanın yolunu tutmuş, ayakkabılarını elinde taşımış.",
       "startMs": 0,
       "endMs": 24436,
+      "sentences": [
+        {
+          "text": "Holde top bankın altında yuvarlak kalmış,",
+          "startMs": 0,
+          "endMs": 4512,
+          "kind": "narration"
+        },
+        {
+          "text": "lastiği tozlu,",
+          "startMs": 4932,
+          "endMs": 7572,
+          "kind": "narration"
+        },
+        {
+          "text": "Selin ona bakmış,",
+          "startMs": 7992,
+          "endMs": 10800,
+          "kind": "narration"
+        },
+        {
+          "text": "bu gece orada dursun demiş gibi geçmiş.",
+          "startMs": 11220,
+          "endMs": 15588,
+          "kind": "narration"
+        },
+        {
+          "text": "Eren önden odanın yolunu tutmuş,",
+          "startMs": 16408,
+          "endMs": 20344,
+          "kind": "narration"
+        },
+        {
+          "text": "ayakkabılarını elinde taşımış.",
+          "startMs": 20764,
+          "endMs": 24436,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Holde",
@@ -169,6 +209,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -177,6 +224,20 @@
       "text": "Top orada kalsın, Abiciğim.",
       "startMs": 24986,
       "endMs": 29923,
+      "sentences": [
+        {
+          "text": "Top orada kalsın,",
+          "startMs": 24986,
+          "endMs": 27544,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Abiciğim.",
+          "startMs": 27964,
+          "endMs": 29923,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Top",
@@ -203,6 +264,14 @@
           "speaker": "selin"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -210,157 +279,218 @@
       "speaker": "eren",
       "text": "Kalsın.",
       "startMs": 30473,
-      "endMs": 32426,
+      "endMs": 32373,
+      "sentences": [
+        {
+          "text": "Kalsın.",
+          "startMs": 30473,
+          "endMs": 32373,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kalsın",
-          "startMs": 30575,
-          "endMs": 31216,
+          "startMs": 30572,
+          "endMs": 31196,
           "speaker": "eren"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-3%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 14.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "İki kardeş oda eşiğine varmış, içerisi loşmuş, pencereden duvarın gölgesi düşüyormuş. Selin eşikte bir adım duraklamış, sonra basmış. Tahtanın sesi kısa kalmış.",
-      "startMs": 32976,
-      "endMs": 56876,
+      "startMs": 32923,
+      "endMs": 56823,
+      "sentences": [
+        {
+          "text": "İki kardeş oda eşiğine varmış,",
+          "startMs": 32923,
+          "endMs": 36667,
+          "kind": "narration"
+        },
+        {
+          "text": "içerisi loşmuş,",
+          "startMs": 37087,
+          "endMs": 40063,
+          "kind": "narration"
+        },
+        {
+          "text": "pencereden duvarın gölgesi düşüyormuş.",
+          "startMs": 40483,
+          "endMs": 44851,
+          "kind": "narration"
+        },
+        {
+          "text": "Selin eşikte bir adım duraklamış,",
+          "startMs": 45671,
+          "endMs": 49463,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra basmış.",
+          "startMs": 49883,
+          "endMs": 52547,
+          "kind": "narration"
+        },
+        {
+          "text": "Tahtanın sesi kısa kalmış.",
+          "startMs": 53367,
+          "endMs": 56823,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İki",
-          "startMs": 33084,
-          "endMs": 33320,
+          "startMs": 33031,
+          "endMs": 33267,
           "speaker": "narrator"
         },
         {
           "text": "kardeş",
-          "startMs": 33540,
-          "endMs": 34099,
+          "startMs": 33487,
+          "endMs": 34046,
           "speaker": "narrator"
         },
         {
           "text": "oda",
-          "startMs": 34099,
-          "endMs": 34290,
+          "startMs": 34046,
+          "endMs": 34237,
           "speaker": "narrator"
         },
         {
           "text": "eşiğine",
-          "startMs": 34290,
-          "endMs": 34746,
+          "startMs": 34237,
+          "endMs": 34693,
           "speaker": "narrator"
         },
         {
           "text": "varmış",
-          "startMs": 34746,
-          "endMs": 35349,
+          "startMs": 34693,
+          "endMs": 35296,
           "speaker": "narrator"
         },
         {
           "text": "içerisi",
-          "startMs": 37248,
-          "endMs": 38087,
+          "startMs": 37195,
+          "endMs": 38034,
           "speaker": "narrator"
         },
         {
           "text": "loşmuş",
-          "startMs": 38087,
-          "endMs": 38704,
+          "startMs": 38034,
+          "endMs": 38651,
           "speaker": "narrator"
         },
         {
           "text": "pencereden",
-          "startMs": 40644,
-          "endMs": 41674,
+          "startMs": 40591,
+          "endMs": 41621,
           "speaker": "narrator"
         },
         {
           "text": "duvarın",
-          "startMs": 41674,
-          "endMs": 42115,
+          "startMs": 41621,
+          "endMs": 42062,
           "speaker": "narrator"
         },
         {
           "text": "gölgesi",
-          "startMs": 42130,
-          "endMs": 42703,
+          "startMs": 42077,
+          "endMs": 42650,
           "speaker": "narrator"
         },
         {
           "text": "düşüyormuş",
-          "startMs": 42703,
-          "endMs": 43512,
+          "startMs": 42650,
+          "endMs": 43459,
           "speaker": "narrator"
         },
         {
           "text": "Selin",
-          "startMs": 45832,
-          "endMs": 46347,
+          "startMs": 45779,
+          "endMs": 46294,
           "speaker": "narrator"
         },
         {
           "text": "eşikte",
-          "startMs": 46347,
-          "endMs": 46832,
+          "startMs": 46294,
+          "endMs": 46779,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 46832,
-          "endMs": 47009,
+          "startMs": 46779,
+          "endMs": 46956,
           "speaker": "narrator"
         },
         {
           "text": "adım",
-          "startMs": 47009,
-          "endMs": 47288,
+          "startMs": 46956,
+          "endMs": 47235,
           "speaker": "narrator"
         },
         {
           "text": "duraklamış",
-          "startMs": 47288,
-          "endMs": 48097,
+          "startMs": 47235,
+          "endMs": 48044,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 50044,
-          "endMs": 50618,
+          "startMs": 49991,
+          "endMs": 50565,
           "speaker": "narrator"
         },
         {
           "text": "basmış",
-          "startMs": 50618,
-          "endMs": 51280,
+          "startMs": 50565,
+          "endMs": 51227,
           "speaker": "narrator"
         },
         {
           "text": "Tahtanın",
-          "startMs": 53528,
-          "endMs": 54234,
+          "startMs": 53475,
+          "endMs": 54181,
           "speaker": "narrator"
         },
         {
           "text": "sesi",
-          "startMs": 54234,
-          "endMs": 54631,
+          "startMs": 54181,
+          "endMs": 54578,
           "speaker": "narrator"
         },
         {
           "text": "kısa",
-          "startMs": 54631,
-          "endMs": 54940,
+          "startMs": 54578,
+          "endMs": 54887,
           "speaker": "narrator"
         },
         {
           "text": "kalmış",
-          "startMs": 54940,
-          "endMs": 55528,
+          "startMs": 54887,
+          "endMs": 55475,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

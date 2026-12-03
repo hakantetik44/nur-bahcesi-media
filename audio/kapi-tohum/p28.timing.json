@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Yemekten sonra dedesi İbrâhîm sûresindeki âyeti hatırlattı: Allah şükredenlere nimetini artıracağını vaat ediyordu. Elif de Nahl sûresinde geçen bir şeyi söyledi: Allah'ın nimetlerini saymaya kalksak sayamazdık.",
       "startMs": 0,
       "endMs": 24020,
+      "sentences": [
+        {
+          "text": "Yemekten sonra dedesi İbrâhîm sûresindeki âyeti hatırlattı:",
+          "startMs": 0,
+          "endMs": 5568,
+          "kind": "narration"
+        },
+        {
+          "text": "Allah şükredenlere nimetini artıracağını vaat ediyordu.",
+          "startMs": 6168,
+          "endMs": 12072,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif de Nahl sûresinde geçen bir şeyi söyledi:",
+          "startMs": 13032,
+          "endMs": 17592,
+          "kind": "narration"
+        },
+        {
+          "text": "Allah'ın nimetlerini saymaya kalksak sayamazdık.",
+          "startMs": 18192,
+          "endMs": 23880,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yemekten",
@@ -169,6 +197,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "explain",
       "kind": null
     },
@@ -177,6 +212,20 @@
       "text": "Şükrederseniz nimetimi artırırım. Şükrün kendisi de bir nimettir.",
       "startMs": 24570,
       "endMs": 33686,
+      "sentences": [
+        {
+          "text": "Şükrederseniz nimetimi artırırım.",
+          "startMs": 24570,
+          "endMs": 28722,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Şükrün kendisi de bir nimettir.",
+          "startMs": 29622,
+          "endMs": 33606,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Şükrederseniz",
@@ -227,6 +276,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": "explain",
       "kind": "dialogue"
     },
@@ -235,6 +291,20 @@
       "text": "Nimetleri saysak bitmez. O hâlde kalbi geniş tutalım.",
       "startMs": 34236,
       "endMs": 41354,
+      "sentences": [
+        {
+          "text": "Nimetleri saysak bitmez.",
+          "startMs": 34236,
+          "endMs": 37396,
+          "kind": "dialogue"
+        },
+        {
+          "text": "O hâlde kalbi geniş tutalım.",
+          "startMs": 38216,
+          "endMs": 41354,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Nimetleri",
@@ -285,6 +355,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

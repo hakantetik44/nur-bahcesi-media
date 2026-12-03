@@ -1,124 +1,180 @@
 {
   "pageNumber": 39,
-  "durationMs": 21168,
+  "durationMs": 22536,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
       "speaker": "narrator",
       "text": "Acele yok. Sesini alçalt, kalbini aç.",
       "startMs": 0,
-      "endMs": 8224,
+      "endMs": 8656,
+      "sentences": [
+        {
+          "text": "Acele yok.",
+          "startMs": 0,
+          "endMs": 2280,
+          "kind": "narration"
+        },
+        {
+          "text": "Sesini alçalt,",
+          "startMs": 3100,
+          "endMs": 5788,
+          "kind": "narration"
+        },
+        {
+          "text": "kalbini aç.",
+          "startMs": 6208,
+          "endMs": 8656,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Acele",
           "startMs": 108,
-          "endMs": 594,
+          "endMs": 741,
           "speaker": "narrator"
         },
         {
           "text": "yok",
-          "startMs": 594,
-          "endMs": 917,
+          "startMs": 741,
+          "endMs": 991,
           "speaker": "narrator"
         },
         {
           "text": "Sesini",
-          "startMs": 3136,
-          "endMs": 3636,
+          "startMs": 3208,
+          "endMs": 3782,
           "speaker": "narrator"
         },
         {
           "text": "alçalt",
-          "startMs": 3636,
-          "endMs": 4210,
+          "startMs": 3782,
+          "endMs": 4385,
           "speaker": "narrator"
         },
         {
           "text": "kalbini",
-          "startMs": 5980,
-          "endMs": 6583,
+          "startMs": 6316,
+          "endMs": 6978,
           "speaker": "narrator"
         },
         {
           "text": "aç",
-          "startMs": 6583,
-          "endMs": 6863,
+          "startMs": 6978,
+          "endMs": 7272,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Rahmetinin kapılarını aç. / Allah en büyüktür. / Âlemlerin Rabbine hamd olsun.",
-      "startMs": 9424,
-      "endMs": 21108,
+      "startMs": 9856,
+      "endMs": 22476,
+      "sentences": [
+        {
+          "text": "Rahmetinin kapılarını aç.",
+          "startMs": 9856,
+          "endMs": 13360,
+          "kind": "narration"
+        },
+        {
+          "text": "/ Allah en büyüktür.",
+          "startMs": 14180,
+          "endMs": 17492,
+          "kind": "narration"
+        },
+        {
+          "text": "/ Âlemlerin Rabbine hamd olsun.",
+          "startMs": 18372,
+          "endMs": 22476,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Rahmetinin",
-          "startMs": 9534,
-          "endMs": 10297,
+          "startMs": 9968,
+          "endMs": 10859,
           "speaker": "narrator"
         },
         {
           "text": "kapılarını",
-          "startMs": 10297,
-          "endMs": 10998,
+          "startMs": 10859,
+          "endMs": 11609,
           "speaker": "narrator"
         },
         {
           "text": "aç",
-          "startMs": 10998,
-          "endMs": 11272,
+          "startMs": 11609,
+          "endMs": 11906,
           "speaker": "narrator"
         },
         {
           "text": "Allah",
-          "startMs": 13718,
-          "endMs": 14246,
+          "startMs": 14295,
+          "endMs": 15052,
           "speaker": "narrator"
         },
         {
           "text": "en",
-          "startMs": 14279,
-          "endMs": 14535,
+          "startMs": 15068,
+          "endMs": 15299,
           "speaker": "narrator"
         },
         {
           "text": "büyüktür",
-          "startMs": 14551,
-          "endMs": 15240,
+          "startMs": 15315,
+          "endMs": 15973,
           "speaker": "narrator"
         },
         {
           "text": "Âlemlerin",
-          "startMs": 17594,
-          "endMs": 18326,
+          "startMs": 18484,
+          "endMs": 19547,
           "speaker": "narrator"
         },
         {
           "text": "Rabbine",
-          "startMs": 18326,
-          "endMs": 18921,
+          "startMs": 19547,
+          "endMs": 20109,
           "speaker": "narrator"
         },
         {
           "text": "hamd",
-          "startMs": 18921,
-          "endMs": 19271,
+          "startMs": 20109,
+          "endMs": 20484,
           "speaker": "narrator"
         },
         {
           "text": "olsun",
-          "startMs": 19271,
-          "endMs": 19774,
+          "startMs": 20484,
+          "endMs": 21047,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

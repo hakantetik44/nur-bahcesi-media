@@ -1,9 +1,11 @@
 {
   "pageNumber": 40,
-  "durationMs": 50208,
+  "durationMs": 50136,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,50 @@
       "text": "Ve sen, bu kitabı dinleyen güzel çocuk… Birincilik gelir, geçer. Ama vicdanının alkışı hiç bitmez. Sağ yol, \"ne istersem\" yolundan her zaman daha emindir.",
       "startMs": 0,
       "endMs": 25200,
+      "sentences": [
+        {
+          "text": "Ve sen,",
+          "startMs": 0,
+          "endMs": 1992,
+          "kind": "narration"
+        },
+        {
+          "text": "bu kitabı dinleyen güzel çocuk…",
+          "startMs": 2412,
+          "endMs": 6060,
+          "kind": "narration"
+        },
+        {
+          "text": "Birincilik gelir,",
+          "startMs": 7360,
+          "endMs": 9880,
+          "kind": "narration"
+        },
+        {
+          "text": "geçer.",
+          "startMs": 10300,
+          "endMs": 12172,
+          "kind": "narration"
+        },
+        {
+          "text": "Ama vicdanının alkışı hiç bitmez.",
+          "startMs": 12992,
+          "endMs": 16856,
+          "kind": "narration"
+        },
+        {
+          "text": "Sağ yol,",
+          "startMs": 17676,
+          "endMs": 19740,
+          "kind": "narration"
+        },
+        {
+          "text": "\"ne istersem\" yolundan her zaman daha emindir.",
+          "startMs": 20160,
+          "endMs": 25200,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ve",
@@ -157,6 +203,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -165,6 +218,32 @@
       "text": "Bir el uzat, niyetini temizle, bir şükür söyle. Işık izinde koş.",
       "startMs": 25440,
       "endMs": 37408,
+      "sentences": [
+        {
+          "text": "Bir el uzat,",
+          "startMs": 25440,
+          "endMs": 27768,
+          "kind": "narration"
+        },
+        {
+          "text": "niyetini temizle,",
+          "startMs": 28188,
+          "endMs": 30804,
+          "kind": "narration"
+        },
+        {
+          "text": "bir şükür söyle.",
+          "startMs": 31224,
+          "endMs": 33840,
+          "kind": "narration"
+        },
+        {
+          "text": "Işık izinde koş.",
+          "startMs": 34720,
+          "endMs": 37408,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -233,6 +312,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -240,79 +326,122 @@
       "speaker": "yusuf",
       "text": "Pusulam niyet. Işık izindeyim!",
       "startMs": 37958,
-      "endMs": 43736,
+      "endMs": 43646,
+      "sentences": [
+        {
+          "text": "Pusulam niyet.",
+          "startMs": 37958,
+          "endMs": 40322,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Işık izindeyim!",
+          "startMs": 41142,
+          "endMs": 43646,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Pusulam",
-          "startMs": 38061,
-          "endMs": 38735,
+          "startMs": 38059,
+          "endMs": 38722,
           "speaker": "yusuf"
         },
         {
           "text": "niyet",
-          "startMs": 38735,
-          "endMs": 39073,
+          "startMs": 38722,
+          "endMs": 39053,
           "speaker": "yusuf"
         },
         {
           "text": "Işık",
-          "startMs": 41288,
-          "endMs": 41796,
+          "startMs": 41244,
+          "endMs": 41742,
           "speaker": "yusuf"
         },
         {
           "text": "izindeyim",
-          "startMs": 41796,
-          "endMs": 42485,
+          "startMs": 41742,
+          "endMs": 42418,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Selâm olsun sana, küçük dürüst koşucu.",
-      "startMs": 44286,
-      "endMs": 50154,
+      "startMs": 44196,
+      "endMs": 50064,
+      "sentences": [
+        {
+          "text": "Selâm olsun sana,",
+          "startMs": 44196,
+          "endMs": 46956,
+          "kind": "narration"
+        },
+        {
+          "text": "küçük dürüst koşucu.",
+          "startMs": 47376,
+          "endMs": 50064,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Selâm",
-          "startMs": 44394,
-          "endMs": 44821,
+          "startMs": 44304,
+          "endMs": 44731,
           "speaker": "narrator"
         },
         {
           "text": "olsun",
-          "startMs": 44836,
-          "endMs": 45306,
+          "startMs": 44746,
+          "endMs": 45216,
           "speaker": "narrator"
         },
         {
           "text": "sana",
-          "startMs": 45306,
-          "endMs": 45718,
+          "startMs": 45216,
+          "endMs": 45628,
           "speaker": "narrator"
         },
         {
           "text": "küçük",
-          "startMs": 47574,
-          "endMs": 47957,
+          "startMs": 47484,
+          "endMs": 47867,
           "speaker": "narrator"
         },
         {
           "text": "dürüst",
-          "startMs": 47957,
-          "endMs": 48368,
+          "startMs": 47867,
+          "endMs": 48278,
           "speaker": "narrator"
         },
         {
           "text": "koşucu",
-          "startMs": 48368,
-          "endMs": 48927,
+          "startMs": 48278,
+          "endMs": 48837,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

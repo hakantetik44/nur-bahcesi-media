@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,50 @@
       "text": "Ve sen, bu kitabı dinleyen güzel çocuk… Bazen gece büyür, sesler çoğalır. O zaman mağara dostlarını hatırla. Onlar da korkmuşlardı ama Allah'a sığınmışlardı. Allah da onları korumuştu.",
       "startMs": 0,
       "endMs": 29296,
+      "sentences": [
+        {
+          "text": "Ve sen,",
+          "startMs": 0,
+          "endMs": 2016,
+          "kind": "narration"
+        },
+        {
+          "text": "bu kitabı dinleyen güzel çocuk…",
+          "startMs": 2436,
+          "endMs": 6492,
+          "kind": "narration"
+        },
+        {
+          "text": "Bazen gece büyür,",
+          "startMs": 7792,
+          "endMs": 10768,
+          "kind": "narration"
+        },
+        {
+          "text": "sesler çoğalır.",
+          "startMs": 11188,
+          "endMs": 13924,
+          "kind": "narration"
+        },
+        {
+          "text": "O zaman mağara dostlarını hatırla.",
+          "startMs": 14744,
+          "endMs": 18680,
+          "kind": "narration"
+        },
+        {
+          "text": "Onlar da korkmuşlardı ama Allah'a sığınmışlardı.",
+          "startMs": 19500,
+          "endMs": 24756,
+          "kind": "narration"
+        },
+        {
+          "text": "Allah da onları korumuştu.",
+          "startMs": 25636,
+          "endMs": 29236,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ve",
@@ -175,6 +221,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -183,6 +236,44 @@
       "text": "Cesaret, hiç korkmamak değil. Korkunca doğru kapıyı çalmaktır. Lambanı yak, duanı söyle, sabah olunca da hamd et.",
       "startMs": 29536,
       "endMs": 50100,
+      "sentences": [
+        {
+          "text": "Cesaret,",
+          "startMs": 29536,
+          "endMs": 31888,
+          "kind": "narration"
+        },
+        {
+          "text": "hiç korkmamak değil.",
+          "startMs": 32308,
+          "endMs": 35332,
+          "kind": "narration"
+        },
+        {
+          "text": "Korkunca doğru kapıyı çalmaktır.",
+          "startMs": 36152,
+          "endMs": 40064,
+          "kind": "narration"
+        },
+        {
+          "text": "Lambanı yak,",
+          "startMs": 40884,
+          "endMs": 43380,
+          "kind": "narration"
+        },
+        {
+          "text": "duanı söyle,",
+          "startMs": 43800,
+          "endMs": 46440,
+          "kind": "narration"
+        },
+        {
+          "text": "sabah olunca da hamd et.",
+          "startMs": 46860,
+          "endMs": 50100,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Cesaret",
@@ -287,6 +378,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -295,6 +393,20 @@
       "text": "Korku kapıyı çalsa da duam hazır. İyi geceler!",
       "startMs": 50650,
       "endMs": 57245,
+      "sentences": [
+        {
+          "text": "Korku kapıyı çalsa da duam hazır.",
+          "startMs": 50650,
+          "endMs": 54148,
+          "kind": "dialogue"
+        },
+        {
+          "text": "İyi geceler!",
+          "startMs": 54968,
+          "endMs": 57245,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Korku",
@@ -345,6 +457,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -353,6 +473,32 @@
       "text": "Elif muradına ermiş, geceyle barışmış. Bu masal da sizin gecelerinize ışık olsun, küçük cesur kalpler.",
       "startMs": 57795,
       "endMs": 73327,
+      "sentences": [
+        {
+          "text": "Elif muradına ermiş,",
+          "startMs": 57795,
+          "endMs": 61011,
+          "kind": "narration"
+        },
+        {
+          "text": "geceyle barışmış.",
+          "startMs": 61431,
+          "endMs": 64383,
+          "kind": "narration"
+        },
+        {
+          "text": "Bu masal da sizin gecelerinize ışık olsun,",
+          "startMs": 65203,
+          "endMs": 69859,
+          "kind": "narration"
+        },
+        {
+          "text": "küçük cesur kalpler.",
+          "startMs": 70279,
+          "endMs": 73327,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -445,6 +591,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

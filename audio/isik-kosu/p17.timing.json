@@ -1,9 +1,11 @@
 {
   "pageNumber": 17,
-  "durationMs": 89808,
+  "durationMs": 89712,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Ödül töreninde birincinin, ikincinin, üçüncünün adı okundu. Yusuf'un adı okunmadı. Bir an içi sızladı. Ne de olsa bütün yıl birincilik hayaliyle koşmuştu.",
       "startMs": 0,
       "endMs": 21612,
+      "sentences": [
+        {
+          "text": "Ödül töreninde birincinin,",
+          "startMs": 0,
+          "endMs": 3024,
+          "kind": "narration"
+        },
+        {
+          "text": "ikincinin,",
+          "startMs": 3444,
+          "endMs": 5508,
+          "kind": "narration"
+        },
+        {
+          "text": "üçüncünün adı okundu.",
+          "startMs": 5928,
+          "endMs": 8736,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf'un adı okunmadı.",
+          "startMs": 9556,
+          "endMs": 12460,
+          "kind": "narration"
+        },
+        {
+          "text": "Bir an içi sızladı.",
+          "startMs": 13280,
+          "endMs": 16064,
+          "kind": "narration"
+        },
+        {
+          "text": "Ne de olsa bütün yıl birincilik hayaliyle koşmuştu.",
+          "startMs": 16884,
+          "endMs": 21612,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ödül",
@@ -145,6 +185,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -153,6 +200,14 @@
       "text": "Sonra Kemal Bey mikrofona yaklaştı.",
       "startMs": 21852,
       "endMs": 25740,
+      "sentences": [
+        {
+          "text": "Sonra Kemal Bey mikrofona yaklaştı.",
+          "startMs": 21852,
+          "endMs": 25740,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Sonra",
@@ -185,6 +240,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -193,6 +255,14 @@
       "text": "Bugün bir şey daha söylemek istiyorum,.",
       "startMs": 26290,
       "endMs": 30658,
+      "sentences": [
+        {
+          "text": "Bugün bir şey daha söylemek istiyorum,.",
+          "startMs": 26290,
+          "endMs": 30658,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bugün",
@@ -231,6 +301,13 @@
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -239,6 +316,14 @@
       "text": "Dedi.",
       "startMs": 31208,
       "endMs": 33080,
+      "sentences": [
+        {
+          "text": "Dedi.",
+          "startMs": 31208,
+          "endMs": 33080,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dedi",
@@ -247,6 +332,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -255,6 +347,38 @@
       "text": "Bugün en hızlı ayaklar ödüllendi. Ama ben en aydınlık niyeti de görmek istiyorum. Yusuf, Can, buraya gelin.",
       "startMs": 33630,
       "endMs": 51278,
+      "sentences": [
+        {
+          "text": "Bugün en hızlı ayaklar ödüllendi.",
+          "startMs": 33630,
+          "endMs": 37686,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ama ben en aydınlık niyeti de görmek istiyorum.",
+          "startMs": 38506,
+          "endMs": 43186,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yusuf,",
+          "startMs": 44006,
+          "endMs": 46046,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Can,",
+          "startMs": 46466,
+          "endMs": 48338,
+          "kind": "dialogue"
+        },
+        {
+          "text": "buraya gelin.",
+          "startMs": 48758,
+          "endMs": 51278,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bugün",
@@ -359,6 +483,13 @@
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -367,6 +498,44 @@
       "text": "Yusuf'un kulakları uğuldadı. Can'la birlikte öne çıktılar. Herkes alkışladı. Ellerinde bir kupa yoktu, bir madalya yoktu. Ama Yusuf'un içi tıka basa doluydu.",
       "startMs": 51828,
       "endMs": 73912,
+      "sentences": [
+        {
+          "text": "Yusuf'un kulakları uğuldadı.",
+          "startMs": 51828,
+          "endMs": 54852,
+          "kind": "narration"
+        },
+        {
+          "text": "Can'la birlikte öne çıktılar.",
+          "startMs": 55672,
+          "endMs": 59032,
+          "kind": "narration"
+        },
+        {
+          "text": "Herkes alkışladı.",
+          "startMs": 59852,
+          "endMs": 62612,
+          "kind": "narration"
+        },
+        {
+          "text": "Ellerinde bir kupa yoktu,",
+          "startMs": 63432,
+          "endMs": 66480,
+          "kind": "narration"
+        },
+        {
+          "text": "bir madalya yoktu.",
+          "startMs": 66900,
+          "endMs": 69588,
+          "kind": "narration"
+        },
+        {
+          "text": "Ama Yusuf'un içi tıka basa doluydu.",
+          "startMs": 70408,
+          "endMs": 73912,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf'un",
@@ -501,6 +670,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -508,101 +684,159 @@
       "speaker": "yusuf",
       "text": "Hocam, ben sadece durdum.",
       "startMs": 74462,
-      "endMs": 79853,
+      "endMs": 79750,
+      "sentences": [
+        {
+          "text": "Hocam,",
+          "startMs": 74462,
+          "endMs": 76327,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ben sadece durdum.",
+          "startMs": 76747,
+          "endMs": 79750,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Hocam",
-          "startMs": 74564,
-          "endMs": 75284,
+          "startMs": 74561,
+          "endMs": 75260,
           "speaker": "yusuf"
         },
         {
           "text": "ben",
-          "startMs": 76907,
-          "endMs": 77304,
+          "startMs": 76849,
+          "endMs": 77240,
           "speaker": "yusuf"
         },
         {
           "text": "sadece",
-          "startMs": 77460,
-          "endMs": 78054,
+          "startMs": 77393,
+          "endMs": 77978,
           "speaker": "yusuf"
         },
         {
           "text": "durdum",
-          "startMs": 78055,
-          "endMs": 78578,
+          "startMs": 77979,
+          "endMs": 78495,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": "happy",
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Kemal Bey güldü:",
-      "startMs": 80403,
-      "endMs": 82971,
+      "startMs": 80300,
+      "endMs": 82868,
+      "sentences": [
+        {
+          "text": "Kemal Bey güldü:",
+          "startMs": 80300,
+          "endMs": 82868,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kemal",
-          "startMs": 80511,
-          "endMs": 80952,
+          "startMs": 80408,
+          "endMs": 80849,
           "speaker": "narrator"
         },
         {
           "text": "Bey",
-          "startMs": 80953,
-          "endMs": 81188,
+          "startMs": 80850,
+          "endMs": 81085,
           "speaker": "narrator"
         },
         {
           "text": "güldü",
-          "startMs": 81188,
-          "endMs": 81673,
+          "startMs": 81085,
+          "endMs": 81570,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "happy",
       "kind": "tag"
     },
     {
       "speaker": "kemal",
       "text": "Bazen en zor koşu, durmaktır.",
-      "startMs": 83521,
-      "endMs": 89749,
+      "startMs": 83418,
+      "endMs": 89646,
+      "sentences": [
+        {
+          "text": "Bazen en zor koşu,",
+          "startMs": 83418,
+          "endMs": 86778,
+          "kind": "dialogue"
+        },
+        {
+          "text": "durmaktır.",
+          "startMs": 87198,
+          "endMs": 89646,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bazen",
-          "startMs": 83629,
-          "endMs": 84453,
+          "startMs": 83526,
+          "endMs": 84350,
           "speaker": "kemal"
         },
         {
           "text": "en",
-          "startMs": 84482,
-          "endMs": 84703,
+          "startMs": 84379,
+          "endMs": 84600,
           "speaker": "kemal"
         },
         {
           "text": "zor",
-          "startMs": 84703,
-          "endMs": 85026,
+          "startMs": 84600,
+          "endMs": 84923,
           "speaker": "kemal"
         },
         {
           "text": "koşu",
-          "startMs": 85026,
-          "endMs": 85497,
+          "startMs": 84923,
+          "endMs": 85394,
           "speaker": "kemal"
         },
         {
           "text": "durmaktır",
-          "startMs": 87409,
-          "endMs": 88409,
+          "startMs": 87306,
+          "endMs": 88306,
           "speaker": "kemal"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": "happy",
       "kind": "dialogue"
     }

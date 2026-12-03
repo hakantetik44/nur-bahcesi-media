@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Elif ayıcığı yatağına alıp sıkıca sarılmış. Ayıcığın kulağı biraz ıslakmış. Dolabın içindeki nemden olmalıymış.",
       "startMs": 0,
       "endMs": 13976,
+      "sentences": [
+        {
+          "text": "Elif ayıcığı yatağına alıp sıkıca sarılmış.",
+          "startMs": 0,
+          "endMs": 4512,
+          "kind": "narration"
+        },
+        {
+          "text": "Ayıcığın kulağı biraz ıslakmış.",
+          "startMs": 5332,
+          "endMs": 9148,
+          "kind": "narration"
+        },
+        {
+          "text": "Dolabın içindeki nemden olmalıymış.",
+          "startMs": 9968,
+          "endMs": 13976,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -97,6 +119,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -105,6 +134,14 @@
       "text": "Sen de dua ettin mi?",
       "startMs": 14526,
       "endMs": 17444,
+      "sentences": [
+        {
+          "text": "Sen de dua ettin mi?",
+          "startMs": 14526,
+          "endMs": 17304,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Sen",
@@ -137,6 +174,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -145,6 +190,26 @@
       "text": "Ayıcık cevap vermemiş elbette. Ama kucaklamak güzelmiş. Yumuşak ve tanıdık.",
       "startMs": 17994,
       "endMs": 29810,
+      "sentences": [
+        {
+          "text": "Ayıcık cevap vermemiş elbette.",
+          "startMs": 17994,
+          "endMs": 21810,
+          "kind": "narration"
+        },
+        {
+          "text": "Ama kucaklamak güzelmiş.",
+          "startMs": 22630,
+          "endMs": 26038,
+          "kind": "narration"
+        },
+        {
+          "text": "Yumuşak ve tanıdık.",
+          "startMs": 26858,
+          "endMs": 29810,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ayıcık",
@@ -207,6 +272,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -215,6 +287,14 @@
       "text": "Belki o da yıldızlara baktı.",
       "startMs": 30360,
       "endMs": 33816,
+      "sentences": [
+        {
+          "text": "Belki o da yıldızlara baktı.",
+          "startMs": 30360,
+          "endMs": 33816,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Belki",
@@ -247,6 +327,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -255,6 +342,20 @@
       "text": "Elif ayıcığın kulağına uyku duasının ilk kelimelerini fısıldamış. Bu kez kelimeler dilinden kolayca dökülüvermiş.",
       "startMs": 34366,
       "endMs": 46106,
+      "sentences": [
+        {
+          "text": "Elif ayıcığın kulağına uyku duasının ilk kelimelerini fısıldamış.",
+          "startMs": 34366,
+          "endMs": 40390,
+          "kind": "narration"
+        },
+        {
+          "text": "Bu kez kelimeler dilinden kolayca dökülüvermiş.",
+          "startMs": 41210,
+          "endMs": 46106,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -341,6 +442,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

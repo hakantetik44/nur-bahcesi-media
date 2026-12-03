@@ -1,9 +1,11 @@
 {
   "pageNumber": 12,
-  "durationMs": 14016,
+  "durationMs": 13992,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Bora telefonunun ışığını tuttu. Işık, bankın ayağındaki çamurlu suya vurdu.",
       "startMs": 0,
       "endMs": 10264,
+      "sentences": [
+        {
+          "text": "Bora telefonunun ışığını tuttu.",
+          "startMs": 0,
+          "endMs": 3264,
+          "kind": "narration"
+        },
+        {
+          "text": "Işık,",
+          "startMs": 4084,
+          "endMs": 5956,
+          "kind": "narration"
+        },
+        {
+          "text": "bankın ayağındaki çamurlu suya vurdu.",
+          "startMs": 6376,
+          "endMs": 10264,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bora",
@@ -73,6 +95,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -80,33 +109,49 @@
       "speaker": "bora",
       "text": "Şurada bir şey parlıyor.",
       "startMs": 10814,
-      "endMs": 13946,
+      "endMs": 13943,
+      "sentences": [
+        {
+          "text": "Şurada bir şey parlıyor.",
+          "startMs": 10814,
+          "endMs": 13943,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Şurada",
           "startMs": 10917,
-          "endMs": 11464,
+          "endMs": 11463,
           "speaker": "bora"
         },
         {
           "text": "bir",
-          "startMs": 11464,
-          "endMs": 11673,
+          "startMs": 11463,
+          "endMs": 11672,
           "speaker": "bora"
         },
         {
           "text": "şey",
-          "startMs": 11673,
-          "endMs": 11968,
+          "startMs": 11672,
+          "endMs": 11966,
           "speaker": "bora"
         },
         {
           "text": "parlıyor",
-          "startMs": 11968,
-          "endMs": 12571,
+          "startMs": 11966,
+          "endMs": 12569,
           "speaker": "bora"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     }

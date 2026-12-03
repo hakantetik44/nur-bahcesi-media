@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,50 @@
       "text": "Alya pencerenin aralığından bahçeye bakmış, kapının kapalı durduğunu görmüş. Mandal koyu bir çizgi gibi duruyormuş, kanat kımıldamıyormuş, incir ağacının gölgesi kapının tahtasına düşmüş. Aras ayakkabılarını düzgünce bırakmış, tabanları birbirine değmiş.",
       "startMs": 0,
       "endMs": 31808,
+      "sentences": [
+        {
+          "text": "Alya pencerenin aralığından bahçeye bakmış,",
+          "startMs": 0,
+          "endMs": 4728,
+          "kind": "narration"
+        },
+        {
+          "text": "kapının kapalı durduğunu görmüş.",
+          "startMs": 5148,
+          "endMs": 8748,
+          "kind": "narration"
+        },
+        {
+          "text": "Mandal koyu bir çizgi gibi duruyormuş,",
+          "startMs": 9568,
+          "endMs": 13792,
+          "kind": "narration"
+        },
+        {
+          "text": "kanat kımıldamıyormuş,",
+          "startMs": 14212,
+          "endMs": 17404,
+          "kind": "narration"
+        },
+        {
+          "text": "incir ağacının gölgesi kapının tahtasına düşmüş.",
+          "startMs": 17824,
+          "endMs": 22720,
+          "kind": "narration"
+        },
+        {
+          "text": "Aras ayakkabılarını düzgünce bırakmış,",
+          "startMs": 23540,
+          "endMs": 27932,
+          "kind": "narration"
+        },
+        {
+          "text": "tabanları birbirine değmiş.",
+          "startMs": 28352,
+          "endMs": 31808,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya",
@@ -193,6 +239,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -201,6 +254,20 @@
       "text": "Kapı duruyor, Abiciğim.",
       "startMs": 32358,
       "endMs": 36817,
+      "sentences": [
+        {
+          "text": "Kapı duruyor,",
+          "startMs": 32358,
+          "endMs": 34459,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Abiciğim.",
+          "startMs": 34879,
+          "endMs": 36817,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kapı",
@@ -221,6 +288,14 @@
           "speaker": "alya"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -229,6 +304,14 @@
       "text": "Duruyor.",
       "startMs": 37367,
       "endMs": 39386,
+      "sentences": [
+        {
+          "text": "Duruyor.",
+          "startMs": 37367,
+          "endMs": 39386,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Duruyor",
@@ -237,6 +320,14 @@
           "speaker": "aras"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 12.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -245,6 +336,32 @@
       "text": "Alya perdenin kenarını bırakmış, camın serinliği parmaklarından gitmiş. Yatağının yorganını çekmiş, çarşaf ayaklarına serin gelmiş.",
       "startMs": 39936,
       "endMs": 57004,
+      "sentences": [
+        {
+          "text": "Alya perdenin kenarını bırakmış,",
+          "startMs": 39936,
+          "endMs": 43944,
+          "kind": "narration"
+        },
+        {
+          "text": "camın serinliği parmaklarından gitmiş.",
+          "startMs": 44364,
+          "endMs": 48492,
+          "kind": "narration"
+        },
+        {
+          "text": "Yatağının yorganını çekmiş,",
+          "startMs": 49312,
+          "endMs": 52912,
+          "kind": "narration"
+        },
+        {
+          "text": "çarşaf ayaklarına serin gelmiş.",
+          "startMs": 53332,
+          "endMs": 57004,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya",
@@ -337,6 +454,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

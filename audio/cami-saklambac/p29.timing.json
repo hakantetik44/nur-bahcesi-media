@@ -1,9 +1,11 @@
 {
   "pageNumber": 29,
-  "durationMs": 65712,
+  "durationMs": 65664,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Güneş alçalınca eve dönmüşler. Yolda Yusuf minareye el sallamış, sonra utanıp elini indirmiş. Elif kıkırdamış.",
       "startMs": 0,
       "endMs": 16748,
+      "sentences": [
+        {
+          "text": "Güneş alçalınca eve dönmüşler.",
+          "startMs": 0,
+          "endMs": 3984,
+          "kind": "narration"
+        },
+        {
+          "text": "Yolda Yusuf minareye el sallamış,",
+          "startMs": 4804,
+          "endMs": 9004,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra utanıp elini indirmiş.",
+          "startMs": 9424,
+          "endMs": 13096,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif kıkırdamış.",
+          "startMs": 13916,
+          "endMs": 16748,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Güneş",
@@ -103,6 +131,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -110,311 +145,446 @@
       "speaker": "yusuf",
       "text": "Yarın yine geliriz.",
       "startMs": 17298,
-      "endMs": 20090,
+      "endMs": 20046,
+      "sentences": [
+        {
+          "text": "Yarın yine geliriz.",
+          "startMs": 17298,
+          "endMs": 20046,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yarın",
-          "startMs": 17402,
-          "endMs": 17954,
+          "startMs": 17400,
+          "endMs": 17943,
           "speaker": "yusuf"
         },
         {
           "text": "yine",
-          "startMs": 17954,
-          "endMs": 18236,
+          "startMs": 17943,
+          "endMs": 18222,
           "speaker": "yusuf"
         },
         {
           "text": "geliriz",
-          "startMs": 18236,
-          "endMs": 18844,
+          "startMs": 18222,
+          "endMs": 18820,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "elif",
       "text": "Oyun için… ve dinlemek için.",
-      "startMs": 20640,
-      "endMs": 26317,
+      "startMs": 20596,
+      "endMs": 26273,
+      "sentences": [
+        {
+          "text": "Oyun için…",
+          "startMs": 20596,
+          "endMs": 22580,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ve dinlemek için.",
+          "startMs": 23880,
+          "endMs": 26273,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Oyun",
-          "startMs": 20743,
-          "endMs": 21065,
+          "startMs": 20699,
+          "endMs": 21021,
           "speaker": "elif"
         },
         {
           "text": "için",
-          "startMs": 21078,
-          "endMs": 21484,
+          "startMs": 21034,
+          "endMs": 21440,
           "speaker": "elif"
         },
         {
           "text": "ve",
-          "startMs": 24028,
-          "endMs": 24197,
+          "startMs": 23984,
+          "endMs": 24153,
           "speaker": "elif"
         },
         {
           "text": "dinlemek",
-          "startMs": 24197,
-          "endMs": 24733,
+          "startMs": 24153,
+          "endMs": 24689,
           "speaker": "elif"
         },
         {
           "text": "için",
-          "startMs": 24733,
-          "endMs": 25156,
+          "startMs": 24689,
+          "endMs": 25112,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Kapıyı annesi açmış. Başörtüsünün ucu rüzgârda hafifçe kıpırdıyormuş. Elif annesinin boynuna atılmış.",
-      "startMs": 26867,
-      "endMs": 40651,
+      "startMs": 26823,
+      "endMs": 40607,
+      "sentences": [
+        {
+          "text": "Kapıyı annesi açmış.",
+          "startMs": 26823,
+          "endMs": 29919,
+          "kind": "narration"
+        },
+        {
+          "text": "Başörtüsünün ucu rüzgârda hafifçe kıpırdıyormuş.",
+          "startMs": 30739,
+          "endMs": 35923,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif annesinin boynuna atılmış.",
+          "startMs": 36743,
+          "endMs": 40607,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kapıyı",
-          "startMs": 26975,
-          "endMs": 27475,
+          "startMs": 26931,
+          "endMs": 27431,
           "speaker": "narrator"
         },
         {
           "text": "annesi",
-          "startMs": 27475,
-          "endMs": 28005,
+          "startMs": 27431,
+          "endMs": 27961,
           "speaker": "narrator"
         },
         {
           "text": "açmış",
-          "startMs": 28005,
-          "endMs": 28637,
+          "startMs": 27961,
+          "endMs": 28593,
           "speaker": "narrator"
         },
         {
           "text": "Başörtüsünün",
-          "startMs": 30891,
-          "endMs": 32171,
+          "startMs": 30847,
+          "endMs": 32127,
           "speaker": "narrator"
         },
         {
           "text": "ucu",
-          "startMs": 32200,
-          "endMs": 32494,
+          "startMs": 32156,
+          "endMs": 32450,
           "speaker": "narrator"
         },
         {
           "text": "rüzgârda",
-          "startMs": 32494,
-          "endMs": 33127,
+          "startMs": 32450,
+          "endMs": 33083,
           "speaker": "narrator"
         },
         {
           "text": "hafifçe",
-          "startMs": 33127,
-          "endMs": 33627,
+          "startMs": 33083,
+          "endMs": 33583,
           "speaker": "narrator"
         },
         {
           "text": "kıpırdıyormuş",
-          "startMs": 33627,
-          "endMs": 34583,
+          "startMs": 33583,
+          "endMs": 34539,
           "speaker": "narrator"
         },
         {
           "text": "Elif",
-          "startMs": 36895,
-          "endMs": 37513,
+          "startMs": 36851,
+          "endMs": 37469,
           "speaker": "narrator"
         },
         {
           "text": "annesinin",
-          "startMs": 37513,
-          "endMs": 38116,
+          "startMs": 37469,
+          "endMs": 38072,
           "speaker": "narrator"
         },
         {
           "text": "boynuna",
-          "startMs": 38116,
-          "endMs": 38631,
+          "startMs": 38072,
+          "endMs": 38587,
           "speaker": "narrator"
         },
         {
           "text": "atılmış",
-          "startMs": 38631,
-          "endMs": 39292,
+          "startMs": 38587,
+          "endMs": 39248,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "anne",
       "text": "Nasıldı bakalım?",
-      "startMs": 41201,
-      "endMs": 43729,
+      "startMs": 41157,
+      "endMs": 43685,
+      "sentences": [
+        {
+          "text": "Nasıldı bakalım?",
+          "startMs": 41157,
+          "endMs": 43605,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Nasıldı",
-          "startMs": 41309,
-          "endMs": 41839,
+          "startMs": 41265,
+          "endMs": 41795,
           "speaker": "anne"
         },
         {
           "text": "bakalım",
-          "startMs": 41839,
-          "endMs": 42398,
+          "startMs": 41795,
+          "endMs": 42354,
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "elif",
       "text": "Ezan geldi, durduk. Sonra yavaş oynadık. Bir de burnuma arı kondu ama hapşırmadım!",
-      "startMs": 44279,
-      "endMs": 57377,
+      "startMs": 44235,
+      "endMs": 57334,
+      "sentences": [
+        {
+          "text": "Ezan geldi,",
+          "startMs": 44235,
+          "endMs": 46579,
+          "kind": "dialogue"
+        },
+        {
+          "text": "durduk.",
+          "startMs": 46999,
+          "endMs": 48849,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sonra yavaş oynadık.",
+          "startMs": 49669,
+          "endMs": 52539,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bir de burnuma arı kondu ama hapşırmadım!",
+          "startMs": 53359,
+          "endMs": 57334,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ezan",
-          "startMs": 44382,
-          "endMs": 44791,
+          "startMs": 44338,
+          "endMs": 44747,
           "speaker": "elif"
         },
         {
           "text": "geldi",
-          "startMs": 44806,
-          "endMs": 45340,
+          "startMs": 44762,
+          "endMs": 45296,
           "speaker": "elif"
         },
         {
           "text": "durduk",
-          "startMs": 47148,
-          "endMs": 47679,
+          "startMs": 47104,
+          "endMs": 47635,
           "speaker": "elif"
         },
         {
           "text": "Sonra",
-          "startMs": 49816,
-          "endMs": 50270,
+          "startMs": 49773,
+          "endMs": 50227,
           "speaker": "elif"
         },
         {
           "text": "yavaş",
-          "startMs": 50270,
-          "endMs": 50738,
+          "startMs": 50227,
+          "endMs": 50695,
           "speaker": "elif"
         },
         {
           "text": "oynadık",
-          "startMs": 50738,
-          "endMs": 51220,
+          "startMs": 50695,
+          "endMs": 51177,
           "speaker": "elif"
         },
         {
           "text": "Bir",
-          "startMs": 53507,
-          "endMs": 53751,
+          "startMs": 53464,
+          "endMs": 53708,
           "speaker": "elif"
         },
         {
           "text": "de",
-          "startMs": 53751,
-          "endMs": 53894,
+          "startMs": 53708,
+          "endMs": 53851,
           "speaker": "elif"
         },
         {
           "text": "burnuma",
-          "startMs": 53894,
-          "endMs": 54353,
+          "startMs": 53851,
+          "endMs": 54310,
           "speaker": "elif"
         },
         {
           "text": "arı",
-          "startMs": 54353,
-          "endMs": 54568,
+          "startMs": 54310,
+          "endMs": 54525,
           "speaker": "elif"
         },
         {
           "text": "kondu",
-          "startMs": 54582,
-          "endMs": 55055,
+          "startMs": 54539,
+          "endMs": 55012,
           "speaker": "elif"
         },
         {
           "text": "ama",
-          "startMs": 55098,
-          "endMs": 55385,
+          "startMs": 55055,
+          "endMs": 55342,
           "speaker": "elif"
         },
         {
           "text": "hapşırmadım",
-          "startMs": 55385,
-          "endMs": 56144,
+          "startMs": 55342,
+          "endMs": 56101,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Annesi kahkahayla gülmüş, Elif'i kucaklayıp içeri almış.",
-      "startMs": 57927,
-      "endMs": 65643,
+      "startMs": 57884,
+      "endMs": 65600,
+      "sentences": [
+        {
+          "text": "Annesi kahkahayla gülmüş,",
+          "startMs": 57884,
+          "endMs": 61484,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif'i kucaklayıp içeri almış.",
+          "startMs": 61904,
+          "endMs": 65600,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Annesi",
-          "startMs": 58035,
-          "endMs": 58756,
+          "startMs": 57992,
+          "endMs": 58713,
           "speaker": "narrator"
         },
         {
           "text": "kahkahayla",
-          "startMs": 58756,
-          "endMs": 59550,
+          "startMs": 58713,
+          "endMs": 59507,
           "speaker": "narrator"
         },
         {
           "text": "gülmüş",
-          "startMs": 59550,
-          "endMs": 60094,
+          "startMs": 59507,
+          "endMs": 60051,
           "speaker": "narrator"
         },
         {
           "text": "Elif'i",
-          "startMs": 62055,
-          "endMs": 62614,
+          "startMs": 62012,
+          "endMs": 62571,
           "speaker": "narrator"
         },
         {
           "text": "kucaklayıp",
-          "startMs": 62614,
-          "endMs": 63379,
+          "startMs": 62571,
+          "endMs": 63336,
           "speaker": "narrator"
         },
         {
           "text": "içeri",
-          "startMs": 63408,
-          "endMs": 63761,
+          "startMs": 63365,
+          "endMs": 63718,
           "speaker": "narrator"
         },
         {
           "text": "almış",
-          "startMs": 63761,
-          "endMs": 64291,
+          "startMs": 63718,
+          "endMs": 64248,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

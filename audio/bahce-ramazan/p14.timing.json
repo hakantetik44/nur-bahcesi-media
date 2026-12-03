@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Havanın serinlediği saatlerde Aleyna avluya çıkıp taşların üstüne oturmuş. Aleyna'nın dizleri tozlanmış ama aldırmamış. Bir süre sonra Altan gelip yanına oturmuş, hiçbir şey söylemeden beklemiş.",
       "startMs": 0,
       "endMs": 22196,
+      "sentences": [
+        {
+          "text": "Havanın serinlediği saatlerde Aleyna avluya çıkıp taşların üstüne oturmuş.",
+          "startMs": 0,
+          "endMs": 6552,
+          "kind": "narration"
+        },
+        {
+          "text": "Aleyna'nın dizleri tozlanmış ama aldırmamış.",
+          "startMs": 7372,
+          "endMs": 12148,
+          "kind": "narration"
+        },
+        {
+          "text": "Bir süre sonra Altan gelip yanına oturmuş,",
+          "startMs": 12968,
+          "endMs": 17840,
+          "kind": "narration"
+        },
+        {
+          "text": "hiçbir şey söylemeden beklemiş.",
+          "startMs": 18260,
+          "endMs": 22196,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Havanın",
@@ -163,6 +191,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -171,6 +206,32 @@
       "text": "Sabah sana bağırdım. Kes şu sesi, dedim. Üzgünüm.",
       "startMs": 22746,
       "endMs": 33728,
+      "sentences": [
+        {
+          "text": "Sabah sana bağırdım.",
+          "startMs": 22746,
+          "endMs": 25547,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Kes şu sesi,",
+          "startMs": 26367,
+          "endMs": 28761,
+          "kind": "dialogue"
+        },
+        {
+          "text": "dedim.",
+          "startMs": 29181,
+          "endMs": 31014,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Üzgünüm.",
+          "startMs": 31834,
+          "endMs": 33728,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Sabah",
@@ -221,6 +282,14 @@
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -228,197 +297,268 @@
       "speaker": "altan",
       "text": "Duydum. Seni affettim.",
       "startMs": 34278,
-      "endMs": 39516,
+      "endMs": 39515,
+      "sentences": [
+        {
+          "text": "Duydum.",
+          "startMs": 34278,
+          "endMs": 36211,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Seni affettim.",
+          "startMs": 37031,
+          "endMs": 39515,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Duydum",
           "startMs": 34378,
-          "endMs": 35073,
+          "endMs": 35072,
           "speaker": "altan"
         },
         {
           "text": "Seni",
-          "startMs": 37134,
-          "endMs": 37535,
+          "startMs": 37133,
+          "endMs": 37534,
           "speaker": "altan"
         },
         {
           "text": "affettim",
-          "startMs": 37535,
-          "endMs": 38268,
+          "startMs": 37534,
+          "endMs": 38267,
           "speaker": "altan"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "aleyna",
       "text": "Orucu da tutamadım. Kendime verdiğim sözü de bozdum.",
-      "startMs": 40066,
-      "endMs": 46895,
+      "startMs": 40065,
+      "endMs": 46894,
+      "sentences": [
+        {
+          "text": "Orucu da tutamadım.",
+          "startMs": 40065,
+          "endMs": 42576,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Kendime verdiğim sözü de bozdum.",
+          "startMs": 43396,
+          "endMs": 46894,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Orucu",
-          "startMs": 40170,
-          "endMs": 40537,
+          "startMs": 40169,
+          "endMs": 40536,
           "speaker": "aleyna"
         },
         {
           "text": "da",
-          "startMs": 40537,
-          "endMs": 40721,
+          "startMs": 40536,
+          "endMs": 40720,
           "speaker": "aleyna"
         },
         {
           "text": "tutamadım",
-          "startMs": 40721,
-          "endMs": 41356,
+          "startMs": 40720,
+          "endMs": 41355,
           "speaker": "aleyna"
         },
         {
           "text": "Kendime",
-          "startMs": 43502,
-          "endMs": 43988,
+          "startMs": 43501,
+          "endMs": 43987,
           "speaker": "aleyna"
         },
         {
           "text": "verdiğim",
-          "startMs": 43988,
-          "endMs": 44546,
+          "startMs": 43987,
+          "endMs": 44545,
           "speaker": "aleyna"
         },
         {
           "text": "sözü",
-          "startMs": 44560,
-          "endMs": 44874,
+          "startMs": 44559,
+          "endMs": 44873,
           "speaker": "aleyna"
         },
         {
           "text": "de",
-          "startMs": 44874,
-          "endMs": 45031,
+          "startMs": 44873,
+          "endMs": 45030,
           "speaker": "aleyna"
         },
         {
           "text": "bozdum",
-          "startMs": 45031,
-          "endMs": 45532,
+          "startMs": 45030,
+          "endMs": 45531,
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "İki kardeş taşın üstünde omuz omuza oturmuşlar. Uzaktan bir araba geçmiş, kaldırdığı toz yavaş yavaş yere inmiş.",
-      "startMs": 47445,
-      "endMs": 61549,
+      "startMs": 47444,
+      "endMs": 61548,
+      "sentences": [
+        {
+          "text": "İki kardeş taşın üstünde omuz omuza oturmuşlar.",
+          "startMs": 47444,
+          "endMs": 52412,
+          "kind": "narration"
+        },
+        {
+          "text": "Uzaktan bir araba geçmiş,",
+          "startMs": 53232,
+          "endMs": 56808,
+          "kind": "narration"
+        },
+        {
+          "text": "kaldırdığı toz yavaş yavaş yere inmiş.",
+          "startMs": 57228,
+          "endMs": 61548,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İki",
-          "startMs": 47553,
-          "endMs": 47744,
+          "startMs": 47552,
+          "endMs": 47743,
           "speaker": "narrator"
         },
         {
           "text": "kardeş",
-          "startMs": 48024,
-          "endMs": 48553,
+          "startMs": 48023,
+          "endMs": 48552,
           "speaker": "narrator"
         },
         {
           "text": "taşın",
-          "startMs": 48553,
-          "endMs": 48936,
+          "startMs": 48552,
+          "endMs": 48935,
           "speaker": "narrator"
         },
         {
           "text": "üstünde",
-          "startMs": 48936,
-          "endMs": 49465,
+          "startMs": 48935,
+          "endMs": 49464,
           "speaker": "narrator"
         },
         {
           "text": "omuz",
-          "startMs": 49465,
-          "endMs": 49877,
+          "startMs": 49464,
+          "endMs": 49876,
           "speaker": "narrator"
         },
         {
           "text": "omuza",
-          "startMs": 49877,
-          "endMs": 50230,
+          "startMs": 49876,
+          "endMs": 50229,
           "speaker": "narrator"
         },
         {
           "text": "oturmuşlar",
-          "startMs": 50230,
-          "endMs": 51068,
+          "startMs": 50229,
+          "endMs": 51067,
           "speaker": "narrator"
         },
         {
           "text": "Uzaktan",
-          "startMs": 53341,
-          "endMs": 54268,
+          "startMs": 53340,
+          "endMs": 54267,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 54283,
-          "endMs": 54459,
+          "startMs": 54282,
+          "endMs": 54458,
           "speaker": "narrator"
         },
         {
           "text": "araba",
-          "startMs": 54459,
-          "endMs": 54812,
+          "startMs": 54458,
+          "endMs": 54811,
           "speaker": "narrator"
         },
         {
           "text": "geçmiş",
-          "startMs": 54812,
-          "endMs": 55444,
+          "startMs": 54811,
+          "endMs": 55443,
           "speaker": "narrator"
         },
         {
           "text": "kaldırdığı",
-          "startMs": 57337,
-          "endMs": 58220,
+          "startMs": 57336,
+          "endMs": 58219,
           "speaker": "narrator"
         },
         {
           "text": "toz",
-          "startMs": 58234,
-          "endMs": 58587,
+          "startMs": 58233,
+          "endMs": 58586,
           "speaker": "narrator"
         },
         {
           "text": "yavaş",
-          "startMs": 58587,
-          "endMs": 59043,
+          "startMs": 58586,
+          "endMs": 59042,
           "speaker": "narrator"
         },
         {
           "text": "yavaş",
-          "startMs": 59043,
-          "endMs": 59470,
+          "startMs": 59042,
+          "endMs": 59469,
           "speaker": "narrator"
         },
         {
           "text": "yere",
-          "startMs": 59470,
-          "endMs": 59705,
+          "startMs": 59469,
+          "endMs": 59704,
           "speaker": "narrator"
         },
         {
           "text": "inmiş",
-          "startMs": 59705,
-          "endMs": 60220,
+          "startMs": 59704,
+          "endMs": 60219,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

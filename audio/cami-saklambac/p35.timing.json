@@ -1,9 +1,11 @@
 {
   "pageNumber": 35,
-  "durationMs": 64248,
+  "durationMs": 64152,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Yorganın altında Elif bugün öğrendiği duayı yatma duasıyla yan yana fısıldamış. Yusuf da kapıdan başını uzatmış.",
       "startMs": 0,
       "endMs": 11740,
+      "sentences": [
+        {
+          "text": "Yorganın altında Elif bugün öğrendiği duayı yatma duasıyla yan yana fısıldamış.",
+          "startMs": 0,
+          "endMs": 7080,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf da kapıdan başını uzatmış.",
+          "startMs": 7900,
+          "endMs": 11740,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yorganın",
@@ -109,6 +125,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -117,6 +140,20 @@
       "text": "Allahümme-ftah lî ebvâbe rahmetik. Bismike Allahümme emûtü ve ahyâ.",
       "startMs": 12290,
       "endMs": 20734,
+      "sentences": [
+        {
+          "text": "Allahümme-ftah lî ebvâbe rahmetik.",
+          "startMs": 12290,
+          "endMs": 16056,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bismike Allahümme emûtü ve ahyâ.",
+          "startMs": 16876,
+          "endMs": 20734,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Allahümme-ftah",
@@ -173,6 +210,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -180,257 +225,345 @@
       "speaker": "yusuf",
       "text": "İyi geceler. Yarın yine durmasını biliriz.",
       "startMs": 21284,
-      "endMs": 27682,
+      "endMs": 27590,
+      "sentences": [
+        {
+          "text": "İyi geceler.",
+          "startMs": 21284,
+          "endMs": 23429,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yarın yine durmasını biliriz.",
+          "startMs": 24249,
+          "endMs": 27590,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İyi",
-          "startMs": 21387,
-          "endMs": 21624,
+          "startMs": 21385,
+          "endMs": 21617,
           "speaker": "yusuf"
         },
         {
           "text": "geceler",
-          "startMs": 21639,
-          "endMs": 22212,
+          "startMs": 21631,
+          "endMs": 22193,
           "speaker": "yusuf"
         },
         {
           "text": "Yarın",
-          "startMs": 24398,
-          "endMs": 24953,
+          "startMs": 24352,
+          "endMs": 24899,
           "speaker": "yusuf"
         },
         {
           "text": "yine",
-          "startMs": 24953,
-          "endMs": 25252,
+          "startMs": 24899,
+          "endMs": 25194,
           "speaker": "yusuf"
         },
         {
           "text": "durmasını",
-          "startMs": 25252,
-          "endMs": 25863,
+          "startMs": 25194,
+          "endMs": 25797,
           "speaker": "yusuf"
         },
         {
           "text": "biliriz",
-          "startMs": 25863,
-          "endMs": 26446,
+          "startMs": 25797,
+          "endMs": 26371,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Elif'in gözleri gülümseyerek kapanmış. Rüyasında yavaş bir saklambaç oynuyormuş. Bu kez ebe ezanmış. Ezan gelince herkes durup dinliyormuş, sonra nazikçe oynamaya devam ediyormuş.",
-      "startMs": 28232,
-      "endMs": 52040,
+      "startMs": 28140,
+      "endMs": 51948,
+      "sentences": [
+        {
+          "text": "Elif'in gözleri gülümseyerek kapanmış.",
+          "startMs": 28140,
+          "endMs": 32364,
+          "kind": "narration"
+        },
+        {
+          "text": "Rüyasında yavaş bir saklambaç oynuyormuş.",
+          "startMs": 33184,
+          "endMs": 37816,
+          "kind": "narration"
+        },
+        {
+          "text": "Bu kez ebe ezanmış.",
+          "startMs": 38636,
+          "endMs": 41732,
+          "kind": "narration"
+        },
+        {
+          "text": "Ezan gelince herkes durup dinliyormuş,",
+          "startMs": 42552,
+          "endMs": 47064,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra nazikçe oynamaya devam ediyormuş.",
+          "startMs": 47484,
+          "endMs": 51948,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif'in",
-          "startMs": 28340,
-          "endMs": 28987,
+          "startMs": 28248,
+          "endMs": 28895,
           "speaker": "narrator"
         },
         {
           "text": "gözleri",
-          "startMs": 29017,
-          "endMs": 29576,
+          "startMs": 28925,
+          "endMs": 29484,
           "speaker": "narrator"
         },
         {
           "text": "gülümseyerek",
-          "startMs": 29576,
-          "endMs": 30340,
+          "startMs": 29484,
+          "endMs": 30248,
           "speaker": "narrator"
         },
         {
           "text": "kapanmış",
-          "startMs": 30340,
-          "endMs": 31090,
+          "startMs": 30248,
+          "endMs": 30998,
           "speaker": "narrator"
         },
         {
           "text": "Rüyasında",
-          "startMs": 33384,
-          "endMs": 34355,
+          "startMs": 33292,
+          "endMs": 34263,
           "speaker": "narrator"
         },
         {
           "text": "yavaş",
-          "startMs": 34355,
-          "endMs": 34811,
+          "startMs": 34263,
+          "endMs": 34719,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 34811,
-          "endMs": 35002,
+          "startMs": 34719,
+          "endMs": 34910,
           "speaker": "narrator"
         },
         {
           "text": "saklambaç",
-          "startMs": 35002,
-          "endMs": 35752,
+          "startMs": 34910,
+          "endMs": 35660,
           "speaker": "narrator"
         },
         {
           "text": "oynuyormuş",
-          "startMs": 35752,
-          "endMs": 36517,
+          "startMs": 35660,
+          "endMs": 36425,
           "speaker": "narrator"
         },
         {
           "text": "Bu",
-          "startMs": 38836,
-          "endMs": 39027,
+          "startMs": 38744,
+          "endMs": 38935,
           "speaker": "narrator"
         },
         {
           "text": "kez",
-          "startMs": 39219,
-          "endMs": 39542,
+          "startMs": 39127,
+          "endMs": 39450,
           "speaker": "narrator"
         },
         {
           "text": "ebe",
-          "startMs": 39542,
-          "endMs": 39733,
+          "startMs": 39450,
+          "endMs": 39641,
           "speaker": "narrator"
         },
         {
           "text": "ezanmış",
-          "startMs": 39733,
-          "endMs": 40483,
+          "startMs": 39641,
+          "endMs": 40391,
           "speaker": "narrator"
         },
         {
           "text": "Ezan",
-          "startMs": 42752,
-          "endMs": 43429,
+          "startMs": 42660,
+          "endMs": 43337,
           "speaker": "narrator"
         },
         {
           "text": "gelince",
-          "startMs": 43444,
-          "endMs": 43914,
+          "startMs": 43352,
+          "endMs": 43822,
           "speaker": "narrator"
         },
         {
           "text": "herkes",
-          "startMs": 43914,
-          "endMs": 44488,
+          "startMs": 43822,
+          "endMs": 44396,
           "speaker": "narrator"
         },
         {
           "text": "durup",
-          "startMs": 44488,
-          "endMs": 44811,
+          "startMs": 44396,
+          "endMs": 44719,
           "speaker": "narrator"
         },
         {
           "text": "dinliyormuş",
-          "startMs": 44855,
-          "endMs": 45620,
+          "startMs": 44763,
+          "endMs": 45528,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 47684,
-          "endMs": 48287,
+          "startMs": 47592,
+          "endMs": 48195,
           "speaker": "narrator"
         },
         {
           "text": "nazikçe",
-          "startMs": 48302,
-          "endMs": 48890,
+          "startMs": 48210,
+          "endMs": 48798,
           "speaker": "narrator"
         },
         {
           "text": "oynamaya",
-          "startMs": 48890,
-          "endMs": 49493,
+          "startMs": 48798,
+          "endMs": 49401,
           "speaker": "narrator"
         },
         {
           "text": "devam",
-          "startMs": 49493,
-          "endMs": 49964,
+          "startMs": 49401,
+          "endMs": 49872,
           "speaker": "narrator"
         },
         {
           "text": "ediyormuş",
-          "startMs": 49964,
-          "endMs": 50640,
+          "startMs": 49872,
+          "endMs": 50548,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Rahmet kapılarını aç. / Senin adınla uyur, Senin adınla uyanırım.",
-      "startMs": 53240,
-      "endMs": 64188,
+      "startMs": 53148,
+      "endMs": 64096,
+      "sentences": [
+        {
+          "text": "Rahmet kapılarını aç.",
+          "startMs": 53148,
+          "endMs": 56556,
+          "kind": "narration"
+        },
+        {
+          "text": "/ Senin adınla uyur,",
+          "startMs": 57436,
+          "endMs": 60460,
+          "kind": "narration"
+        },
+        {
+          "text": "Senin adınla uyanırım.",
+          "startMs": 60880,
+          "endMs": 64096,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Rahmet",
-          "startMs": 53355,
-          "endMs": 54079,
+          "startMs": 53263,
+          "endMs": 53987,
           "speaker": "narrator"
         },
         {
           "text": "kapılarını",
-          "startMs": 54095,
-          "endMs": 54786,
+          "startMs": 54003,
+          "endMs": 54694,
           "speaker": "narrator"
         },
         {
           "text": "aç",
-          "startMs": 54786,
-          "endMs": 55099,
+          "startMs": 54694,
+          "endMs": 55007,
           "speaker": "narrator"
         },
         {
           "text": "Senin",
-          "startMs": 57640,
-          "endMs": 58187,
+          "startMs": 57548,
+          "endMs": 58095,
           "speaker": "narrator"
         },
         {
           "text": "adınla",
-          "startMs": 58187,
-          "endMs": 58671,
+          "startMs": 58095,
+          "endMs": 58579,
           "speaker": "narrator"
         },
         {
           "text": "uyur",
-          "startMs": 58671,
-          "endMs": 59078,
+          "startMs": 58579,
+          "endMs": 58986,
           "speaker": "narrator"
         },
         {
           "text": "Senin",
-          "startMs": 61084,
-          "endMs": 61615,
+          "startMs": 60992,
+          "endMs": 61523,
           "speaker": "narrator"
         },
         {
           "text": "adınla",
-          "startMs": 61615,
-          "endMs": 62084,
+          "startMs": 61523,
+          "endMs": 61992,
           "speaker": "narrator"
         },
         {
           "text": "uyanırım",
-          "startMs": 62084,
-          "endMs": 62772,
+          "startMs": 61992,
+          "endMs": 62680,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

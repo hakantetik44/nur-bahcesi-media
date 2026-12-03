@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Rüzgâr topu unuttu. Dizlerini ıslatıp bankın altındaki taşları tek tek yokladı.",
       "startMs": 0,
       "endMs": 8884,
+      "sentences": [
+        {
+          "text": "Rüzgâr topu unuttu.",
+          "startMs": 0,
+          "endMs": 2784,
+          "kind": "narration"
+        },
+        {
+          "text": "Dizlerini ıslatıp bankın altındaki taşları tek tek yokladı.",
+          "startMs": 3604,
+          "endMs": 8884,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Rüzgâr",
@@ -79,6 +95,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -86,12 +109,20 @@
       "speaker": "ruzgar",
       "text": "Yarın kapı açılmazsa herkes bekler.",
       "startMs": 9434,
-      "endMs": 13617,
+      "endMs": 13614,
+      "sentences": [
+        {
+          "text": "Yarın kapı açılmazsa herkes bekler.",
+          "startMs": 9434,
+          "endMs": 13614,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yarın",
           "startMs": 9539,
-          "endMs": 10069,
+          "endMs": 10068,
           "speaker": "ruzgar"
         },
         {
@@ -103,22 +134,30 @@
         {
           "text": "açılmazsa",
           "startMs": 10384,
-          "endMs": 11200,
+          "endMs": 11199,
           "speaker": "ruzgar"
         },
         {
           "text": "herkes",
-          "startMs": 11200,
-          "endMs": 11745,
+          "startMs": 11199,
+          "endMs": 11743,
           "speaker": "ruzgar"
         },
         {
           "text": "bekler",
-          "startMs": 11745,
-          "endMs": 12289,
+          "startMs": 11743,
+          "endMs": 12287,
           "speaker": "ruzgar"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 13.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

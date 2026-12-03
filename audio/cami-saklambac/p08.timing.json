@@ -1,9 +1,11 @@
 {
   "pageNumber": 8,
-  "durationMs": 57672,
+  "durationMs": 57648,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,14 @@
       "text": "Ömer gözlerini iki eliyle kapatıp alnını ağacın gövdesine dayamış.",
       "startMs": 0,
       "endMs": 6288,
+      "sentences": [
+        {
+          "text": "Ömer gözlerini iki eliyle kapatıp alnını ağacın gövdesine dayamış.",
+          "startMs": 0,
+          "endMs": 6288,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ömer",
@@ -67,6 +77,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -74,287 +91,393 @@
       "speaker": "omer",
       "text": "Bir… iki… üç…",
       "startMs": 6838,
-      "endMs": 15072,
+      "endMs": 15060,
+      "sentences": [
+        {
+          "text": "Bir…",
+          "startMs": 6838,
+          "endMs": 8636,
+          "kind": "dialogue"
+        },
+        {
+          "text": "iki…",
+          "startMs": 9936,
+          "endMs": 11745,
+          "kind": "dialogue"
+        },
+        {
+          "text": "üç…",
+          "startMs": 13045,
+          "endMs": 14860,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
           "startMs": 6942,
-          "endMs": 7298,
+          "endMs": 7295,
           "speaker": "omer"
         },
         {
           "text": "iki",
-          "startMs": 10053,
-          "endMs": 10437,
+          "startMs": 10040,
+          "endMs": 10424,
           "speaker": "omer"
         },
         {
           "text": "üç",
-          "startMs": 13165,
-          "endMs": 13464,
+          "startMs": 13150,
+          "endMs": 13449,
           "speaker": "omer"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 14.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Elif etrafına bakınmış. Nereye saklanacakmış? Yusuf çeşmenin yanındaki gölgeye, Ayşe kalın bir sütunun arkasına koşmuş.",
-      "startMs": 15622,
-      "endMs": 32630,
+      "startMs": 15610,
+      "endMs": 32618,
+      "sentences": [
+        {
+          "text": "Elif etrafına bakınmış.",
+          "startMs": 15610,
+          "endMs": 18946,
+          "kind": "narration"
+        },
+        {
+          "text": "Nereye saklanacakmış?",
+          "startMs": 19766,
+          "endMs": 22982,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf çeşmenin yanındaki gölgeye,",
+          "startMs": 23822,
+          "endMs": 27686,
+          "kind": "narration"
+        },
+        {
+          "text": "Ayşe kalın bir sütunun arkasına koşmuş.",
+          "startMs": 28106,
+          "endMs": 32618,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
-          "startMs": 15730,
-          "endMs": 16348,
+          "startMs": 15718,
+          "endMs": 16336,
           "speaker": "narrator"
         },
         {
           "text": "etrafına",
-          "startMs": 16348,
-          "endMs": 16877,
+          "startMs": 16336,
+          "endMs": 16865,
           "speaker": "narrator"
         },
         {
           "text": "bakınmış",
-          "startMs": 16877,
-          "endMs": 17598,
+          "startMs": 16865,
+          "endMs": 17586,
           "speaker": "narrator"
         },
         {
           "text": "Nereye",
-          "startMs": 19886,
-          "endMs": 20489,
+          "startMs": 19874,
+          "endMs": 20477,
           "speaker": "narrator"
         },
         {
           "text": "saklanacakmış",
-          "startMs": 20489,
-          "endMs": 21695,
+          "startMs": 20477,
+          "endMs": 21683,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf",
-          "startMs": 23942,
-          "endMs": 24501,
+          "startMs": 23930,
+          "endMs": 24489,
           "speaker": "narrator"
         },
         {
           "text": "çeşmenin",
-          "startMs": 24501,
-          "endMs": 25119,
+          "startMs": 24489,
+          "endMs": 25107,
           "speaker": "narrator"
         },
         {
           "text": "yanındaki",
-          "startMs": 25119,
-          "endMs": 25707,
+          "startMs": 25107,
+          "endMs": 25695,
           "speaker": "narrator"
         },
         {
           "text": "gölgeye",
-          "startMs": 25707,
-          "endMs": 26369,
+          "startMs": 25695,
+          "endMs": 26357,
           "speaker": "narrator"
         },
         {
           "text": "Ayşe",
-          "startMs": 28226,
-          "endMs": 28756,
+          "startMs": 28214,
+          "endMs": 28744,
           "speaker": "narrator"
         },
         {
           "text": "kalın",
-          "startMs": 28873,
-          "endMs": 29256,
+          "startMs": 28861,
+          "endMs": 29244,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 29270,
-          "endMs": 29491,
+          "startMs": 29258,
+          "endMs": 29479,
           "speaker": "narrator"
         },
         {
           "text": "sütunun",
-          "startMs": 29491,
-          "endMs": 30006,
+          "startMs": 29479,
+          "endMs": 29994,
           "speaker": "narrator"
         },
         {
           "text": "arkasına",
-          "startMs": 30006,
-          "endMs": 30594,
+          "startMs": 29994,
+          "endMs": 30582,
           "speaker": "narrator"
         },
         {
           "text": "koşmuş",
-          "startMs": 30594,
-          "endMs": 31241,
+          "startMs": 30582,
+          "endMs": 31229,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Elif de gül fidanlarının arkasına kıvrılmış. Ama dikkat etmiş: tek bir çiçeği bile ezmemiş. Kollarını dizlerine sarmış, kendini küçücük yapmış. Elif’in kalbi küt küt atıyormuş.",
-      "startMs": 32870,
-      "endMs": 57606,
+      "startMs": 32858,
+      "endMs": 57594,
+      "sentences": [
+        {
+          "text": "Elif de gül fidanlarının arkasına kıvrılmış.",
+          "startMs": 32858,
+          "endMs": 37394,
+          "kind": "narration"
+        },
+        {
+          "text": "Ama dikkat etmiş:",
+          "startMs": 38214,
+          "endMs": 40998,
+          "kind": "narration"
+        },
+        {
+          "text": "tek bir çiçeği bile ezmemiş.",
+          "startMs": 41518,
+          "endMs": 45118,
+          "kind": "narration"
+        },
+        {
+          "text": "Kollarını dizlerine sarmış,",
+          "startMs": 45938,
+          "endMs": 49394,
+          "kind": "narration"
+        },
+        {
+          "text": "kendini küçücük yapmış.",
+          "startMs": 49814,
+          "endMs": 52958,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif’in kalbi küt küt atıyormuş.",
+          "startMs": 53778,
+          "endMs": 57594,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
-          "startMs": 32978,
-          "endMs": 33522,
+          "startMs": 32966,
+          "endMs": 33510,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 33522,
-          "endMs": 33669,
+          "startMs": 33510,
+          "endMs": 33657,
           "speaker": "narrator"
         },
         {
           "text": "gül",
-          "startMs": 33670,
-          "endMs": 33949,
+          "startMs": 33658,
+          "endMs": 33937,
           "speaker": "narrator"
         },
         {
           "text": "fidanlarının",
-          "startMs": 33949,
-          "endMs": 34743,
+          "startMs": 33937,
+          "endMs": 34731,
           "speaker": "narrator"
         },
         {
           "text": "arkasına",
-          "startMs": 34743,
-          "endMs": 35331,
+          "startMs": 34731,
+          "endMs": 35319,
           "speaker": "narrator"
         },
         {
           "text": "kıvrılmış",
-          "startMs": 35331,
-          "endMs": 36037,
+          "startMs": 35319,
+          "endMs": 36025,
           "speaker": "narrator"
         },
         {
           "text": "Ama",
-          "startMs": 38334,
-          "endMs": 38731,
+          "startMs": 38322,
+          "endMs": 38719,
           "speaker": "narrator"
         },
         {
           "text": "dikkat",
-          "startMs": 38776,
-          "endMs": 39246,
+          "startMs": 38764,
+          "endMs": 39234,
           "speaker": "narrator"
         },
         {
           "text": "etmiş",
-          "startMs": 39246,
-          "endMs": 39790,
+          "startMs": 39234,
+          "endMs": 39778,
           "speaker": "narrator"
         },
         {
           "text": "tek",
-          "startMs": 41638,
-          "endMs": 41844,
+          "startMs": 41626,
+          "endMs": 41832,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 42124,
-          "endMs": 42344,
+          "startMs": 42112,
+          "endMs": 42332,
           "speaker": "narrator"
         },
         {
           "text": "çiçeği",
-          "startMs": 42344,
-          "endMs": 42859,
+          "startMs": 42332,
+          "endMs": 42847,
           "speaker": "narrator"
         },
         {
           "text": "bile",
-          "startMs": 42859,
-          "endMs": 43109,
+          "startMs": 42847,
+          "endMs": 43097,
           "speaker": "narrator"
         },
         {
           "text": "ezmemiş",
-          "startMs": 43109,
-          "endMs": 43815,
+          "startMs": 43097,
+          "endMs": 43803,
           "speaker": "narrator"
         },
         {
           "text": "Kollarını",
-          "startMs": 46058,
-          "endMs": 46749,
+          "startMs": 46046,
+          "endMs": 46737,
           "speaker": "narrator"
         },
         {
           "text": "dizlerine",
-          "startMs": 46750,
-          "endMs": 47352,
+          "startMs": 46738,
+          "endMs": 47340,
           "speaker": "narrator"
         },
         {
           "text": "sarmış",
-          "startMs": 47352,
-          "endMs": 48014,
+          "startMs": 47340,
+          "endMs": 48002,
           "speaker": "narrator"
         },
         {
           "text": "kendini",
-          "startMs": 49934,
-          "endMs": 50420,
+          "startMs": 49922,
+          "endMs": 50408,
           "speaker": "narrator"
         },
         {
           "text": "küçücük",
-          "startMs": 50420,
-          "endMs": 50978,
+          "startMs": 50408,
+          "endMs": 50966,
           "speaker": "narrator"
         },
         {
           "text": "yapmış",
-          "startMs": 50993,
-          "endMs": 51596,
+          "startMs": 50981,
+          "endMs": 51584,
           "speaker": "narrator"
         },
         {
           "text": "Elif’in",
-          "startMs": 53898,
-          "endMs": 54545,
+          "startMs": 53886,
+          "endMs": 54533,
           "speaker": "narrator"
         },
         {
           "text": "kalbi",
-          "startMs": 54560,
-          "endMs": 55001,
+          "startMs": 54548,
+          "endMs": 54989,
           "speaker": "narrator"
         },
         {
           "text": "küt",
-          "startMs": 55001,
-          "endMs": 55251,
+          "startMs": 54989,
+          "endMs": 55239,
           "speaker": "narrator"
         },
         {
           "text": "küt",
-          "startMs": 55251,
-          "endMs": 55457,
+          "startMs": 55239,
+          "endMs": 55445,
           "speaker": "narrator"
         },
         {
           "text": "atıyormuş",
-          "startMs": 55457,
-          "endMs": 56207,
+          "startMs": 55445,
+          "endMs": 56195,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

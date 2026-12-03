@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Nisan kapıya yöneldi, sonra geri dönüp kavanoza baktı. Taşın mavi yüzü sakindi.",
       "startMs": 0,
       "endMs": 11800,
+      "sentences": [
+        {
+          "text": "Nisan kapıya yöneldi,",
+          "startMs": 0,
+          "endMs": 3336,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra geri dönüp kavanoza baktı.",
+          "startMs": 3756,
+          "endMs": 7572,
+          "kind": "narration"
+        },
+        {
+          "text": "Taşın mavi yüzü sakindi.",
+          "startMs": 8392,
+          "endMs": 11800,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nisan",
@@ -85,6 +107,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -93,6 +122,14 @@
       "text": "Ben gelene kadar bekle.",
       "startMs": 12350,
       "endMs": 15220,
+      "sentences": [
+        {
+          "text": "Ben gelene kadar bekle.",
+          "startMs": 12350,
+          "endMs": 15220,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ben",
@@ -119,6 +156,14 @@
           "speaker": "nisan"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-7%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

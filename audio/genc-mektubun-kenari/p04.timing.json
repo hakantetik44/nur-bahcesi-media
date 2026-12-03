@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Başak, kitapları yerine koyan görevlinin adını sordu. Banu bu ayrıntıyı sonra yazarız diye düşündü.",
       "startMs": 0,
       "endMs": 12880,
+      "sentences": [
+        {
+          "text": "Başak,",
+          "startMs": 0,
+          "endMs": 2088,
+          "kind": "narration"
+        },
+        {
+          "text": "kitapları yerine koyan görevlinin adını sordu.",
+          "startMs": 2588,
+          "endMs": 7124,
+          "kind": "narration"
+        },
+        {
+          "text": "Banu bu ayrıntıyı sonra yazarız diye düşündü.",
+          "startMs": 8024,
+          "endMs": 12800,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Başak",
@@ -97,6 +119,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "question",
       "kind": null
     },
@@ -105,6 +134,14 @@
       "text": "Önce kime teşekkür ettiğimizi bilelim.",
       "startMs": 13430,
       "endMs": 17093,
+      "sentences": [
+        {
+          "text": "Önce kime teşekkür ettiğimizi bilelim.",
+          "startMs": 13430,
+          "endMs": 17093,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Önce",
@@ -137,6 +174,14 @@
           "speaker": "başak"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.74
+      },
       "emotion": null,
       "kind": "dialogue"
     }

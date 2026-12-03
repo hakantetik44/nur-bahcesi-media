@@ -1,9 +1,11 @@
 {
   "pageNumber": 30,
-  "durationMs": 76800,
+  "durationMs": 76752,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Dedesi taşın üstüne oturup Yusuf'un defterini istedi. Sayfaları tek tek çevirdi, her çizimde biraz durdu.",
       "startMs": 0,
       "endMs": 12352,
+      "sentences": [
+        {
+          "text": "Dedesi taşın üstüne oturup Yusuf'un defterini istedi.",
+          "startMs": 0,
+          "endMs": 4680,
+          "kind": "narration"
+        },
+        {
+          "text": "Sayfaları tek tek çevirdi,",
+          "startMs": 5500,
+          "endMs": 8716,
+          "kind": "narration"
+        },
+        {
+          "text": "her çizimde biraz durdu.",
+          "startMs": 9136,
+          "endMs": 12352,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dedesi",
@@ -103,6 +125,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -111,6 +140,26 @@
       "text": "Güzel pusula. Ama söyle bakalım, asıl pusula nerede?",
       "startMs": 12902,
       "endMs": 23150,
+      "sentences": [
+        {
+          "text": "Güzel pusula.",
+          "startMs": 12902,
+          "endMs": 15590,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ama söyle bakalım,",
+          "startMs": 16410,
+          "endMs": 19410,
+          "kind": "dialogue"
+        },
+        {
+          "text": "asıl pusula nerede?",
+          "startMs": 19830,
+          "endMs": 23070,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Güzel",
@@ -161,6 +210,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -168,363 +224,472 @@
       "speaker": "yusuf",
       "text": "Göğsümde mi?",
       "startMs": 23700,
-      "endMs": 26164,
+      "endMs": 26119,
+      "sentences": [
+        {
+          "text": "Göğsümde mi?",
+          "startMs": 23700,
+          "endMs": 26039,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Göğsümde",
-          "startMs": 23803,
-          "endMs": 24660,
+          "startMs": 23801,
+          "endMs": 24642,
           "speaker": "yusuf"
         },
         {
           "text": "mi",
-          "startMs": 24660,
-          "endMs": 24829,
+          "startMs": 24642,
+          "endMs": 24808,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Dedesi elini Yusuf'un kalbinin üstüne koydu. Yusuf o elin sıcaklığını gömleğinin içinden hissetti.",
-      "startMs": 26714,
-      "endMs": 37062,
+      "startMs": 26669,
+      "endMs": 37017,
+      "sentences": [
+        {
+          "text": "Dedesi elini Yusuf'un kalbinin üstüne koydu.",
+          "startMs": 26669,
+          "endMs": 31205,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf o elin sıcaklığını gömleğinin içinden hissetti.",
+          "startMs": 32025,
+          "endMs": 37017,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dedesi",
-          "startMs": 26822,
-          "endMs": 27337,
+          "startMs": 26777,
+          "endMs": 27292,
           "speaker": "narrator"
         },
         {
           "text": "elini",
-          "startMs": 27337,
-          "endMs": 27749,
+          "startMs": 27292,
+          "endMs": 27704,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf'un",
-          "startMs": 27749,
-          "endMs": 28234,
+          "startMs": 27704,
+          "endMs": 28189,
           "speaker": "narrator"
         },
         {
           "text": "kalbinin",
-          "startMs": 28234,
-          "endMs": 28793,
+          "startMs": 28189,
+          "endMs": 28748,
           "speaker": "narrator"
         },
         {
           "text": "üstüne",
-          "startMs": 28822,
-          "endMs": 29263,
+          "startMs": 28777,
+          "endMs": 29218,
           "speaker": "narrator"
         },
         {
           "text": "koydu",
-          "startMs": 29278,
-          "endMs": 29808,
+          "startMs": 29233,
+          "endMs": 29763,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf",
-          "startMs": 32178,
-          "endMs": 32619,
+          "startMs": 32133,
+          "endMs": 32574,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 32664,
-          "endMs": 32855,
+          "startMs": 32619,
+          "endMs": 32810,
           "speaker": "narrator"
         },
         {
           "text": "elin",
-          "startMs": 32884,
-          "endMs": 33208,
+          "startMs": 32839,
+          "endMs": 33163,
           "speaker": "narrator"
         },
         {
           "text": "sıcaklığını",
-          "startMs": 33208,
-          "endMs": 33943,
+          "startMs": 33163,
+          "endMs": 33898,
           "speaker": "narrator"
         },
         {
           "text": "gömleğinin",
-          "startMs": 33943,
-          "endMs": 34590,
+          "startMs": 33898,
+          "endMs": 34545,
           "speaker": "narrator"
         },
         {
           "text": "içinden",
-          "startMs": 34590,
-          "endMs": 35075,
+          "startMs": 34545,
+          "endMs": 35030,
           "speaker": "narrator"
         },
         {
           "text": "hissetti",
-          "startMs": 35075,
-          "endMs": 35781,
+          "startMs": 35030,
+          "endMs": 35736,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "dede",
       "text": "Vakitleri burada duyarsan saat sadece yardımcı olur. Unutursun bazen. Insanız, unuturuz. Ezan da, hatırlatan bir dost da Allah'ın nimetidir.",
-      "startMs": 37612,
-      "endMs": 61132,
+      "startMs": 37567,
+      "endMs": 61087,
+      "sentences": [
+        {
+          "text": "Vakitleri burada duyarsan saat sadece yardımcı olur.",
+          "startMs": 37567,
+          "endMs": 43063,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Unutursun bazen.",
+          "startMs": 43883,
+          "endMs": 46883,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Insanız,",
+          "startMs": 47703,
+          "endMs": 49959,
+          "kind": "dialogue"
+        },
+        {
+          "text": "unuturuz.",
+          "startMs": 50379,
+          "endMs": 52683,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ezan da,",
+          "startMs": 53503,
+          "endMs": 55807,
+          "kind": "dialogue"
+        },
+        {
+          "text": "hatırlatan bir dost da Allah'ın nimetidir.",
+          "startMs": 56227,
+          "endMs": 61027,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Vakitleri",
-          "startMs": 37722,
-          "endMs": 38591,
+          "startMs": 37677,
+          "endMs": 38546,
           "speaker": "dede"
         },
         {
           "text": "burada",
-          "startMs": 38591,
-          "endMs": 39049,
+          "startMs": 38546,
+          "endMs": 39004,
           "speaker": "dede"
         },
         {
           "text": "duyarsan",
-          "startMs": 39049,
-          "endMs": 39796,
+          "startMs": 39004,
+          "endMs": 39751,
           "speaker": "dede"
         },
         {
           "text": "saat",
-          "startMs": 39796,
-          "endMs": 40146,
+          "startMs": 39751,
+          "endMs": 40101,
           "speaker": "dede"
         },
         {
           "text": "sadece",
-          "startMs": 40146,
-          "endMs": 40756,
+          "startMs": 40101,
+          "endMs": 40711,
           "speaker": "dede"
         },
         {
           "text": "yardımcı",
-          "startMs": 40756,
-          "endMs": 41290,
+          "startMs": 40711,
+          "endMs": 41245,
           "speaker": "dede"
         },
         {
           "text": "olur",
-          "startMs": 41290,
-          "endMs": 41671,
+          "startMs": 41245,
+          "endMs": 41626,
           "speaker": "dede"
         },
         {
           "text": "Unutursun",
-          "startMs": 44038,
-          "endMs": 44953,
+          "startMs": 43993,
+          "endMs": 44908,
           "speaker": "dede"
         },
         {
           "text": "bazen",
-          "startMs": 44953,
-          "endMs": 45624,
+          "startMs": 44908,
+          "endMs": 45579,
           "speaker": "dede"
         },
         {
           "text": "Insanız",
-          "startMs": 47858,
-          "endMs": 48697,
+          "startMs": 47813,
+          "endMs": 48652,
           "speaker": "dede"
         },
         {
           "text": "unuturuz",
-          "startMs": 50534,
-          "endMs": 51525,
+          "startMs": 50489,
+          "endMs": 51480,
           "speaker": "dede"
         },
         {
           "text": "Ezan",
-          "startMs": 53658,
-          "endMs": 54360,
+          "startMs": 53613,
+          "endMs": 54315,
           "speaker": "dede"
         },
         {
           "text": "da",
-          "startMs": 54360,
-          "endMs": 54558,
+          "startMs": 54315,
+          "endMs": 54513,
           "speaker": "dede"
         },
         {
           "text": "hatırlatan",
-          "startMs": 56386,
-          "endMs": 57411,
+          "startMs": 56341,
+          "endMs": 57366,
           "speaker": "dede"
         },
         {
           "text": "bir",
-          "startMs": 57427,
-          "endMs": 57652,
+          "startMs": 57382,
+          "endMs": 57607,
           "speaker": "dede"
         },
         {
           "text": "dost",
-          "startMs": 57652,
-          "endMs": 58004,
+          "startMs": 57607,
+          "endMs": 57959,
           "speaker": "dede"
         },
         {
           "text": "da",
-          "startMs": 58004,
-          "endMs": 58148,
+          "startMs": 57959,
+          "endMs": 58103,
           "speaker": "dede"
         },
         {
           "text": "Allah'ın",
-          "startMs": 58148,
-          "endMs": 58741,
+          "startMs": 58103,
+          "endMs": 58696,
           "speaker": "dede"
         },
         {
           "text": "nimetidir",
-          "startMs": 58741,
-          "endMs": 59559,
+          "startMs": 58696,
+          "endMs": 59514,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Tam o anda uzaktan ezan yükseldi. Dedesiyle Yusuf göz göze gelip gülümsediler. İkisi de hiç konuşmadan kalkıp abdest almaya yürüdüler.",
-      "startMs": 61682,
-      "endMs": 76738,
+      "startMs": 61637,
+      "endMs": 76693,
+      "sentences": [
+        {
+          "text": "Tam o anda uzaktan ezan yükseldi.",
+          "startMs": 61637,
+          "endMs": 65621,
+          "kind": "narration"
+        },
+        {
+          "text": "Dedesiyle Yusuf göz göze gelip gülümsediler.",
+          "startMs": 66441,
+          "endMs": 70689,
+          "kind": "narration"
+        },
+        {
+          "text": "İkisi de hiç konuşmadan kalkıp abdest almaya yürüdüler.",
+          "startMs": 71509,
+          "endMs": 76693,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Tam",
-          "startMs": 61790,
-          "endMs": 62084,
+          "startMs": 61745,
+          "endMs": 62039,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 62143,
-          "endMs": 62290,
+          "startMs": 62098,
+          "endMs": 62245,
           "speaker": "narrator"
         },
         {
           "text": "anda",
-          "startMs": 62290,
-          "endMs": 62643,
+          "startMs": 62245,
+          "endMs": 62598,
           "speaker": "narrator"
         },
         {
           "text": "uzaktan",
-          "startMs": 62658,
-          "endMs": 63290,
+          "startMs": 62613,
+          "endMs": 63245,
           "speaker": "narrator"
         },
         {
           "text": "ezan",
-          "startMs": 63290,
-          "endMs": 63658,
+          "startMs": 63245,
+          "endMs": 63613,
           "speaker": "narrator"
         },
         {
           "text": "yükseldi",
-          "startMs": 63658,
-          "endMs": 64408,
+          "startMs": 63613,
+          "endMs": 64363,
           "speaker": "narrator"
         },
         {
           "text": "Dedesiyle",
-          "startMs": 66594,
-          "endMs": 67271,
+          "startMs": 66549,
+          "endMs": 67226,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf",
-          "startMs": 67271,
-          "endMs": 67668,
+          "startMs": 67226,
+          "endMs": 67623,
           "speaker": "narrator"
         },
         {
           "text": "göz",
-          "startMs": 67668,
-          "endMs": 67947,
+          "startMs": 67623,
+          "endMs": 67902,
           "speaker": "narrator"
         },
         {
           "text": "göze",
-          "startMs": 67947,
-          "endMs": 68256,
+          "startMs": 67902,
+          "endMs": 68211,
           "speaker": "narrator"
         },
         {
           "text": "gelip",
-          "startMs": 68256,
-          "endMs": 68550,
+          "startMs": 68211,
+          "endMs": 68505,
           "speaker": "narrator"
         },
         {
           "text": "gülümsediler",
-          "startMs": 68580,
-          "endMs": 69418,
+          "startMs": 68535,
+          "endMs": 69373,
           "speaker": "narrator"
         },
         {
           "text": "İkisi",
-          "startMs": 71662,
-          "endMs": 72089,
+          "startMs": 71617,
+          "endMs": 72044,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 72089,
-          "endMs": 72309,
+          "startMs": 72044,
+          "endMs": 72264,
           "speaker": "narrator"
         },
         {
           "text": "hiç",
-          "startMs": 72309,
-          "endMs": 72559,
+          "startMs": 72264,
+          "endMs": 72514,
           "speaker": "narrator"
         },
         {
           "text": "konuşmadan",
-          "startMs": 72589,
-          "endMs": 73324,
+          "startMs": 72544,
+          "endMs": 73279,
           "speaker": "narrator"
         },
         {
           "text": "kalkıp",
-          "startMs": 73324,
-          "endMs": 73795,
+          "startMs": 73279,
+          "endMs": 73750,
           "speaker": "narrator"
         },
         {
           "text": "abdest",
-          "startMs": 73839,
-          "endMs": 74324,
+          "startMs": 73794,
+          "endMs": 74279,
           "speaker": "narrator"
         },
         {
           "text": "almaya",
-          "startMs": 74339,
-          "endMs": 74765,
+          "startMs": 74294,
+          "endMs": 74720,
           "speaker": "narrator"
         },
         {
           "text": "yürüdüler",
-          "startMs": 74765,
-          "endMs": 75427,
+          "startMs": 74720,
+          "endMs": 75382,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

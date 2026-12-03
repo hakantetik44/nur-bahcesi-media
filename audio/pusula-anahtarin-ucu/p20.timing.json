@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Kulüp odasının önünde öğretmeni bekliyordu. Rüzgâr anahtarı iki eliyle uzattı.",
       "startMs": 0,
       "endMs": 9076,
+      "sentences": [
+        {
+          "text": "Kulüp odasının önünde öğretmeni bekliyordu.",
+          "startMs": 0,
+          "endMs": 4176,
+          "kind": "narration"
+        },
+        {
+          "text": "Rüzgâr anahtarı iki eliyle uzattı.",
+          "startMs": 4996,
+          "endMs": 9076,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kulüp",
@@ -73,6 +89,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -81,6 +104,14 @@
       "text": "Tam vaktinde.",
       "startMs": 9626,
       "endMs": 12026,
+      "sentences": [
+        {
+          "text": "Tam vaktinde.",
+          "startMs": 9626,
+          "endMs": 12026,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Tam",
@@ -95,6 +126,13 @@
           "speaker": "ogretmen"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+10Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     }

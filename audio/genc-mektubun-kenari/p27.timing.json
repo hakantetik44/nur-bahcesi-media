@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Banu eve yürürken çantasındaki buruşturulmuş ilk kâğıdı tuttu. Onu çöpe atmadı.",
       "startMs": 0,
       "endMs": 9772,
+      "sentences": [
+        {
+          "text": "Banu eve yürürken çantasındaki buruşturulmuş ilk kâğıdı tuttu.",
+          "startMs": 0,
+          "endMs": 6120,
+          "kind": "narration"
+        },
+        {
+          "text": "Onu çöpe atmadı.",
+          "startMs": 6940,
+          "endMs": 9772,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Banu",
@@ -79,6 +95,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -87,6 +110,14 @@
       "text": "Bu da bana yolu gösterdi.",
       "startMs": 10322,
       "endMs": 13366,
+      "sentences": [
+        {
+          "text": "Bu da bana yolu gösterdi.",
+          "startMs": 10322,
+          "endMs": 13366,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
@@ -119,6 +150,14 @@
           "speaker": "banu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.62
+      },
       "emotion": null,
       "kind": "dialogue"
     }

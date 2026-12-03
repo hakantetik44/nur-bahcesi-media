@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Annesi sürahiyi iki eliyle düzeltmiş. Damlalar tepside kalmış, sürahi bir daha kaymamış. Alya eşiğin taşında durakalmış, inciri indirmiş. Korkuttuğunu o anda anlamış.",
       "startMs": 0,
       "endMs": 25092,
+      "sentences": [
+        {
+          "text": "Annesi sürahiyi iki eliyle düzeltmiş.",
+          "startMs": 0,
+          "endMs": 4440,
+          "kind": "narration"
+        },
+        {
+          "text": "Damlalar tepside kalmış,",
+          "startMs": 5260,
+          "endMs": 8860,
+          "kind": "narration"
+        },
+        {
+          "text": "sürahi bir daha kaymamış.",
+          "startMs": 9280,
+          "endMs": 12736,
+          "kind": "narration"
+        },
+        {
+          "text": "Alya eşiğin taşında durakalmış,",
+          "startMs": 13556,
+          "endMs": 17444,
+          "kind": "narration"
+        },
+        {
+          "text": "inciri indirmiş.",
+          "startMs": 17864,
+          "endMs": 20648,
+          "kind": "narration"
+        },
+        {
+          "text": "Korkuttuğunu o anda anlamış.",
+          "startMs": 21468,
+          "endMs": 25092,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Annesi",
@@ -145,6 +185,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -153,6 +200,26 @@
       "text": "Gel, incire bakacağız. Önce sürahiyi masaya koyalım.",
       "startMs": 25642,
       "endMs": 34946,
+      "sentences": [
+        {
+          "text": "Gel,",
+          "startMs": 25642,
+          "endMs": 27514,
+          "kind": "dialogue"
+        },
+        {
+          "text": "incire bakacağız.",
+          "startMs": 27934,
+          "endMs": 30574,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Önce sürahiyi masaya koyalım.",
+          "startMs": 31394,
+          "endMs": 34946,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Gel",
@@ -197,6 +264,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -204,7 +278,21 @@
       "speaker": "alya",
       "text": "Korkuttum seni, Anne?",
       "startMs": 35496,
-      "endMs": 40322,
+      "endMs": 40321,
+      "sentences": [
+        {
+          "text": "Korkuttum seni,",
+          "startMs": 35496,
+          "endMs": 37981,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Anne?",
+          "startMs": 38401,
+          "endMs": 40241,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Korkuttum",
@@ -225,206 +313,280 @@
           "speaker": "alya"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "anne",
       "text": "Biraz, kuzum. Kapı birden açılınca.",
-      "startMs": 40872,
-      "endMs": 50200,
+      "startMs": 40871,
+      "endMs": 50199,
+      "sentences": [
+        {
+          "text": "Biraz,",
+          "startMs": 40871,
+          "endMs": 42911,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 43691,
+          "endMs": 45683,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Kapı birden açılınca.",
+          "startMs": 46863,
+          "endMs": 49839,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Biraz",
-          "startMs": 40984,
-          "endMs": 41672,
+          "startMs": 40983,
+          "endMs": 41671,
           "speaker": "anne"
         },
         {
           "text": "kuzum",
-          "startMs": 43804,
-          "endMs": 44335,
+          "startMs": 43803,
+          "endMs": 44334,
           "speaker": "anne"
         },
         {
           "text": "Kapı",
-          "startMs": 46976,
-          "endMs": 47289,
+          "startMs": 46975,
+          "endMs": 47288,
           "speaker": "anne"
         },
         {
           "text": "birden",
-          "startMs": 47304,
-          "endMs": 47757,
+          "startMs": 47303,
+          "endMs": 47756,
           "speaker": "anne"
         },
         {
           "text": "açılınca",
-          "startMs": 47757,
-          "endMs": 48476,
+          "startMs": 47756,
+          "endMs": 48475,
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": "suspense",
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Alya’nın yüzü daha da kızarmış. Açık kalan kapıyı o zaman fark etmiş. Sürahi masaya giderken Alya bir adım içeri atmış, sonra geri çekilmiş, özrünü aramış.",
-      "startMs": 50750,
-      "endMs": 72550,
+      "startMs": 50749,
+      "endMs": 72549,
+      "sentences": [
+        {
+          "text": "Alya’nın yüzü daha da kızarmış.",
+          "startMs": 50749,
+          "endMs": 54565,
+          "kind": "narration"
+        },
+        {
+          "text": "Açık kalan kapıyı o zaman fark etmiş.",
+          "startMs": 55385,
+          "endMs": 59849,
+          "kind": "narration"
+        },
+        {
+          "text": "Sürahi masaya giderken Alya bir adım içeri atmış,",
+          "startMs": 60669,
+          "endMs": 65805,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra geri çekilmiş,",
+          "startMs": 66225,
+          "endMs": 69417,
+          "kind": "narration"
+        },
+        {
+          "text": "özrünü aramış.",
+          "startMs": 69837,
+          "endMs": 72549,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya’nın",
-          "startMs": 50858,
-          "endMs": 51667,
+          "startMs": 50857,
+          "endMs": 51666,
           "speaker": "narrator"
         },
         {
           "text": "yüzü",
-          "startMs": 51667,
-          "endMs": 52005,
+          "startMs": 51666,
+          "endMs": 52004,
           "speaker": "narrator"
         },
         {
           "text": "daha",
-          "startMs": 52005,
-          "endMs": 52300,
+          "startMs": 52004,
+          "endMs": 52299,
           "speaker": "narrator"
         },
         {
           "text": "da",
-          "startMs": 52300,
-          "endMs": 52447,
+          "startMs": 52299,
+          "endMs": 52446,
           "speaker": "narrator"
         },
         {
           "text": "kızarmış",
-          "startMs": 52447,
-          "endMs": 53211,
+          "startMs": 52446,
+          "endMs": 53210,
           "speaker": "narrator"
         },
         {
           "text": "Açık",
-          "startMs": 55494,
-          "endMs": 56097,
+          "startMs": 55493,
+          "endMs": 56096,
           "speaker": "narrator"
         },
         {
           "text": "kalan",
-          "startMs": 56097,
-          "endMs": 56553,
+          "startMs": 56096,
+          "endMs": 56552,
           "speaker": "narrator"
         },
         {
           "text": "kapıyı",
-          "startMs": 56553,
-          "endMs": 57024,
+          "startMs": 56552,
+          "endMs": 57023,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 57024,
-          "endMs": 57200,
+          "startMs": 57023,
+          "endMs": 57199,
           "speaker": "narrator"
         },
         {
           "text": "zaman",
-          "startMs": 57200,
-          "endMs": 57641,
+          "startMs": 57199,
+          "endMs": 57640,
           "speaker": "narrator"
         },
         {
           "text": "fark",
-          "startMs": 57641,
-          "endMs": 57994,
+          "startMs": 57640,
+          "endMs": 57993,
           "speaker": "narrator"
         },
         {
           "text": "etmiş",
-          "startMs": 57994,
-          "endMs": 58524,
+          "startMs": 57993,
+          "endMs": 58523,
           "speaker": "narrator"
         },
         {
           "text": "Sürahi",
-          "startMs": 60778,
-          "endMs": 61455,
+          "startMs": 60777,
+          "endMs": 61454,
           "speaker": "narrator"
         },
         {
           "text": "masaya",
-          "startMs": 61455,
-          "endMs": 61925,
+          "startMs": 61454,
+          "endMs": 61924,
           "speaker": "narrator"
         },
         {
           "text": "giderken",
-          "startMs": 61925,
-          "endMs": 62602,
+          "startMs": 61924,
+          "endMs": 62601,
           "speaker": "narrator"
         },
         {
           "text": "Alya",
-          "startMs": 62617,
-          "endMs": 62999,
+          "startMs": 62616,
+          "endMs": 62998,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 63014,
-          "endMs": 63205,
+          "startMs": 63013,
+          "endMs": 63204,
           "speaker": "narrator"
         },
         {
           "text": "adım",
-          "startMs": 63205,
-          "endMs": 63484,
+          "startMs": 63204,
+          "endMs": 63483,
           "speaker": "narrator"
         },
         {
           "text": "içeri",
-          "startMs": 63484,
-          "endMs": 63837,
+          "startMs": 63483,
+          "endMs": 63836,
           "speaker": "narrator"
         },
         {
           "text": "atmış",
-          "startMs": 63837,
-          "endMs": 64381,
+          "startMs": 63836,
+          "endMs": 64380,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 66334,
-          "endMs": 66937,
+          "startMs": 66333,
+          "endMs": 66936,
           "speaker": "narrator"
         },
         {
           "text": "geri",
-          "startMs": 66937,
-          "endMs": 67231,
+          "startMs": 66936,
+          "endMs": 67230,
           "speaker": "narrator"
         },
         {
           "text": "çekilmiş",
-          "startMs": 67231,
-          "endMs": 68026,
+          "startMs": 67230,
+          "endMs": 68025,
           "speaker": "narrator"
         },
         {
           "text": "özrünü",
-          "startMs": 69946,
-          "endMs": 70593,
+          "startMs": 69945,
+          "endMs": 70592,
           "speaker": "narrator"
         },
         {
           "text": "aramış",
-          "startMs": 70593,
-          "endMs": 71211,
+          "startMs": 70592,
+          "endMs": 71210,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

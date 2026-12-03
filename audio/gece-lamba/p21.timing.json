@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Derken sınav sabahı gelip çatmış. Elif'in karnında kelebekler uçuşuyormuş. Kahvaltıda bir lokma bile yiyememiş.",
       "startMs": 0,
       "endMs": 14144,
+      "sentences": [
+        {
+          "text": "Derken sınav sabahı gelip çatmış.",
+          "startMs": 0,
+          "endMs": 4152,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif'in karnında kelebekler uçuşuyormuş.",
+          "startMs": 4972,
+          "endMs": 9316,
+          "kind": "narration"
+        },
+        {
+          "text": "Kahvaltıda bir lokma bile yiyememiş.",
+          "startMs": 10136,
+          "endMs": 14144,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Derken",
@@ -97,6 +119,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -105,6 +134,44 @@
       "text": "Kapıdan çıkarken ninesi çantasının ön cebine küçük bir kart sıkıştırmış. Kartın üstünde ninesinin titrek el yazısıyla şöyle yazıyormuş: \"Sabır Mağaran yanında. Nefes al. Dua et. Sonra yaz.",
       "startMs": 14384,
       "endMs": 41488,
+      "sentences": [
+        {
+          "text": "Kapıdan çıkarken ninesi çantasının ön cebine küçük bir kart sıkıştırmış.",
+          "startMs": 14384,
+          "endMs": 20984,
+          "kind": "narration"
+        },
+        {
+          "text": "Kartın üstünde ninesinin titrek el yazısıyla şöyle yazıyormuş:",
+          "startMs": 21804,
+          "endMs": 27996,
+          "kind": "narration"
+        },
+        {
+          "text": "\"Sabır Mağaran yanında.",
+          "startMs": 28516,
+          "endMs": 31636,
+          "kind": "narration"
+        },
+        {
+          "text": "Nefes al.",
+          "startMs": 32516,
+          "endMs": 35180,
+          "kind": "narration"
+        },
+        {
+          "text": "Dua et.",
+          "startMs": 36000,
+          "endMs": 38232,
+          "kind": "narration"
+        },
+        {
+          "text": "Sonra yaz.",
+          "startMs": 39112,
+          "endMs": 41488,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kapıdan",
@@ -269,6 +336,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -277,6 +351,14 @@
       "text": "Yanımda…",
       "startMs": 42038,
       "endMs": 44201,
+      "sentences": [
+        {
+          "text": "Yanımda…",
+          "startMs": 42038,
+          "endMs": 44001,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yanımda",
@@ -285,6 +367,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -293,6 +383,20 @@
       "text": "Okul kapısında Hira onu bekliyormuş. İkisi göz göze gelip aynı anda \"Geçit!\" demişler ve gülmüşler.",
       "startMs": 44751,
       "endMs": 55963,
+      "sentences": [
+        {
+          "text": "Okul kapısında Hira onu bekliyormuş.",
+          "startMs": 44751,
+          "endMs": 48975,
+          "kind": "narration"
+        },
+        {
+          "text": "İkisi göz göze gelip aynı anda \"Geçit!\" demişler ve gülmüşler.",
+          "startMs": 49795,
+          "endMs": 55963,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Okul",
@@ -385,6 +489,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -393,6 +504,38 @@
       "text": "Sınav kâğıtları dağıtılınca Elif dört saniye nefes almış, dört saniye tutmuş, dört saniye vermiş. Kalemi sıkıca tutmuş. Elif’in elleri titrese de kararlıymış.",
       "startMs": 56203,
       "endMs": 77883,
+      "sentences": [
+        {
+          "text": "Sınav kâğıtları dağıtılınca Elif dört saniye nefes almış,",
+          "startMs": 56203,
+          "endMs": 61891,
+          "kind": "narration"
+        },
+        {
+          "text": "dört saniye tutmuş,",
+          "startMs": 62311,
+          "endMs": 65455,
+          "kind": "narration"
+        },
+        {
+          "text": "dört saniye vermiş.",
+          "startMs": 65875,
+          "endMs": 68947,
+          "kind": "narration"
+        },
+        {
+          "text": "Kalemi sıkıca tutmuş.",
+          "startMs": 69767,
+          "endMs": 72863,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif’in elleri titrese de kararlıymış.",
+          "startMs": 73683,
+          "endMs": 77883,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Sınav",
@@ -527,6 +670,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

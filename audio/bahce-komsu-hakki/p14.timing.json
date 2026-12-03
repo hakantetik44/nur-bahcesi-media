@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Örtülü kâseyi Tan’ın avucuna doğru uzatmış, bakışını yerden kaldırmış, yüzüne bakmış. Sözü bir an boğazında kalmış, sonra çıkmış, sesi eşiğin taşında küçük kalmış.",
       "startMs": 0,
       "endMs": 23836,
+      "sentences": [
+        {
+          "text": "Örtülü kâseyi Tan’ın avucuna doğru uzatmış,",
+          "startMs": 0,
+          "endMs": 4824,
+          "kind": "narration"
+        },
+        {
+          "text": "bakışını yerden kaldırmış,",
+          "startMs": 5244,
+          "endMs": 9012,
+          "kind": "narration"
+        },
+        {
+          "text": "yüzüne bakmış.",
+          "startMs": 9432,
+          "endMs": 12144,
+          "kind": "narration"
+        },
+        {
+          "text": "Sözü bir an boğazında kalmış,",
+          "startMs": 12964,
+          "endMs": 16468,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra çıkmış,",
+          "startMs": 16888,
+          "endMs": 19600,
+          "kind": "narration"
+        },
+        {
+          "text": "sesi eşiğin taşında küçük kalmış.",
+          "startMs": 20020,
+          "endMs": 23836,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Örtülü",
@@ -151,6 +191,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -159,6 +206,38 @@
       "text": "Özür dilerim. Top duvara çarptı. Kapağınız tın etti. Bu da çorba. Annem gönderdi.",
       "startMs": 24386,
       "endMs": 39856,
+      "sentences": [
+        {
+          "text": "Özür dilerim.",
+          "startMs": 24386,
+          "endMs": 26656,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Top duvara çarptı.",
+          "startMs": 27476,
+          "endMs": 30058,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Kapağınız tın etti.",
+          "startMs": 30878,
+          "endMs": 33508,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bu da çorba.",
+          "startMs": 34328,
+          "endMs": 36526,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Annem gönderdi.",
+          "startMs": 37346,
+          "endMs": 39856,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Özür",
@@ -239,6 +318,14 @@
           "speaker": "selin"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -246,187 +333,248 @@
       "speaker": "tan",
       "text": "Tamam. Ben de anneme vereyim.",
       "startMs": 40406,
-      "endMs": 46026,
+      "endMs": 46032,
+      "sentences": [
+        {
+          "text": "Tamam.",
+          "startMs": 40406,
+          "endMs": 42206,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ben de anneme vereyim.",
+          "startMs": 43026,
+          "endMs": 46032,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Tamam",
-          "startMs": 40508,
-          "endMs": 41052,
+          "startMs": 40509,
+          "endMs": 41053,
           "speaker": "tan"
         },
         {
           "text": "Ben",
-          "startMs": 43123,
-          "endMs": 43473,
+          "startMs": 43128,
+          "endMs": 43478,
           "speaker": "tan"
         },
         {
           "text": "de",
-          "startMs": 43668,
-          "endMs": 43724,
+          "startMs": 43673,
+          "endMs": 43729,
           "speaker": "tan"
         },
         {
           "text": "anneme",
-          "startMs": 43793,
-          "endMs": 44309,
+          "startMs": 43798,
+          "endMs": 44315,
           "speaker": "tan"
         },
         {
           "text": "vereyim",
-          "startMs": 44309,
-          "endMs": 44756,
+          "startMs": 44315,
+          "endMs": 44761,
           "speaker": "tan"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 16.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Tan kâseyi iki eliyle almış, bez kaymadan kalmış, buhar parmaklarına değmiş. Selin elleri boşalınca avuçlarını eteğine silmiş, kapının eşiğinde bir adım geri duraklamış.",
-      "startMs": 46576,
-      "endMs": 68624,
+      "startMs": 46582,
+      "endMs": 68630,
+      "sentences": [
+        {
+          "text": "Tan kâseyi iki eliyle almış,",
+          "startMs": 46582,
+          "endMs": 50446,
+          "kind": "narration"
+        },
+        {
+          "text": "bez kaymadan kalmış,",
+          "startMs": 50866,
+          "endMs": 54226,
+          "kind": "narration"
+        },
+        {
+          "text": "buhar parmaklarına değmiş.",
+          "startMs": 54646,
+          "endMs": 58174,
+          "kind": "narration"
+        },
+        {
+          "text": "Selin elleri boşalınca avuçlarını eteğine silmiş,",
+          "startMs": 58994,
+          "endMs": 64034,
+          "kind": "narration"
+        },
+        {
+          "text": "kapının eşiğinde bir adım geri duraklamış.",
+          "startMs": 64454,
+          "endMs": 68630,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Tan",
-          "startMs": 46684,
-          "endMs": 46949,
+          "startMs": 46690,
+          "endMs": 46955,
           "speaker": "narrator"
         },
         {
           "text": "kâseyi",
-          "startMs": 47170,
-          "endMs": 47787,
+          "startMs": 47176,
+          "endMs": 47793,
           "speaker": "narrator"
         },
         {
           "text": "iki",
-          "startMs": 47787,
-          "endMs": 48067,
+          "startMs": 47793,
+          "endMs": 48073,
           "speaker": "narrator"
         },
         {
           "text": "eliyle",
-          "startMs": 48067,
-          "endMs": 48478,
+          "startMs": 48073,
+          "endMs": 48484,
           "speaker": "narrator"
         },
         {
           "text": "almış",
-          "startMs": 48493,
-          "endMs": 49037,
+          "startMs": 48499,
+          "endMs": 49043,
           "speaker": "narrator"
         },
         {
           "text": "bez",
-          "startMs": 50968,
-          "endMs": 51454,
+          "startMs": 50974,
+          "endMs": 51460,
           "speaker": "narrator"
         },
         {
           "text": "kaymadan",
-          "startMs": 51586,
-          "endMs": 52204,
+          "startMs": 51592,
+          "endMs": 52210,
           "speaker": "narrator"
         },
         {
           "text": "kalmış",
-          "startMs": 52204,
-          "endMs": 52836,
+          "startMs": 52210,
+          "endMs": 52842,
           "speaker": "narrator"
         },
         {
           "text": "buhar",
-          "startMs": 54748,
-          "endMs": 55454,
+          "startMs": 54754,
+          "endMs": 55460,
           "speaker": "narrator"
         },
         {
           "text": "parmaklarına",
-          "startMs": 55469,
-          "endMs": 56292,
+          "startMs": 55475,
+          "endMs": 56298,
           "speaker": "narrator"
         },
         {
           "text": "değmiş",
-          "startMs": 56292,
-          "endMs": 56837,
+          "startMs": 56298,
+          "endMs": 56843,
           "speaker": "narrator"
         },
         {
           "text": "Selin",
-          "startMs": 59096,
-          "endMs": 59670,
+          "startMs": 59102,
+          "endMs": 59676,
           "speaker": "narrator"
         },
         {
           "text": "elleri",
-          "startMs": 59670,
-          "endMs": 60067,
+          "startMs": 59676,
+          "endMs": 60073,
           "speaker": "narrator"
         },
         {
           "text": "boşalınca",
-          "startMs": 60067,
-          "endMs": 60787,
+          "startMs": 60073,
+          "endMs": 60793,
           "speaker": "narrator"
         },
         {
           "text": "avuçlarını",
-          "startMs": 60788,
-          "endMs": 61508,
+          "startMs": 60794,
+          "endMs": 61514,
           "speaker": "narrator"
         },
         {
           "text": "eteğine",
-          "startMs": 61508,
-          "endMs": 62023,
+          "startMs": 61514,
+          "endMs": 62029,
           "speaker": "narrator"
         },
         {
           "text": "silmiş",
-          "startMs": 62023,
-          "endMs": 62640,
+          "startMs": 62029,
+          "endMs": 62646,
           "speaker": "narrator"
         },
         {
           "text": "kapının",
-          "startMs": 64556,
-          "endMs": 65174,
+          "startMs": 64562,
+          "endMs": 65180,
           "speaker": "narrator"
         },
         {
           "text": "eşiğinde",
-          "startMs": 65189,
-          "endMs": 65703,
+          "startMs": 65195,
+          "endMs": 65709,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 65718,
-          "endMs": 65880,
+          "startMs": 65724,
+          "endMs": 65886,
           "speaker": "narrator"
         },
         {
           "text": "adım",
-          "startMs": 65880,
-          "endMs": 66145,
+          "startMs": 65886,
+          "endMs": 66151,
           "speaker": "narrator"
         },
         {
           "text": "geri",
-          "startMs": 66159,
-          "endMs": 66424,
+          "startMs": 66165,
+          "endMs": 66430,
           "speaker": "narrator"
         },
         {
           "text": "duraklamış",
-          "startMs": 66424,
-          "endMs": 67262,
+          "startMs": 66430,
+          "endMs": 67268,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

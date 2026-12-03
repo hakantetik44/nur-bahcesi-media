@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Banu, başlığının öne çıkmasını istediğini anlattı. Dede, kitabından kısa bir cümle okudu.",
       "startMs": 0,
       "endMs": 14508,
+      "sentences": [
+        {
+          "text": "Banu,",
+          "startMs": 0,
+          "endMs": 2088,
+          "kind": "narration"
+        },
+        {
+          "text": "başlığının öne çıkmasını istediğini anlattı.",
+          "startMs": 2588,
+          "endMs": 7268,
+          "kind": "narration"
+        },
+        {
+          "text": "Dede,",
+          "startMs": 8168,
+          "endMs": 10088,
+          "kind": "narration"
+        },
+        {
+          "text": "kitabından kısa bir cümle okudu.",
+          "startMs": 10588,
+          "endMs": 14428,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Banu",
@@ -85,6 +113,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "explain",
       "kind": null
     },
@@ -93,6 +128,20 @@
       "text": "Dedesi sakin bir sesle, “Güzel bir sözü davranışla tamamlamak gerekir,” dedi.",
       "startMs": 15058,
       "endMs": 24574,
+      "sentences": [
+        {
+          "text": "Dedesi sakin bir sesle,",
+          "startMs": 15058,
+          "endMs": 18754,
+          "kind": "dialogue"
+        },
+        {
+          "text": "“Güzel bir sözü davranışla tamamlamak gerekir,” dedi.",
+          "startMs": 19174,
+          "endMs": 24574,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Dedesi",
@@ -161,6 +210,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     }

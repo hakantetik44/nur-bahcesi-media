@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Rüzgâr anahtarı cebinin en derinine koydu. Koridordaki ayakkabı sesleri arasında elini cebine bastırdı.",
       "startMs": 0,
       "endMs": 10924,
+      "sentences": [
+        {
+          "text": "Rüzgâr anahtarı cebinin en derinine koydu.",
+          "startMs": 0,
+          "endMs": 4608,
+          "kind": "narration"
+        },
+        {
+          "text": "Koridordaki ayakkabı sesleri arasında elini cebine bastırdı.",
+          "startMs": 5428,
+          "endMs": 10924,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Rüzgâr",
@@ -91,6 +107,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -98,21 +121,37 @@
       "speaker": "ruzgar",
       "text": "Yerini biliyorum.",
       "startMs": 11474,
-      "endMs": 14054,
+      "endMs": 14048,
+      "sentences": [
+        {
+          "text": "Yerini biliyorum.",
+          "startMs": 11474,
+          "endMs": 14048,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yerini",
-          "startMs": 11578,
-          "endMs": 12156,
+          "startMs": 11577,
+          "endMs": 12155,
           "speaker": "ruzgar"
         },
         {
           "text": "biliyorum",
-          "startMs": 12156,
-          "endMs": 12792,
+          "startMs": 12155,
+          "endMs": 12789,
           "speaker": "ruzgar"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 13.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

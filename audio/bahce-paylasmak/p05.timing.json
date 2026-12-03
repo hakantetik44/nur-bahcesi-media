@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,62 @@
       "text": "Ahu bir avuç iri leblebiyi külahın kenarından ayırmış, eteğinin cebine indirmiş. Cep kumaşı kabarmış, birkaç tanesi dikişin yanına kaçmış, içeride boğuk bir hışırtı çıkmış. Bir tane eteğin dışına yuvarlanmış, Ahu onu da cepte gizlemiş. Külah artık yarıya inmiş, üstte yalnız kırıklar görünmüş.",
       "startMs": 0,
       "endMs": 39600,
+      "sentences": [
+        {
+          "text": "Ahu bir avuç iri leblebiyi külahın kenarından ayırmış,",
+          "startMs": 0,
+          "endMs": 5184,
+          "kind": "narration"
+        },
+        {
+          "text": "eteğinin cebine indirmiş.",
+          "startMs": 5604,
+          "endMs": 8964,
+          "kind": "narration"
+        },
+        {
+          "text": "Cep kumaşı kabarmış,",
+          "startMs": 9784,
+          "endMs": 12952,
+          "kind": "narration"
+        },
+        {
+          "text": "birkaç tanesi dikişin yanına kaçmış,",
+          "startMs": 13372,
+          "endMs": 17884,
+          "kind": "narration"
+        },
+        {
+          "text": "içeride boğuk bir hışırtı çıkmış.",
+          "startMs": 18304,
+          "endMs": 22192,
+          "kind": "narration"
+        },
+        {
+          "text": "Bir tane eteğin dışına yuvarlanmış,",
+          "startMs": 23012,
+          "endMs": 27332,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu onu da cepte gizlemiş.",
+          "startMs": 27752,
+          "endMs": 31232,
+          "kind": "narration"
+        },
+        {
+          "text": "Külah artık yarıya inmiş,",
+          "startMs": 32052,
+          "endMs": 35532,
+          "kind": "narration"
+        },
+        {
+          "text": "üstte yalnız kırıklar görünmüş.",
+          "startMs": 35952,
+          "endMs": 39600,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ahu",
@@ -265,6 +323,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -273,6 +338,20 @@
       "text": "Bunlar benim payım. Saklarım.",
       "startMs": 40150,
       "endMs": 45519,
+      "sentences": [
+        {
+          "text": "Bunlar benim payım.",
+          "startMs": 40150,
+          "endMs": 42761,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Saklarım.",
+          "startMs": 43581,
+          "endMs": 45519,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bunlar",
@@ -299,6 +378,14 @@
           "speaker": "ahu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.3
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -307,6 +394,44 @@
       "text": "Ahu cebin ağzını kapatmış, külahı dizinin üstünde düzeltmiş, kâğıdın ağzını içe kıvırmış. Dışarıdan bakınca külah sakin duruyormuş. Cebindeyse leblebiler birbirine değerek ince bir ses çıkarmış, Ahu dizini oynatınca ses biraz büyümüş.",
       "startMs": 46069,
       "endMs": 75105,
+      "sentences": [
+        {
+          "text": "Ahu cebin ağzını kapatmış,",
+          "startMs": 46069,
+          "endMs": 49693,
+          "kind": "narration"
+        },
+        {
+          "text": "külahı dizinin üstünde düzeltmiş,",
+          "startMs": 50113,
+          "endMs": 54097,
+          "kind": "narration"
+        },
+        {
+          "text": "kâğıdın ağzını içe kıvırmış.",
+          "startMs": 54517,
+          "endMs": 58021,
+          "kind": "narration"
+        },
+        {
+          "text": "Dışarıdan bakınca külah sakin duruyormuş.",
+          "startMs": 58841,
+          "endMs": 63545,
+          "kind": "narration"
+        },
+        {
+          "text": "Cebindeyse leblebiler birbirine değerek ince bir ses çıkarmış,",
+          "startMs": 64365,
+          "endMs": 70221,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu dizini oynatınca ses biraz büyümüş.",
+          "startMs": 70641,
+          "endMs": 75105,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ahu",
@@ -495,6 +620,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

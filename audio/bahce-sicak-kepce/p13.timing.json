@@ -1,9 +1,11 @@
 {
   "pageNumber": 13,
-  "durationMs": 15912,
+  "durationMs": 15960,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Son kase dolunca Ada masadaki damlayı bezle sildi. Bez, çorbanın sıcaklığını hemen çekti.",
       "startMs": 0,
       "endMs": 12352,
+      "sentences": [
+        {
+          "text": "Son kase dolunca Ada masadaki damlayı bezle sildi.",
+          "startMs": 0,
+          "endMs": 5376,
+          "kind": "narration"
+        },
+        {
+          "text": "Bez,",
+          "startMs": 6196,
+          "endMs": 8116,
+          "kind": "narration"
+        },
+        {
+          "text": "çorbanın sıcaklığını hemen çekti.",
+          "startMs": 8536,
+          "endMs": 12352,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Son",
@@ -91,6 +113,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -98,27 +127,43 @@
       "speaker": "ada",
       "text": "Dökülen de temizleniyor.",
       "startMs": 12902,
-      "endMs": 15853,
+      "endMs": 15902,
+      "sentences": [
+        {
+          "text": "Dökülen de temizleniyor.",
+          "startMs": 12902,
+          "endMs": 15902,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Dökülen",
-          "startMs": 13007,
-          "endMs": 13562,
+          "startMs": 13008,
+          "endMs": 13573,
           "speaker": "ada"
         },
         {
           "text": "de",
-          "startMs": 13562,
-          "endMs": 13705,
+          "startMs": 13573,
+          "endMs": 13718,
           "speaker": "ada"
         },
         {
           "text": "temizleniyor",
-          "startMs": 13705,
-          "endMs": 14601,
+          "startMs": 13718,
+          "endMs": 14629,
           "speaker": "ada"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

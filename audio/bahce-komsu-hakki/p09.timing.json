@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,50 @@
       "text": "Holdeki bankın üstüne kâseyi indirmiş, bez yerinden biraz kaymış, buhar ince bir çizgi çıkmış. Elleri boşalmış, o boşluğa bakmış. Bahçe kapısına yönelmiş, kâseyi olduğu yerde bırakmış.",
       "startMs": 0,
       "endMs": 28280,
+      "sentences": [
+        {
+          "text": "Holdeki bankın üstüne kâseyi indirmiş,",
+          "startMs": 0,
+          "endMs": 4368,
+          "kind": "narration"
+        },
+        {
+          "text": "bez yerinden biraz kaymış,",
+          "startMs": 4788,
+          "endMs": 8556,
+          "kind": "narration"
+        },
+        {
+          "text": "buhar ince bir çizgi çıkmış.",
+          "startMs": 8976,
+          "endMs": 12720,
+          "kind": "narration"
+        },
+        {
+          "text": "Elleri boşalmış,",
+          "startMs": 13540,
+          "endMs": 16540,
+          "kind": "narration"
+        },
+        {
+          "text": "o boşluğa bakmış.",
+          "startMs": 16960,
+          "endMs": 19960,
+          "kind": "narration"
+        },
+        {
+          "text": "Bahçe kapısına yönelmiş,",
+          "startMs": 20780,
+          "endMs": 24212,
+          "kind": "narration"
+        },
+        {
+          "text": "kâseyi olduğu yerde bırakmış.",
+          "startMs": 24632,
+          "endMs": 28280,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Holdeki",
@@ -169,6 +215,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -177,6 +230,14 @@
       "text": "Biraz sonra götürürüm.",
       "startMs": 28830,
       "endMs": 31676,
+      "sentences": [
+        {
+          "text": "Biraz sonra götürürüm.",
+          "startMs": 28830,
+          "endMs": 31676,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Biraz",
@@ -197,6 +258,14 @@
           "speaker": "selin"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -205,6 +274,44 @@
       "text": "Bankın tahtası kâsenin altında ısınmış, bezin kenarı sarkmış. Selin bahçeye çıkmış, top Eren’in ayağının yanındaymış. Duvar yakındaymış, o duvardan biraz uzağa geçmiş.",
       "startMs": 32226,
       "endMs": 56894,
+      "sentences": [
+        {
+          "text": "Bankın tahtası kâsenin altında ısınmış,",
+          "startMs": 32226,
+          "endMs": 36906,
+          "kind": "narration"
+        },
+        {
+          "text": "bezin kenarı sarkmış.",
+          "startMs": 37326,
+          "endMs": 40542,
+          "kind": "narration"
+        },
+        {
+          "text": "Selin bahçeye çıkmış,",
+          "startMs": 41362,
+          "endMs": 44506,
+          "kind": "narration"
+        },
+        {
+          "text": "top Eren’in ayağının yanındaymış.",
+          "startMs": 44926,
+          "endMs": 48550,
+          "kind": "narration"
+        },
+        {
+          "text": "Duvar yakındaymış,",
+          "startMs": 49370,
+          "endMs": 52562,
+          "kind": "narration"
+        },
+        {
+          "text": "o duvardan biraz uzağa geçmiş.",
+          "startMs": 52982,
+          "endMs": 56894,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bankın",
@@ -339,6 +446,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

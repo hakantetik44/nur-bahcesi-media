@@ -1,9 +1,11 @@
 {
   "pageNumber": 7,
-  "durationMs": 64488,
+  "durationMs": 64368,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Dışarı çıkınca güneş gözlerini kamaştırmış. Şimdi sıra oyundaymış! Ama kim ebe olacakmış?",
       "startMs": 0,
       "endMs": 12756,
+      "sentences": [
+        {
+          "text": "Dışarı çıkınca güneş gözlerini kamaştırmış.",
+          "startMs": 0,
+          "endMs": 4728,
+          "kind": "narration"
+        },
+        {
+          "text": "Şimdi sıra oyundaymış!",
+          "startMs": 5548,
+          "endMs": 8716,
+          "kind": "narration"
+        },
+        {
+          "text": "Ama kim ebe olacakmış?",
+          "startMs": 9436,
+          "endMs": 12676,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dışarı",
@@ -85,6 +107,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -93,6 +122,14 @@
       "text": "Ömer de Ayşe de aynı anda bağırmış.",
       "startMs": 12996,
       "endMs": 17316,
+      "sentences": [
+        {
+          "text": "Ömer de Ayşe de aynı anda bağırmış.",
+          "startMs": 12996,
+          "endMs": 17316,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ömer",
@@ -137,6 +174,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -144,335 +188,464 @@
       "speaker": "omer",
       "text": "Ben ebe olmam!",
       "startMs": 17866,
-      "endMs": 20445,
+      "endMs": 20395,
+      "sentences": [
+        {
+          "text": "Ben ebe olmam!",
+          "startMs": 17866,
+          "endMs": 20395,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 17970,
-          "endMs": 18351,
+          "startMs": 17968,
+          "endMs": 18341,
           "speaker": "omer"
         },
         {
           "text": "ebe",
-          "startMs": 18449,
-          "endMs": 18647,
+          "startMs": 18438,
+          "endMs": 18632,
           "speaker": "omer"
         },
         {
           "text": "olmam",
-          "startMs": 18647,
-          "endMs": 19183,
+          "startMs": 18632,
+          "endMs": 19158,
           "speaker": "omer"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 14.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "ayse",
       "text": "Ben de olmam!",
-      "startMs": 20995,
-      "endMs": 23223,
+      "startMs": 20945,
+      "endMs": 23173,
+      "sentences": [
+        {
+          "text": "Ben de olmam!",
+          "startMs": 20945,
+          "endMs": 23173,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 21099,
-          "endMs": 21398,
+          "startMs": 21049,
+          "endMs": 21348,
           "speaker": "ayse"
         },
         {
           "text": "de",
-          "startMs": 21398,
-          "endMs": 21512,
+          "startMs": 21348,
+          "endMs": 21462,
           "speaker": "ayse"
         },
         {
           "text": "olmam",
-          "startMs": 21527,
-          "endMs": 22010,
+          "startMs": 21477,
+          "endMs": 21960,
           "speaker": "ayse"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Az kalsın tartışma çıkacakmış. Elif'in kaşları çatılmış. Böyle güzel bir günde kavga mı olurmuş?",
-      "startMs": 23773,
-      "endMs": 37229,
+      "startMs": 23723,
+      "endMs": 37179,
+      "sentences": [
+        {
+          "text": "Az kalsın tartışma çıkacakmış.",
+          "startMs": 23723,
+          "endMs": 27803,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif'in kaşları çatılmış.",
+          "startMs": 28623,
+          "endMs": 31959,
+          "kind": "narration"
+        },
+        {
+          "text": "Böyle güzel bir günde kavga mı olurmuş?",
+          "startMs": 32779,
+          "endMs": 37099,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Az",
-          "startMs": 23881,
-          "endMs": 24190,
+          "startMs": 23831,
+          "endMs": 24140,
           "speaker": "narrator"
         },
         {
           "text": "kalsın",
-          "startMs": 24470,
-          "endMs": 24940,
+          "startMs": 24420,
+          "endMs": 24890,
           "speaker": "narrator"
         },
         {
           "text": "tartışma",
-          "startMs": 24955,
-          "endMs": 25572,
+          "startMs": 24905,
+          "endMs": 25522,
           "speaker": "narrator"
         },
         {
           "text": "çıkacakmış",
-          "startMs": 25573,
-          "endMs": 26499,
+          "startMs": 25523,
+          "endMs": 26449,
           "speaker": "narrator"
         },
         {
           "text": "Elif'in",
-          "startMs": 28781,
-          "endMs": 29384,
+          "startMs": 28731,
+          "endMs": 29334,
           "speaker": "narrator"
         },
         {
           "text": "kaşları",
-          "startMs": 29399,
-          "endMs": 29943,
+          "startMs": 29349,
+          "endMs": 29893,
           "speaker": "narrator"
         },
         {
           "text": "çatılmış",
-          "startMs": 29943,
-          "endMs": 30649,
+          "startMs": 29893,
+          "endMs": 30599,
           "speaker": "narrator"
         },
         {
           "text": "Böyle",
-          "startMs": 32937,
-          "endMs": 33570,
+          "startMs": 32887,
+          "endMs": 33520,
           "speaker": "narrator"
         },
         {
           "text": "güzel",
-          "startMs": 33584,
-          "endMs": 34070,
+          "startMs": 33534,
+          "endMs": 34020,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 34070,
-          "endMs": 34261,
+          "startMs": 34020,
+          "endMs": 34211,
           "speaker": "narrator"
         },
         {
           "text": "günde",
-          "startMs": 34261,
-          "endMs": 34614,
+          "startMs": 34211,
+          "endMs": 34564,
           "speaker": "narrator"
         },
         {
           "text": "kavga",
-          "startMs": 34614,
-          "endMs": 35084,
+          "startMs": 34564,
+          "endMs": 35034,
           "speaker": "narrator"
         },
         {
           "text": "mı",
-          "startMs": 35084,
-          "endMs": 35217,
+          "startMs": 35034,
+          "endMs": 35167,
           "speaker": "narrator"
         },
         {
           "text": "olurmuş",
-          "startMs": 35217,
-          "endMs": 35790,
+          "startMs": 35167,
+          "endMs": 35740,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "yusuf",
       "text": "Sırayla ebe olalım. Adil olsun.",
-      "startMs": 37779,
-      "endMs": 43867,
+      "startMs": 37729,
+      "endMs": 43726,
+      "sentences": [
+        {
+          "text": "Sırayla ebe olalım.",
+          "startMs": 37729,
+          "endMs": 40477,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Adil olsun.",
+          "startMs": 41297,
+          "endMs": 43726,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Sırayla",
-          "startMs": 37883,
-          "endMs": 38519,
+          "startMs": 37831,
+          "endMs": 38458,
           "speaker": "yusuf"
         },
         {
           "text": "ebe",
-          "startMs": 38519,
-          "endMs": 38788,
+          "startMs": 38458,
+          "endMs": 38722,
           "speaker": "yusuf"
         },
         {
           "text": "olalım",
-          "startMs": 38789,
-          "endMs": 39297,
+          "startMs": 38723,
+          "endMs": 39223,
           "speaker": "yusuf"
         },
         {
           "text": "Adil",
-          "startMs": 41494,
-          "endMs": 42127,
+          "startMs": 41398,
+          "endMs": 42019,
           "speaker": "yusuf"
         },
         {
           "text": "olsun",
-          "startMs": 42127,
-          "endMs": 42632,
+          "startMs": 42019,
+          "endMs": 42514,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "dede",
       "text": "Allah adaleti ve iyiliği emreder. Bu bahçede de öyle olsun.",
-      "startMs": 44417,
-      "endMs": 53337,
+      "startMs": 44276,
+      "endMs": 53196,
+      "sentences": [
+        {
+          "text": "Allah adaleti ve iyiliği emreder.",
+          "startMs": 44276,
+          "endMs": 48644,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bu bahçede de öyle olsun.",
+          "startMs": 49524,
+          "endMs": 53196,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Allah",
-          "startMs": 44531,
-          "endMs": 45236,
+          "startMs": 44390,
+          "endMs": 45095,
           "speaker": "dede"
         },
         {
           "text": "adaleti",
-          "startMs": 45236,
-          "endMs": 45941,
+          "startMs": 45095,
+          "endMs": 45800,
           "speaker": "dede"
         },
         {
           "text": "ve",
-          "startMs": 45941,
-          "endMs": 46101,
+          "startMs": 45800,
+          "endMs": 45960,
           "speaker": "dede"
         },
         {
           "text": "iyiliği",
-          "startMs": 46101,
-          "endMs": 46598,
+          "startMs": 45960,
+          "endMs": 46457,
           "speaker": "dede"
         },
         {
           "text": "emreder",
-          "startMs": 46598,
-          "endMs": 47287,
+          "startMs": 46457,
+          "endMs": 47146,
           "speaker": "dede"
         },
         {
           "text": "Bu",
-          "startMs": 49775,
-          "endMs": 50035,
+          "startMs": 49634,
+          "endMs": 49894,
           "speaker": "dede"
         },
         {
           "text": "bahçede",
-          "startMs": 50294,
-          "endMs": 50919,
+          "startMs": 50153,
+          "endMs": 50778,
           "speaker": "dede"
         },
         {
           "text": "de",
-          "startMs": 50919,
-          "endMs": 51056,
+          "startMs": 50778,
+          "endMs": 50915,
           "speaker": "dede"
         },
         {
           "text": "öyle",
-          "startMs": 51056,
-          "endMs": 51407,
+          "startMs": 50915,
+          "endMs": 51266,
           "speaker": "dede"
         },
         {
           "text": "olsun",
-          "startMs": 51407,
-          "endMs": 51955,
+          "startMs": 51266,
+          "endMs": 51814,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Herkes rahatlamış. İlk ebe Ömer olmuş, çünkü en son o gelmiş.",
-      "startMs": 53887,
-      "endMs": 64439,
+      "startMs": 53746,
+      "endMs": 64298,
+      "sentences": [
+        {
+          "text": "Herkes rahatlamış.",
+          "startMs": 53746,
+          "endMs": 56794,
+          "kind": "narration"
+        },
+        {
+          "text": "İlk ebe Ömer olmuş,",
+          "startMs": 57614,
+          "endMs": 60686,
+          "kind": "narration"
+        },
+        {
+          "text": "çünkü en son o gelmiş.",
+          "startMs": 61106,
+          "endMs": 64298,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Herkes",
-          "startMs": 53995,
-          "endMs": 54760,
+          "startMs": 53854,
+          "endMs": 54619,
           "speaker": "narrator"
         },
         {
           "text": "rahatlamış",
-          "startMs": 54775,
-          "endMs": 55584,
+          "startMs": 54634,
+          "endMs": 55443,
           "speaker": "narrator"
         },
         {
           "text": "İlk",
-          "startMs": 57863,
-          "endMs": 58128,
+          "startMs": 57722,
+          "endMs": 57987,
           "speaker": "narrator"
         },
         {
           "text": "ebe",
-          "startMs": 58334,
-          "endMs": 58584,
+          "startMs": 58193,
+          "endMs": 58443,
           "speaker": "narrator"
         },
         {
           "text": "Ömer",
-          "startMs": 58584,
-          "endMs": 58952,
+          "startMs": 58443,
+          "endMs": 58811,
           "speaker": "narrator"
         },
         {
           "text": "olmuş",
-          "startMs": 58952,
-          "endMs": 59466,
+          "startMs": 58811,
+          "endMs": 59325,
           "speaker": "narrator"
         },
         {
           "text": "çünkü",
-          "startMs": 61355,
-          "endMs": 61811,
+          "startMs": 61214,
+          "endMs": 61670,
           "speaker": "narrator"
         },
         {
           "text": "en",
-          "startMs": 61811,
-          "endMs": 62076,
+          "startMs": 61670,
+          "endMs": 61935,
           "speaker": "narrator"
         },
         {
           "text": "son",
-          "startMs": 62076,
-          "endMs": 62414,
+          "startMs": 61935,
+          "endMs": 62273,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 62414,
-          "endMs": 62517,
+          "startMs": 62273,
+          "endMs": 62376,
           "speaker": "narrator"
         },
         {
           "text": "gelmiş",
-          "startMs": 62517,
-          "endMs": 63135,
+          "startMs": 62376,
+          "endMs": 62994,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

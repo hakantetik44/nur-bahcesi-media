@@ -1,9 +1,11 @@
 {
   "pageNumber": 20,
-  "durationMs": 70128,
+  "durationMs": 70104,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "İftar hazırlanırken annesi Aleyna'ya soğan doğratmış. Aleyna'nın gözleri yanmaya başlamış. Tam o sırada Altan yanından geçerken kıkırdamış. Aleyna bıçağı bırakmış. Ağzına bir laf gelmiş ama onu yutmuş.",
       "startMs": 0,
       "endMs": 25696,
+      "sentences": [
+        {
+          "text": "İftar hazırlanırken annesi Aleyna'ya soğan doğratmış.",
+          "startMs": 0,
+          "endMs": 5472,
+          "kind": "narration"
+        },
+        {
+          "text": "Aleyna'nın gözleri yanmaya başlamış.",
+          "startMs": 6292,
+          "endMs": 10444,
+          "kind": "narration"
+        },
+        {
+          "text": "Tam o sırada Altan yanından geçerken kıkırdamış.",
+          "startMs": 11264,
+          "endMs": 16376,
+          "kind": "narration"
+        },
+        {
+          "text": "Aleyna bıçağı bırakmış.",
+          "startMs": 17196,
+          "endMs": 20556,
+          "kind": "narration"
+        },
+        {
+          "text": "Ağzına bir laf gelmiş ama onu yutmuş.",
+          "startMs": 21376,
+          "endMs": 25696,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İftar",
@@ -175,6 +209,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -182,255 +223,371 @@
       "speaker": "aleyna",
       "text": "Gülme, Altan. Gözüm yanıyor, ama sana bağırmayacağım.",
       "startMs": 26246,
-      "endMs": 36776,
+      "endMs": 36772,
+      "sentences": [
+        {
+          "text": "Gülme,",
+          "startMs": 26246,
+          "endMs": 28073,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Altan.",
+          "startMs": 28493,
+          "endMs": 30327,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Gözüm yanıyor,",
+          "startMs": 31147,
+          "endMs": 33424,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ama sana bağırmayacağım.",
+          "startMs": 33844,
+          "endMs": 36772,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Gülme",
-          "startMs": 26352,
-          "endMs": 26884,
+          "startMs": 26351,
+          "endMs": 26882,
           "speaker": "aleyna"
         },
         {
           "text": "Altan",
-          "startMs": 28604,
-          "endMs": 29166,
+          "startMs": 28599,
+          "endMs": 29161,
           "speaker": "aleyna"
         },
         {
           "text": "Gözüm",
-          "startMs": 31255,
-          "endMs": 31691,
+          "startMs": 31251,
+          "endMs": 31687,
           "speaker": "aleyna"
         },
         {
           "text": "yanıyor",
-          "startMs": 31706,
-          "endMs": 32255,
+          "startMs": 31702,
+          "endMs": 32251,
           "speaker": "aleyna"
         },
         {
           "text": "ama",
-          "startMs": 33953,
-          "endMs": 34224,
+          "startMs": 33949,
+          "endMs": 34220,
           "speaker": "aleyna"
         },
         {
           "text": "sana",
-          "startMs": 34224,
-          "endMs": 34551,
+          "startMs": 34220,
+          "endMs": 34547,
           "speaker": "aleyna"
         },
         {
           "text": "bağırmayacağım",
-          "startMs": 34551,
-          "endMs": 35491,
+          "startMs": 34547,
+          "endMs": 35487,
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "altan",
       "text": "Gülmüyorum. Ben de kokladım, benim de gözüm yandı.",
-      "startMs": 37326,
-      "endMs": 46343,
+      "startMs": 37322,
+      "endMs": 46326,
+      "sentences": [
+        {
+          "text": "Gülmüyorum.",
+          "startMs": 37322,
+          "endMs": 39488,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ben de kokladım,",
+          "startMs": 40308,
+          "endMs": 42881,
+          "kind": "dialogue"
+        },
+        {
+          "text": "benim de gözüm yandı.",
+          "startMs": 43301,
+          "endMs": 46326,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Gülmüyorum",
-          "startMs": 37427,
-          "endMs": 38346,
+          "startMs": 37422,
+          "endMs": 38340,
           "speaker": "altan"
         },
         {
           "text": "Ben",
-          "startMs": 40418,
-          "endMs": 40750,
+          "startMs": 40410,
+          "endMs": 40742,
           "speaker": "altan"
         },
         {
           "text": "de",
-          "startMs": 40917,
-          "endMs": 41000,
+          "startMs": 40908,
+          "endMs": 40991,
           "speaker": "altan"
         },
         {
           "text": "kokladım",
-          "startMs": 41014,
-          "endMs": 41679,
+          "startMs": 41005,
+          "endMs": 41669,
           "speaker": "altan"
         },
         {
           "text": "benim",
-          "startMs": 43416,
-          "endMs": 44058,
+          "startMs": 43403,
+          "endMs": 44045,
           "speaker": "altan"
         },
         {
           "text": "de",
-          "startMs": 44072,
-          "endMs": 44183,
+          "startMs": 44059,
+          "endMs": 44170,
           "speaker": "altan"
         },
         {
           "text": "gözüm",
-          "startMs": 44183,
-          "endMs": 44616,
+          "startMs": 44170,
+          "endMs": 44602,
           "speaker": "altan"
         },
         {
           "text": "yandı",
-          "startMs": 44616,
-          "endMs": 45035,
+          "startMs": 44602,
+          "endMs": 45020,
           "speaker": "altan"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "anne",
       "text": "Yavaş olun, kuzularım. Soğan biter, sofra kurulur.",
-      "startMs": 46893,
-      "endMs": 57433,
+      "startMs": 46876,
+      "endMs": 57416,
+      "sentences": [
+        {
+          "text": "Yavaş olun,",
+          "startMs": 46876,
+          "endMs": 49036,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzularım.",
+          "startMs": 49456,
+          "endMs": 51496,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Soğan biter,",
+          "startMs": 52316,
+          "endMs": 54620,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sofra kurulur.",
+          "startMs": 55040,
+          "endMs": 57416,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yavaş",
-          "startMs": 47001,
-          "endMs": 47501,
+          "startMs": 46984,
+          "endMs": 47484,
           "speaker": "anne"
         },
         {
           "text": "olun",
-          "startMs": 47501,
-          "endMs": 47825,
+          "startMs": 47484,
+          "endMs": 47808,
           "speaker": "anne"
         },
         {
           "text": "kuzularım",
-          "startMs": 49581,
-          "endMs": 50243,
+          "startMs": 49564,
+          "endMs": 50226,
           "speaker": "anne"
         },
         {
           "text": "Soğan",
-          "startMs": 52441,
-          "endMs": 52897,
+          "startMs": 52424,
+          "endMs": 52880,
           "speaker": "anne"
         },
         {
           "text": "biter",
-          "startMs": 52897,
-          "endMs": 53427,
+          "startMs": 52880,
+          "endMs": 53410,
           "speaker": "anne"
         },
         {
           "text": "sofra",
-          "startMs": 55165,
-          "endMs": 55636,
+          "startMs": 55148,
+          "endMs": 55619,
           "speaker": "anne"
         },
         {
           "text": "kurulur",
-          "startMs": 55636,
-          "endMs": 56209,
+          "startMs": 55619,
+          "endMs": 56192,
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Aleyna gözünün kenarını bileğiyle silip yeniden doğramaya koyulmuş. Tahtanın üstünde soğan halkaları birikmeye başlamış.",
-      "startMs": 57983,
-      "endMs": 70059,
+      "startMs": 57966,
+      "endMs": 70042,
+      "sentences": [
+        {
+          "text": "Aleyna gözünün kenarını bileğiyle silip yeniden doğramaya koyulmuş.",
+          "startMs": 57966,
+          "endMs": 64038,
+          "kind": "narration"
+        },
+        {
+          "text": "Tahtanın üstünde soğan halkaları birikmeye başlamış.",
+          "startMs": 64858,
+          "endMs": 70042,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Aleyna",
-          "startMs": 58091,
-          "endMs": 58841,
+          "startMs": 58074,
+          "endMs": 58824,
           "speaker": "narrator"
         },
         {
           "text": "gözünün",
-          "startMs": 58841,
-          "endMs": 59327,
+          "startMs": 58824,
+          "endMs": 59310,
           "speaker": "narrator"
         },
         {
           "text": "kenarını",
-          "startMs": 59327,
-          "endMs": 59915,
+          "startMs": 59310,
+          "endMs": 59898,
           "speaker": "narrator"
         },
         {
           "text": "bileğiyle",
-          "startMs": 59915,
-          "endMs": 60488,
+          "startMs": 59898,
+          "endMs": 60471,
           "speaker": "narrator"
         },
         {
           "text": "silip",
-          "startMs": 60547,
-          "endMs": 60915,
+          "startMs": 60530,
+          "endMs": 60898,
           "speaker": "narrator"
         },
         {
           "text": "yeniden",
-          "startMs": 60959,
-          "endMs": 61430,
+          "startMs": 60942,
+          "endMs": 61413,
           "speaker": "narrator"
         },
         {
           "text": "doğramaya",
-          "startMs": 61430,
-          "endMs": 61988,
+          "startMs": 61413,
+          "endMs": 61971,
           "speaker": "narrator"
         },
         {
           "text": "koyulmuş",
-          "startMs": 61988,
-          "endMs": 62635,
+          "startMs": 61971,
+          "endMs": 62618,
           "speaker": "narrator"
         },
         {
           "text": "Tahtanın",
-          "startMs": 64983,
-          "endMs": 65822,
+          "startMs": 64966,
+          "endMs": 65805,
           "speaker": "narrator"
         },
         {
           "text": "üstünde",
-          "startMs": 65836,
-          "endMs": 66380,
+          "startMs": 65819,
+          "endMs": 66363,
           "speaker": "narrator"
         },
         {
           "text": "soğan",
-          "startMs": 66380,
-          "endMs": 66807,
+          "startMs": 66363,
+          "endMs": 66790,
           "speaker": "narrator"
         },
         {
           "text": "halkaları",
-          "startMs": 66807,
-          "endMs": 67380,
+          "startMs": 66790,
+          "endMs": 67363,
           "speaker": "narrator"
         },
         {
           "text": "birikmeye",
-          "startMs": 67380,
-          "endMs": 67969,
+          "startMs": 67363,
+          "endMs": 67952,
           "speaker": "narrator"
         },
         {
           "text": "başlamış",
-          "startMs": 67969,
-          "endMs": 68689,
+          "startMs": 67952,
+          "endMs": 68672,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

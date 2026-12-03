@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "O akşam Yusuf'un dedesi, bahçede torunlarına koşu yolundaki ışık direklerini anlattı. Elif de abisinin yanına kıvrılmış, can kulağıyla dinliyordu.",
       "startMs": 0,
       "endMs": 17412,
+      "sentences": [
+        {
+          "text": "O akşam Yusuf'un dedesi,",
+          "startMs": 0,
+          "endMs": 3168,
+          "kind": "narration"
+        },
+        {
+          "text": "bahçede torunlarına koşu yolundaki ışık direklerini anlattı.",
+          "startMs": 3668,
+          "endMs": 9020,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif de abisinin yanına kıvrılmış,",
+          "startMs": 9920,
+          "endMs": 13592,
+          "kind": "narration"
+        },
+        {
+          "text": "can kulağıyla dinliyordu.",
+          "startMs": 14092,
+          "endMs": 17332,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "O",
@@ -127,6 +155,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "explain",
       "kind": null
     },
@@ -135,6 +170,38 @@
       "text": "Işık izi, düzenin ve tevekkülün yoludur. Karanlık kestirme ise ne istersem yoludur. Sen bugün ışık izine bir adım attın, torunum.",
       "startMs": 17962,
       "endMs": 37770,
+      "sentences": [
+        {
+          "text": "Işık izi,",
+          "startMs": 17962,
+          "endMs": 20194,
+          "kind": "dialogue"
+        },
+        {
+          "text": "düzenin ve tevekkülün yoludur.",
+          "startMs": 20614,
+          "endMs": 24526,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Karanlık kestirme ise ne istersem yoludur.",
+          "startMs": 25346,
+          "endMs": 30122,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sen bugün ışık izine bir adım attın,",
+          "startMs": 30942,
+          "endMs": 35238,
+          "kind": "dialogue"
+        },
+        {
+          "text": "torunum.",
+          "startMs": 35658,
+          "endMs": 37770,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Işık",
@@ -257,6 +324,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -264,7 +338,27 @@
       "speaker": "elif",
       "text": "Ben de dinledim, dedeciğim. Işık izi direklerin yoluymuş!",
       "startMs": 38320,
-      "endMs": 46954,
+      "endMs": 46957,
+      "sentences": [
+        {
+          "text": "Ben de dinledim,",
+          "startMs": 38320,
+          "endMs": 40664,
+          "kind": "dialogue"
+        },
+        {
+          "text": "dedeciğim.",
+          "startMs": 41084,
+          "endMs": 42977,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Işık izi direklerin yoluymuş!",
+          "startMs": 43797,
+          "endMs": 46957,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ben",
@@ -287,34 +381,42 @@
         {
           "text": "dedeciğim",
           "startMs": 41185,
-          "endMs": 41806,
+          "endMs": 41807,
           "speaker": "elif"
         },
         {
           "text": "Işık",
-          "startMs": 43899,
-          "endMs": 44227,
+          "startMs": 43902,
+          "endMs": 44230,
           "speaker": "elif"
         },
         {
           "text": "izi",
-          "startMs": 44240,
-          "endMs": 44482,
+          "startMs": 44243,
+          "endMs": 44485,
           "speaker": "elif"
         },
         {
           "text": "direklerin",
-          "startMs": 44482,
-          "endMs": 45151,
+          "startMs": 44485,
+          "endMs": 45154,
           "speaker": "elif"
         },
         {
           "text": "yoluymuş",
-          "startMs": 45151,
-          "endMs": 45792,
+          "startMs": 45154,
+          "endMs": 45795,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

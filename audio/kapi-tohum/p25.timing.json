@@ -1,9 +1,11 @@
 {
   "pageNumber": 25,
-  "durationMs": 57912,
+  "durationMs": 57768,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Yarışma günü rüzgârlı bir öğleden sonraya denk geldi. Yusuf bakkala gitmek yerine bahçede kaldı. Filizin desteğini yeni bir sırıkla güçlendirdi.",
       "startMs": 0,
       "endMs": 15104,
+      "sentences": [
+        {
+          "text": "Yarışma günü rüzgârlı bir öğleden sonraya denk geldi.",
+          "startMs": 0,
+          "endMs": 4944,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf bakkala gitmek yerine bahçede kaldı.",
+          "startMs": 5764,
+          "endMs": 9868,
+          "kind": "narration"
+        },
+        {
+          "text": "Filizin desteğini yeni bir sırıkla güçlendirdi.",
+          "startMs": 10688,
+          "endMs": 15104,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yarışma",
@@ -133,6 +155,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -141,6 +170,26 @@
       "text": "Bir an yarışmayı kaçırdığını düşündü, içi cız etti. Sonra filizin rüzgâra rağmen dimdik durduğunu gördü.",
       "startMs": 15344,
       "endMs": 27504,
+      "sentences": [
+        {
+          "text": "Bir an yarışmayı kaçırdığını düşündü,",
+          "startMs": 15344,
+          "endMs": 19136,
+          "kind": "narration"
+        },
+        {
+          "text": "içi cız etti.",
+          "startMs": 19556,
+          "endMs": 21884,
+          "kind": "narration"
+        },
+        {
+          "text": "Sonra filizin rüzgâra rağmen dimdik durduğunu gördü.",
+          "startMs": 22704,
+          "endMs": 27504,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -233,6 +282,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -240,173 +296,262 @@
       "speaker": "yusuf",
       "text": "Bugün yarışı değil, filizi seçtim. Pişman değilim.",
       "startMs": 28054,
-      "endMs": 37158,
+      "endMs": 37025,
+      "sentences": [
+        {
+          "text": "Bugün yarışı değil,",
+          "startMs": 28054,
+          "endMs": 30967,
+          "kind": "dialogue"
+        },
+        {
+          "text": "filizi seçtim.",
+          "startMs": 31387,
+          "endMs": 33796,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Pişman değilim.",
+          "startMs": 34616,
+          "endMs": 37025,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bugün",
-          "startMs": 28158,
-          "endMs": 28781,
+          "startMs": 28156,
+          "endMs": 28770,
           "speaker": "yusuf"
         },
         {
           "text": "yarışı",
-          "startMs": 28810,
-          "endMs": 29262,
+          "startMs": 28798,
+          "endMs": 29244,
           "speaker": "yusuf"
         },
         {
           "text": "değil",
-          "startMs": 29262,
-          "endMs": 29716,
+          "startMs": 29244,
+          "endMs": 29691,
           "speaker": "yusuf"
         },
         {
           "text": "filizi",
-          "startMs": 31535,
-          "endMs": 31985,
+          "startMs": 31488,
+          "endMs": 31930,
           "speaker": "yusuf"
         },
         {
           "text": "seçtim",
-          "startMs": 31985,
-          "endMs": 32631,
+          "startMs": 31930,
+          "endMs": 32564,
           "speaker": "yusuf"
         },
         {
           "text": "Pişman",
-          "startMs": 34808,
-          "endMs": 35398,
+          "startMs": 34717,
+          "endMs": 35297,
           "speaker": "yusuf"
         },
         {
           "text": "değilim",
-          "startMs": 35413,
-          "endMs": 35904,
+          "startMs": 35311,
+          "endMs": 35793,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "elif",
       "text": "Asr sûresi: iman, iyi iş, hakkı ve sabrı tavsiye. Bu da bir sabır.",
-      "startMs": 37708,
-      "endMs": 51362,
+      "startMs": 37575,
+      "endMs": 51228,
+      "sentences": [
+        {
+          "text": "Asr sûresi:",
+          "startMs": 37575,
+          "endMs": 39990,
+          "kind": "dialogue"
+        },
+        {
+          "text": "iman,",
+          "startMs": 40510,
+          "endMs": 42339,
+          "kind": "dialogue"
+        },
+        {
+          "text": "iyi iş,",
+          "startMs": 42759,
+          "endMs": 44630,
+          "kind": "dialogue"
+        },
+        {
+          "text": "hakkı ve sabrı tavsiye.",
+          "startMs": 45050,
+          "endMs": 48025,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bu da bir sabır.",
+          "startMs": 48845,
+          "endMs": 51168,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Asr",
-          "startMs": 37812,
-          "endMs": 38248,
+          "startMs": 37679,
+          "endMs": 38115,
           "speaker": "elif"
         },
         {
           "text": "sûresi",
-          "startMs": 38248,
-          "endMs": 38939,
+          "startMs": 38115,
+          "endMs": 38806,
           "speaker": "elif"
         },
         {
           "text": "iman",
-          "startMs": 40748,
-          "endMs": 41277,
+          "startMs": 40616,
+          "endMs": 41147,
           "speaker": "elif"
         },
         {
           "text": "iyi",
-          "startMs": 42987,
-          "endMs": 43311,
+          "startMs": 42862,
+          "endMs": 43184,
           "speaker": "elif"
         },
         {
           "text": "iş",
-          "startMs": 43311,
-          "endMs": 43647,
+          "startMs": 43184,
+          "endMs": 43519,
           "speaker": "elif"
         },
         {
           "text": "hakkı",
-          "startMs": 45289,
-          "endMs": 45702,
+          "startMs": 45155,
+          "endMs": 45568,
           "speaker": "elif"
         },
         {
           "text": "ve",
-          "startMs": 45717,
-          "endMs": 45902,
+          "startMs": 45583,
+          "endMs": 45768,
           "speaker": "elif"
         },
         {
           "text": "sabrı",
-          "startMs": 45902,
-          "endMs": 46314,
+          "startMs": 45768,
+          "endMs": 46180,
           "speaker": "elif"
         },
         {
           "text": "tavsiye",
-          "startMs": 46314,
-          "endMs": 46998,
+          "startMs": 46180,
+          "endMs": 46864,
           "speaker": "elif"
         },
         {
           "text": "Bu",
-          "startMs": 49083,
-          "endMs": 49252,
+          "startMs": 48949,
+          "endMs": 49118,
           "speaker": "elif"
         },
         {
           "text": "da",
-          "startMs": 49252,
-          "endMs": 49421,
+          "startMs": 49118,
+          "endMs": 49287,
           "speaker": "elif"
         },
         {
           "text": "bir",
-          "startMs": 49421,
-          "endMs": 49633,
+          "startMs": 49287,
+          "endMs": 49499,
           "speaker": "elif"
         },
         {
           "text": "sabır",
-          "startMs": 49633,
-          "endMs": 50112,
+          "startMs": 49499,
+          "endMs": 49978,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "dede",
       "text": "Pusulan doğru çalışmış, torunum.",
-      "startMs": 51912,
-      "endMs": 57852,
+      "startMs": 51778,
+      "endMs": 57718,
+      "sentences": [
+        {
+          "text": "Pusulan doğru çalışmış,",
+          "startMs": 51778,
+          "endMs": 55186,
+          "kind": "dialogue"
+        },
+        {
+          "text": "torunum.",
+          "startMs": 55606,
+          "endMs": 57718,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Pusulan",
-          "startMs": 52022,
-          "endMs": 52754,
+          "startMs": 51888,
+          "endMs": 52620,
           "speaker": "dede"
         },
         {
           "text": "doğru",
-          "startMs": 52754,
-          "endMs": 53135,
+          "startMs": 52620,
+          "endMs": 53001,
           "speaker": "dede"
         },
         {
           "text": "çalışmış",
-          "startMs": 53135,
-          "endMs": 53913,
+          "startMs": 53001,
+          "endMs": 53779,
           "speaker": "dede"
         },
         {
           "text": "torunum",
-          "startMs": 55850,
-          "endMs": 56521,
+          "startMs": 55716,
+          "endMs": 56387,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     }

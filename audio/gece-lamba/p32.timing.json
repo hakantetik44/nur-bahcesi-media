@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Elif'in öğretmeni Kıssa Günü'nden o kadar etkilenmiş ki sınıfın kitaplığına bir \"Kıssa Köşesi\" kurmuş. Elif'ten de defterindeki yöntemi panoya yazmasını istemiş.",
       "startMs": 0,
       "endMs": 14668,
+      "sentences": [
+        {
+          "text": "Elif'in öğretmeni Kıssa Günü'nden o kadar etkilenmiş ki sınıfın kitaplığına bir \"Kıssa Köşesi\" kurmuş.",
+          "startMs": 0,
+          "endMs": 8424,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif'ten de defterindeki yöntemi panoya yazmasını istemiş.",
+          "startMs": 9244,
+          "endMs": 14668,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif'in",
@@ -139,6 +155,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -147,6 +170,56 @@
       "text": "Elif korku listesini yazmamış. O sadece kendisine aitmiş. Ama çareleri kocaman harflerle yazmış: İsim koy. Nefes al. Dua et. Işık yak. Birine anlat.",
       "startMs": 14908,
       "endMs": 44576,
+      "sentences": [
+        {
+          "text": "Elif korku listesini yazmamış.",
+          "startMs": 14908,
+          "endMs": 18748,
+          "kind": "narration"
+        },
+        {
+          "text": "O sadece kendisine aitmiş.",
+          "startMs": 19568,
+          "endMs": 23360,
+          "kind": "narration"
+        },
+        {
+          "text": "Ama çareleri kocaman harflerle yazmış:",
+          "startMs": 24180,
+          "endMs": 28836,
+          "kind": "narration"
+        },
+        {
+          "text": "İsim koy.",
+          "startMs": 29356,
+          "endMs": 31540,
+          "kind": "narration"
+        },
+        {
+          "text": "Nefes al.",
+          "startMs": 32360,
+          "endMs": 35024,
+          "kind": "narration"
+        },
+        {
+          "text": "Dua et.",
+          "startMs": 35844,
+          "endMs": 38076,
+          "kind": "narration"
+        },
+        {
+          "text": "Işık yak.",
+          "startMs": 38956,
+          "endMs": 41140,
+          "kind": "narration"
+        },
+        {
+          "text": "Birine anlat.",
+          "startMs": 41960,
+          "endMs": 44576,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -287,6 +360,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -295,6 +375,20 @@
       "text": "Bunu ninemden öğrendim. O da Kur'an'dan öğrenmiş.",
       "startMs": 45126,
       "endMs": 51837,
+      "sentences": [
+        {
+          "text": "Bunu ninemden öğrendim.",
+          "startMs": 45126,
+          "endMs": 47996,
+          "kind": "dialogue"
+        },
+        {
+          "text": "O da Kur'an'dan öğrenmiş.",
+          "startMs": 48816,
+          "endMs": 51837,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bunu",
@@ -339,6 +433,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -347,6 +449,26 @@
       "text": "Öğretmeni gülümseyip başını sallamış. Elif'in içi gururla dolmuş. Bir zamanlar korkunun oturduğu yerde şimdi tatlı bir gurur oturuyormuş.",
       "startMs": 52387,
       "endMs": 68139,
+      "sentences": [
+        {
+          "text": "Öğretmeni gülümseyip başını sallamış.",
+          "startMs": 52387,
+          "endMs": 56659,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif'in içi gururla dolmuş.",
+          "startMs": 57479,
+          "endMs": 60887,
+          "kind": "narration"
+        },
+        {
+          "text": "Bir zamanlar korkunun oturduğu yerde şimdi tatlı bir gurur oturuyormuş.",
+          "startMs": 61707,
+          "endMs": 68139,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Öğretmeni",
@@ -457,6 +579,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

@@ -1,9 +1,11 @@
 {
   "pageNumber": 22,
-  "durationMs": 97296,
+  "durationMs": 97272,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,116 @@
       "text": "Koray tepsisini Kerim’in yanına indirdi, sandalyeyi çekti, oturdu. Tepsi masadaydı, mercimeğin buharı yüzüne değdi. Koray kaşığı eline aldı. Kerim’in yanındaki yeri bırakmakten uzak kaldı. Utanç ikinci gününü dolduruyordu. Bu utanç onu başka masaya çekmekten uzak kaldı. Kerim ekmeğini kendi önünde tuttu. Koray bunu gördü, içi sıkıldı, yerinden kalkmadı. Çorbayı kaşıkladı. Kaşığın tıkırtısı kısa ve kuruydu. Uzak masada bir kahkaha koptu, Koray kaşığını indirmeden Kerim’in omzuna baktı, sonra kendi tabağına döndü.",
       "startMs": 0,
       "endMs": 70564,
+      "sentences": [
+        {
+          "text": "Koray tepsisini Kerim’in yanına indirdi,",
+          "startMs": 0,
+          "endMs": 4008,
+          "kind": "narration"
+        },
+        {
+          "text": "sandalyeyi çekti,",
+          "startMs": 4428,
+          "endMs": 7188,
+          "kind": "narration"
+        },
+        {
+          "text": "oturdu.",
+          "startMs": 7608,
+          "endMs": 9528,
+          "kind": "narration"
+        },
+        {
+          "text": "Tepsi masadaydı,",
+          "startMs": 10348,
+          "endMs": 13036,
+          "kind": "narration"
+        },
+        {
+          "text": "mercimeğin buharı yüzüne değdi.",
+          "startMs": 13456,
+          "endMs": 16888,
+          "kind": "narration"
+        },
+        {
+          "text": "Koray kaşığı eline aldı.",
+          "startMs": 17708,
+          "endMs": 20852,
+          "kind": "narration"
+        },
+        {
+          "text": "Kerim’in yanındaki yeri bırakmakten uzak kaldı.",
+          "startMs": 21672,
+          "endMs": 26088,
+          "kind": "narration"
+        },
+        {
+          "text": "Utanç ikinci gününü dolduruyordu.",
+          "startMs": 26908,
+          "endMs": 30508,
+          "kind": "narration"
+        },
+        {
+          "text": "Bu utanç onu başka masaya çekmekten uzak kaldı.",
+          "startMs": 31328,
+          "endMs": 36008,
+          "kind": "narration"
+        },
+        {
+          "text": "Kerim ekmeğini kendi önünde tuttu.",
+          "startMs": 36828,
+          "endMs": 40452,
+          "kind": "narration"
+        },
+        {
+          "text": "Koray bunu gördü,",
+          "startMs": 41272,
+          "endMs": 43888,
+          "kind": "narration"
+        },
+        {
+          "text": "içi sıkıldı,",
+          "startMs": 44308,
+          "endMs": 46588,
+          "kind": "narration"
+        },
+        {
+          "text": "yerinden kalkmadı.",
+          "startMs": 47008,
+          "endMs": 49744,
+          "kind": "narration"
+        },
+        {
+          "text": "Çorbayı kaşıkladı.",
+          "startMs": 50564,
+          "endMs": 53180,
+          "kind": "narration"
+        },
+        {
+          "text": "Kaşığın tıkırtısı kısa ve kuruydu.",
+          "startMs": 54000,
+          "endMs": 57672,
+          "kind": "narration"
+        },
+        {
+          "text": "Uzak masada bir kahkaha koptu,",
+          "startMs": 58492,
+          "endMs": 61972,
+          "kind": "narration"
+        },
+        {
+          "text": "Koray kaşığını indirmeden Kerim’in omzuna baktı,",
+          "startMs": 62392,
+          "endMs": 66880,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra kendi tabağına döndü.",
+          "startMs": 67300,
+          "endMs": 70564,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Koray",
@@ -433,6 +545,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -440,139 +559,206 @@
       "speaker": "koray",
       "text": "Yanındayım. Sözüm içimde duruyor.",
       "startMs": 71114,
-      "endMs": 77063,
+      "endMs": 77053,
+      "sentences": [
+        {
+          "text": "Yanındayım.",
+          "startMs": 71114,
+          "endMs": 73373,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sözüm içimde duruyor.",
+          "startMs": 74193,
+          "endMs": 77053,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yanındayım",
           "startMs": 71217,
-          "endMs": 72131,
+          "endMs": 72126,
           "speaker": "koray"
         },
         {
           "text": "Sözüm",
-          "startMs": 74308,
-          "endMs": 74859,
+          "startMs": 74297,
+          "endMs": 74848,
           "speaker": "koray"
         },
         {
           "text": "içimde",
-          "startMs": 74859,
-          "endMs": 75255,
+          "startMs": 74848,
+          "endMs": 75244,
           "speaker": "koray"
         },
         {
           "text": "duruyor",
-          "startMs": 75255,
-          "endMs": 75735,
+          "startMs": 75244,
+          "endMs": 75725,
           "speaker": "koray"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 13.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Koray çorbasını bitirdi, tepsiyi yerine koydu. Kerim de kalktı, koridora çıktılar. Söz azdı. Sınıfa öyle döndüler.",
-      "startMs": 77613,
-      "endMs": 97233,
+      "startMs": 77603,
+      "endMs": 97223,
+      "sentences": [
+        {
+          "text": "Koray çorbasını bitirdi,",
+          "startMs": 77603,
+          "endMs": 80675,
+          "kind": "narration"
+        },
+        {
+          "text": "tepsiyi yerine koydu.",
+          "startMs": 81095,
+          "endMs": 84047,
+          "kind": "narration"
+        },
+        {
+          "text": "Kerim de kalktı,",
+          "startMs": 84867,
+          "endMs": 87243,
+          "kind": "narration"
+        },
+        {
+          "text": "koridora çıktılar.",
+          "startMs": 87663,
+          "endMs": 90279,
+          "kind": "narration"
+        },
+        {
+          "text": "Söz azdı.",
+          "startMs": 91099,
+          "endMs": 93355,
+          "kind": "narration"
+        },
+        {
+          "text": "Sınıfa öyle döndüler.",
+          "startMs": 94175,
+          "endMs": 97223,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Koray",
-          "startMs": 77721,
-          "endMs": 78133,
+          "startMs": 77711,
+          "endMs": 78123,
           "speaker": "narrator"
         },
         {
           "text": "çorbasını",
-          "startMs": 78133,
-          "endMs": 78795,
+          "startMs": 78123,
+          "endMs": 78785,
           "speaker": "narrator"
         },
         {
           "text": "bitirdi",
-          "startMs": 78795,
-          "endMs": 79398,
+          "startMs": 78785,
+          "endMs": 79388,
           "speaker": "narrator"
         },
         {
           "text": "tepsiyi",
-          "startMs": 81213,
-          "endMs": 81846,
+          "startMs": 81203,
+          "endMs": 81836,
           "speaker": "narrator"
         },
         {
           "text": "yerine",
-          "startMs": 81846,
-          "endMs": 82228,
+          "startMs": 81836,
+          "endMs": 82218,
           "speaker": "narrator"
         },
         {
           "text": "koydu",
-          "startMs": 82243,
-          "endMs": 82787,
+          "startMs": 82233,
+          "endMs": 82777,
           "speaker": "narrator"
         },
         {
           "text": "Kerim",
-          "startMs": 84985,
-          "endMs": 85338,
+          "startMs": 84975,
+          "endMs": 85328,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 85338,
-          "endMs": 85485,
+          "startMs": 85328,
+          "endMs": 85475,
           "speaker": "narrator"
         },
         {
           "text": "kalktı",
-          "startMs": 85500,
-          "endMs": 86029,
+          "startMs": 85490,
+          "endMs": 86019,
           "speaker": "narrator"
         },
         {
           "text": "koridora",
-          "startMs": 87781,
-          "endMs": 88355,
+          "startMs": 87771,
+          "endMs": 88345,
           "speaker": "narrator"
         },
         {
           "text": "çıktılar",
-          "startMs": 88355,
-          "endMs": 89031,
+          "startMs": 88345,
+          "endMs": 89021,
           "speaker": "narrator"
         },
         {
           "text": "Söz",
-          "startMs": 91217,
-          "endMs": 91614,
+          "startMs": 91207,
+          "endMs": 91604,
           "speaker": "narrator"
         },
         {
           "text": "azdı",
-          "startMs": 91614,
-          "endMs": 92129,
+          "startMs": 91604,
+          "endMs": 92119,
           "speaker": "narrator"
         },
         {
           "text": "Sınıfa",
-          "startMs": 94293,
-          "endMs": 94867,
+          "startMs": 94283,
+          "endMs": 94857,
           "speaker": "narrator"
         },
         {
           "text": "öyle",
-          "startMs": 94882,
-          "endMs": 95264,
+          "startMs": 94872,
+          "endMs": 95254,
           "speaker": "narrator"
         },
         {
           "text": "döndüler",
-          "startMs": 95264,
-          "endMs": 95970,
+          "startMs": 95254,
+          "endMs": 95960,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

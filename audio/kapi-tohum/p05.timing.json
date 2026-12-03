@@ -1,9 +1,11 @@
 {
   "pageNumber": 5,
-  "durationMs": 68256,
+  "durationMs": 68112,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Dedesi Yusuf'un avucunu açtırdı, tohuma uzun uzun baktı. Sonra En'âm sûresindeki bir âyeti hatırlattı: Tohumu ve çekirdeği yarıp çatlatan Allah'tı.",
       "startMs": 0,
       "endMs": 17764,
+      "sentences": [
+        {
+          "text": "Dedesi Yusuf'un avucunu açtırdı,",
+          "startMs": 0,
+          "endMs": 3672,
+          "kind": "narration"
+        },
+        {
+          "text": "tohuma uzun uzun baktı.",
+          "startMs": 4172,
+          "endMs": 7316,
+          "kind": "narration"
+        },
+        {
+          "text": "Sonra En'âm sûresindeki bir âyeti hatırlattı:",
+          "startMs": 8216,
+          "endMs": 12512,
+          "kind": "narration"
+        },
+        {
+          "text": "Tohumu ve çekirdeği yarıp çatlatan Allah'tı.",
+          "startMs": 13112,
+          "endMs": 17624,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dedesi",
@@ -133,6 +161,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "explain",
       "kind": null
     },
@@ -141,6 +176,26 @@
       "text": "Yusuf avucundaki tohuma yeniden baktı. Bu kadar küçük bir şeyin içinde koca bir ağaç mı saklıydı? Ve onu uyandıracak olan kendisi değil miydi?",
       "startMs": 18004,
       "endMs": 32752,
+      "sentences": [
+        {
+          "text": "Yusuf avucundaki tohuma yeniden baktı.",
+          "startMs": 18004,
+          "endMs": 21916,
+          "kind": "narration"
+        },
+        {
+          "text": "Bu kadar küçük bir şeyin içinde koca bir ağaç mı saklıydı?",
+          "startMs": 22736,
+          "endMs": 27608,
+          "kind": "narration"
+        },
+        {
+          "text": "Ve onu uyandıracak olan kendisi değil miydi?",
+          "startMs": 28448,
+          "endMs": 32672,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
@@ -281,6 +336,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -289,6 +351,38 @@
       "text": "Tohumu çatlatan biz değiliz. Biz ekeriz, sularız, bekleriz. Uyandıran Allah’tır.",
       "startMs": 33302,
       "endMs": 50266,
+      "sentences": [
+        {
+          "text": "Tohumu çatlatan biz değiliz.",
+          "startMs": 33302,
+          "endMs": 36902,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Biz ekeriz,",
+          "startMs": 37722,
+          "endMs": 40338,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sularız,",
+          "startMs": 40758,
+          "endMs": 43086,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bekleriz.",
+          "startMs": 43506,
+          "endMs": 45954,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Uyandıran Allah’tır.",
+          "startMs": 46774,
+          "endMs": 50206,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Tohumu",
@@ -351,6 +445,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -359,6 +460,20 @@
       "text": "O zaman bu kapının ardı bir laboratuvar değil… bir âyet bahçesi.",
       "startMs": 50816,
       "endMs": 58623,
+      "sentences": [
+        {
+          "text": "O zaman bu kapının ardı bir laboratuvar değil…",
+          "startMs": 50816,
+          "endMs": 54837,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bir âyet bahçesi.",
+          "startMs": 56137,
+          "endMs": 58623,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "O",
@@ -427,6 +542,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -434,57 +557,85 @@
       "speaker": "yusuf",
       "text": "Beklemek de bir iş. Bunu deftere yazıyorum, Elif.",
       "startMs": 59173,
-      "endMs": 68186,
+      "endMs": 68053,
+      "sentences": [
+        {
+          "text": "Beklemek de bir iş.",
+          "startMs": 59173,
+          "endMs": 61966,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bunu deftere yazıyorum,",
+          "startMs": 62786,
+          "endMs": 65813,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Elif.",
+          "startMs": 66233,
+          "endMs": 68053,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Beklemek",
-          "startMs": 59277,
-          "endMs": 60139,
+          "startMs": 59275,
+          "endMs": 60124,
           "speaker": "yusuf"
         },
         {
           "text": "de",
-          "startMs": 60168,
-          "endMs": 60324,
+          "startMs": 60152,
+          "endMs": 60306,
           "speaker": "yusuf"
         },
         {
           "text": "bir",
-          "startMs": 60324,
-          "endMs": 60507,
+          "startMs": 60306,
+          "endMs": 60486,
           "speaker": "yusuf"
         },
         {
           "text": "iş",
-          "startMs": 60507,
-          "endMs": 60776,
+          "startMs": 60486,
+          "endMs": 60750,
           "speaker": "yusuf"
         },
         {
           "text": "Bunu",
-          "startMs": 62935,
-          "endMs": 63459,
+          "startMs": 62888,
+          "endMs": 63404,
           "speaker": "yusuf"
         },
         {
           "text": "deftere",
-          "startMs": 63459,
-          "endMs": 63983,
+          "startMs": 63404,
+          "endMs": 63921,
           "speaker": "yusuf"
         },
         {
           "text": "yazıyorum",
-          "startMs": 63983,
-          "endMs": 64634,
+          "startMs": 63921,
+          "endMs": 64562,
           "speaker": "yusuf"
         },
         {
           "text": "Elif",
-          "startMs": 66426,
-          "endMs": 66997,
+          "startMs": 66333,
+          "endMs": 66891,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

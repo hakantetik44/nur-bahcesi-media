@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Akşamüstü bahçeden çıkarken Elif kapının önünde durmuş. Aklına annesiyle babası gelmiş. Ona yemenisini bağlayan, ellerini yıkatan, onu buraya gönderen o güzel insanlar.",
       "startMs": 0,
       "endMs": 22544,
+      "sentences": [
+        {
+          "text": "Akşamüstü bahçeden çıkarken Elif kapının önünde durmuş.",
+          "startMs": 0,
+          "endMs": 5712,
+          "kind": "narration"
+        },
+        {
+          "text": "Aklına annesiyle babası gelmiş.",
+          "startMs": 6532,
+          "endMs": 10420,
+          "kind": "narration"
+        },
+        {
+          "text": "Ona yemenisini bağlayan,",
+          "startMs": 11240,
+          "endMs": 14504,
+          "kind": "narration"
+        },
+        {
+          "text": "ellerini yıkatan,",
+          "startMs": 14924,
+          "endMs": 17804,
+          "kind": "narration"
+        },
+        {
+          "text": "onu buraya gönderen o güzel insanlar.",
+          "startMs": 18224,
+          "endMs": 22544,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Akşamüstü",
@@ -145,6 +179,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -153,6 +194,14 @@
       "text": "Ellerini açıp onlar için dua etmiş:",
       "startMs": 22784,
       "endMs": 27404,
+      "sentences": [
+        {
+          "text": "Ellerini açıp onlar için dua etmiş:",
+          "startMs": 22784,
+          "endMs": 27344,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ellerini",
@@ -191,6 +240,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -199,6 +255,26 @@
       "text": "Âmin. Bu da bir rahmet kapısı, kuzum.",
       "startMs": 27954,
       "endMs": 36790,
+      "sentences": [
+        {
+          "text": "Âmin.",
+          "startMs": 27954,
+          "endMs": 29874,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bu da bir rahmet kapısı,",
+          "startMs": 30694,
+          "endMs": 34342,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 34822,
+          "endMs": 36790,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Âmin",
@@ -243,6 +319,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -251,6 +334,14 @@
       "text": "Güneş taşlara yine altın dökmüş.",
       "startMs": 37340,
       "endMs": 41324,
+      "sentences": [
+        {
+          "text": "Güneş taşlara yine altın dökmüş.",
+          "startMs": 37340,
+          "endMs": 41324,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Güneş",
@@ -283,6 +374,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -291,6 +389,14 @@
       "text": "Rabbi’rhamhümâ kemâ rabbeyânî sagîrâ.",
       "startMs": 42524,
       "endMs": 46772,
+      "sentences": [
+        {
+          "text": "Rabbi’rhamhümâ kemâ rabbeyânî sagîrâ.",
+          "startMs": 42524,
+          "endMs": 46772,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Rabbi’rhamhümâ",
@@ -317,6 +423,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
@@ -325,6 +438,20 @@
       "text": "Rabbim, anne ve babama merhamet et.",
       "startMs": 47972,
       "endMs": 54644,
+      "sentences": [
+        {
+          "text": "Rabbim,",
+          "startMs": 47972,
+          "endMs": 50228,
+          "kind": "narration"
+        },
+        {
+          "text": "anne ve babama merhamet et.",
+          "startMs": 50648,
+          "endMs": 54584,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Rabbim",
@@ -363,6 +490,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,50 @@
       "text": "Bahçe kapısında Selin’in dedesi duruyormuş; kasketi elinde, kenarı güneşte ısınmış, kumaşı tozluymuş. Selin yanına yaklaşmış, boş avuçlarını göstermiş. Kâseyi düşürdüğünü yüzünden herkes anlayabilirmiş.",
       "startMs": 0,
       "endMs": 28456,
+      "sentences": [
+        {
+          "text": "Bahçe kapısında Selin’in dedesi duruyormuş;",
+          "startMs": 0,
+          "endMs": 4512,
+          "kind": "narration"
+        },
+        {
+          "text": "kasketi elinde,",
+          "startMs": 5012,
+          "endMs": 7628,
+          "kind": "narration"
+        },
+        {
+          "text": "kenarı güneşte ısınmış,",
+          "startMs": 8048,
+          "endMs": 11312,
+          "kind": "narration"
+        },
+        {
+          "text": "kumaşı tozluymuş.",
+          "startMs": 11732,
+          "endMs": 14516,
+          "kind": "narration"
+        },
+        {
+          "text": "Selin yanına yaklaşmış,",
+          "startMs": 15336,
+          "endMs": 18624,
+          "kind": "narration"
+        },
+        {
+          "text": "boş avuçlarını göstermiş.",
+          "startMs": 19044,
+          "endMs": 22572,
+          "kind": "narration"
+        },
+        {
+          "text": "Kâseyi düşürdüğünü yüzünden herkes anlayabilirmiş.",
+          "startMs": 23392,
+          "endMs": 28456,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bahçe",
@@ -151,6 +197,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -159,6 +212,32 @@
       "text": "Cebrail komşuyu öyle çok hatırlattı ki, neredeyse onu mirasçı kılacak sandım. Peygamberimiz böyle buyurmuş, kuzum.",
       "startMs": 29006,
       "endMs": 46802,
+      "sentences": [
+        {
+          "text": "Cebrail komşuyu öyle çok hatırlattı ki,",
+          "startMs": 29006,
+          "endMs": 33902,
+          "kind": "dialogue"
+        },
+        {
+          "text": "neredeyse onu mirasçı kılacak sandım.",
+          "startMs": 34402,
+          "endMs": 39250,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Peygamberimiz böyle buyurmuş,",
+          "startMs": 40150,
+          "endMs": 44182,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 44682,
+          "endMs": 46722,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Cebrail",
@@ -251,6 +330,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": "explain",
       "kind": "dialogue"
     },
@@ -258,7 +344,27 @@
       "speaker": "selin",
       "text": "Mirasçı… yan evdeki Tan mi, Dedeciğim?",
       "startMs": 47352,
-      "endMs": 55905,
+      "endMs": 55915,
+      "sentences": [
+        {
+          "text": "Mirasçı…",
+          "startMs": 47352,
+          "endMs": 49454,
+          "kind": "dialogue"
+        },
+        {
+          "text": "yan evdeki Tan mi,",
+          "startMs": 50754,
+          "endMs": 53504,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Dedeciğim?",
+          "startMs": 53924,
+          "endMs": 55835,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Mirasçı",
@@ -292,299 +398,400 @@
         },
         {
           "text": "Dedeciğim",
-          "startMs": 54028,
-          "endMs": 54653,
+          "startMs": 54029,
+          "endMs": 54657,
           "speaker": "selin"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "dede",
       "text": "Komşu o kadar gözetilir, işte. Yakın kapı da, uzak kapı da.",
-      "startMs": 56455,
-      "endMs": 68867,
+      "startMs": 56465,
+      "endMs": 68877,
+      "sentences": [
+        {
+          "text": "Komşu o kadar gözetilir,",
+          "startMs": 56465,
+          "endMs": 59945,
+          "kind": "dialogue"
+        },
+        {
+          "text": "işte.",
+          "startMs": 60365,
+          "endMs": 62237,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yakın kapı da,",
+          "startMs": 63057,
+          "endMs": 65745,
+          "kind": "dialogue"
+        },
+        {
+          "text": "uzak kapı da.",
+          "startMs": 66165,
+          "endMs": 68877,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Komşu",
-          "startMs": 56565,
-          "endMs": 57145,
+          "startMs": 56575,
+          "endMs": 57155,
           "speaker": "dede"
         },
         {
           "text": "o",
-          "startMs": 57145,
-          "endMs": 57328,
+          "startMs": 57155,
+          "endMs": 57338,
           "speaker": "dede"
         },
         {
           "text": "kadar",
-          "startMs": 57328,
-          "endMs": 57754,
+          "startMs": 57338,
+          "endMs": 57764,
           "speaker": "dede"
         },
         {
           "text": "gözetilir",
-          "startMs": 57755,
-          "endMs": 58532,
+          "startMs": 57765,
+          "endMs": 58542,
           "speaker": "dede"
         },
         {
           "text": "işte",
-          "startMs": 60465,
-          "endMs": 60968,
+          "startMs": 60475,
+          "endMs": 60978,
           "speaker": "dede"
         },
         {
           "text": "Yakın",
-          "startMs": 63157,
-          "endMs": 63721,
+          "startMs": 63167,
+          "endMs": 63731,
           "speaker": "dede"
         },
         {
           "text": "kapı",
-          "startMs": 63737,
-          "endMs": 64087,
+          "startMs": 63747,
+          "endMs": 64097,
           "speaker": "dede"
         },
         {
           "text": "da",
-          "startMs": 64087,
-          "endMs": 64316,
+          "startMs": 64097,
+          "endMs": 64326,
           "speaker": "dede"
         },
         {
           "text": "uzak",
-          "startMs": 66265,
-          "endMs": 66921,
+          "startMs": 66275,
+          "endMs": 66931,
           "speaker": "dede"
         },
         {
           "text": "kapı",
-          "startMs": 66921,
-          "endMs": 67256,
+          "startMs": 66931,
+          "endMs": 67266,
           "speaker": "dede"
         },
         {
           "text": "da",
-          "startMs": 67256,
-          "endMs": 67485,
+          "startMs": 67266,
+          "endMs": 67495,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Selin bu sözü aklında tutmuş, duvarın taşına bakmış, asmanın yaprağı sarkıyormuş. Dedesi kasketini başına oturtmuş, Selin’in omzuna değmeden yanından geçmiş.",
-      "startMs": 69417,
-      "endMs": 90841,
+      "startMs": 69427,
+      "endMs": 90851,
+      "sentences": [
+        {
+          "text": "Selin bu sözü aklında tutmuş,",
+          "startMs": 69427,
+          "endMs": 73099,
+          "kind": "narration"
+        },
+        {
+          "text": "duvarın taşına bakmış,",
+          "startMs": 73519,
+          "endMs": 76903,
+          "kind": "narration"
+        },
+        {
+          "text": "asmanın yaprağı sarkıyormuş.",
+          "startMs": 77323,
+          "endMs": 81139,
+          "kind": "narration"
+        },
+        {
+          "text": "Dedesi kasketini başına oturtmuş,",
+          "startMs": 81959,
+          "endMs": 86063,
+          "kind": "narration"
+        },
+        {
+          "text": "Selin’in omzuna değmeden yanından geçmiş.",
+          "startMs": 86483,
+          "endMs": 90851,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Selin",
-          "startMs": 69525,
-          "endMs": 70040,
+          "startMs": 69535,
+          "endMs": 70050,
           "speaker": "narrator"
         },
         {
           "text": "bu",
-          "startMs": 70040,
-          "endMs": 70231,
+          "startMs": 70050,
+          "endMs": 70241,
           "speaker": "narrator"
         },
         {
           "text": "sözü",
-          "startMs": 70231,
-          "endMs": 70599,
+          "startMs": 70241,
+          "endMs": 70609,
           "speaker": "narrator"
         },
         {
           "text": "aklında",
-          "startMs": 70599,
-          "endMs": 71084,
+          "startMs": 70609,
+          "endMs": 71094,
           "speaker": "narrator"
         },
         {
           "text": "tutmuş",
-          "startMs": 71084,
-          "endMs": 71672,
+          "startMs": 71094,
+          "endMs": 71682,
           "speaker": "narrator"
         },
         {
           "text": "duvarın",
-          "startMs": 73617,
-          "endMs": 74411,
+          "startMs": 73627,
+          "endMs": 74421,
           "speaker": "narrator"
         },
         {
           "text": "taşına",
-          "startMs": 74426,
-          "endMs": 74867,
+          "startMs": 74436,
+          "endMs": 74877,
           "speaker": "narrator"
         },
         {
           "text": "bakmış",
-          "startMs": 74867,
-          "endMs": 75500,
+          "startMs": 74877,
+          "endMs": 75510,
           "speaker": "narrator"
         },
         {
           "text": "asmanın",
-          "startMs": 77421,
-          "endMs": 78215,
+          "startMs": 77431,
+          "endMs": 78225,
           "speaker": "narrator"
         },
         {
           "text": "yaprağı",
-          "startMs": 78215,
-          "endMs": 78760,
+          "startMs": 78225,
+          "endMs": 78770,
           "speaker": "narrator"
         },
         {
           "text": "sarkıyormuş",
-          "startMs": 78760,
-          "endMs": 79730,
+          "startMs": 78770,
+          "endMs": 79740,
           "speaker": "narrator"
         },
         {
           "text": "Dedesi",
-          "startMs": 82057,
-          "endMs": 82807,
+          "startMs": 82067,
+          "endMs": 82817,
           "speaker": "narrator"
         },
         {
           "text": "kasketini",
-          "startMs": 82807,
-          "endMs": 83484,
+          "startMs": 82817,
+          "endMs": 83494,
           "speaker": "narrator"
         },
         {
           "text": "başına",
-          "startMs": 83484,
-          "endMs": 83910,
+          "startMs": 83494,
+          "endMs": 83920,
           "speaker": "narrator"
         },
         {
           "text": "oturtmuş",
-          "startMs": 83910,
-          "endMs": 84587,
+          "startMs": 83920,
+          "endMs": 84597,
           "speaker": "narrator"
         },
         {
           "text": "Selin’in",
-          "startMs": 86581,
-          "endMs": 87214,
+          "startMs": 86591,
+          "endMs": 87224,
           "speaker": "narrator"
         },
         {
           "text": "omzuna",
-          "startMs": 87214,
-          "endMs": 87714,
+          "startMs": 87224,
+          "endMs": 87724,
           "speaker": "narrator"
         },
         {
           "text": "değmeden",
-          "startMs": 87714,
-          "endMs": 88346,
+          "startMs": 87724,
+          "endMs": 88356,
           "speaker": "narrator"
         },
         {
           "text": "yanından",
-          "startMs": 88346,
-          "endMs": 88890,
+          "startMs": 88356,
+          "endMs": 88900,
           "speaker": "narrator"
         },
         {
           "text": "geçmiş",
-          "startMs": 88890,
-          "endMs": 89522,
+          "startMs": 88900,
+          "endMs": 89532,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Cebrail bana komşuyu öyle çok hatırlattı ki, neredeyse onu mirasçı kılacak sandım.",
-      "startMs": 92041,
-      "endMs": 102421,
+      "startMs": 92051,
+      "endMs": 102431,
+      "sentences": [
+        {
+          "text": "Cebrail bana komşuyu öyle çok hatırlattı ki,",
+          "startMs": 92051,
+          "endMs": 97235,
+          "kind": "narration"
+        },
+        {
+          "text": "neredeyse onu mirasçı kılacak sandım.",
+          "startMs": 97655,
+          "endMs": 102431,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Cebrail",
-          "startMs": 92153,
-          "endMs": 93106,
+          "startMs": 92163,
+          "endMs": 93116,
           "speaker": "narrator"
         },
         {
           "text": "bana",
-          "startMs": 93106,
-          "endMs": 93419,
+          "startMs": 93116,
+          "endMs": 93429,
           "speaker": "narrator"
         },
         {
           "text": "komşuyu",
-          "startMs": 93419,
-          "endMs": 94075,
+          "startMs": 93429,
+          "endMs": 94085,
           "speaker": "narrator"
         },
         {
           "text": "öyle",
-          "startMs": 94075,
-          "endMs": 94497,
+          "startMs": 94085,
+          "endMs": 94507,
           "speaker": "narrator"
         },
         {
           "text": "çok",
-          "startMs": 94497,
-          "endMs": 94794,
+          "startMs": 94507,
+          "endMs": 94804,
           "speaker": "narrator"
         },
         {
           "text": "hatırlattı",
-          "startMs": 94794,
-          "endMs": 95481,
+          "startMs": 94804,
+          "endMs": 95491,
           "speaker": "narrator"
         },
         {
           "text": "ki",
-          "startMs": 95481,
-          "endMs": 95778,
+          "startMs": 95491,
+          "endMs": 95788,
           "speaker": "narrator"
         },
         {
           "text": "neredeyse",
-          "startMs": 97757,
-          "endMs": 98929,
+          "startMs": 97767,
+          "endMs": 98939,
           "speaker": "narrator"
         },
         {
           "text": "onu",
-          "startMs": 98929,
-          "endMs": 99273,
+          "startMs": 98939,
+          "endMs": 99283,
           "speaker": "narrator"
         },
         {
           "text": "mirasçı",
-          "startMs": 99273,
-          "endMs": 99835,
+          "startMs": 99283,
+          "endMs": 99845,
           "speaker": "narrator"
         },
         {
           "text": "kılacak",
-          "startMs": 99835,
-          "endMs": 100382,
+          "startMs": 99845,
+          "endMs": 100392,
           "speaker": "narrator"
         },
         {
           "text": "sandım",
-          "startMs": 100382,
-          "endMs": 101007,
+          "startMs": 100392,
+          "endMs": 101017,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

@@ -1,9 +1,11 @@
 {
   "pageNumber": 6,
-  "durationMs": 18456,
+  "durationMs": 18432,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Rüzgâr anahtarı avucuna aldı, sonra ceketinin fermuarlı küçük gözüne koydu. Fermuarı sonuna kadar çekti.",
       "startMs": 0,
       "endMs": 12928,
+      "sentences": [
+        {
+          "text": "Rüzgâr anahtarı avucuna aldı,",
+          "startMs": 0,
+          "endMs": 3528,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra ceketinin fermuarlı küçük gözüne koydu.",
+          "startMs": 3948,
+          "endMs": 8652,
+          "kind": "narration"
+        },
+        {
+          "text": "Fermuarı sonuna kadar çekti.",
+          "startMs": 9472,
+          "endMs": 12928,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Rüzgâr",
@@ -97,6 +119,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -104,33 +133,55 @@
       "speaker": "ruzgar",
       "text": "Beş dakika, sonra ev.",
       "startMs": 13478,
-      "endMs": 18389,
+      "endMs": 18370,
+      "sentences": [
+        {
+          "text": "Beş dakika,",
+          "startMs": 13478,
+          "endMs": 15760,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sonra ev.",
+          "startMs": 16180,
+          "endMs": 18370,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Beş",
           "startMs": 13581,
-          "endMs": 13989,
+          "endMs": 13987,
           "speaker": "ruzgar"
         },
         {
           "text": "dakika",
-          "startMs": 14046,
-          "endMs": 14593,
+          "startMs": 14043,
+          "endMs": 14588,
           "speaker": "ruzgar"
         },
         {
           "text": "sonra",
-          "startMs": 16295,
-          "endMs": 16884,
+          "startMs": 16283,
+          "endMs": 16870,
           "speaker": "ruzgar"
         },
         {
           "text": "ev",
-          "startMs": 16899,
-          "endMs": 17150,
+          "startMs": 16884,
+          "endMs": 17135,
           "speaker": "ruzgar"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 13.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

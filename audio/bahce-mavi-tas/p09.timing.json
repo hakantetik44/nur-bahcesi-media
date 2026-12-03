@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Kapak küçük bir sesle gevşedi. Çilek kokusu kapının önüne yayıldı.",
       "startMs": 0,
       "endMs": 8284,
+      "sentences": [
+        {
+          "text": "Kapak küçük bir sesle gevşedi.",
+          "startMs": 0,
+          "endMs": 3720,
+          "kind": "narration"
+        },
+        {
+          "text": "Çilek kokusu kapının önüne yayıldı.",
+          "startMs": 4540,
+          "endMs": 8284,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kapak",
@@ -73,6 +89,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -81,6 +104,20 @@
       "text": "Açıldı, elinize sağlık.",
       "startMs": 8834,
       "endMs": 13790,
+      "sentences": [
+        {
+          "text": "Açıldı,",
+          "startMs": 8834,
+          "endMs": 10754,
+          "kind": "dialogue"
+        },
+        {
+          "text": "elinize sağlık.",
+          "startMs": 11174,
+          "endMs": 13790,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Açıldı",
@@ -101,6 +138,13 @@
           "speaker": "komsu-teyze"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+9Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     }

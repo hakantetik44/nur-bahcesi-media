@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Dede akşam kâğıdı bir kitap ayracı yaptı. Buruşuk kenar, sayfanın dışına küçük bir dalga gibi çıktı.",
       "startMs": 0,
       "endMs": 13144,
+      "sentences": [
+        {
+          "text": "Dede akşam kâğıdı bir kitap ayracı yaptı.",
+          "startMs": 0,
+          "endMs": 4488,
+          "kind": "narration"
+        },
+        {
+          "text": "Buruşuk kenar,",
+          "startMs": 5308,
+          "endMs": 8092,
+          "kind": "narration"
+        },
+        {
+          "text": "sayfanın dışına küçük bir dalga gibi çıktı.",
+          "startMs": 8512,
+          "endMs": 13144,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dede",
@@ -109,6 +131,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -117,6 +146,20 @@
       "text": "Her kenar yeniden düzleşmez; ama işe yarayabilir.",
       "startMs": 13694,
       "endMs": 21346,
+      "sentences": [
+        {
+          "text": "Her kenar yeniden düzleşmez;",
+          "startMs": 13694,
+          "endMs": 17726,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ama işe yarayabilir.",
+          "startMs": 18226,
+          "endMs": 21346,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Her",
@@ -161,6 +204,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     }

@@ -1,9 +1,11 @@
 {
   "pageNumber": 10,
-  "durationMs": 13728,
+  "durationMs": 13776,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Kapıdaki küçük çocuk ayakkabısının ucuyla yere çizgi çiziyordu. Ada onun kasesinin boş olduğunu gördü.",
       "startMs": 0,
       "endMs": 10828,
+      "sentences": [
+        {
+          "text": "Kapıdaki küçük çocuk ayakkabısının ucuyla yere çizgi çiziyordu.",
+          "startMs": 0,
+          "endMs": 5880,
+          "kind": "narration"
+        },
+        {
+          "text": "Ada onun kasesinin boş olduğunu gördü.",
+          "startMs": 6700,
+          "endMs": 10828,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kapıdaki",
@@ -97,6 +113,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -104,21 +127,37 @@
       "speaker": "ada",
       "text": "Sıra sende.",
       "startMs": 11378,
-      "endMs": 13676,
+      "endMs": 13725,
+      "sentences": [
+        {
+          "text": "Sıra sende.",
+          "startMs": 11378,
+          "endMs": 13725,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Sıra",
-          "startMs": 11481,
-          "endMs": 11890,
+          "startMs": 11484,
+          "endMs": 11901,
           "speaker": "ada"
         },
         {
           "text": "sende",
-          "startMs": 11905,
-          "endMs": 12481,
+          "startMs": 11916,
+          "endMs": 12505,
           "speaker": "ada"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Tam o sırada dolabın içinden bir ses gelmiş: tık! Elif'in kalbi öyle hızlı atmaya başlamış ki yastığın altından bile duyuluyormuş sanki.",
       "startMs": 0,
       "endMs": 14872,
+      "sentences": [
+        {
+          "text": "Tam o sırada dolabın içinden bir ses gelmiş:",
+          "startMs": 0,
+          "endMs": 4632,
+          "kind": "narration"
+        },
+        {
+          "text": "tık!",
+          "startMs": 5152,
+          "endMs": 7024,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif'in kalbi öyle hızlı atmaya başlamış ki yastığın altından bile duyuluyormuş sanki.",
+          "startMs": 7744,
+          "endMs": 14872,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Tam",
@@ -139,6 +161,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -147,6 +176,44 @@
       "text": "Belki rüzgârmış. Belki dolabın menteşesiymiş. Belki de… Elif gözlerini sımsıkı yummuş. Sonra bir gözünü yavaşça açmış. Dolap aynı dolapmış ama gece her şeyi daha büyük gösteriyormuş.",
       "startMs": 15112,
       "endMs": 42924,
+      "sentences": [
+        {
+          "text": "Belki rüzgârmış.",
+          "startMs": 15112,
+          "endMs": 18136,
+          "kind": "narration"
+        },
+        {
+          "text": "Belki dolabın menteşesiymiş.",
+          "startMs": 18956,
+          "endMs": 22748,
+          "kind": "narration"
+        },
+        {
+          "text": "Belki de…",
+          "startMs": 23568,
+          "endMs": 25968,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif gözlerini sımsıkı yummuş.",
+          "startMs": 27268,
+          "endMs": 31060,
+          "kind": "narration"
+        },
+        {
+          "text": "Sonra bir gözünü yavaşça açmış.",
+          "startMs": 31880,
+          "endMs": 35888,
+          "kind": "narration"
+        },
+        {
+          "text": "Dolap aynı dolapmış ama gece her şeyi daha büyük gösteriyormuş.",
+          "startMs": 36708,
+          "endMs": 42924,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Belki",
@@ -305,6 +372,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -313,6 +387,14 @@
       "text": "Anneciğim!",
       "startMs": 43474,
       "endMs": 45412,
+      "sentences": [
+        {
+          "text": "Anneciğim!",
+          "startMs": 43474,
+          "endMs": 45412,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Anneciğim",
@@ -321,6 +403,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -329,6 +419,38 @@
       "text": "Bağırmamış ama sesi titrek ve netmiş. Sonra yorganı başına kadar çekip beklemiş. Yorganın altı sıcakmış ama karanlık orada da varmış. Elif kulaklarını dikmiş: Koridordan bir ses gelecek miymiş?",
       "startMs": 45962,
       "endMs": 70814,
+      "sentences": [
+        {
+          "text": "Bağırmamış ama sesi titrek ve netmiş.",
+          "startMs": 45962,
+          "endMs": 50522,
+          "kind": "narration"
+        },
+        {
+          "text": "Sonra yorganı başına kadar çekip beklemiş.",
+          "startMs": 51342,
+          "endMs": 55854,
+          "kind": "narration"
+        },
+        {
+          "text": "Yorganın altı sıcakmış ama karanlık orada da varmış.",
+          "startMs": 56674,
+          "endMs": 62026,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif kulaklarını dikmiş:",
+          "startMs": 62846,
+          "endMs": 66278,
+          "kind": "narration"
+        },
+        {
+          "text": "Koridordan bir ses gelecek miymiş?",
+          "startMs": 66798,
+          "endMs": 70734,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bağırmamış",
@@ -499,6 +621,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

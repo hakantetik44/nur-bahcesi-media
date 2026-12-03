@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Banu, sınıf panosuna asılacak teşekkür mektubunun başlığını büyük harflerle yazmak istedi. Kalemi kâğıdın üstünde bekliyordu.",
       "startMs": 0,
       "endMs": 14176,
+      "sentences": [
+        {
+          "text": "Banu,",
+          "startMs": 0,
+          "endMs": 2040,
+          "kind": "narration"
+        },
+        {
+          "text": "sınıf panosuna asılacak teşekkür mektubunun başlığını büyük harflerle yazmak istedi.",
+          "startMs": 2460,
+          "endMs": 9564,
+          "kind": "narration"
+        },
+        {
+          "text": "Kalemi kâğıdın üstünde bekliyordu.",
+          "startMs": 10384,
+          "endMs": 14176,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Banu",
@@ -103,6 +125,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -111,6 +140,14 @@
       "text": "İlk cümleyi ben yazayım.",
       "startMs": 14726,
       "endMs": 17619,
+      "sentences": [
+        {
+          "text": "İlk cümleyi ben yazayım.",
+          "startMs": 14726,
+          "endMs": 17619,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İlk",
@@ -137,6 +174,14 @@
           "speaker": "banu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.62
+      },
       "emotion": null,
       "kind": "dialogue"
     }

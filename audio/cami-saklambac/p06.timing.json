@@ -1,9 +1,11 @@
 {
   "pageNumber": 6,
-  "durationMs": 56352,
+  "durationMs": 56256,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Caminin halıları öyle yumuşakmış ki Elif'in ayak parmakları içine gömülmüş. Pencerelerden eğik ışıklar süzülüyormuş.",
       "startMs": 0,
       "endMs": 12052,
+      "sentences": [
+        {
+          "text": "Caminin halıları öyle yumuşakmış ki Elif'in ayak parmakları içine gömülmüş.",
+          "startMs": 0,
+          "endMs": 6720,
+          "kind": "narration"
+        },
+        {
+          "text": "Pencerelerden eğik ışıklar süzülüyormuş.",
+          "startMs": 7540,
+          "endMs": 12052,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Caminin",
@@ -97,6 +113,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -105,6 +128,26 @@
       "text": "Elif'in içinden koşmak, halıların üstünde bir uçtan öbür uca kaymak gelmiş. Tam bir adım atacakken abisinin fısıltısını duymuş.",
       "startMs": 12292,
       "endMs": 27068,
+      "sentences": [
+        {
+          "text": "Elif'in içinden koşmak,",
+          "startMs": 12292,
+          "endMs": 15484,
+          "kind": "narration"
+        },
+        {
+          "text": "halıların üstünde bir uçtan öbür uca kaymak gelmiş.",
+          "startMs": 15904,
+          "endMs": 21016,
+          "kind": "narration"
+        },
+        {
+          "text": "Tam bir adım atacakken abisinin fısıltısını duymuş.",
+          "startMs": 21836,
+          "endMs": 27068,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif'in",
@@ -215,6 +258,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -222,197 +272,268 @@
       "speaker": "yusuf",
       "text": "Burada koşmayız. Sesimizi de alçaltırız.",
       "startMs": 27618,
-      "endMs": 34451,
+      "endMs": 34362,
+      "sentences": [
+        {
+          "text": "Burada koşmayız.",
+          "startMs": 27618,
+          "endMs": 30341,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sesimizi de alçaltırız.",
+          "startMs": 31161,
+          "endMs": 34362,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Burada",
-          "startMs": 27722,
-          "endMs": 28330,
+          "startMs": 27720,
+          "endMs": 28319,
           "speaker": "yusuf"
         },
         {
           "text": "koşmayız",
-          "startMs": 28330,
-          "endMs": 29163,
+          "startMs": 28319,
+          "endMs": 29138,
           "speaker": "yusuf"
         },
         {
           "text": "Sesimizi",
-          "startMs": 31310,
-          "endMs": 32064,
+          "startMs": 31264,
+          "endMs": 32007,
           "speaker": "yusuf"
         },
         {
           "text": "de",
-          "startMs": 32064,
-          "endMs": 32191,
+          "startMs": 32007,
+          "endMs": 32133,
           "speaker": "yusuf"
         },
         {
           "text": "alçaltırız",
-          "startMs": 32191,
-          "endMs": 33199,
+          "startMs": 32133,
+          "endMs": 33127,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "elif",
       "text": "Kur’an, sesini alçalt der. Burada daha bir güzel.",
-      "startMs": 35001,
-      "endMs": 43512,
+      "startMs": 34912,
+      "endMs": 43422,
+      "sentences": [
+        {
+          "text": "Kur’an,",
+          "startMs": 34912,
+          "endMs": 36746,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sesini alçalt der.",
+          "startMs": 37166,
+          "endMs": 39849,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Burada daha bir güzel.",
+          "startMs": 40669,
+          "endMs": 43422,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kur’an",
-          "startMs": 35107,
-          "endMs": 35670,
+          "startMs": 35018,
+          "endMs": 35580,
           "speaker": "elif"
         },
         {
           "text": "sesini",
-          "startMs": 37360,
-          "endMs": 37842,
+          "startMs": 37270,
+          "endMs": 37752,
           "speaker": "elif"
         },
         {
           "text": "alçalt",
-          "startMs": 37856,
-          "endMs": 38395,
+          "startMs": 37766,
+          "endMs": 38305,
           "speaker": "elif"
         },
         {
           "text": "der",
-          "startMs": 38395,
-          "endMs": 38749,
+          "startMs": 38305,
+          "endMs": 38659,
           "speaker": "elif"
         },
         {
           "text": "Burada",
-          "startMs": 40863,
-          "endMs": 41345,
+          "startMs": 40773,
+          "endMs": 41255,
           "speaker": "elif"
         },
         {
           "text": "daha",
-          "startMs": 41345,
-          "endMs": 41685,
+          "startMs": 41255,
+          "endMs": 41595,
           "speaker": "elif"
         },
         {
           "text": "bir",
-          "startMs": 41685,
-          "endMs": 41856,
+          "startMs": 41595,
+          "endMs": 41766,
           "speaker": "elif"
         },
         {
           "text": "güzel",
-          "startMs": 41856,
-          "endMs": 42366,
+          "startMs": 41766,
+          "endMs": 42276,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Dedesi ona Lokmân sûresini anlatırken bu öğüdü söylemişmiş. Elif o sessizliğin içinde kalbinin yavaşladığını duymuş.",
-      "startMs": 44062,
-      "endMs": 56282,
+      "startMs": 43972,
+      "endMs": 56192,
+      "sentences": [
+        {
+          "text": "Dedesi ona Lokmân sûresini anlatırken bu öğüdü söylemişmiş.",
+          "startMs": 43972,
+          "endMs": 49996,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif o sessizliğin içinde kalbinin yavaşladığını duymuş.",
+          "startMs": 50816,
+          "endMs": 56192,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dedesi",
-          "startMs": 44170,
-          "endMs": 44994,
+          "startMs": 44080,
+          "endMs": 44904,
           "speaker": "narrator"
         },
         {
           "text": "ona",
-          "startMs": 44994,
-          "endMs": 45288,
+          "startMs": 44904,
+          "endMs": 45198,
           "speaker": "narrator"
         },
         {
           "text": "Lokmân",
-          "startMs": 45288,
-          "endMs": 45714,
+          "startMs": 45198,
+          "endMs": 45624,
           "speaker": "narrator"
         },
         {
           "text": "sûresini",
-          "startMs": 45714,
-          "endMs": 46303,
+          "startMs": 45624,
+          "endMs": 46213,
           "speaker": "narrator"
         },
         {
           "text": "anlatırken",
-          "startMs": 46303,
-          "endMs": 47214,
+          "startMs": 46213,
+          "endMs": 47124,
           "speaker": "narrator"
         },
         {
           "text": "bu",
-          "startMs": 47244,
-          "endMs": 47420,
+          "startMs": 47154,
+          "endMs": 47330,
           "speaker": "narrator"
         },
         {
           "text": "öğüdü",
-          "startMs": 47420,
-          "endMs": 47773,
+          "startMs": 47330,
+          "endMs": 47683,
           "speaker": "narrator"
         },
         {
           "text": "söylemişmiş",
-          "startMs": 47773,
-          "endMs": 48744,
+          "startMs": 47683,
+          "endMs": 48654,
           "speaker": "narrator"
         },
         {
           "text": "Elif",
-          "startMs": 51014,
-          "endMs": 51632,
+          "startMs": 50924,
+          "endMs": 51542,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 51632,
-          "endMs": 51750,
+          "startMs": 51542,
+          "endMs": 51660,
           "speaker": "narrator"
         },
         {
           "text": "sessizliğin",
-          "startMs": 51764,
-          "endMs": 52514,
+          "startMs": 51674,
+          "endMs": 52424,
           "speaker": "narrator"
         },
         {
           "text": "içinde",
-          "startMs": 52514,
-          "endMs": 52897,
+          "startMs": 52424,
+          "endMs": 52807,
           "speaker": "narrator"
         },
         {
           "text": "kalbinin",
-          "startMs": 52897,
-          "endMs": 53485,
+          "startMs": 52807,
+          "endMs": 53395,
           "speaker": "narrator"
         },
         {
           "text": "yavaşladığını",
-          "startMs": 53485,
-          "endMs": 54323,
+          "startMs": 53395,
+          "endMs": 54233,
           "speaker": "narrator"
         },
         {
           "text": "duymuş",
-          "startMs": 54323,
-          "endMs": 54853,
+          "startMs": 54233,
+          "endMs": 54763,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

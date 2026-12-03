@@ -1,9 +1,11 @@
 {
   "pageNumber": 20,
-  "durationMs": 70152,
+  "durationMs": 70080,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Annesi bir dua daha öğretmiş: Allah'ın eksiksiz, tam kelimelerine sığınma duası. Peygamberimiz bir yere konakladığında bu duayı okumayı tavsiye etmiş.",
       "startMs": 0,
       "endMs": 18968,
+      "sentences": [
+        {
+          "text": "Annesi bir dua daha öğretmiş:",
+          "startMs": 0,
+          "endMs": 3936,
+          "kind": "narration"
+        },
+        {
+          "text": "Allah'ın eksiksiz,",
+          "startMs": 4516,
+          "endMs": 7540,
+          "kind": "narration"
+        },
+        {
+          "text": "tam kelimelerine sığınma duası.",
+          "startMs": 8020,
+          "endMs": 11692,
+          "kind": "narration"
+        },
+        {
+          "text": "Peygamberimiz bir yere konakladığında bu duayı okumayı tavsiye etmiş.",
+          "startMs": 12512,
+          "endMs": 18968,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Annesi",
@@ -133,6 +161,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -141,6 +176,14 @@
       "text": "Eûzü bi-kelimâtillâhi’t-tâmmâti min şerri mâ halak.",
       "startMs": 19518,
       "endMs": 24866,
+      "sentences": [
+        {
+          "text": "Eûzü bi-kelimâtillâhi’t-tâmmâti min şerri mâ halak.",
+          "startMs": 19518,
+          "endMs": 24866,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Eûzü",
@@ -179,6 +222,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -187,6 +238,20 @@
       "text": "Yarattıklarının şerrinden, Allah’ın eksiksiz kelimelerine sığınırım.",
       "startMs": 25416,
       "endMs": 32904,
+      "sentences": [
+        {
+          "text": "Yarattıklarının şerrinden,",
+          "startMs": 25416,
+          "endMs": 28488,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Allah’ın eksiksiz kelimelerine sığınırım.",
+          "startMs": 28908,
+          "endMs": 32844,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yarattıklarının",
@@ -225,6 +290,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -233,6 +305,14 @@
       "text": "Yerdeki Yusuf yastığından başını kaldırıp mırıldanmış.",
       "startMs": 33454,
       "endMs": 38710,
+      "sentences": [
+        {
+          "text": "Yerdeki Yusuf yastığından başını kaldırıp mırıldanmış.",
+          "startMs": 33454,
+          "endMs": 38710,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yerdeki",
@@ -271,6 +351,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -278,183 +365,262 @@
       "speaker": "yusuf",
       "text": "Ben de. Yavaşça…",
       "startMs": 39260,
-      "endMs": 44758,
+      "endMs": 44684,
+      "sentences": [
+        {
+          "text": "Ben de.",
+          "startMs": 39260,
+          "endMs": 41079,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yavaşça…",
+          "startMs": 42119,
+          "endMs": 44264,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 39363,
-          "endMs": 39754,
+          "startMs": 39361,
+          "endMs": 39747,
           "speaker": "yusuf"
         },
         {
           "text": "de",
-          "startMs": 39852,
-          "endMs": 40006,
+          "startMs": 39843,
+          "endMs": 39995,
           "speaker": "yusuf"
         },
         {
           "text": "Yavaşça",
-          "startMs": 42252,
-          "endMs": 43129,
+          "startMs": 42220,
+          "endMs": 43080,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": "whisper",
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Kelimeler yastığın altına değil, Elif'in kalbinin içine konmuş gibiymiş.",
-      "startMs": 45308,
-      "endMs": 53720,
+      "startMs": 45234,
+      "endMs": 53646,
+      "sentences": [
+        {
+          "text": "Kelimeler yastığın altına değil,",
+          "startMs": 45234,
+          "endMs": 48978,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif'in kalbinin içine konmuş gibiymiş.",
+          "startMs": 49398,
+          "endMs": 53646,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kelimeler",
-          "startMs": 45416,
-          "endMs": 46210,
+          "startMs": 45342,
+          "endMs": 46136,
           "speaker": "narrator"
         },
         {
           "text": "yastığın",
-          "startMs": 46210,
-          "endMs": 46740,
+          "startMs": 46136,
+          "endMs": 46666,
           "speaker": "narrator"
         },
         {
           "text": "altına",
-          "startMs": 46740,
-          "endMs": 47210,
+          "startMs": 46666,
+          "endMs": 47136,
           "speaker": "narrator"
         },
         {
           "text": "değil",
-          "startMs": 47210,
-          "endMs": 47681,
+          "startMs": 47136,
+          "endMs": 47607,
           "speaker": "narrator"
         },
         {
           "text": "Elif'in",
-          "startMs": 49580,
-          "endMs": 50198,
+          "startMs": 49506,
+          "endMs": 50124,
           "speaker": "narrator"
         },
         {
           "text": "kalbinin",
-          "startMs": 50213,
-          "endMs": 50830,
+          "startMs": 50139,
+          "endMs": 50756,
           "speaker": "narrator"
         },
         {
           "text": "içine",
-          "startMs": 50845,
-          "endMs": 51213,
+          "startMs": 50771,
+          "endMs": 51139,
           "speaker": "narrator"
         },
         {
           "text": "konmuş",
-          "startMs": 51213,
-          "endMs": 51713,
+          "startMs": 51139,
+          "endMs": 51639,
           "speaker": "narrator"
         },
         {
           "text": "gibiymiş",
-          "startMs": 51713,
-          "endMs": 52345,
+          "startMs": 51639,
+          "endMs": 52271,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Eûzü bi-kelimâtillâhi’t-tâmmâti min şerri mâ halak.",
-      "startMs": 54920,
-      "endMs": 60056,
+      "startMs": 54846,
+      "endMs": 59982,
+      "sentences": [
+        {
+          "text": "Eûzü bi-kelimâtillâhi’t-tâmmâti min şerri mâ halak.",
+          "startMs": 54846,
+          "endMs": 59982,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Eûzü",
-          "startMs": 55032,
-          "endMs": 55766,
+          "startMs": 54958,
+          "endMs": 55692,
           "speaker": "narrator"
         },
         {
           "text": "bi-kelimâtillâhi’t-tâmmâti",
-          "startMs": 55766,
-          "endMs": 56970,
+          "startMs": 55692,
+          "endMs": 56896,
           "speaker": "narrator"
         },
         {
           "text": "min",
-          "startMs": 57032,
-          "endMs": 57501,
+          "startMs": 56958,
+          "endMs": 57427,
           "speaker": "narrator"
         },
         {
           "text": "şerri",
-          "startMs": 57501,
-          "endMs": 57938,
+          "startMs": 57427,
+          "endMs": 57864,
           "speaker": "narrator"
         },
         {
           "text": "mâ",
-          "startMs": 57938,
-          "endMs": 58173,
+          "startMs": 57864,
+          "endMs": 58099,
           "speaker": "narrator"
         },
         {
           "text": "halak",
-          "startMs": 58173,
-          "endMs": 58626,
+          "startMs": 58099,
+          "endMs": 58552,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
     {
       "speaker": "narrator",
       "text": "Yarattıklarının şerrinden, Allah’ın eksiksiz kelimelerine sığınırım.",
-      "startMs": 61256,
-      "endMs": 70088,
+      "startMs": 61182,
+      "endMs": 70014,
+      "sentences": [
+        {
+          "text": "Yarattıklarının şerrinden,",
+          "startMs": 61182,
+          "endMs": 64830,
+          "kind": "narration"
+        },
+        {
+          "text": "Allah’ın eksiksiz kelimelerine sığınırım.",
+          "startMs": 65250,
+          "endMs": 69954,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yarattıklarının",
-          "startMs": 61368,
-          "endMs": 62634,
+          "startMs": 61294,
+          "endMs": 62560,
           "speaker": "narrator"
         },
         {
           "text": "şerrinden",
-          "startMs": 62634,
-          "endMs": 63540,
+          "startMs": 62560,
+          "endMs": 63466,
           "speaker": "narrator"
         },
         {
           "text": "Allah’ın",
-          "startMs": 65439,
-          "endMs": 66295,
+          "startMs": 65365,
+          "endMs": 66221,
           "speaker": "narrator"
         },
         {
           "text": "eksiksiz",
-          "startMs": 66295,
-          "endMs": 67002,
+          "startMs": 66221,
+          "endMs": 66928,
           "speaker": "narrator"
         },
         {
           "text": "kelimelerine",
-          "startMs": 67002,
-          "endMs": 67824,
+          "startMs": 66928,
+          "endMs": 67750,
           "speaker": "narrator"
         },
         {
           "text": "sığınırım",
-          "startMs": 67824,
-          "endMs": 68564,
+          "startMs": 67750,
+          "endMs": 68490,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

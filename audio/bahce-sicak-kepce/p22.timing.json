@@ -1,9 +1,11 @@
 {
   "pageNumber": 22,
-  "durationMs": 12504,
+  "durationMs": 12576,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Yelda kapıda bekliyordu. Ada onu görünce kepçenin yanına ikinci bir bez koydu.",
       "startMs": 0,
       "endMs": 9340,
+      "sentences": [
+        {
+          "text": "Yelda kapıda bekliyordu.",
+          "startMs": 0,
+          "endMs": 3408,
+          "kind": "narration"
+        },
+        {
+          "text": "Ada onu görünce kepçenin yanına ikinci bir bez koydu.",
+          "startMs": 4228,
+          "endMs": 9340,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yelda",
@@ -85,6 +101,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -92,27 +115,43 @@
       "speaker": "yelda",
       "text": "Bugün bez bende.",
       "startMs": 9890,
-      "endMs": 12455,
+      "endMs": 12508,
+      "sentences": [
+        {
+          "text": "Bugün bez bende.",
+          "startMs": 9890,
+          "endMs": 12508,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bugün",
-          "startMs": 9994,
-          "endMs": 10405,
+          "startMs": 9996,
+          "endMs": 10416,
           "speaker": "yelda"
         },
         {
           "text": "bez",
-          "startMs": 10405,
-          "endMs": 10731,
+          "startMs": 10416,
+          "endMs": 10748,
           "speaker": "yelda"
         },
         {
           "text": "bende",
-          "startMs": 10731,
-          "endMs": 11240,
+          "startMs": 10748,
+          "endMs": 11268,
           "speaker": "yelda"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 5.5
+      },
       "emotion": null,
       "kind": "dialogue"
     }

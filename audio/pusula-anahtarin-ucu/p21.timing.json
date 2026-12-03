@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Kapı açılınca içerideki boya kutuları, kartonlar ve ipler göründü. Rüzgâr derin bir nefes aldı.",
       "startMs": 0,
       "endMs": 11656,
+      "sentences": [
+        {
+          "text": "Kapı açılınca içerideki boya kutuları,",
+          "startMs": 0,
+          "endMs": 3744,
+          "kind": "narration"
+        },
+        {
+          "text": "kartonlar ve ipler göründü.",
+          "startMs": 4164,
+          "endMs": 7500,
+          "kind": "narration"
+        },
+        {
+          "text": "Rüzgâr derin bir nefes aldı.",
+          "startMs": 8320,
+          "endMs": 11656,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kapı",
@@ -97,6 +119,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -104,27 +133,43 @@
       "speaker": "ruzgar",
       "text": "Kapı da bekliyormuş.",
       "startMs": 12206,
-      "endMs": 14945,
+      "endMs": 14952,
+      "sentences": [
+        {
+          "text": "Kapı da bekliyormuş.",
+          "startMs": 12206,
+          "endMs": 14952,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kapı",
           "startMs": 12310,
-          "endMs": 12620,
+          "endMs": 12621,
           "speaker": "ruzgar"
         },
         {
           "text": "da",
-          "startMs": 12635,
-          "endMs": 12789,
+          "startMs": 12636,
+          "endMs": 12791,
           "speaker": "ruzgar"
         },
         {
           "text": "bekliyormuş",
-          "startMs": 12789,
-          "endMs": 13636,
+          "startMs": 12791,
+          "endMs": 13640,
           "speaker": "ruzgar"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 13.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

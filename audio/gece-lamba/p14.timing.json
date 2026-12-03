@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Elif'in aklına bir fikir gelmiş. Komodinin çekmecesinden mor kapaklı defterini çıkarmış, kapağına kocaman harflerle yazmış: \"Sabır Mağaram.",
       "startMs": 0,
       "endMs": 17852,
+      "sentences": [
+        {
+          "text": "Elif'in aklına bir fikir gelmiş.",
+          "startMs": 0,
+          "endMs": 3792,
+          "kind": "narration"
+        },
+        {
+          "text": "Komodinin çekmecesinden mor kapaklı defterini çıkarmış,",
+          "startMs": 4612,
+          "endMs": 10036,
+          "kind": "narration"
+        },
+        {
+          "text": "kapağına kocaman harflerle yazmış:",
+          "startMs": 10456,
+          "endMs": 14656,
+          "kind": "narration"
+        },
+        {
+          "text": "\"Sabır Mağaram.",
+          "startMs": 15176,
+          "endMs": 17792,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif'in",
@@ -115,6 +143,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -123,6 +158,74 @@
       "text": "İlk sayfaya korkularını yazmış: karanlık, gece gelen sesler, sınavlar, kaybolmak. Her birinin yanına da bir çare: lamba, isim koymak, dua, ninesinin eli. Ninesi defteri okurken gözlüğünü burnunun ucuna indirmiş.",
       "startMs": 18092,
       "endMs": 55584,
+      "sentences": [
+        {
+          "text": "İlk sayfaya korkularını yazmış:",
+          "startMs": 18092,
+          "endMs": 22100,
+          "kind": "narration"
+        },
+        {
+          "text": "karanlık,",
+          "startMs": 22620,
+          "endMs": 24852,
+          "kind": "narration"
+        },
+        {
+          "text": "gece gelen sesler,",
+          "startMs": 25272,
+          "endMs": 28224,
+          "kind": "narration"
+        },
+        {
+          "text": "sınavlar,",
+          "startMs": 28644,
+          "endMs": 30948,
+          "kind": "narration"
+        },
+        {
+          "text": "kaybolmak.",
+          "startMs": 31368,
+          "endMs": 33696,
+          "kind": "narration"
+        },
+        {
+          "text": "Her birinin yanına da bir çare:",
+          "startMs": 34516,
+          "endMs": 38260,
+          "kind": "narration"
+        },
+        {
+          "text": "lamba,",
+          "startMs": 38780,
+          "endMs": 40820,
+          "kind": "narration"
+        },
+        {
+          "text": "isim koymak,",
+          "startMs": 41240,
+          "endMs": 43760,
+          "kind": "narration"
+        },
+        {
+          "text": "dua,",
+          "startMs": 44180,
+          "endMs": 46172,
+          "kind": "narration"
+        },
+        {
+          "text": "ninesinin eli.",
+          "startMs": 46652,
+          "endMs": 49268,
+          "kind": "narration"
+        },
+        {
+          "text": "Ninesi defteri okurken gözlüğünü burnunun ucuna indirmiş.",
+          "startMs": 50088,
+          "endMs": 55584,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İlk",
@@ -299,6 +402,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -307,6 +417,38 @@
       "text": "Bir de nefes ekleyelim. Dört sayarak al, dört say, tut, dört sayarak ver.",
       "startMs": 56134,
       "endMs": 70406,
+      "sentences": [
+        {
+          "text": "Bir de nefes ekleyelim.",
+          "startMs": 56134,
+          "endMs": 59038,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Dört sayarak al,",
+          "startMs": 59858,
+          "endMs": 62474,
+          "kind": "dialogue"
+        },
+        {
+          "text": "dört say,",
+          "startMs": 62894,
+          "endMs": 64982,
+          "kind": "dialogue"
+        },
+        {
+          "text": "tut,",
+          "startMs": 65402,
+          "endMs": 67274,
+          "kind": "dialogue"
+        },
+        {
+          "text": "dört sayarak ver.",
+          "startMs": 67694,
+          "endMs": 70406,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -387,6 +529,13 @@
           "speaker": "nine"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "elder_female",
+      "voiceSettings": {
+        "rate": "-16%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -395,6 +544,56 @@
       "text": "Elif denemiş. Bir, iki, üç, dört… Kalbinin atışı yavaş yavaş sakinleşmiş. Defter artık korkuların hapishanesi değil, haritası olmuş.",
       "startMs": 70956,
       "endMs": 97656,
+      "sentences": [
+        {
+          "text": "Elif denemiş.",
+          "startMs": 70956,
+          "endMs": 73548,
+          "kind": "narration"
+        },
+        {
+          "text": "Bir,",
+          "startMs": 74368,
+          "endMs": 76240,
+          "kind": "narration"
+        },
+        {
+          "text": "iki,",
+          "startMs": 76660,
+          "endMs": 78532,
+          "kind": "narration"
+        },
+        {
+          "text": "üç,",
+          "startMs": 78952,
+          "endMs": 80824,
+          "kind": "narration"
+        },
+        {
+          "text": "dört…",
+          "startMs": 81244,
+          "endMs": 83236,
+          "kind": "narration"
+        },
+        {
+          "text": "Kalbinin atışı yavaş yavaş sakinleşmiş.",
+          "startMs": 84536,
+          "endMs": 89000,
+          "kind": "narration"
+        },
+        {
+          "text": "Defter artık korkuların hapishanesi değil,",
+          "startMs": 89820,
+          "endMs": 94476,
+          "kind": "narration"
+        },
+        {
+          "text": "haritası olmuş.",
+          "startMs": 94896,
+          "endMs": 97656,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -505,6 +704,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -513,6 +719,20 @@
       "text": "Ninecim, bu defter benim pusulam!",
       "startMs": 98206,
       "endMs": 103434,
+      "sentences": [
+        {
+          "text": "Ninecim,",
+          "startMs": 98206,
+          "endMs": 100144,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bu defter benim pusulam!",
+          "startMs": 100564,
+          "endMs": 103434,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ninecim",
@@ -545,6 +765,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

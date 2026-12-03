@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Yusuf o gece tohumu yastığının altına koydu ve neredeyse hiç uyuyamadı. Sabah ezanıyla birlikte gözleri açıldı.",
       "startMs": 0,
       "endMs": 11500,
+      "sentences": [
+        {
+          "text": "Yusuf o gece tohumu yastığının altına koydu ve neredeyse hiç uyuyamadı.",
+          "startMs": 0,
+          "endMs": 6528,
+          "kind": "narration"
+        },
+        {
+          "text": "Sabah ezanıyla birlikte gözleri açıldı.",
+          "startMs": 7348,
+          "endMs": 11500,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
@@ -109,6 +125,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -117,6 +140,38 @@
       "text": "Kahvaltıdan sonra babası cebinden eski, kocaman bir anahtar çıkardı. Kilit önce direndi, babası anahtarı iki kez çevirince de \"tık\" diye teslim oldu. Kapı yıllar sonra ilk kez aralandı.",
       "startMs": 11740,
       "endMs": 34980,
+      "sentences": [
+        {
+          "text": "Kahvaltıdan sonra babası cebinden eski,",
+          "startMs": 11740,
+          "endMs": 15940,
+          "kind": "narration"
+        },
+        {
+          "text": "kocaman bir anahtar çıkardı.",
+          "startMs": 16360,
+          "endMs": 19792,
+          "kind": "narration"
+        },
+        {
+          "text": "Kilit önce direndi,",
+          "startMs": 20612,
+          "endMs": 23444,
+          "kind": "narration"
+        },
+        {
+          "text": "babası anahtarı iki kez çevirince de \"tık\" diye teslim oldu.",
+          "startMs": 23864,
+          "endMs": 30296,
+          "kind": "narration"
+        },
+        {
+          "text": "Kapı yıllar sonra ilk kez aralandı.",
+          "startMs": 31116,
+          "endMs": 34980,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kahvaltıdan",
@@ -287,6 +342,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -295,6 +357,38 @@
       "text": "İçeride yabani otların arasında yosunlu taşlardan bir yol uzanıyordu. Yolun sonunda kurumuş bir ağaç kütüğü vardı. Kökleri toprağa gömülü, gövdesi sessiz, yarım kalmış bir cümle gibi.",
       "startMs": 35220,
       "endMs": 56564,
+      "sentences": [
+        {
+          "text": "İçeride yabani otların arasında yosunlu taşlardan bir yol uzanıyordu.",
+          "startMs": 35220,
+          "endMs": 41388,
+          "kind": "narration"
+        },
+        {
+          "text": "Yolun sonunda kurumuş bir ağaç kütüğü vardı.",
+          "startMs": 42208,
+          "endMs": 46288,
+          "kind": "narration"
+        },
+        {
+          "text": "Kökleri toprağa gömülü,",
+          "startMs": 47108,
+          "endMs": 49940,
+          "kind": "narration"
+        },
+        {
+          "text": "gövdesi sessiz,",
+          "startMs": 50360,
+          "endMs": 52976,
+          "kind": "narration"
+        },
+        {
+          "text": "yarım kalmış bir cümle gibi.",
+          "startMs": 53396,
+          "endMs": 56564,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İçeride",
@@ -453,6 +547,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -461,6 +562,14 @@
       "text": "Burada bir şey bekliyor gibi…",
       "startMs": 57114,
       "endMs": 60406,
+      "sentences": [
+        {
+          "text": "Burada bir şey bekliyor gibi…",
+          "startMs": 57114,
+          "endMs": 60206,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Burada",
@@ -493,6 +602,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -501,6 +618,20 @@
       "text": "Bekleyen bazen ağaçtır. Bazen de biziz.",
       "startMs": 60956,
       "endMs": 68112,
+      "sentences": [
+        {
+          "text": "Bekleyen bazen ağaçtır.",
+          "startMs": 60956,
+          "endMs": 64436,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bazen de biziz.",
+          "startMs": 65256,
+          "endMs": 68112,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bekleyen",
@@ -539,6 +670,13 @@
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     }

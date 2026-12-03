@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Namazdan sonra çocuklar arka safta oturmuşlar. İçerisi serinmiş, tavandaki nakışlar dalga dalga uzanıyormuş.",
       "startMs": 0,
       "endMs": 14272,
+      "sentences": [
+        {
+          "text": "Namazdan sonra çocuklar arka safta oturmuşlar.",
+          "startMs": 0,
+          "endMs": 5184,
+          "kind": "narration"
+        },
+        {
+          "text": "İçerisi serinmiş,",
+          "startMs": 6004,
+          "endMs": 9100,
+          "kind": "narration"
+        },
+        {
+          "text": "tavandaki nakışlar dalga dalga uzanıyormuş.",
+          "startMs": 9520,
+          "endMs": 14272,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Namazdan",
@@ -91,6 +113,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -99,6 +128,26 @@
       "text": "Elif başını kaldırıp nakışlara bakmış. Ömer ellerini arkasında kavuşturup kendini zor tutuyormuş, öyle kıpır kıpırmış ki!",
       "startMs": 14512,
       "endMs": 29072,
+      "sentences": [
+        {
+          "text": "Elif başını kaldırıp nakışlara bakmış.",
+          "startMs": 14512,
+          "endMs": 18784,
+          "kind": "narration"
+        },
+        {
+          "text": "Ömer ellerini arkasında kavuşturup kendini zor tutuyormuş,",
+          "startMs": 19604,
+          "endMs": 25340,
+          "kind": "narration"
+        },
+        {
+          "text": "öyle kıpır kıpırmış ki!",
+          "startMs": 25760,
+          "endMs": 29072,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -197,6 +246,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -205,6 +261,14 @@
       "text": "Ne kadar sessiz.",
       "startMs": 29622,
       "endMs": 32167,
+      "sentences": [
+        {
+          "text": "Ne kadar sessiz.",
+          "startMs": 29622,
+          "endMs": 32167,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ne",
@@ -225,6 +289,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -233,6 +305,26 @@
       "text": "Ama bu boş bir sessizlik değilmiş. Elif'e göre dolu bir sessizlikmiş. Tıpkı sevilen birinin yanında susmak gibi.",
       "startMs": 32717,
       "endMs": 46429,
+      "sentences": [
+        {
+          "text": "Ama bu boş bir sessizlik değilmiş.",
+          "startMs": 32717,
+          "endMs": 36629,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif'e göre dolu bir sessizlikmiş.",
+          "startMs": 37449,
+          "endMs": 41337,
+          "kind": "narration"
+        },
+        {
+          "text": "Tıpkı sevilen birinin yanında susmak gibi.",
+          "startMs": 42157,
+          "endMs": 46429,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ama",
@@ -337,6 +429,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

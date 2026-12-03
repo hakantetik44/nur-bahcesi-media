@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Nehir leğenin başına dönünce dedesini musluğun önünde abdest alırken bulmuş. Dedesi musluğu ince açmış, her seferinde avucuna azıcık su almış.",
       "startMs": 0,
       "endMs": 16072,
+      "sentences": [
+        {
+          "text": "Nehir leğenin başına dönünce dedesini musluğun önünde abdest alırken bulmuş.",
+          "startMs": 0,
+          "endMs": 6672,
+          "kind": "narration"
+        },
+        {
+          "text": "Dedesi musluğu ince açmış,",
+          "startMs": 7492,
+          "endMs": 11260,
+          "kind": "narration"
+        },
+        {
+          "text": "her seferinde avucuna azıcık su almış.",
+          "startMs": 11680,
+          "endMs": 16072,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nehir",
@@ -133,6 +155,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -141,6 +170,26 @@
       "text": "Peygamberimiz abdestini iki avuç dolusu kadar suyla alırmış, evlâdım. Az suyla da tertemiz olunur.",
       "startMs": 16622,
       "endMs": 30222,
+      "sentences": [
+        {
+          "text": "Peygamberimiz abdestini iki avuç dolusu kadar suyla alırmış,",
+          "startMs": 16622,
+          "endMs": 22838,
+          "kind": "dialogue"
+        },
+        {
+          "text": "evlâdım.",
+          "startMs": 23258,
+          "endMs": 25634,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Az suyla da tertemiz olunur.",
+          "startMs": 26454,
+          "endMs": 30222,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Peygamberimiz",
@@ -227,6 +276,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -235,6 +291,20 @@
       "text": "Bu kadarcık mı? Benim derem kocamandı!",
       "startMs": 30772,
       "endMs": 36761,
+      "sentences": [
+        {
+          "text": "Bu kadarcık mı?",
+          "startMs": 30772,
+          "endMs": 33073,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Benim derem kocamandı!",
+          "startMs": 33913,
+          "endMs": 36761,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
@@ -273,6 +343,14 @@
           "speaker": "nehir"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.18
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -281,6 +359,20 @@
       "text": "Nehir gülmüş, ama yola akıttığı su aklına gelince yanakları biraz kızarmış.",
       "startMs": 37311,
       "endMs": 46131,
+      "sentences": [
+        {
+          "text": "Nehir gülmüş,",
+          "startMs": 37311,
+          "endMs": 39951,
+          "kind": "narration"
+        },
+        {
+          "text": "ama yola akıttığı su aklına gelince yanakları biraz kızarmış.",
+          "startMs": 40371,
+          "endMs": 46131,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nehir",
@@ -349,6 +441,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Elif yorganın altından başını uzatıp yeniden pencereye bakmış. Gökyüzü sanki her an biraz daha kalabalıklaşıyormuş.",
       "startMs": 0,
       "endMs": 12244,
+      "sentences": [
+        {
+          "text": "Elif yorganın altından başını uzatıp yeniden pencereye bakmış.",
+          "startMs": 0,
+          "endMs": 6000,
+          "kind": "narration"
+        },
+        {
+          "text": "Gökyüzü sanki her an biraz daha kalabalıklaşıyormuş.",
+          "startMs": 6820,
+          "endMs": 12244,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -103,6 +119,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -111,6 +134,14 @@
       "text": "Bu kadar çok mu?",
       "startMs": 12794,
       "endMs": 15267,
+      "sentences": [
+        {
+          "text": "Bu kadar çok mu?",
+          "startMs": 12794,
+          "endMs": 15187,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
@@ -137,6 +168,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -145,6 +184,20 @@
       "text": "Daha fazlası da var. Göremediklerimiz bile.",
       "startMs": 15817,
       "endMs": 22205,
+      "sentences": [
+        {
+          "text": "Daha fazlası da var.",
+          "startMs": 15817,
+          "endMs": 18625,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Göremediklerimiz bile.",
+          "startMs": 19445,
+          "endMs": 22205,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Daha",
@@ -183,6 +236,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -191,6 +251,44 @@
       "text": "Elif'in gözleri kocaman açılmış. Göremediği yıldızlar da varmış! Onlar da yerli yerindeymiş, hiçbiri düşmüyormuş. Kim tutuyormuş onları? Elif cevabı biliyormuş ama yine de sormak hoşuna gitmiş.",
       "startMs": 22755,
       "endMs": 49343,
+      "sentences": [
+        {
+          "text": "Elif'in gözleri kocaman açılmış.",
+          "startMs": 22755,
+          "endMs": 26595,
+          "kind": "narration"
+        },
+        {
+          "text": "Göremediği yıldızlar da varmış!",
+          "startMs": 27415,
+          "endMs": 31183,
+          "kind": "narration"
+        },
+        {
+          "text": "Onlar da yerli yerindeymiş,",
+          "startMs": 31903,
+          "endMs": 35527,
+          "kind": "narration"
+        },
+        {
+          "text": "hiçbiri düşmüyormuş.",
+          "startMs": 35947,
+          "endMs": 39043,
+          "kind": "narration"
+        },
+        {
+          "text": "Kim tutuyormuş onları?",
+          "startMs": 39863,
+          "endMs": 42863,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif cevabı biliyormuş ama yine de sormak hoşuna gitmiş.",
+          "startMs": 43703,
+          "endMs": 49343,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif'in",
@@ -349,6 +447,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

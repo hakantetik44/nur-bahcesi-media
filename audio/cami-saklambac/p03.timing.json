@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Dedesi çocukları yanına çağırıp parmağını havaya kaldırmış. Elif dedesinin bu hâlini bilirmiş: şimdi güzel bir söz gelecekmiş.",
       "startMs": 0,
       "endMs": 14756,
+      "sentences": [
+        {
+          "text": "Dedesi çocukları yanına çağırıp parmağını havaya kaldırmış.",
+          "startMs": 0,
+          "endMs": 5544,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif dedesinin bu hâlini bilirmiş:",
+          "startMs": 6364,
+          "endMs": 10444,
+          "kind": "narration"
+        },
+        {
+          "text": "şimdi güzel bir söz gelecekmiş.",
+          "startMs": 10964,
+          "endMs": 14756,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dedesi",
@@ -115,6 +137,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -123,6 +152,32 @@
       "text": "Dedesi anlatmış: çocuklar oyunla ve hikâyeyle öğrenirmiş. Oyun yasaklanmazmış; ama edeple oynanmalıymış.",
       "startMs": 14996,
       "endMs": 30828,
+      "sentences": [
+        {
+          "text": "Dedesi anlatmış:",
+          "startMs": 14996,
+          "endMs": 18068,
+          "kind": "narration"
+        },
+        {
+          "text": "çocuklar oyunla ve hikâyeyle öğrenirmiş.",
+          "startMs": 18588,
+          "endMs": 22788,
+          "kind": "narration"
+        },
+        {
+          "text": "Oyun yasaklanmazmış;",
+          "startMs": 23608,
+          "endMs": 26848,
+          "kind": "narration"
+        },
+        {
+          "text": "ama edeple oynanmalıymış.",
+          "startMs": 27348,
+          "endMs": 30828,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dedesi",
@@ -197,6 +252,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -205,6 +267,26 @@
       "text": "Oyun yasaklanmaz, edeple oynanır. Böyle öğrenilir.",
       "startMs": 31378,
       "endMs": 41450,
+      "sentences": [
+        {
+          "text": "Oyun yasaklanmaz,",
+          "startMs": 31378,
+          "endMs": 34474,
+          "kind": "dialogue"
+        },
+        {
+          "text": "edeple oynanır.",
+          "startMs": 34894,
+          "endMs": 37678,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Böyle öğrenilir.",
+          "startMs": 38498,
+          "endMs": 41450,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Oyun",
@@ -243,6 +325,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -251,6 +340,26 @@
       "text": "Oyna ama güzel oyna. Anladım, dedeciğim.",
       "startMs": 42000,
       "endMs": 50224,
+      "sentences": [
+        {
+          "text": "Oyna ama güzel oyna.",
+          "startMs": 42000,
+          "endMs": 44937,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Anladım,",
+          "startMs": 45757,
+          "endMs": 47803,
+          "kind": "dialogue"
+        },
+        {
+          "text": "dedeciğim.",
+          "startMs": 48223,
+          "endMs": 50224,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Oyna",
@@ -289,6 +398,14 @@
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -297,6 +414,14 @@
       "text": "Elif kelimesini ağzında tekrarlamış:",
       "startMs": 50774,
       "endMs": 55094,
+      "sentences": [
+        {
+          "text": "Elif kelimesini ağzında tekrarlamış:",
+          "startMs": 50774,
+          "endMs": 55094,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -323,6 +448,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -330,61 +462,92 @@
       "speaker": "elif",
       "text": "Edep.",
       "startMs": 55644,
-      "endMs": 57473,
+      "endMs": 57475,
+      "sentences": [
+        {
+          "text": "Edep.",
+          "startMs": 55644,
+          "endMs": 57475,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Edep",
           "startMs": 55750,
-          "endMs": 56137,
+          "endMs": 56138,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Kulağa yumuşak bir şeker gibi gelmiş.",
-      "startMs": 58023,
-      "endMs": 62103,
+      "startMs": 58025,
+      "endMs": 62105,
+      "sentences": [
+        {
+          "text": "Kulağa yumuşak bir şeker gibi gelmiş.",
+          "startMs": 58025,
+          "endMs": 62105,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kulağa",
-          "startMs": 58131,
-          "endMs": 58602,
+          "startMs": 58133,
+          "endMs": 58604,
           "speaker": "narrator"
         },
         {
           "text": "yumuşak",
-          "startMs": 58720,
-          "endMs": 59234,
+          "startMs": 58722,
+          "endMs": 59236,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 59234,
-          "endMs": 59440,
+          "startMs": 59236,
+          "endMs": 59442,
           "speaker": "narrator"
         },
         {
           "text": "şeker",
-          "startMs": 59440,
-          "endMs": 59925,
+          "startMs": 59442,
+          "endMs": 59927,
           "speaker": "narrator"
         },
         {
           "text": "gibi",
-          "startMs": 59925,
-          "endMs": 60175,
+          "startMs": 59927,
+          "endMs": 60177,
           "speaker": "narrator"
         },
         {
           "text": "gelmiş",
-          "startMs": 60175,
-          "endMs": 60793,
+          "startMs": 60177,
+          "endMs": 60795,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

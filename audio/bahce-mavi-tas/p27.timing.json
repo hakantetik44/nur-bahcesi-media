@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Nisan dereye doğru yürüdü. Cebinde taş yoktu; taş pencerenin önünde ışık tutuyordu.",
       "startMs": 0,
       "endMs": 12048,
+      "sentences": [
+        {
+          "text": "Nisan dereye doğru yürüdü.",
+          "startMs": 0,
+          "endMs": 3528,
+          "kind": "narration"
+        },
+        {
+          "text": "Cebinde taş yoktu;",
+          "startMs": 4348,
+          "endMs": 7300,
+          "kind": "narration"
+        },
+        {
+          "text": "taş pencerenin önünde ışık tutuyordu.",
+          "startMs": 7800,
+          "endMs": 12048,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nisan",
@@ -85,6 +107,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -93,6 +122,14 @@
       "text": "Bugün ellerimle oynarım.",
       "startMs": 12598,
       "endMs": 15524,
+      "sentences": [
+        {
+          "text": "Bugün ellerimle oynarım.",
+          "startMs": 12598,
+          "endMs": 15524,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bugün",
@@ -113,6 +150,14 @@
           "speaker": "nisan"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-7%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

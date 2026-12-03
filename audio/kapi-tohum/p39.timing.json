@@ -1,9 +1,11 @@
 {
   "pageNumber": 39,
-  "durationMs": 66528,
+  "durationMs": 66360,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,14 @@
       "text": "O akşam Yusuf sabır defterinin son sayfasına yazdı:",
       "startMs": 0,
       "endMs": 5196,
+      "sentences": [
+        {
+          "text": "O akşam Yusuf sabır defterinin son sayfasına yazdı:",
+          "startMs": 0,
+          "endMs": 5136,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "O",
@@ -61,6 +71,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -68,407 +85,559 @@
       "speaker": "yusuf",
       "text": "Kapının ardında tohum vardı. Tohumun ardında sabır. Sabrın ardında şükür. Şükrün ardında daha büyük bir bahçe.",
       "startMs": 5746,
-      "endMs": 21448,
+      "endMs": 21271,
+      "sentences": [
+        {
+          "text": "Kapının ardında tohum vardı.",
+          "startMs": 5746,
+          "endMs": 9022,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Tohumun ardında sabır.",
+          "startMs": 9842,
+          "endMs": 12755,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sabrın ardında şükür.",
+          "startMs": 13635,
+          "endMs": 16617,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Şükrün ardında daha büyük bir bahçe.",
+          "startMs": 17497,
+          "endMs": 21271,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kapının",
-          "startMs": 5850,
-          "endMs": 6420,
+          "startMs": 5849,
+          "endMs": 6411,
           "speaker": "yusuf"
         },
         {
           "text": "ardında",
-          "startMs": 6420,
-          "endMs": 6917,
+          "startMs": 6411,
+          "endMs": 6902,
           "speaker": "yusuf"
         },
         {
           "text": "tohum",
-          "startMs": 6917,
-          "endMs": 7288,
+          "startMs": 6902,
+          "endMs": 7268,
           "speaker": "yusuf"
         },
         {
           "text": "vardı",
-          "startMs": 7288,
-          "endMs": 7714,
+          "startMs": 7268,
+          "endMs": 7688,
           "speaker": "yusuf"
         },
         {
           "text": "Tohumun",
-          "startMs": 9989,
-          "endMs": 10570,
+          "startMs": 9944,
+          "endMs": 10516,
           "speaker": "yusuf"
         },
         {
           "text": "ardında",
-          "startMs": 10570,
-          "endMs": 11066,
+          "startMs": 10516,
+          "endMs": 11005,
           "speaker": "yusuf"
         },
         {
           "text": "sabır",
-          "startMs": 11066,
-          "endMs": 11519,
+          "startMs": 11005,
+          "endMs": 11451,
           "speaker": "yusuf"
         },
         {
           "text": "Sabrın",
-          "startMs": 13827,
-          "endMs": 14479,
+          "startMs": 13737,
+          "endMs": 14380,
           "speaker": "yusuf"
         },
         {
           "text": "ardında",
-          "startMs": 14479,
-          "endMs": 14974,
+          "startMs": 14380,
+          "endMs": 14867,
           "speaker": "yusuf"
         },
         {
           "text": "şükür",
-          "startMs": 14975,
-          "endMs": 15442,
+          "startMs": 14868,
+          "endMs": 15328,
           "speaker": "yusuf"
         },
         {
           "text": "Şükrün",
-          "startMs": 17735,
-          "endMs": 18277,
+          "startMs": 17601,
+          "endMs": 18137,
           "speaker": "yusuf"
         },
         {
           "text": "ardında",
-          "startMs": 18277,
-          "endMs": 18791,
+          "startMs": 18137,
+          "endMs": 18645,
           "speaker": "yusuf"
         },
         {
           "text": "daha",
-          "startMs": 18805,
-          "endMs": 19134,
+          "startMs": 18658,
+          "endMs": 18983,
           "speaker": "yusuf"
         },
         {
           "text": "büyük",
-          "startMs": 19134,
-          "endMs": 19404,
+          "startMs": 18983,
+          "endMs": 19251,
           "speaker": "yusuf"
         },
         {
           "text": "bir",
-          "startMs": 19404,
-          "endMs": 19618,
+          "startMs": 19251,
+          "endMs": 19462,
           "speaker": "yusuf"
         },
         {
           "text": "bahçe",
-          "startMs": 19619,
-          "endMs": 20160,
+          "startMs": 19463,
+          "endMs": 19998,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Sonra kalemi bırakıp ellerini açtı. Ona bahçeyi açan, onu bekleyen, ona sabrı öğreten annesiyle babası için dua etti.",
-      "startMs": 21998,
-      "endMs": 37182,
+      "startMs": 21821,
+      "endMs": 37005,
+      "sentences": [
+        {
+          "text": "Sonra kalemi bırakıp ellerini açtı.",
+          "startMs": 21821,
+          "endMs": 25541,
+          "kind": "narration"
+        },
+        {
+          "text": "Ona bahçeyi açan,",
+          "startMs": 26361,
+          "endMs": 28977,
+          "kind": "narration"
+        },
+        {
+          "text": "onu bekleyen,",
+          "startMs": 29397,
+          "endMs": 31629,
+          "kind": "narration"
+        },
+        {
+          "text": "ona sabrı öğreten annesiyle babası için dua etti.",
+          "startMs": 32049,
+          "endMs": 36945,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Sonra",
-          "startMs": 22106,
-          "endMs": 22547,
+          "startMs": 21929,
+          "endMs": 22370,
           "speaker": "narrator"
         },
         {
           "text": "kalemi",
-          "startMs": 22548,
-          "endMs": 22989,
+          "startMs": 22371,
+          "endMs": 22812,
           "speaker": "narrator"
         },
         {
           "text": "bırakıp",
-          "startMs": 22989,
-          "endMs": 23430,
+          "startMs": 22812,
+          "endMs": 23253,
           "speaker": "narrator"
         },
         {
           "text": "ellerini",
-          "startMs": 23445,
-          "endMs": 23945,
+          "startMs": 23268,
+          "endMs": 23768,
           "speaker": "narrator"
         },
         {
           "text": "açtı",
-          "startMs": 23945,
-          "endMs": 24474,
+          "startMs": 23768,
+          "endMs": 24297,
           "speaker": "narrator"
         },
         {
           "text": "Ona",
-          "startMs": 26646,
-          "endMs": 26926,
+          "startMs": 26469,
+          "endMs": 26749,
           "speaker": "narrator"
         },
         {
           "text": "bahçeyi",
-          "startMs": 26926,
-          "endMs": 27485,
+          "startMs": 26749,
+          "endMs": 27308,
           "speaker": "narrator"
         },
         {
           "text": "açan",
-          "startMs": 27485,
-          "endMs": 27970,
+          "startMs": 27308,
+          "endMs": 27793,
           "speaker": "narrator"
         },
         {
           "text": "onu",
-          "startMs": 29682,
-          "endMs": 29932,
+          "startMs": 29505,
+          "endMs": 29755,
           "speaker": "narrator"
         },
         {
           "text": "bekleyen",
-          "startMs": 29932,
-          "endMs": 30638,
+          "startMs": 29755,
+          "endMs": 30461,
           "speaker": "narrator"
         },
         {
           "text": "ona",
-          "startMs": 32336,
-          "endMs": 32596,
+          "startMs": 32159,
+          "endMs": 32419,
           "speaker": "narrator"
         },
         {
           "text": "sabrı",
-          "startMs": 32596,
-          "endMs": 33007,
+          "startMs": 32419,
+          "endMs": 32830,
           "speaker": "narrator"
         },
         {
           "text": "öğreten",
-          "startMs": 33007,
-          "endMs": 33556,
+          "startMs": 32830,
+          "endMs": 33379,
           "speaker": "narrator"
         },
         {
           "text": "annesiyle",
-          "startMs": 33556,
-          "endMs": 34242,
+          "startMs": 33379,
+          "endMs": 34065,
           "speaker": "narrator"
         },
         {
           "text": "babası",
-          "startMs": 34242,
-          "endMs": 34654,
+          "startMs": 34065,
+          "endMs": 34477,
           "speaker": "narrator"
         },
         {
           "text": "için",
-          "startMs": 34654,
-          "endMs": 34974,
+          "startMs": 34477,
+          "endMs": 34797,
           "speaker": "narrator"
         },
         {
           "text": "dua",
-          "startMs": 34974,
-          "endMs": 35324,
+          "startMs": 34797,
+          "endMs": 35147,
           "speaker": "narrator"
         },
         {
           "text": "etti",
-          "startMs": 35355,
-          "endMs": 35812,
+          "startMs": 35178,
+          "endMs": 35635,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "elif",
       "text": "Âmin. Ve bizi de sabırlı eyle.",
-      "startMs": 37732,
-      "endMs": 43353,
+      "startMs": 37555,
+      "endMs": 43183,
+      "sentences": [
+        {
+          "text": "Âmin.",
+          "startMs": 37555,
+          "endMs": 39388,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ve bizi de sabırlı eyle.",
+          "startMs": 40208,
+          "endMs": 43183,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Âmin",
-          "startMs": 37837,
-          "endMs": 38325,
+          "startMs": 37661,
+          "endMs": 38150,
           "speaker": "elif"
         },
         {
           "text": "Ve",
-          "startMs": 40483,
-          "endMs": 40668,
+          "startMs": 40313,
+          "endMs": 40498,
           "speaker": "elif"
         },
         {
           "text": "bizi",
-          "startMs": 40669,
-          "endMs": 40996,
+          "startMs": 40499,
+          "endMs": 40826,
           "speaker": "elif"
         },
         {
           "text": "de",
-          "startMs": 40996,
-          "endMs": 41181,
+          "startMs": 40826,
+          "endMs": 41011,
           "speaker": "elif"
         },
         {
           "text": "sabırlı",
-          "startMs": 41181,
-          "endMs": 41708,
+          "startMs": 41011,
+          "endMs": 41538,
           "speaker": "elif"
         },
         {
           "text": "eyle",
-          "startMs": 41708,
-          "endMs": 42149,
+          "startMs": 41538,
+          "endMs": 41979,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "dede",
       "text": "Âmin. Hikâye yeni bir köke bırakıldı, acele etmeden.",
-      "startMs": 43903,
-      "endMs": 53783,
+      "startMs": 43733,
+      "endMs": 53613,
+      "sentences": [
+        {
+          "text": "Âmin.",
+          "startMs": 43733,
+          "endMs": 45653,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Hikâye yeni bir köke bırakıldı,",
+          "startMs": 46473,
+          "endMs": 50409,
+          "kind": "dialogue"
+        },
+        {
+          "text": "acele etmeden.",
+          "startMs": 50829,
+          "endMs": 53613,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Âmin",
-          "startMs": 44013,
-          "endMs": 44593,
+          "startMs": 43843,
+          "endMs": 44423,
           "speaker": "dede"
         },
         {
           "text": "Hikâye",
-          "startMs": 46753,
-          "endMs": 47531,
+          "startMs": 46583,
+          "endMs": 47361,
           "speaker": "dede"
         },
         {
           "text": "yeni",
-          "startMs": 47531,
-          "endMs": 47836,
+          "startMs": 47361,
+          "endMs": 47666,
           "speaker": "dede"
         },
         {
           "text": "bir",
-          "startMs": 47836,
-          "endMs": 48019,
+          "startMs": 47666,
+          "endMs": 47849,
           "speaker": "dede"
         },
         {
           "text": "köke",
-          "startMs": 48019,
-          "endMs": 48385,
+          "startMs": 47849,
+          "endMs": 48215,
           "speaker": "dede"
         },
         {
           "text": "bırakıldı",
-          "startMs": 48385,
-          "endMs": 49101,
+          "startMs": 48215,
+          "endMs": 48931,
           "speaker": "dede"
         },
         {
           "text": "acele",
-          "startMs": 51109,
-          "endMs": 51780,
+          "startMs": 50939,
+          "endMs": 51610,
           "speaker": "dede"
         },
         {
           "text": "etmeden",
-          "startMs": 51780,
-          "endMs": 52481,
+          "startMs": 51610,
+          "endMs": 52311,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Rabbi’rhamhümâ kemâ rabbeyânî sagîrâ.",
-      "startMs": 54983,
-      "endMs": 59039,
+      "startMs": 54813,
+      "endMs": 58869,
+      "sentences": [
+        {
+          "text": "Rabbi’rhamhümâ kemâ rabbeyânî sagîrâ.",
+          "startMs": 54813,
+          "endMs": 58869,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Rabbi’rhamhümâ",
-          "startMs": 55095,
-          "endMs": 56111,
+          "startMs": 54925,
+          "endMs": 55941,
           "speaker": "narrator"
         },
         {
           "text": "kemâ",
-          "startMs": 56126,
-          "endMs": 56486,
+          "startMs": 55956,
+          "endMs": 56316,
           "speaker": "narrator"
         },
         {
           "text": "rabbeyânî",
-          "startMs": 56486,
-          "endMs": 57142,
+          "startMs": 56316,
+          "endMs": 56972,
           "speaker": "narrator"
         },
         {
           "text": "sagîrâ",
-          "startMs": 57142,
-          "endMs": 57704,
+          "startMs": 56972,
+          "endMs": 57534,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
     {
       "speaker": "narrator",
       "text": "Rabbim, anne ve babama merhamet et.",
-      "startMs": 60239,
-      "endMs": 66479,
+      "startMs": 60069,
+      "endMs": 66309,
+      "sentences": [
+        {
+          "text": "Rabbim,",
+          "startMs": 60069,
+          "endMs": 62205,
+          "kind": "narration"
+        },
+        {
+          "text": "anne ve babama merhamet et.",
+          "startMs": 62625,
+          "endMs": 66249,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Rabbim",
-          "startMs": 60351,
-          "endMs": 61054,
+          "startMs": 60181,
+          "endMs": 60884,
           "speaker": "narrator"
         },
         {
           "text": "anne",
-          "startMs": 62910,
-          "endMs": 63321,
+          "startMs": 62740,
+          "endMs": 63151,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 63321,
-          "endMs": 63502,
+          "startMs": 63151,
+          "endMs": 63332,
           "speaker": "narrator"
         },
         {
           "text": "babama",
-          "startMs": 63502,
-          "endMs": 63979,
+          "startMs": 63332,
+          "endMs": 63809,
           "speaker": "narrator"
         },
         {
           "text": "merhamet",
-          "startMs": 63979,
-          "endMs": 64637,
+          "startMs": 63809,
+          "endMs": 64467,
           "speaker": "narrator"
         },
         {
           "text": "et",
-          "startMs": 64654,
-          "endMs": 64933,
+          "startMs": 64484,
+          "endMs": 64763,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

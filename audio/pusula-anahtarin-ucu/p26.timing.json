@@ -1,9 +1,11 @@
 {
   "pageNumber": 26,
-  "durationMs": 15936,
+  "durationMs": 15912,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Rüzgâr kartonun köşesini bırakmadı. Dün bankın altındaki anahtarın soğukluğunu hatırladı.",
       "startMs": 0,
       "endMs": 9532,
+      "sentences": [
+        {
+          "text": "Rüzgâr kartonun köşesini bırakmadı.",
+          "startMs": 0,
+          "endMs": 3864,
+          "kind": "narration"
+        },
+        {
+          "text": "Dün bankın altındaki anahtarın soğukluğunu hatırladı.",
+          "startMs": 4684,
+          "endMs": 9532,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Rüzgâr",
@@ -73,6 +89,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -80,39 +103,61 @@
       "speaker": "ruzgar",
       "text": "Köşeyi sen tut, ben yapıştırayım.",
       "startMs": 10082,
-      "endMs": 15868,
+      "endMs": 15857,
+      "sentences": [
+        {
+          "text": "Köşeyi sen tut,",
+          "startMs": 10082,
+          "endMs": 12725,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ben yapıştırayım.",
+          "startMs": 13145,
+          "endMs": 15857,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Köşeyi",
-          "startMs": 10186,
-          "endMs": 10752,
+          "startMs": 10185,
+          "endMs": 10749,
           "speaker": "ruzgar"
         },
         {
           "text": "sen",
-          "startMs": 10752,
-          "endMs": 11104,
+          "startMs": 10749,
+          "endMs": 11101,
           "speaker": "ruzgar"
         },
         {
           "text": "tut",
-          "startMs": 11119,
-          "endMs": 11387,
+          "startMs": 11115,
+          "endMs": 11382,
           "speaker": "ruzgar"
         },
         {
           "text": "ben",
-          "startMs": 13258,
-          "endMs": 13610,
+          "startMs": 13248,
+          "endMs": 13601,
           "speaker": "ruzgar"
         },
         {
           "text": "yapıştırayım",
-          "startMs": 13779,
-          "endMs": 14596,
+          "startMs": 13769,
+          "endMs": 14586,
           "speaker": "ruzgar"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 13.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

@@ -1,9 +1,11 @@
 {
   "pageNumber": 15,
-  "durationMs": 84576,
+  "durationMs": 84408,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Karınlar doyunca gölge daha da tatlı geldi. Yusuf çimenlere uzanıp gözlerini kapattı ve farkında olmadan uyuyakaldı.",
       "startMs": 0,
       "endMs": 11572,
+      "sentences": [
+        {
+          "text": "Karınlar doyunca gölge daha da tatlı geldi.",
+          "startMs": 0,
+          "endMs": 4272,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf çimenlere uzanıp gözlerini kapattı ve farkında olmadan uyuyakaldı.",
+          "startMs": 5092,
+          "endMs": 11572,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Karınlar",
@@ -109,6 +125,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -117,6 +140,20 @@
       "text": "Rüyasında bahçe konuşuyordu. Gül.",
       "startMs": 11812,
       "endMs": 17984,
+      "sentences": [
+        {
+          "text": "Rüyasında bahçe konuşuyordu.",
+          "startMs": 11812,
+          "endMs": 15292,
+          "kind": "narration"
+        },
+        {
+          "text": "Gül.",
+          "startMs": 16112,
+          "endMs": 17984,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Rüyasında",
@@ -143,6 +180,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -150,429 +194,591 @@
       "speaker": "yusuf",
       "text": "Ben sabahım!",
       "startMs": 18534,
-      "endMs": 20895,
+      "endMs": 20849,
+      "sentences": [
+        {
+          "text": "Ben sabahım!",
+          "startMs": 18534,
+          "endMs": 20849,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 18637,
-          "endMs": 19016,
+          "startMs": 18635,
+          "endMs": 19007,
           "speaker": "yusuf"
         },
         {
           "text": "sabahım",
-          "startMs": 19101,
-          "endMs": 19705,
+          "startMs": 19090,
+          "endMs": 19682,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": "excited",
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Seslendi, ceviz ağacı \"Ben öğleyim!\" dedi, taş kalın sesiyle.",
-      "startMs": 21445,
-      "endMs": 31021,
+      "startMs": 21399,
+      "endMs": 30975,
+      "sentences": [
+        {
+          "text": "Seslendi,",
+          "startMs": 21399,
+          "endMs": 23703,
+          "kind": "narration"
+        },
+        {
+          "text": "ceviz ağacı \"Ben öğleyim!\" dedi,",
+          "startMs": 24123,
+          "endMs": 27867,
+          "kind": "narration"
+        },
+        {
+          "text": "taş kalın sesiyle.",
+          "startMs": 28287,
+          "endMs": 30975,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Seslendi",
-          "startMs": 21553,
-          "endMs": 22436,
+          "startMs": 21507,
+          "endMs": 22390,
           "speaker": "narrator"
         },
         {
           "text": "ceviz",
-          "startMs": 24277,
-          "endMs": 24748,
+          "startMs": 24231,
+          "endMs": 24702,
           "speaker": "narrator"
         },
         {
           "text": "ağacı",
-          "startMs": 24748,
-          "endMs": 25189,
+          "startMs": 24702,
+          "endMs": 25143,
           "speaker": "narrator"
         },
         {
           "text": "Ben",
-          "startMs": 25204,
-          "endMs": 25483,
+          "startMs": 25158,
+          "endMs": 25437,
           "speaker": "narrator"
         },
         {
           "text": "öğleyim",
-          "startMs": 25498,
-          "endMs": 26013,
+          "startMs": 25452,
+          "endMs": 25967,
           "speaker": "narrator"
         },
         {
           "text": "dedi",
-          "startMs": 26160,
-          "endMs": 26601,
+          "startMs": 26114,
+          "endMs": 26555,
           "speaker": "narrator"
         },
         {
           "text": "taş",
-          "startMs": 28441,
-          "endMs": 28765,
+          "startMs": 28395,
+          "endMs": 28719,
           "speaker": "narrator"
         },
         {
           "text": "kalın",
-          "startMs": 28765,
-          "endMs": 29118,
+          "startMs": 28719,
+          "endMs": 29072,
           "speaker": "narrator"
         },
         {
           "text": "sesiyle",
-          "startMs": 29118,
-          "endMs": 29780,
+          "startMs": 29072,
+          "endMs": 29734,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "excited",
       "kind": "tag"
     },
     {
       "speaker": "yusuf",
       "text": "Ben ikindiyim…",
-      "startMs": 31571,
-      "endMs": 34285,
+      "startMs": 31525,
+      "endMs": 34194,
+      "sentences": [
+        {
+          "text": "Ben ikindiyim…",
+          "startMs": 31525,
+          "endMs": 34054,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 31674,
-          "endMs": 32027,
+          "startMs": 31627,
+          "endMs": 31973,
           "speaker": "yusuf"
         },
         {
           "text": "ikindiyim",
-          "startMs": 32195,
-          "endMs": 32871,
+          "startMs": 32138,
+          "endMs": 32803,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": "excited",
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Diye mırıldandı. Demir kapı gıcırdayarak \"Ben akşamım,\" dedi, gökteki ilk yıldız da göz kırptı: \"Ben de yatsı.\" Hepsi el ele tutuşup bir halka oldular.",
-      "startMs": 34835,
-      "endMs": 55787,
+      "startMs": 34744,
+      "endMs": 55696,
+      "sentences": [
+        {
+          "text": "Diye mırıldandı.",
+          "startMs": 34744,
+          "endMs": 37552,
+          "kind": "narration"
+        },
+        {
+          "text": "Demir kapı gıcırdayarak \"Ben akşamım,\" dedi,",
+          "startMs": 38592,
+          "endMs": 43368,
+          "kind": "narration"
+        },
+        {
+          "text": "gökteki ilk yıldız da göz kırptı:",
+          "startMs": 44008,
+          "endMs": 47896,
+          "kind": "narration"
+        },
+        {
+          "text": "\"Ben de yatsı.\" Hepsi el ele tutuşup bir halka oldular.",
+          "startMs": 48636,
+          "endMs": 55476,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Diye",
-          "startMs": 34949,
-          "endMs": 35317,
+          "startMs": 34858,
+          "endMs": 35226,
           "speaker": "narrator"
         },
         {
           "text": "mırıldandı",
-          "startMs": 35317,
-          "endMs": 36247,
+          "startMs": 35226,
+          "endMs": 36156,
           "speaker": "narrator"
         },
         {
           "text": "Demir",
-          "startMs": 38797,
-          "endMs": 39213,
+          "startMs": 38706,
+          "endMs": 39122,
           "speaker": "narrator"
         },
         {
           "text": "kapı",
-          "startMs": 39213,
-          "endMs": 39518,
+          "startMs": 39122,
+          "endMs": 39427,
           "speaker": "narrator"
         },
         {
           "text": "gıcırdayarak",
-          "startMs": 39518,
-          "endMs": 40415,
+          "startMs": 39427,
+          "endMs": 40324,
           "speaker": "narrator"
         },
         {
           "text": "Ben",
-          "startMs": 40463,
-          "endMs": 40752,
+          "startMs": 40372,
+          "endMs": 40661,
           "speaker": "narrator"
         },
         {
           "text": "akşamım",
-          "startMs": 40768,
-          "endMs": 41377,
+          "startMs": 40677,
+          "endMs": 41286,
           "speaker": "narrator"
         },
         {
           "text": "dedi",
-          "startMs": 41569,
-          "endMs": 42050,
+          "startMs": 41478,
+          "endMs": 41959,
           "speaker": "narrator"
         },
         {
           "text": "gökteki",
-          "startMs": 44213,
-          "endMs": 44870,
+          "startMs": 44122,
+          "endMs": 44779,
           "speaker": "narrator"
         },
         {
           "text": "ilk",
-          "startMs": 44886,
-          "endMs": 45206,
+          "startMs": 44795,
+          "endMs": 45115,
           "speaker": "narrator"
         },
         {
           "text": "yıldız",
-          "startMs": 45222,
-          "endMs": 45671,
+          "startMs": 45131,
+          "endMs": 45580,
           "speaker": "narrator"
         },
         {
           "text": "da",
-          "startMs": 45671,
-          "endMs": 45815,
+          "startMs": 45580,
+          "endMs": 45724,
           "speaker": "narrator"
         },
         {
           "text": "göz",
-          "startMs": 45815,
-          "endMs": 46168,
+          "startMs": 45724,
+          "endMs": 46077,
           "speaker": "narrator"
         },
         {
           "text": "kırptı",
-          "startMs": 46168,
-          "endMs": 46681,
+          "startMs": 46077,
+          "endMs": 46590,
           "speaker": "narrator"
         },
         {
           "text": "Ben",
-          "startMs": 48841,
-          "endMs": 49177,
+          "startMs": 48750,
+          "endMs": 49086,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 49177,
-          "endMs": 49353,
+          "startMs": 49086,
+          "endMs": 49262,
           "speaker": "narrator"
         },
         {
           "text": "yatsı",
-          "startMs": 49353,
-          "endMs": 49962,
+          "startMs": 49262,
+          "endMs": 49871,
           "speaker": "narrator"
         },
         {
           "text": "Hepsi",
-          "startMs": 51339,
-          "endMs": 51851,
+          "startMs": 51248,
+          "endMs": 51760,
           "speaker": "narrator"
         },
         {
           "text": "el",
-          "startMs": 51852,
-          "endMs": 52140,
+          "startMs": 51761,
+          "endMs": 52049,
           "speaker": "narrator"
         },
         {
           "text": "ele",
-          "startMs": 52140,
-          "endMs": 52380,
+          "startMs": 52049,
+          "endMs": 52289,
           "speaker": "narrator"
         },
         {
           "text": "tutuşup",
-          "startMs": 52380,
-          "endMs": 52893,
+          "startMs": 52289,
+          "endMs": 52802,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 52909,
-          "endMs": 53134,
+          "startMs": 52818,
+          "endMs": 53043,
           "speaker": "narrator"
         },
         {
           "text": "halka",
-          "startMs": 53134,
-          "endMs": 53550,
+          "startMs": 53043,
+          "endMs": 53459,
           "speaker": "narrator"
         },
         {
           "text": "oldular",
-          "startMs": 53550,
-          "endMs": 54223,
+          "startMs": 53459,
+          "endMs": 54132,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "whisper",
       "kind": "tag"
     },
     {
       "speaker": "yusuf",
       "text": "Siz birbirinizin düşmanı değilsiniz… Siz bir zincirsiniz!",
-      "startMs": 56337,
-      "endMs": 65020,
+      "startMs": 56246,
+      "endMs": 64838,
+      "sentences": [
+        {
+          "text": "Siz birbirinizin düşmanı değilsiniz…",
+          "startMs": 56246,
+          "endMs": 60260,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Siz bir zincirsiniz!",
+          "startMs": 61780,
+          "endMs": 64618,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Siz",
-          "startMs": 56443,
-          "endMs": 56761,
+          "startMs": 56351,
+          "endMs": 56665,
           "speaker": "yusuf"
         },
         {
           "text": "birbirinizin",
-          "startMs": 56920,
-          "endMs": 57702,
+          "startMs": 56823,
+          "endMs": 57596,
           "speaker": "yusuf"
         },
         {
           "text": "düşmanı",
-          "startMs": 57716,
-          "endMs": 58236,
+          "startMs": 57610,
+          "endMs": 58124,
           "speaker": "yusuf"
         },
         {
           "text": "değilsiniz",
-          "startMs": 58236,
-          "endMs": 59060,
+          "startMs": 58124,
+          "endMs": 58939,
           "speaker": "yusuf"
         },
         {
           "text": "Siz",
-          "startMs": 62020,
-          "endMs": 62416,
+          "startMs": 61882,
+          "endMs": 62272,
           "speaker": "yusuf"
         },
         {
           "text": "bir",
-          "startMs": 62487,
-          "endMs": 62699,
+          "startMs": 62342,
+          "endMs": 62550,
           "speaker": "yusuf"
         },
         {
           "text": "zincirsiniz",
-          "startMs": 62699,
-          "endMs": 63590,
+          "startMs": 62550,
+          "endMs": 63427,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": "whisper",
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Gözlerini açtığında babasının gülümseyen yüzünü gördü.",
-      "startMs": 65570,
-      "endMs": 70562,
+      "startMs": 65388,
+      "endMs": 70380,
+      "sentences": [
+        {
+          "text": "Gözlerini açtığında babasının gülümseyen yüzünü gördü.",
+          "startMs": 65388,
+          "endMs": 70380,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Gözlerini",
-          "startMs": 65678,
-          "endMs": 66325,
+          "startMs": 65496,
+          "endMs": 66143,
           "speaker": "narrator"
         },
         {
           "text": "açtığında",
-          "startMs": 66340,
-          "endMs": 67046,
+          "startMs": 66158,
+          "endMs": 66864,
           "speaker": "narrator"
         },
         {
           "text": "babasının",
-          "startMs": 67046,
-          "endMs": 67664,
+          "startMs": 66864,
+          "endMs": 67482,
           "speaker": "narrator"
         },
         {
           "text": "gülümseyen",
-          "startMs": 67678,
-          "endMs": 68369,
+          "startMs": 67496,
+          "endMs": 68187,
           "speaker": "narrator"
         },
         {
           "text": "yüzünü",
-          "startMs": 68370,
-          "endMs": 68752,
+          "startMs": 68188,
+          "endMs": 68570,
           "speaker": "narrator"
         },
         {
           "text": "gördü",
-          "startMs": 68752,
-          "endMs": 69296,
+          "startMs": 68570,
+          "endMs": 69114,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "baba",
       "text": "Uykunda konuşuyordun. Hadi kalk, ikindi yaklaşıyor. Önce biraz su iç.",
-      "startMs": 71112,
-      "endMs": 84524,
+      "startMs": 70930,
+      "endMs": 84342,
+      "sentences": [
+        {
+          "text": "Uykunda konuşuyordun.",
+          "startMs": 70930,
+          "endMs": 74146,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Hadi kalk,",
+          "startMs": 74966,
+          "endMs": 77294,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ikindi yaklaşıyor.",
+          "startMs": 77714,
+          "endMs": 80618,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Önce biraz su iç.",
+          "startMs": 81438,
+          "endMs": 84342,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Uykunda",
-          "startMs": 71220,
-          "endMs": 72014,
+          "startMs": 71038,
+          "endMs": 71832,
           "speaker": "baba"
         },
         {
           "text": "konuşuyordun",
-          "startMs": 72014,
-          "endMs": 73000,
+          "startMs": 71832,
+          "endMs": 72818,
           "speaker": "baba"
         },
         {
           "text": "Hadi",
-          "startMs": 75256,
-          "endMs": 75742,
+          "startMs": 75074,
+          "endMs": 75560,
           "speaker": "baba"
         },
         {
           "text": "kalk",
-          "startMs": 75742,
-          "endMs": 76139,
+          "startMs": 75560,
+          "endMs": 75957,
           "speaker": "baba"
         },
         {
           "text": "ikindi",
-          "startMs": 78004,
-          "endMs": 78651,
+          "startMs": 77822,
+          "endMs": 78469,
           "speaker": "baba"
         },
         {
           "text": "yaklaşıyor",
-          "startMs": 78651,
-          "endMs": 79416,
+          "startMs": 78469,
+          "endMs": 79234,
           "speaker": "baba"
         },
         {
           "text": "Önce",
-          "startMs": 81728,
-          "endMs": 82228,
+          "startMs": 81546,
+          "endMs": 82046,
           "speaker": "baba"
         },
         {
           "text": "biraz",
-          "startMs": 82287,
-          "endMs": 82728,
+          "startMs": 82105,
+          "endMs": 82546,
           "speaker": "baba"
         },
         {
           "text": "su",
-          "startMs": 82728,
-          "endMs": 82934,
+          "startMs": 82546,
+          "endMs": 82752,
           "speaker": "baba"
         },
         {
           "text": "iç",
-          "startMs": 82934,
-          "endMs": 83214,
+          "startMs": 82752,
+          "endMs": 83032,
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     }

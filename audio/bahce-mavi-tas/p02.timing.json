@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Eve dönünce taşı pencerenin önündeki küçük kavanoza koydu. Güneş vurunca taşın üstünde ince bir ışık gezdi.",
       "startMs": 0,
       "endMs": 11188,
+      "sentences": [
+        {
+          "text": "Eve dönünce taşı pencerenin önündeki küçük kavanoza koydu.",
+          "startMs": 0,
+          "endMs": 5520,
+          "kind": "narration"
+        },
+        {
+          "text": "Güneş vurunca taşın üstünde ince bir ışık gezdi.",
+          "startMs": 6340,
+          "endMs": 11188,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Eve",
@@ -109,6 +125,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -117,6 +140,14 @@
       "text": "Burada daha da mavi oldu.",
       "startMs": 11738,
       "endMs": 14876,
+      "sentences": [
+        {
+          "text": "Burada daha da mavi oldu.",
+          "startMs": 11738,
+          "endMs": 14876,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Burada",
@@ -149,6 +180,14 @@
           "speaker": "nisan"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-7%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

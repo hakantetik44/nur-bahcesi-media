@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Bayramın ilk sabahı ev, ezan okunur okunmaz uyanmış. Babası kapalı bir zarfı masanın üstüne koyup kenarını düzeltmiş.",
       "startMs": 0,
       "endMs": 14512,
+      "sentences": [
+        {
+          "text": "Bayramın ilk sabahı ev,",
+          "startMs": 0,
+          "endMs": 3552,
+          "kind": "narration"
+        },
+        {
+          "text": "ezan okunur okunmaz uyanmış.",
+          "startMs": 3972,
+          "endMs": 7716,
+          "kind": "narration"
+        },
+        {
+          "text": "Babası kapalı bir zarfı masanın üstüne koyup kenarını düzeltmiş.",
+          "startMs": 8536,
+          "endMs": 14512,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bayramın",
@@ -115,6 +137,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -123,6 +152,38 @@
       "text": "Bu fitre, evlâtlarım. Bayram namazından önce ihtiyacı olanın eline geçsin diye veriyoruz. Zarf kapalı gider, içinde ne olduğu merak edilmeden taşınır.",
       "startMs": 15062,
       "endMs": 35782,
+      "sentences": [
+        {
+          "text": "Bu fitre,",
+          "startMs": 15062,
+          "endMs": 17366,
+          "kind": "dialogue"
+        },
+        {
+          "text": "evlâtlarım.",
+          "startMs": 17786,
+          "endMs": 20162,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bayram namazından önce ihtiyacı olanın eline geçsin diye veriyoruz.",
+          "startMs": 20982,
+          "endMs": 27294,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Zarf kapalı gider,",
+          "startMs": 28114,
+          "endMs": 30970,
+          "kind": "dialogue"
+        },
+        {
+          "text": "içinde ne olduğu merak edilmeden taşınır.",
+          "startMs": 31390,
+          "endMs": 35782,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
@@ -251,6 +312,13 @@
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -259,6 +327,26 @@
       "text": "Ben götürebilir miyim, Baba? Kapıyı ben tutarım.",
       "startMs": 36332,
       "endMs": 44651,
+      "sentences": [
+        {
+          "text": "Ben götürebilir miyim,",
+          "startMs": 36332,
+          "endMs": 39016,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Baba?",
+          "startMs": 39436,
+          "endMs": 41268,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Kapıyı ben tutarım.",
+          "startMs": 42108,
+          "endMs": 44651,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ben",
@@ -303,6 +391,14 @@
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -311,6 +407,32 @@
       "text": "Götür, kuzum. Altan yanında yürüsün. Biz de arkanızdayız.",
       "startMs": 45201,
       "endMs": 56861,
+      "sentences": [
+        {
+          "text": "Götür,",
+          "startMs": 45201,
+          "endMs": 47073,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 47493,
+          "endMs": 49365,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Altan yanında yürüsün.",
+          "startMs": 50185,
+          "endMs": 53137,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Biz de arkanızdayız.",
+          "startMs": 53957,
+          "endMs": 56861,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Götür",
@@ -361,6 +483,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -368,169 +497,218 @@
       "speaker": "altan",
       "text": "Zarfı sen tut. Ben de evi gösteririm, sokağın sonundaki ev.",
       "startMs": 57411,
-      "endMs": 67242,
+      "endMs": 67235,
+      "sentences": [
+        {
+          "text": "Zarfı sen tut.",
+          "startMs": 57411,
+          "endMs": 59984,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ben de evi gösteririm,",
+          "startMs": 60804,
+          "endMs": 63854,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sokağın sonundaki ev.",
+          "startMs": 64274,
+          "endMs": 67235,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Zarfı",
           "startMs": 57513,
-          "endMs": 58136,
+          "endMs": 58135,
           "speaker": "altan"
         },
         {
           "text": "sen",
-          "startMs": 58136,
-          "endMs": 58469,
+          "startMs": 58135,
+          "endMs": 58467,
           "speaker": "altan"
         },
         {
           "text": "tut",
-          "startMs": 58469,
-          "endMs": 58732,
+          "startMs": 58467,
+          "endMs": 58729,
           "speaker": "altan"
         },
         {
           "text": "Ben",
-          "startMs": 60911,
-          "endMs": 61232,
+          "startMs": 60906,
+          "endMs": 61228,
           "speaker": "altan"
         },
         {
           "text": "de",
-          "startMs": 61414,
-          "endMs": 61497,
+          "startMs": 61409,
+          "endMs": 61493,
           "speaker": "altan"
         },
         {
           "text": "evi",
-          "startMs": 61525,
-          "endMs": 61791,
+          "startMs": 61520,
+          "endMs": 61786,
           "speaker": "altan"
         },
         {
           "text": "gösteririm",
-          "startMs": 61791,
-          "endMs": 62614,
+          "startMs": 61786,
+          "endMs": 62608,
           "speaker": "altan"
         },
         {
           "text": "sokağın",
-          "startMs": 64383,
-          "endMs": 65054,
+          "startMs": 64376,
+          "endMs": 65047,
           "speaker": "altan"
         },
         {
           "text": "sonundaki",
-          "startMs": 65054,
-          "endMs": 65682,
+          "startMs": 65047,
+          "endMs": 65675,
           "speaker": "altan"
         },
         {
           "text": "ev",
-          "startMs": 65682,
-          "endMs": 65961,
+          "startMs": 65675,
+          "endMs": 65954,
           "speaker": "altan"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Aleyna zarfı iki eliyle alıp göğsüne bastırmış. Sonra ayakkabılarını bağlamak için hemen kapının önüne oturmuş.",
-      "startMs": 67792,
-      "endMs": 79652,
+      "startMs": 67785,
+      "endMs": 79645,
+      "sentences": [
+        {
+          "text": "Aleyna zarfı iki eliyle alıp göğsüne bastırmış.",
+          "startMs": 67785,
+          "endMs": 72921,
+          "kind": "narration"
+        },
+        {
+          "text": "Sonra ayakkabılarını bağlamak için hemen kapının önüne oturmuş.",
+          "startMs": 73741,
+          "endMs": 79645,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Aleyna",
-          "startMs": 67900,
-          "endMs": 68665,
+          "startMs": 67893,
+          "endMs": 68658,
           "speaker": "narrator"
         },
         {
           "text": "zarfı",
-          "startMs": 68665,
-          "endMs": 69194,
+          "startMs": 68658,
+          "endMs": 69187,
           "speaker": "narrator"
         },
         {
           "text": "iki",
-          "startMs": 69194,
-          "endMs": 69474,
+          "startMs": 69187,
+          "endMs": 69467,
           "speaker": "narrator"
         },
         {
           "text": "eliyle",
-          "startMs": 69474,
-          "endMs": 69900,
+          "startMs": 69467,
+          "endMs": 69893,
           "speaker": "narrator"
         },
         {
           "text": "alıp",
-          "startMs": 69915,
-          "endMs": 70253,
+          "startMs": 69908,
+          "endMs": 70246,
           "speaker": "narrator"
         },
         {
           "text": "göğsüne",
-          "startMs": 70297,
-          "endMs": 70724,
+          "startMs": 70290,
+          "endMs": 70717,
           "speaker": "narrator"
         },
         {
           "text": "bastırmış",
-          "startMs": 70724,
-          "endMs": 71562,
+          "startMs": 70717,
+          "endMs": 71555,
           "speaker": "narrator"
         },
         {
           "text": "Sonra",
-          "startMs": 73856,
-          "endMs": 74445,
+          "startMs": 73849,
+          "endMs": 74438,
           "speaker": "narrator"
         },
         {
           "text": "ayakkabılarını",
-          "startMs": 74459,
-          "endMs": 75430,
+          "startMs": 74452,
+          "endMs": 75423,
           "speaker": "narrator"
         },
         {
           "text": "bağlamak",
-          "startMs": 75430,
-          "endMs": 75959,
+          "startMs": 75423,
+          "endMs": 75952,
           "speaker": "narrator"
         },
         {
           "text": "için",
-          "startMs": 75959,
-          "endMs": 76356,
+          "startMs": 75952,
+          "endMs": 76349,
           "speaker": "narrator"
         },
         {
           "text": "hemen",
-          "startMs": 76415,
-          "endMs": 76842,
+          "startMs": 76408,
+          "endMs": 76835,
           "speaker": "narrator"
         },
         {
           "text": "kapının",
-          "startMs": 76842,
-          "endMs": 77312,
+          "startMs": 76835,
+          "endMs": 77305,
           "speaker": "narrator"
         },
         {
           "text": "önüne",
-          "startMs": 77312,
-          "endMs": 77621,
+          "startMs": 77305,
+          "endMs": 77614,
           "speaker": "narrator"
         },
         {
           "text": "oturmuş",
-          "startMs": 77621,
-          "endMs": 78253,
+          "startMs": 77614,
+          "endMs": 78246,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

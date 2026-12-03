@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,14 @@
       "text": "Bir gece Ninesi lambayı Elif'in komodinine koyarken sormuş:",
       "startMs": 0,
       "endMs": 5976,
+      "sentences": [
+        {
+          "text": "Bir gece Ninesi lambayı Elif'in komodinine koyarken sormuş:",
+          "startMs": 0,
+          "endMs": 5976,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -61,6 +71,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -69,6 +86,20 @@
       "text": "Artık bu lambaya ihtiyacın var mı, kuzum?",
       "startMs": 6526,
       "endMs": 12642,
+      "sentences": [
+        {
+          "text": "Artık bu lambaya ihtiyacın var mı,",
+          "startMs": 6526,
+          "endMs": 10270,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum?",
+          "startMs": 10690,
+          "endMs": 12562,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Artık",
@@ -113,6 +144,13 @@
           "speaker": "nine"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "elder_female",
+      "voiceSettings": {
+        "rate": "-16%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -121,6 +159,32 @@
       "text": "Bilmiyorum, Ninecim. Bazen yakmak istiyorum, bazen istemiyorum.",
       "startMs": 13192,
       "endMs": 24506,
+      "sentences": [
+        {
+          "text": "Bilmiyorum,",
+          "startMs": 13192,
+          "endMs": 15272,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ninecim.",
+          "startMs": 15692,
+          "endMs": 17584,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bazen yakmak istiyorum,",
+          "startMs": 18404,
+          "endMs": 21425,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bazen istemiyorum.",
+          "startMs": 21845,
+          "endMs": 24506,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bilmiyorum",
@@ -165,6 +229,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -173,6 +245,26 @@
       "text": "İkisi de olur. Artık senin içinde bir lamba var. Onu kimse söndüremez.",
       "startMs": 25056,
       "endMs": 35840,
+      "sentences": [
+        {
+          "text": "İkisi de olur.",
+          "startMs": 25056,
+          "endMs": 27408,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Artık senin içinde bir lamba var.",
+          "startMs": 28228,
+          "endMs": 31780,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Onu kimse söndüremez.",
+          "startMs": 32600,
+          "endMs": 35840,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İkisi",
@@ -247,6 +339,13 @@
           "speaker": "nine"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "elder_female",
+      "voiceSettings": {
+        "rate": "-16%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -255,6 +354,26 @@
       "text": "Bazen yakacağım, bazen yakmayacağım. Ama kıssayı hiç unutmayacağım.",
       "startMs": 36390,
       "endMs": 46229,
+      "sentences": [
+        {
+          "text": "Bazen yakacağım,",
+          "startMs": 36390,
+          "endMs": 38935,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bazen yakmayacağım.",
+          "startMs": 39355,
+          "endMs": 42133,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ama kıssayı hiç unutmayacağım.",
+          "startMs": 42953,
+          "endMs": 46229,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bazen",
@@ -305,6 +424,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -313,6 +440,26 @@
       "text": "Cesaret korkusuzluk değil, kuzum. Doğru kapıyı seçmektir.",
       "startMs": 46779,
       "endMs": 56059,
+      "sentences": [
+        {
+          "text": "Cesaret korkusuzluk değil,",
+          "startMs": 46779,
+          "endMs": 49971,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 50391,
+          "endMs": 52287,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Doğru kapıyı seçmektir.",
+          "startMs": 53107,
+          "endMs": 56059,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Cesaret",
@@ -357,6 +504,13 @@
           "speaker": "nine"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "elder_female",
+      "voiceSettings": {
+        "rate": "-16%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -365,6 +519,20 @@
       "text": "İkisi sıkı sıkı sarılmışlar. O gece lamba yanmasa da oda sıcacıkmış.",
       "startMs": 56609,
       "endMs": 65469,
+      "sentences": [
+        {
+          "text": "İkisi sıkı sıkı sarılmışlar.",
+          "startMs": 56609,
+          "endMs": 60137,
+          "kind": "narration"
+        },
+        {
+          "text": "O gece lamba yanmasa da oda sıcacıkmış.",
+          "startMs": 60957,
+          "endMs": 65469,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İkisi",
@@ -433,6 +601,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

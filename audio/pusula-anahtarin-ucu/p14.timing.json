@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Rüzgâr ceketinin iç cebini seçti. Bu kez fermuarı çekip eliyle iki kere kontrol etti.",
       "startMs": 0,
       "endMs": 9628,
+      "sentences": [
+        {
+          "text": "Rüzgâr ceketinin iç cebini seçti.",
+          "startMs": 0,
+          "endMs": 3816,
+          "kind": "narration"
+        },
+        {
+          "text": "Bu kez fermuarı çekip eliyle iki kere kontrol etti.",
+          "startMs": 4636,
+          "endMs": 9628,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Rüzgâr",
@@ -97,6 +113,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -104,27 +127,43 @@
       "speaker": "bora",
       "text": "Şimdi eve mi?",
       "startMs": 10178,
-      "endMs": 12474,
+      "endMs": 12469,
+      "sentences": [
+        {
+          "text": "Şimdi eve mi?",
+          "startMs": 10178,
+          "endMs": 12389,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Şimdi",
-          "startMs": 10279,
-          "endMs": 10690,
+          "startMs": 10278,
+          "endMs": 10689,
           "speaker": "bora"
         },
         {
           "text": "eve",
-          "startMs": 10691,
-          "endMs": 11006,
+          "startMs": 10690,
+          "endMs": 11004,
           "speaker": "bora"
         },
         {
           "text": "mi",
-          "startMs": 11006,
-          "endMs": 11198,
+          "startMs": 11004,
+          "endMs": 11196,
           "speaker": "bora"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     }

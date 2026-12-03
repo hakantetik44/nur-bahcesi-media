@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Cemaat camiye doğru akmaya başlamış. Dedesi çocukları kapının yanına toplamış.",
       "startMs": 0,
       "endMs": 9556,
+      "sentences": [
+        {
+          "text": "Cemaat camiye doğru akmaya başlamış.",
+          "startMs": 0,
+          "endMs": 4296,
+          "kind": "narration"
+        },
+        {
+          "text": "Dedesi çocukları kapının yanına toplamış.",
+          "startMs": 5116,
+          "endMs": 9556,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Cemaat",
@@ -73,6 +89,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -81,6 +104,44 @@
       "text": "İçeri girerken acele etmeyiz. Ayakkabılarımıza dikkat ederiz, birbirimizi itmeyiz. Kalbimizi de hazırlarız. Cami taş ve halıdan ibaret değil. Selam yeridir.",
       "startMs": 10106,
       "endMs": 35190,
+      "sentences": [
+        {
+          "text": "İçeri girerken acele etmeyiz.",
+          "startMs": 10106,
+          "endMs": 14018,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ayakkabılarımıza dikkat ederiz,",
+          "startMs": 14838,
+          "endMs": 18726,
+          "kind": "dialogue"
+        },
+        {
+          "text": "birbirimizi itmeyiz.",
+          "startMs": 19146,
+          "endMs": 22386,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Kalbimizi de hazırlarız.",
+          "startMs": 23206,
+          "endMs": 26566,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Cami taş ve halıdan ibaret değil.",
+          "startMs": 27386,
+          "endMs": 31634,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Selam yeridir.",
+          "startMs": 32454,
+          "endMs": 35190,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İçeri",
@@ -203,6 +264,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -211,6 +279,32 @@
       "text": "Elif dedesinin elini sıkı sıkı tutmuş. İlk kez cemaatle namaza duracakmış. Hem heyecanlıymış hem de biraz çekiniyormuş. Ya yanlış bir şey yaparsa?",
       "startMs": 35740,
       "endMs": 55104,
+      "sentences": [
+        {
+          "text": "Elif dedesinin elini sıkı sıkı tutmuş.",
+          "startMs": 35740,
+          "endMs": 39940,
+          "kind": "narration"
+        },
+        {
+          "text": "İlk kez cemaatle namaza duracakmış.",
+          "startMs": 40760,
+          "endMs": 45008,
+          "kind": "narration"
+        },
+        {
+          "text": "Hem heyecanlıymış hem de biraz çekiniyormuş.",
+          "startMs": 45828,
+          "endMs": 50604,
+          "kind": "narration"
+        },
+        {
+          "text": "Ya yanlış bir şey yaparsa?",
+          "startMs": 51424,
+          "endMs": 55024,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -345,6 +439,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,56 @@
       "text": "Annesi tepsinin tahtasını bir bezle silmiş, damlalar bezin içine çekilmiş, tahta yine de ıslak bir iz bırakmış. Alya o ize bakmış, incire uzanmamış. Aras bir bardak almış, sürahiden su koymuş, suyun sesi inceymiş.",
       "startMs": 0,
       "endMs": 32468,
+      "sentences": [
+        {
+          "text": "Annesi tepsinin tahtasını bir bezle silmiş,",
+          "startMs": 0,
+          "endMs": 4800,
+          "kind": "narration"
+        },
+        {
+          "text": "damlalar bezin içine çekilmiş,",
+          "startMs": 5220,
+          "endMs": 9180,
+          "kind": "narration"
+        },
+        {
+          "text": "tahta yine de ıslak bir iz bırakmış.",
+          "startMs": 9600,
+          "endMs": 13728,
+          "kind": "narration"
+        },
+        {
+          "text": "Alya o ize bakmış,",
+          "startMs": 14548,
+          "endMs": 17692,
+          "kind": "narration"
+        },
+        {
+          "text": "incire uzanmamış.",
+          "startMs": 18112,
+          "endMs": 21088,
+          "kind": "narration"
+        },
+        {
+          "text": "Aras bir bardak almış,",
+          "startMs": 21908,
+          "endMs": 25292,
+          "kind": "narration"
+        },
+        {
+          "text": "sürahiden su koymuş,",
+          "startMs": 25712,
+          "endMs": 28952,
+          "kind": "narration"
+        },
+        {
+          "text": "suyun sesi inceymiş.",
+          "startMs": 29372,
+          "endMs": 32468,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Annesi",
@@ -211,6 +263,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -219,6 +278,32 @@
       "text": "Biraz bekleyin, kuzum. Sürahi dursun, sonra incire bakarız.",
       "startMs": 33018,
       "endMs": 44542,
+      "sentences": [
+        {
+          "text": "Biraz bekleyin,",
+          "startMs": 33018,
+          "endMs": 35442,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 35862,
+          "endMs": 37734,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sürahi dursun,",
+          "startMs": 38554,
+          "endMs": 41098,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sonra incire bakarız.",
+          "startMs": 41518,
+          "endMs": 44542,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Biraz",
@@ -269,6 +354,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -277,6 +369,14 @@
       "text": "Beklerim.",
       "startMs": 45092,
       "endMs": 47053,
+      "sentences": [
+        {
+          "text": "Beklerim.",
+          "startMs": 45092,
+          "endMs": 47053,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Beklerim",
@@ -285,6 +385,14 @@
           "speaker": "alya"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -293,6 +401,44 @@
       "text": "İncir masanın kenarında bekliyormuş, sapı yeşil, kabuğu gergin. Alya karnının sesini duymuş, elini masanın altına indirmiş, parmaklarını birbirine dolamış.",
       "startMs": 47603,
       "endMs": 70239,
+      "sentences": [
+        {
+          "text": "İncir masanın kenarında bekliyormuş,",
+          "startMs": 47603,
+          "endMs": 51803,
+          "kind": "narration"
+        },
+        {
+          "text": "sapı yeşil,",
+          "startMs": 52223,
+          "endMs": 54599,
+          "kind": "narration"
+        },
+        {
+          "text": "kabuğu gergin.",
+          "startMs": 55019,
+          "endMs": 57395,
+          "kind": "narration"
+        },
+        {
+          "text": "Alya karnının sesini duymuş,",
+          "startMs": 58215,
+          "endMs": 61983,
+          "kind": "narration"
+        },
+        {
+          "text": "elini masanın altına indirmiş,",
+          "startMs": 62403,
+          "endMs": 66219,
+          "kind": "narration"
+        },
+        {
+          "text": "parmaklarını birbirine dolamış.",
+          "startMs": 66639,
+          "endMs": 70239,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İncir",
@@ -409,6 +555,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

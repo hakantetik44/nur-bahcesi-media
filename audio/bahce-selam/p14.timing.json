@@ -1,9 +1,11 @@
 {
   "pageNumber": 14,
-  "durationMs": 56832,
+  "durationMs": 56808,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Alya son lokmasını da ezmeden bitirmiş. Avucunda incir yapışkanı kalmış, parmaklarını birbirine sürmüş. Parmakları tabağın kenarına ince bir iz bırakmış. Bardaktaki suyu içmiş, su incirin tadını biraz taşımış.",
       "startMs": 0,
       "endMs": 27636,
+      "sentences": [
+        {
+          "text": "Alya son lokmasını da ezmeden bitirmiş.",
+          "startMs": 0,
+          "endMs": 4464,
+          "kind": "narration"
+        },
+        {
+          "text": "Avucunda incir yapışkanı kalmış,",
+          "startMs": 5284,
+          "endMs": 9220,
+          "kind": "narration"
+        },
+        {
+          "text": "parmaklarını birbirine sürmüş.",
+          "startMs": 9640,
+          "endMs": 13240,
+          "kind": "narration"
+        },
+        {
+          "text": "Parmakları tabağın kenarına ince bir iz bırakmış.",
+          "startMs": 14060,
+          "endMs": 18932,
+          "kind": "narration"
+        },
+        {
+          "text": "Bardaktaki suyu içmiş,",
+          "startMs": 19752,
+          "endMs": 23328,
+          "kind": "narration"
+        },
+        {
+          "text": "su incirin tadını biraz taşımış.",
+          "startMs": 23748,
+          "endMs": 27636,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya",
@@ -181,6 +221,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -189,6 +236,14 @@
       "text": "Tatlıymış.",
       "startMs": 28186,
       "endMs": 30194,
+      "sentences": [
+        {
+          "text": "Tatlıymış.",
+          "startMs": 28186,
+          "endMs": 30194,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Tatlıymış",
@@ -197,6 +252,14 @@
           "speaker": "alya"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -204,7 +267,15 @@
       "speaker": "aras",
       "text": "Mor olanlar daha tatlı oluyor.",
       "startMs": 30744,
-      "endMs": 34282,
+      "endMs": 34275,
+      "sentences": [
+        {
+          "text": "Mor olanlar daha tatlı oluyor.",
+          "startMs": 30744,
+          "endMs": 34275,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Mor",
@@ -214,165 +285,212 @@
         },
         {
           "text": "olanlar",
-          "startMs": 31263,
-          "endMs": 31848,
+          "startMs": 31262,
+          "endMs": 31846,
           "speaker": "aras"
         },
         {
           "text": "daha",
-          "startMs": 31848,
-          "endMs": 32104,
+          "startMs": 31846,
+          "endMs": 32101,
           "speaker": "aras"
         },
         {
           "text": "tatlı",
-          "startMs": 32104,
-          "endMs": 32489,
+          "startMs": 32101,
+          "endMs": 32485,
           "speaker": "aras"
         },
         {
           "text": "oluyor",
-          "startMs": 32490,
-          "endMs": 32917,
+          "startMs": 32486,
+          "endMs": 32913,
           "speaker": "aras"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 12.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Aras kendi yarımını da bitirmiş, çekirdekli kabuğu tabağa bırakmış. Alya tabağın kenarına bakmış, yapışkan parmaklarını suyun kenarına değdirmiş, yalnızca ellerine bakmış.",
-      "startMs": 34832,
-      "endMs": 56760,
+      "startMs": 34825,
+      "endMs": 56753,
+      "sentences": [
+        {
+          "text": "Aras kendi yarımını da bitirmiş,",
+          "startMs": 34825,
+          "endMs": 38641,
+          "kind": "narration"
+        },
+        {
+          "text": "çekirdekli kabuğu tabağa bırakmış.",
+          "startMs": 39061,
+          "endMs": 42757,
+          "kind": "narration"
+        },
+        {
+          "text": "Alya tabağın kenarına bakmış,",
+          "startMs": 43577,
+          "endMs": 47369,
+          "kind": "narration"
+        },
+        {
+          "text": "yapışkan parmaklarını suyun kenarına değdirmiş,",
+          "startMs": 47789,
+          "endMs": 52661,
+          "kind": "narration"
+        },
+        {
+          "text": "yalnızca ellerine bakmış.",
+          "startMs": 53081,
+          "endMs": 56753,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Aras",
-          "startMs": 34940,
-          "endMs": 35587,
+          "startMs": 34933,
+          "endMs": 35580,
           "speaker": "narrator"
         },
         {
           "text": "kendi",
-          "startMs": 35602,
-          "endMs": 35970,
+          "startMs": 35595,
+          "endMs": 35963,
           "speaker": "narrator"
         },
         {
           "text": "yarımını",
-          "startMs": 35970,
-          "endMs": 36396,
+          "startMs": 35963,
+          "endMs": 36389,
           "speaker": "narrator"
         },
         {
           "text": "da",
-          "startMs": 36396,
-          "endMs": 36543,
+          "startMs": 36389,
+          "endMs": 36536,
           "speaker": "narrator"
         },
         {
           "text": "bitirmiş",
-          "startMs": 36543,
-          "endMs": 37220,
+          "startMs": 36536,
+          "endMs": 37213,
           "speaker": "narrator"
         },
         {
           "text": "çekirdekli",
-          "startMs": 39176,
-          "endMs": 39912,
+          "startMs": 39169,
+          "endMs": 39905,
           "speaker": "narrator"
         },
         {
           "text": "kabuğu",
-          "startMs": 39912,
-          "endMs": 40279,
+          "startMs": 39905,
+          "endMs": 40272,
           "speaker": "narrator"
         },
         {
           "text": "tabağa",
-          "startMs": 40279,
-          "endMs": 40706,
+          "startMs": 40272,
+          "endMs": 40699,
           "speaker": "narrator"
         },
         {
           "text": "bırakmış",
-          "startMs": 40706,
-          "endMs": 41412,
+          "startMs": 40699,
+          "endMs": 41405,
           "speaker": "narrator"
         },
         {
           "text": "Alya",
-          "startMs": 43692,
-          "endMs": 44163,
+          "startMs": 43685,
+          "endMs": 44156,
           "speaker": "narrator"
         },
         {
           "text": "tabağın",
-          "startMs": 44281,
-          "endMs": 44766,
+          "startMs": 44274,
+          "endMs": 44759,
           "speaker": "narrator"
         },
         {
           "text": "kenarına",
-          "startMs": 44766,
-          "endMs": 45325,
+          "startMs": 44759,
+          "endMs": 45318,
           "speaker": "narrator"
         },
         {
           "text": "bakmış",
-          "startMs": 45325,
-          "endMs": 45942,
+          "startMs": 45318,
+          "endMs": 45935,
           "speaker": "narrator"
         },
         {
           "text": "yapışkan",
-          "startMs": 47904,
-          "endMs": 48772,
+          "startMs": 47897,
+          "endMs": 48765,
           "speaker": "narrator"
         },
         {
           "text": "parmaklarını",
-          "startMs": 48787,
-          "endMs": 49595,
+          "startMs": 48780,
+          "endMs": 49588,
           "speaker": "narrator"
         },
         {
           "text": "suyun",
-          "startMs": 49596,
-          "endMs": 49948,
+          "startMs": 49589,
+          "endMs": 49941,
           "speaker": "narrator"
         },
         {
           "text": "kenarına",
-          "startMs": 49948,
-          "endMs": 50478,
+          "startMs": 49941,
+          "endMs": 50471,
           "speaker": "narrator"
         },
         {
           "text": "değdirmiş",
-          "startMs": 50478,
-          "endMs": 51257,
+          "startMs": 50471,
+          "endMs": 51250,
           "speaker": "narrator"
         },
         {
           "text": "yalnızca",
-          "startMs": 53196,
-          "endMs": 54196,
+          "startMs": 53189,
+          "endMs": 54189,
           "speaker": "narrator"
         },
         {
           "text": "ellerine",
-          "startMs": 54196,
-          "endMs": 54785,
+          "startMs": 54189,
+          "endMs": 54778,
           "speaker": "narrator"
         },
         {
           "text": "bakmış",
-          "startMs": 54785,
-          "endMs": 55402,
+          "startMs": 54778,
+          "endMs": 55395,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

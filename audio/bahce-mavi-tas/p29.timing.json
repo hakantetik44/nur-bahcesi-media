@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Eve döndüğünde mavi ışık duvarda yoktu. Kavanozda taş, akşamı bekliyordu.",
       "startMs": 0,
       "endMs": 11152,
+      "sentences": [
+        {
+          "text": "Eve döndüğünde mavi ışık duvarda yoktu.",
+          "startMs": 0,
+          "endMs": 4392,
+          "kind": "narration"
+        },
+        {
+          "text": "Kavanozda taş,",
+          "startMs": 5212,
+          "endMs": 7708,
+          "kind": "narration"
+        },
+        {
+          "text": "akşamı bekliyordu.",
+          "startMs": 8128,
+          "endMs": 11152,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Eve",
@@ -73,6 +95,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -81,6 +110,14 @@
       "text": "Yarın yine bakarız.",
       "startMs": 11702,
       "endMs": 14385,
+      "sentences": [
+        {
+          "text": "Yarın yine bakarız.",
+          "startMs": 11702,
+          "endMs": 14385,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yarın",
@@ -101,6 +138,14 @@
           "speaker": "nisan"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-7%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

@@ -1,9 +1,11 @@
 {
   "pageNumber": 16,
-  "durationMs": 57840,
+  "durationMs": 57624,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,14 @@
       "text": "Yusuf yerdeki yastığına uzanmış ve fısıldamış:",
       "startMs": 0,
       "endMs": 4968,
+      "sentences": [
+        {
+          "text": "Yusuf yerdeki yastığına uzanmış ve fısıldamış:",
+          "startMs": 0,
+          "endMs": 4968,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
@@ -49,6 +59,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -56,331 +73,456 @@
       "speaker": "yusuf",
       "text": "Bir keresinde o da gece yarısı uyanmış, sandalyenin üstündeki çorabını canavar sanmış!",
       "startMs": 5518,
-      "endMs": 15260,
+      "endMs": 15170,
+      "sentences": [
+        {
+          "text": "Bir keresinde o da gece yarısı uyanmış,",
+          "startMs": 5518,
+          "endMs": 9915,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sandalyenin üstündeki çorabını canavar sanmış!",
+          "startMs": 10335,
+          "endMs": 15170,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
-          "startMs": 5623,
-          "endMs": 5996,
+          "startMs": 5622,
+          "endMs": 5991,
           "speaker": "yusuf"
         },
         {
           "text": "keresinde",
-          "startMs": 6225,
-          "endMs": 6856,
+          "startMs": 6218,
+          "endMs": 6842,
           "speaker": "yusuf"
         },
         {
           "text": "o",
-          "startMs": 6870,
-          "endMs": 7042,
+          "startMs": 6856,
+          "endMs": 7026,
           "speaker": "yusuf"
         },
         {
           "text": "da",
-          "startMs": 7042,
-          "endMs": 7171,
+          "startMs": 7026,
+          "endMs": 7154,
           "speaker": "yusuf"
         },
         {
           "text": "gece",
-          "startMs": 7171,
-          "endMs": 7514,
+          "startMs": 7154,
+          "endMs": 7494,
           "speaker": "yusuf"
         },
         {
           "text": "yarısı",
-          "startMs": 7515,
-          "endMs": 7902,
+          "startMs": 7495,
+          "endMs": 7878,
           "speaker": "yusuf"
         },
         {
           "text": "uyanmış",
-          "startMs": 7902,
-          "endMs": 8561,
+          "startMs": 7878,
+          "endMs": 8529,
           "speaker": "yusuf"
         },
         {
           "text": "sandalyenin",
-          "startMs": 10487,
-          "endMs": 11579,
+          "startMs": 10440,
+          "endMs": 11522,
           "speaker": "yusuf"
         },
         {
           "text": "üstündeki",
-          "startMs": 11594,
-          "endMs": 12240,
+          "startMs": 11537,
+          "endMs": 12177,
           "speaker": "yusuf"
         },
         {
           "text": "çorabını",
-          "startMs": 12240,
-          "endMs": 12773,
+          "startMs": 12177,
+          "endMs": 12705,
           "speaker": "yusuf"
         },
         {
           "text": "canavar",
-          "startMs": 12773,
-          "endMs": 13304,
+          "startMs": 12705,
+          "endMs": 13232,
           "speaker": "yusuf"
         },
         {
           "text": "sanmış",
-          "startMs": 13304,
-          "endMs": 13950,
+          "startMs": 13232,
+          "endMs": 13872,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "yusuf",
       "text": "Sabah baktım, çoraptı. Hem de delik bir çorap!",
-      "startMs": 15500,
-      "endMs": 24220,
+      "startMs": 15410,
+      "endMs": 23997,
+      "sentences": [
+        {
+          "text": "Sabah baktım,",
+          "startMs": 15410,
+          "endMs": 17774,
+          "kind": "dialogue"
+        },
+        {
+          "text": "çoraptı.",
+          "startMs": 18194,
+          "endMs": 20219,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Hem de delik bir çorap!",
+          "startMs": 21039,
+          "endMs": 23997,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Sabah",
-          "startMs": 15603,
-          "endMs": 16166,
+          "startMs": 15511,
+          "endMs": 16064,
           "speaker": "yusuf"
         },
         {
           "text": "baktım",
-          "startMs": 16179,
-          "endMs": 16713,
+          "startMs": 16077,
+          "endMs": 16601,
           "speaker": "yusuf"
         },
         {
           "text": "çoraptı",
-          "startMs": 18429,
-          "endMs": 19098,
+          "startMs": 18294,
+          "endMs": 18949,
           "speaker": "yusuf"
         },
         {
           "text": "Hem",
-          "startMs": 21320,
-          "endMs": 21731,
+          "startMs": 21141,
+          "endMs": 21546,
           "speaker": "yusuf"
         },
         {
           "text": "de",
-          "startMs": 21816,
-          "endMs": 21915,
+          "startMs": 21630,
+          "endMs": 21727,
           "speaker": "yusuf"
         },
         {
           "text": "delik",
-          "startMs": 21957,
-          "endMs": 22283,
+          "startMs": 21769,
+          "endMs": 22089,
           "speaker": "yusuf"
         },
         {
           "text": "bir",
-          "startMs": 22297,
-          "endMs": 22510,
+          "startMs": 22104,
+          "endMs": 22313,
           "speaker": "yusuf"
         },
         {
           "text": "çorap",
-          "startMs": 22510,
-          "endMs": 23005,
+          "startMs": 22313,
+          "endMs": 22801,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Elif kıkırdamaktan kendini alamamış. Annesi başını sallamış.",
-      "startMs": 24770,
-      "endMs": 33150,
+      "startMs": 24547,
+      "endMs": 32927,
+      "sentences": [
+        {
+          "text": "Elif kıkırdamaktan kendini alamamış.",
+          "startMs": 24547,
+          "endMs": 28699,
+          "kind": "narration"
+        },
+        {
+          "text": "Annesi başını sallamış.",
+          "startMs": 29519,
+          "endMs": 32927,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
-          "startMs": 24878,
-          "endMs": 25452,
+          "startMs": 24655,
+          "endMs": 25229,
           "speaker": "narrator"
         },
         {
           "text": "kıkırdamaktan",
-          "startMs": 25452,
-          "endMs": 26408,
+          "startMs": 25229,
+          "endMs": 26185,
           "speaker": "narrator"
         },
         {
           "text": "kendini",
-          "startMs": 26422,
-          "endMs": 26864,
+          "startMs": 26199,
+          "endMs": 26641,
           "speaker": "narrator"
         },
         {
           "text": "alamamış",
-          "startMs": 26864,
-          "endMs": 27570,
+          "startMs": 26641,
+          "endMs": 27347,
           "speaker": "narrator"
         },
         {
           "text": "Annesi",
-          "startMs": 29850,
-          "endMs": 30600,
+          "startMs": 29627,
+          "endMs": 30377,
           "speaker": "narrator"
         },
         {
           "text": "başını",
-          "startMs": 30600,
-          "endMs": 31027,
+          "startMs": 30377,
+          "endMs": 30804,
           "speaker": "narrator"
         },
         {
           "text": "sallamış",
-          "startMs": 31027,
-          "endMs": 31777,
+          "startMs": 30804,
+          "endMs": 31554,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "anne",
       "text": "Korkular bazen kılık değiştirir. Dua onların maskesini indirir.",
-      "startMs": 33700,
-      "endMs": 41780,
+      "startMs": 33477,
+      "endMs": 41557,
+      "sentences": [
+        {
+          "text": "Korkular bazen kılık değiştirir.",
+          "startMs": 33477,
+          "endMs": 37005,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Dua onların maskesini indirir.",
+          "startMs": 37825,
+          "endMs": 41497,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Korkular",
-          "startMs": 33808,
-          "endMs": 34426,
+          "startMs": 33585,
+          "endMs": 34203,
           "speaker": "anne"
         },
         {
           "text": "bazen",
-          "startMs": 34426,
-          "endMs": 34941,
+          "startMs": 34203,
+          "endMs": 34718,
           "speaker": "anne"
         },
         {
           "text": "kılık",
-          "startMs": 34941,
-          "endMs": 35264,
+          "startMs": 34718,
+          "endMs": 35041,
           "speaker": "anne"
         },
         {
           "text": "değiştirir",
-          "startMs": 35279,
-          "endMs": 36029,
+          "startMs": 35056,
+          "endMs": 35806,
           "speaker": "anne"
         },
         {
           "text": "Dua",
-          "startMs": 38157,
-          "endMs": 38559,
+          "startMs": 37934,
+          "endMs": 38336,
           "speaker": "anne"
         },
         {
           "text": "onların",
-          "startMs": 38663,
-          "endMs": 39184,
+          "startMs": 38440,
+          "endMs": 38961,
           "speaker": "anne"
         },
         {
           "text": "maskesini",
-          "startMs": 39184,
-          "endMs": 39913,
+          "startMs": 38961,
+          "endMs": 39690,
           "speaker": "anne"
         },
         {
           "text": "indirir",
-          "startMs": 39913,
-          "endMs": 40478,
+          "startMs": 39690,
+          "endMs": 40255,
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Elif dolaptaki ayıcığa, sonra sandalyedeki çoraplara bakmış. Hepsi kendi hâlinde, zararsız duruyormuş.",
-      "startMs": 42330,
-      "endMs": 57790,
+      "startMs": 42107,
+      "endMs": 57567,
+      "sentences": [
+        {
+          "text": "Elif dolaptaki ayıcığa,",
+          "startMs": 42107,
+          "endMs": 45395,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra sandalyedeki çoraplara bakmış.",
+          "startMs": 45815,
+          "endMs": 50087,
+          "kind": "narration"
+        },
+        {
+          "text": "Hepsi kendi hâlinde,",
+          "startMs": 50907,
+          "endMs": 53979,
+          "kind": "narration"
+        },
+        {
+          "text": "zararsız duruyormuş.",
+          "startMs": 54399,
+          "endMs": 57567,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
-          "startMs": 42438,
-          "endMs": 42997,
+          "startMs": 42215,
+          "endMs": 42774,
           "speaker": "narrator"
         },
         {
           "text": "dolaptaki",
-          "startMs": 42997,
-          "endMs": 43674,
+          "startMs": 42774,
+          "endMs": 43451,
           "speaker": "narrator"
         },
         {
           "text": "ayıcığa",
-          "startMs": 43674,
-          "endMs": 44247,
+          "startMs": 43451,
+          "endMs": 44024,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 46146,
-          "endMs": 46749,
+          "startMs": 45923,
+          "endMs": 46526,
           "speaker": "narrator"
         },
         {
           "text": "sandalyedeki",
-          "startMs": 46749,
-          "endMs": 47676,
+          "startMs": 46526,
+          "endMs": 47453,
           "speaker": "narrator"
         },
         {
           "text": "çoraplara",
-          "startMs": 47676,
-          "endMs": 48338,
+          "startMs": 47453,
+          "endMs": 48115,
           "speaker": "narrator"
         },
         {
           "text": "bakmış",
-          "startMs": 48338,
-          "endMs": 48940,
+          "startMs": 48115,
+          "endMs": 48717,
           "speaker": "narrator"
         },
         {
           "text": "Hepsi",
-          "startMs": 51238,
-          "endMs": 51812,
+          "startMs": 51015,
+          "endMs": 51589,
           "speaker": "narrator"
         },
         {
           "text": "kendi",
-          "startMs": 51812,
-          "endMs": 52224,
+          "startMs": 51589,
+          "endMs": 52001,
           "speaker": "narrator"
         },
         {
           "text": "hâlinde",
-          "startMs": 52224,
-          "endMs": 52871,
+          "startMs": 52001,
+          "endMs": 52648,
           "speaker": "narrator"
         },
         {
           "text": "zararsız",
-          "startMs": 54730,
-          "endMs": 55686,
+          "startMs": 54507,
+          "endMs": 55463,
           "speaker": "narrator"
         },
         {
           "text": "duruyormuş",
-          "startMs": 55686,
-          "endMs": 56436,
+          "startMs": 55463,
+          "endMs": 56213,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

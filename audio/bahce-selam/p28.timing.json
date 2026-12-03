@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Alya eşiğin taşında kalmış, içeri henüz basmamış. Aras arkasında duruyormuş, ayakkabılarını elinde tutmuş. Loşlukta yalnızca yaka çizgisi görünmüş, holün tahtası ayaklarının altında kısa bir ses vermiş.",
       "startMs": 0,
       "endMs": 27116,
+      "sentences": [
+        {
+          "text": "Alya eşiğin taşında kalmış,",
+          "startMs": 0,
+          "endMs": 3600,
+          "kind": "narration"
+        },
+        {
+          "text": "içeri henüz basmamış.",
+          "startMs": 4020,
+          "endMs": 7356,
+          "kind": "narration"
+        },
+        {
+          "text": "Aras arkasında duruyormuş,",
+          "startMs": 8176,
+          "endMs": 11800,
+          "kind": "narration"
+        },
+        {
+          "text": "ayakkabılarını elinde tutmuş.",
+          "startMs": 12220,
+          "endMs": 15892,
+          "kind": "narration"
+        },
+        {
+          "text": "Loşlukta yalnızca yaka çizgisi görünmüş,",
+          "startMs": 16712,
+          "endMs": 21368,
+          "kind": "narration"
+        },
+        {
+          "text": "holün tahtası ayaklarının altında kısa bir ses vermiş.",
+          "startMs": 21788,
+          "endMs": 27116,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya",
@@ -169,6 +209,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -177,6 +224,14 @@
       "text": "Es-selâmü aleyküm.",
       "startMs": 27666,
       "endMs": 30279,
+      "sentences": [
+        {
+          "text": "Es-selâmü aleyküm.",
+          "startMs": 27666,
+          "endMs": 30279,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Es-selâmü",
@@ -191,6 +246,14 @@
           "speaker": "alya"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -199,6 +262,14 @@
       "text": "Es-selâmü aleyküm.",
       "startMs": 30829,
       "endMs": 33685,
+      "sentences": [
+        {
+          "text": "Es-selâmü aleyküm.",
+          "startMs": 30829,
+          "endMs": 33685,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Es-selâmü",
@@ -213,6 +284,14 @@
           "speaker": "aras"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 12.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -221,6 +300,32 @@
       "text": "Kimse yok, Abiciğim. Yine de vermek de güzel, öyle ayrı mi?",
       "startMs": 34235,
       "endMs": 45239,
+      "sentences": [
+        {
+          "text": "Kimse yok,",
+          "startMs": 34235,
+          "endMs": 36417,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Abiciğim.",
+          "startMs": 36837,
+          "endMs": 38775,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yine de vermek de güzel,",
+          "startMs": 39595,
+          "endMs": 42464,
+          "kind": "dialogue"
+        },
+        {
+          "text": "öyle ayrı mi?",
+          "startMs": 42884,
+          "endMs": 45159,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kimse",
@@ -289,6 +394,14 @@
           "speaker": "alya"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -297,6 +410,20 @@
       "text": "Verilir. Anne demişti.",
       "startMs": 45789,
       "endMs": 51012,
+      "sentences": [
+        {
+          "text": "Verilir.",
+          "startMs": 45789,
+          "endMs": 47784,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Anne demişti.",
+          "startMs": 48604,
+          "endMs": 51012,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Verilir",
@@ -317,6 +444,14 @@
           "speaker": "aras"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 12.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -325,6 +460,38 @@
       "text": "Alya o zaman içeri basmış. Oda loş kalmış, perde aralık, yorganların kumaşı serin duruyormuş. Aras ayakkabılarını çıkarırken Alya yatağının kenarına oturmuş.",
       "startMs": 51562,
       "endMs": 73026,
+      "sentences": [
+        {
+          "text": "Alya o zaman içeri basmış.",
+          "startMs": 51562,
+          "endMs": 55186,
+          "kind": "narration"
+        },
+        {
+          "text": "Oda loş kalmış,",
+          "startMs": 56006,
+          "endMs": 58790,
+          "kind": "narration"
+        },
+        {
+          "text": "perde aralık,",
+          "startMs": 59210,
+          "endMs": 61658,
+          "kind": "narration"
+        },
+        {
+          "text": "yorganların kumaşı serin duruyormuş.",
+          "startMs": 62078,
+          "endMs": 66158,
+          "kind": "narration"
+        },
+        {
+          "text": "Aras ayakkabılarını çıkarırken Alya yatağının kenarına oturmuş.",
+          "startMs": 66978,
+          "endMs": 73026,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya",
@@ -453,6 +620,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

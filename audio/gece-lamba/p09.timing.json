@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Ninesi kıssanın en önemli yerine geldiğini söylemiş. Elif yorganın kenarını iki eliyle sıkı sıkı tutmuş.",
       "startMs": 0,
       "endMs": 11212,
+      "sentences": [
+        {
+          "text": "Ninesi kıssanın en önemli yerine geldiğini söylemiş.",
+          "startMs": 0,
+          "endMs": 5232,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif yorganın kenarını iki eliyle sıkı sıkı tutmuş.",
+          "startMs": 6052,
+          "endMs": 11212,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ninesi",
@@ -103,6 +119,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -111,6 +134,32 @@
       "text": "O gençler kimseyi kırmamış, kimseye kötülük etmemiş. Sadece Allah'a inanmışlar ve O'na sığınmışlar. Allah da korkan kullarını yalnız bırakmamış.",
       "startMs": 11762,
       "endMs": 29758,
+      "sentences": [
+        {
+          "text": "O gençler kimseyi kırmamış,",
+          "startMs": 11762,
+          "endMs": 15050,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kimseye kötülük etmemiş.",
+          "startMs": 15470,
+          "endMs": 18470,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sadece Allah'a inanmışlar ve O'na sığınmışlar.",
+          "startMs": 19290,
+          "endMs": 24282,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Allah da korkan kullarını yalnız bırakmamış.",
+          "startMs": 25162,
+          "endMs": 29698,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "O",
@@ -227,6 +276,13 @@
           "speaker": "nine"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "elder_female",
+      "voiceSettings": {
+        "rate": "-16%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -235,6 +291,14 @@
       "text": "Ben onların yüzlerini düşünmeye çalışıyorum ama yapamıyorum.",
       "startMs": 30308,
       "endMs": 35296,
+      "sentences": [
+        {
+          "text": "Ben onların yüzlerini düşünmeye çalışıyorum ama yapamıyorum.",
+          "startMs": 30308,
+          "endMs": 35296,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ben",
@@ -279,6 +343,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -287,6 +359,38 @@
       "text": "Gerek yok, kuzum. Biz onların yüzlerini değil, güvenlerini düşünürüz. Işıkları yeter.",
       "startMs": 35846,
       "endMs": 50950,
+      "sentences": [
+        {
+          "text": "Gerek yok,",
+          "startMs": 35846,
+          "endMs": 37910,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 38330,
+          "endMs": 40226,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Biz onların yüzlerini değil,",
+          "startMs": 41046,
+          "endMs": 44310,
+          "kind": "dialogue"
+        },
+        {
+          "text": "güvenlerini düşünürüz.",
+          "startMs": 44730,
+          "endMs": 47610,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Işıkları yeter.",
+          "startMs": 48430,
+          "endMs": 50950,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Gerek",
@@ -355,6 +459,13 @@
           "speaker": "nine"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "elder_female",
+      "voiceSettings": {
+        "rate": "-16%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -363,6 +474,44 @@
       "text": "Elif gözlerini kapatıp düşünmüş: karanlık bir mağara, içinde uyuyan gençler, kapıda sadık bir köpek… ve hepsinin üstünde Allah'ın görünmeyen koruması. Birden mağara ona hiç de korkunç gelmemiş.",
       "startMs": 51500,
       "endMs": 78584,
+      "sentences": [
+        {
+          "text": "Elif gözlerini kapatıp düşünmüş:",
+          "startMs": 51500,
+          "endMs": 55484,
+          "kind": "narration"
+        },
+        {
+          "text": "karanlık bir mağara,",
+          "startMs": 56004,
+          "endMs": 58884,
+          "kind": "narration"
+        },
+        {
+          "text": "içinde uyuyan gençler,",
+          "startMs": 59304,
+          "endMs": 62544,
+          "kind": "narration"
+        },
+        {
+          "text": "kapıda sadık bir köpek…",
+          "startMs": 62964,
+          "endMs": 66420,
+          "kind": "narration"
+        },
+        {
+          "text": "ve hepsinin üstünde Allah'ın görünmeyen koruması.",
+          "startMs": 67720,
+          "endMs": 72976,
+          "kind": "narration"
+        },
+        {
+          "text": "Birden mağara ona hiç de korkunç gelmemiş.",
+          "startMs": 73856,
+          "endMs": 78584,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -527,6 +676,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

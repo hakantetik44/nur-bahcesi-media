@@ -1,9 +1,11 @@
 {
   "pageNumber": 35,
-  "durationMs": 57696,
+  "durationMs": 57648,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Okul zili çaldı. Yusuf bahçeden geçerken pistin kenarına baktı. Tebeşir çizgileri yağmurda silinmiş, belli belirsiz kalmıştı.",
       "startMs": 0,
       "endMs": 15932,
+      "sentences": [
+        {
+          "text": "Okul zili çaldı.",
+          "startMs": 0,
+          "endMs": 2520,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf bahçeden geçerken pistin kenarına baktı.",
+          "startMs": 3340,
+          "endMs": 7876,
+          "kind": "narration"
+        },
+        {
+          "text": "Tebeşir çizgileri yağmurda silinmiş,",
+          "startMs": 8696,
+          "endMs": 12488,
+          "kind": "narration"
+        },
+        {
+          "text": "belli belirsiz kalmıştı.",
+          "startMs": 12908,
+          "endMs": 15932,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Okul",
@@ -109,6 +137,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -117,6 +152,38 @@
       "text": "Ama Yusuf biliyordu: Kalbindeki iz silinmemişti. Cebindeki karta dokundu. Kenarları yıpranmış, köşesi kıvrılmıştı.",
       "startMs": 16172,
       "endMs": 33392,
+      "sentences": [
+        {
+          "text": "Ama Yusuf biliyordu:",
+          "startMs": 16172,
+          "endMs": 19004,
+          "kind": "narration"
+        },
+        {
+          "text": "Kalbindeki iz silinmemişti.",
+          "startMs": 19524,
+          "endMs": 22812,
+          "kind": "narration"
+        },
+        {
+          "text": "Cebindeki karta dokundu.",
+          "startMs": 23632,
+          "endMs": 26656,
+          "kind": "narration"
+        },
+        {
+          "text": "Kenarları yıpranmış,",
+          "startMs": 27476,
+          "endMs": 30188,
+          "kind": "narration"
+        },
+        {
+          "text": "köşesi kıvrılmıştı.",
+          "startMs": 30608,
+          "endMs": 33392,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ama",
@@ -197,6 +264,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -204,163 +278,218 @@
       "speaker": "yusuf",
       "text": "Işık izinde koşu her gün yeniden başlar.",
       "startMs": 33942,
-      "endMs": 38270,
+      "endMs": 38224,
+      "sentences": [
+        {
+          "text": "Işık izinde koşu her gün yeniden başlar.",
+          "startMs": 33942,
+          "endMs": 38224,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Işık",
-          "startMs": 34047,
-          "endMs": 34564,
+          "startMs": 34046,
+          "endMs": 34557,
           "speaker": "yusuf"
         },
         {
           "text": "izinde",
-          "startMs": 34564,
-          "endMs": 34979,
+          "startMs": 34557,
+          "endMs": 34968,
           "speaker": "yusuf"
         },
         {
           "text": "koşu",
-          "startMs": 34979,
-          "endMs": 35366,
+          "startMs": 34968,
+          "endMs": 35351,
           "speaker": "yusuf"
         },
         {
           "text": "her",
-          "startMs": 35366,
-          "endMs": 35682,
+          "startMs": 35351,
+          "endMs": 35663,
           "speaker": "yusuf"
         },
         {
           "text": "gün",
-          "startMs": 35682,
-          "endMs": 35854,
+          "startMs": 35663,
+          "endMs": 35833,
           "speaker": "yusuf"
         },
         {
           "text": "yeniden",
-          "startMs": 35854,
-          "endMs": 36370,
+          "startMs": 35833,
+          "endMs": 36344,
           "speaker": "yusuf"
         },
         {
           "text": "başlar",
-          "startMs": 36370,
-          "endMs": 36943,
+          "startMs": 36344,
+          "endMs": 36911,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Sınıfa doğru yürürken adımları hafifti. Artık sadece pistte değil, hayatın her yerinde koşacaktı. Kimseyi ezmeden, Allah'ın izniyle.",
-      "startMs": 38820,
-      "endMs": 57632,
+      "startMs": 38774,
+      "endMs": 57586,
+      "sentences": [
+        {
+          "text": "Sınıfa doğru yürürken adımları hafifti.",
+          "startMs": 38774,
+          "endMs": 42830,
+          "kind": "narration"
+        },
+        {
+          "text": "Artık sadece pistte değil,",
+          "startMs": 43650,
+          "endMs": 46866,
+          "kind": "narration"
+        },
+        {
+          "text": "hayatın her yerinde koşacaktı.",
+          "startMs": 47286,
+          "endMs": 50934,
+          "kind": "narration"
+        },
+        {
+          "text": "Kimseyi ezmeden,",
+          "startMs": 51754,
+          "endMs": 54370,
+          "kind": "narration"
+        },
+        {
+          "text": "Allah'ın izniyle.",
+          "startMs": 54790,
+          "endMs": 57526,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Sınıfa",
-          "startMs": 38928,
-          "endMs": 39458,
+          "startMs": 38882,
+          "endMs": 39412,
           "speaker": "narrator"
         },
         {
           "text": "doğru",
-          "startMs": 39472,
-          "endMs": 39869,
+          "startMs": 39426,
+          "endMs": 39823,
           "speaker": "narrator"
         },
         {
           "text": "yürürken",
-          "startMs": 39870,
-          "endMs": 40502,
+          "startMs": 39824,
+          "endMs": 40456,
           "speaker": "narrator"
         },
         {
           "text": "adımları",
-          "startMs": 40502,
-          "endMs": 41017,
+          "startMs": 40456,
+          "endMs": 40971,
           "speaker": "narrator"
         },
         {
           "text": "hafifti",
-          "startMs": 41017,
-          "endMs": 41664,
+          "startMs": 40971,
+          "endMs": 41618,
           "speaker": "narrator"
         },
         {
           "text": "Artık",
-          "startMs": 43804,
-          "endMs": 44231,
+          "startMs": 43758,
+          "endMs": 44185,
           "speaker": "narrator"
         },
         {
           "text": "sadece",
-          "startMs": 44246,
-          "endMs": 44848,
+          "startMs": 44200,
+          "endMs": 44802,
           "speaker": "narrator"
         },
         {
           "text": "pistte",
-          "startMs": 44863,
-          "endMs": 45290,
+          "startMs": 44817,
+          "endMs": 45244,
           "speaker": "narrator"
         },
         {
           "text": "değil",
-          "startMs": 45290,
-          "endMs": 45716,
+          "startMs": 45244,
+          "endMs": 45670,
           "speaker": "narrator"
         },
         {
           "text": "hayatın",
-          "startMs": 47440,
-          "endMs": 48073,
+          "startMs": 47394,
+          "endMs": 48027,
           "speaker": "narrator"
         },
         {
           "text": "her",
-          "startMs": 48073,
-          "endMs": 48426,
+          "startMs": 48027,
+          "endMs": 48380,
           "speaker": "narrator"
         },
         {
           "text": "yerinde",
-          "startMs": 48426,
-          "endMs": 48896,
+          "startMs": 48380,
+          "endMs": 48850,
           "speaker": "narrator"
         },
         {
           "text": "koşacaktı",
-          "startMs": 48896,
-          "endMs": 49734,
+          "startMs": 48850,
+          "endMs": 49688,
           "speaker": "narrator"
         },
         {
           "text": "Kimseyi",
-          "startMs": 51908,
-          "endMs": 52497,
+          "startMs": 51862,
+          "endMs": 52451,
           "speaker": "narrator"
         },
         {
           "text": "ezmeden",
-          "startMs": 52497,
-          "endMs": 53232,
+          "startMs": 52451,
+          "endMs": 53186,
           "speaker": "narrator"
         },
         {
           "text": "Allah'ın",
-          "startMs": 54946,
-          "endMs": 55556,
+          "startMs": 54900,
+          "endMs": 55510,
           "speaker": "narrator"
         },
         {
           "text": "izniyle",
-          "startMs": 55602,
-          "endMs": 56318,
+          "startMs": 55556,
+          "endMs": 56272,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

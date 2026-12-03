@@ -1,9 +1,11 @@
 {
   "pageNumber": 12,
-  "durationMs": 65304,
+  "durationMs": 65208,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Öğleye doğru Öğle Gölgesi'ne vardılar. Koca ceviz ağacı dallarını şemsiye gibi açmış, yakıcı güneşi ikiye bölmüştü. Gölgenin altı, bahçenin geri kalanından iki kat serindi.",
       "startMs": 0,
       "endMs": 21080,
+      "sentences": [
+        {
+          "text": "Öğleye doğru Öğle Gölgesi'ne vardılar.",
+          "startMs": 0,
+          "endMs": 3984,
+          "kind": "narration"
+        },
+        {
+          "text": "Koca ceviz ağacı dallarını şemsiye gibi açmış,",
+          "startMs": 4804,
+          "endMs": 9364,
+          "kind": "narration"
+        },
+        {
+          "text": "yakıcı güneşi ikiye bölmüştü.",
+          "startMs": 9784,
+          "endMs": 13240,
+          "kind": "narration"
+        },
+        {
+          "text": "Gölgenin altı,",
+          "startMs": 14060,
+          "endMs": 16508,
+          "kind": "narration"
+        },
+        {
+          "text": "bahçenin geri kalanından iki kat serindi.",
+          "startMs": 16928,
+          "endMs": 21080,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Öğleye",
@@ -157,6 +191,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -165,6 +206,32 @@
       "text": "Tam o sırada mahallenin camisinden öğle ezanı yükseldi. Yusuf daha ne olduğunu anlamadan babası seccadeleri çimenlere sermişti bile. Yusuf alnındaki teri silip babasının yanında saf tuttu. Omzu babasının koluna değiyordu.",
       "startMs": 21320,
       "endMs": 43844,
+      "sentences": [
+        {
+          "text": "Tam o sırada mahallenin camisinden öğle ezanı yükseldi.",
+          "startMs": 21320,
+          "endMs": 26576,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf daha ne olduğunu anlamadan babası seccadeleri çimenlere sermişti bile.",
+          "startMs": 27396,
+          "endMs": 33924,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf alnındaki teri silip babasının yanında saf tuttu.",
+          "startMs": 34744,
+          "endMs": 39496,
+          "kind": "narration"
+        },
+        {
+          "text": "Omzu babasının koluna değiyordu.",
+          "startMs": 40316,
+          "endMs": 43844,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Tam",
@@ -347,6 +414,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -354,169 +428,218 @@
       "speaker": "yusuf",
       "text": "Bu gölge de bir nimet, değil mi Baba?",
       "startMs": 44394,
-      "endMs": 50690,
+      "endMs": 50600,
+      "sentences": [
+        {
+          "text": "Bu gölge de bir nimet,",
+          "startMs": 44394,
+          "endMs": 47616,
+          "kind": "dialogue"
+        },
+        {
+          "text": "değil mi Baba?",
+          "startMs": 48036,
+          "endMs": 50520,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
-          "startMs": 44498,
-          "endMs": 44726,
+          "startMs": 44497,
+          "endMs": 44722,
           "speaker": "yusuf"
         },
         {
           "text": "gölge",
-          "startMs": 44968,
-          "endMs": 45408,
+          "startMs": 44960,
+          "endMs": 45394,
           "speaker": "yusuf"
         },
         {
           "text": "de",
-          "startMs": 45408,
-          "endMs": 45592,
+          "startMs": 45394,
+          "endMs": 45576,
           "speaker": "yusuf"
         },
         {
           "text": "bir",
-          "startMs": 45606,
-          "endMs": 45791,
+          "startMs": 45589,
+          "endMs": 45772,
           "speaker": "yusuf"
         },
         {
           "text": "nimet",
-          "startMs": 45791,
-          "endMs": 46260,
+          "startMs": 45772,
+          "endMs": 46234,
           "speaker": "yusuf"
         },
         {
           "text": "değil",
-          "startMs": 48185,
-          "endMs": 48834,
+          "startMs": 48138,
+          "endMs": 48775,
           "speaker": "yusuf"
         },
         {
           "text": "mi",
-          "startMs": 48834,
-          "endMs": 48974,
+          "startMs": 48775,
+          "endMs": 48913,
           "speaker": "yusuf"
         },
         {
           "text": "Baba",
-          "startMs": 48974,
-          "endMs": 49369,
+          "startMs": 48913,
+          "endMs": 49301,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Secdeye vardığında Yusuf alnında toprağın serinliğini hissetti. Günün yükü, sırtındaki çantayı yere bırakır gibi bir anlığına hafifledi.",
-      "startMs": 51240,
-      "endMs": 65248,
+      "startMs": 51150,
+      "endMs": 65158,
+      "sentences": [
+        {
+          "text": "Secdeye vardığında Yusuf alnında toprağın serinliğini hissetti.",
+          "startMs": 51150,
+          "endMs": 56622,
+          "kind": "narration"
+        },
+        {
+          "text": "Günün yükü,",
+          "startMs": 57442,
+          "endMs": 59626,
+          "kind": "narration"
+        },
+        {
+          "text": "sırtındaki çantayı yere bırakır gibi bir anlığına hafifledi.",
+          "startMs": 60046,
+          "endMs": 65158,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Secdeye",
-          "startMs": 51348,
-          "endMs": 51966,
+          "startMs": 51258,
+          "endMs": 51876,
           "speaker": "narrator"
         },
         {
           "text": "vardığında",
-          "startMs": 51966,
-          "endMs": 52657,
+          "startMs": 51876,
+          "endMs": 52567,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf",
-          "startMs": 52657,
-          "endMs": 53084,
+          "startMs": 52567,
+          "endMs": 52994,
           "speaker": "narrator"
         },
         {
           "text": "alnında",
-          "startMs": 53084,
-          "endMs": 53598,
+          "startMs": 52994,
+          "endMs": 53508,
           "speaker": "narrator"
         },
         {
           "text": "toprağın",
-          "startMs": 53598,
-          "endMs": 54142,
+          "startMs": 53508,
+          "endMs": 54052,
           "speaker": "narrator"
         },
         {
           "text": "serinliğini",
-          "startMs": 54142,
-          "endMs": 54760,
+          "startMs": 54052,
+          "endMs": 54670,
           "speaker": "narrator"
         },
         {
           "text": "hissetti",
-          "startMs": 54760,
-          "endMs": 55437,
+          "startMs": 54670,
+          "endMs": 55347,
           "speaker": "narrator"
         },
         {
           "text": "Günün",
-          "startMs": 57640,
-          "endMs": 58052,
+          "startMs": 57550,
+          "endMs": 57962,
           "speaker": "narrator"
         },
         {
           "text": "yükü",
-          "startMs": 58067,
-          "endMs": 58508,
+          "startMs": 57977,
+          "endMs": 58418,
           "speaker": "narrator"
         },
         {
           "text": "sırtındaki",
-          "startMs": 60244,
-          "endMs": 60950,
+          "startMs": 60154,
+          "endMs": 60860,
           "speaker": "narrator"
         },
         {
           "text": "çantayı",
-          "startMs": 60950,
-          "endMs": 61553,
+          "startMs": 60860,
+          "endMs": 61463,
           "speaker": "narrator"
         },
         {
           "text": "yere",
-          "startMs": 61553,
-          "endMs": 61877,
+          "startMs": 61463,
+          "endMs": 61787,
           "speaker": "narrator"
         },
         {
           "text": "bırakır",
-          "startMs": 61877,
-          "endMs": 62333,
+          "startMs": 61787,
+          "endMs": 62243,
           "speaker": "narrator"
         },
         {
           "text": "gibi",
-          "startMs": 62333,
-          "endMs": 62597,
+          "startMs": 62243,
+          "endMs": 62507,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 62597,
-          "endMs": 62774,
+          "startMs": 62507,
+          "endMs": 62684,
           "speaker": "narrator"
         },
         {
           "text": "anlığına",
-          "startMs": 62774,
-          "endMs": 63288,
+          "startMs": 62684,
+          "endMs": 63198,
           "speaker": "narrator"
         },
         {
           "text": "hafifledi",
-          "startMs": 63288,
-          "endMs": 64009,
+          "startMs": 63198,
+          "endMs": 63919,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

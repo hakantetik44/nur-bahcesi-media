@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Banu parlak bir başlangıç düşündü. Kendi adının altında güzel duracak sözcükler aradı.",
       "startMs": 0,
       "endMs": 9988,
+      "sentences": [
+        {
+          "text": "Banu parlak bir başlangıç düşündü.",
+          "startMs": 0,
+          "endMs": 4200,
+          "kind": "narration"
+        },
+        {
+          "text": "Kendi adının altında güzel duracak sözcükler aradı.",
+          "startMs": 5020,
+          "endMs": 9988,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Banu",
@@ -85,6 +101,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -93,6 +116,14 @@
       "text": "Başlık çok güçlü olmalı.",
       "startMs": 10538,
       "endMs": 13431,
+      "sentences": [
+        {
+          "text": "Başlık çok güçlü olmalı.",
+          "startMs": 10538,
+          "endMs": 13431,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Başlık",
@@ -119,6 +150,14 @@
           "speaker": "banu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.62
+      },
       "emotion": null,
       "kind": "dialogue"
     }

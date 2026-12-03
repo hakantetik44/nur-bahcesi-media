@@ -1,9 +1,11 @@
 {
   "pageNumber": 32,
-  "durationMs": 72600,
+  "durationMs": 72576,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,50 @@
       "text": "Bir gece Yusuf uyuyamadı. Yorganı üstünden atıp pencereye gitti, alnını soğuk cama dayadı. Bahçe karla kaplanmıştı. Fidanın ince gövdesi beyazlığın ortasında kararan bir çizgi gibiydi. Ay, kapının üstündeki levhaya gümüş bir çizgi çekmişti.",
       "startMs": 0,
       "endMs": 29872,
+      "sentences": [
+        {
+          "text": "Bir gece Yusuf uyuyamadı.",
+          "startMs": 0,
+          "endMs": 3120,
+          "kind": "narration"
+        },
+        {
+          "text": "Yorganı üstünden atıp pencereye gitti,",
+          "startMs": 3940,
+          "endMs": 7876,
+          "kind": "narration"
+        },
+        {
+          "text": "alnını soğuk cama dayadı.",
+          "startMs": 8296,
+          "endMs": 11296,
+          "kind": "narration"
+        },
+        {
+          "text": "Bahçe karla kaplanmıştı.",
+          "startMs": 12116,
+          "endMs": 15308,
+          "kind": "narration"
+        },
+        {
+          "text": "Fidanın ince gövdesi beyazlığın ortasında kararan bir çizgi gibiydi.",
+          "startMs": 16128,
+          "endMs": 22080,
+          "kind": "narration"
+        },
+        {
+          "text": "Ay,",
+          "startMs": 22900,
+          "endMs": 24772,
+          "kind": "narration"
+        },
+        {
+          "text": "kapının üstündeki levhaya gümüş bir çizgi çekmişti.",
+          "startMs": 25192,
+          "endMs": 29872,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -211,6 +257,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -218,275 +271,369 @@
       "speaker": "yusuf",
       "text": "Sabır Bahçesi…",
       "startMs": 30422,
-      "endMs": 33279,
+      "endMs": 33235,
+      "sentences": [
+        {
+          "text": "Sabır Bahçesi…",
+          "startMs": 30422,
+          "endMs": 32975,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Sabır",
-          "startMs": 30525,
-          "endMs": 31004,
+          "startMs": 30524,
+          "endMs": 30994,
           "speaker": "yusuf"
         },
         {
           "text": "Bahçesi",
-          "startMs": 31004,
-          "endMs": 31737,
+          "startMs": 30994,
+          "endMs": 31715,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "İçinden bir düşünce geçti: Belki her insanın kalbinde böyle bir kapı vardı. Aceleyle zorlanınca gıcırdıyor, sabırla açılınca gölge veriyordu.",
-      "startMs": 33829,
-      "endMs": 50733,
+      "startMs": 33785,
+      "endMs": 50689,
+      "sentences": [
+        {
+          "text": "İçinden bir düşünce geçti:",
+          "startMs": 33785,
+          "endMs": 37049,
+          "kind": "narration"
+        },
+        {
+          "text": "Belki her insanın kalbinde böyle bir kapı vardı.",
+          "startMs": 37569,
+          "endMs": 42177,
+          "kind": "narration"
+        },
+        {
+          "text": "Aceleyle zorlanınca gıcırdıyor,",
+          "startMs": 42997,
+          "endMs": 46525,
+          "kind": "narration"
+        },
+        {
+          "text": "sabırla açılınca gölge veriyordu.",
+          "startMs": 46945,
+          "endMs": 50689,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İçinden",
-          "startMs": 33937,
-          "endMs": 34540,
+          "startMs": 33893,
+          "endMs": 34496,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 34540,
-          "endMs": 34717,
+          "startMs": 34496,
+          "endMs": 34673,
           "speaker": "narrator"
         },
         {
           "text": "düşünce",
-          "startMs": 34717,
-          "endMs": 35246,
+          "startMs": 34673,
+          "endMs": 35202,
           "speaker": "narrator"
         },
         {
           "text": "geçti",
-          "startMs": 35246,
-          "endMs": 35805,
+          "startMs": 35202,
+          "endMs": 35761,
           "speaker": "narrator"
         },
         {
           "text": "Belki",
-          "startMs": 37721,
-          "endMs": 38207,
+          "startMs": 37677,
+          "endMs": 38163,
           "speaker": "narrator"
         },
         {
           "text": "her",
-          "startMs": 38207,
-          "endMs": 38501,
+          "startMs": 38163,
+          "endMs": 38457,
           "speaker": "narrator"
         },
         {
           "text": "insanın",
-          "startMs": 38501,
-          "endMs": 39015,
+          "startMs": 38457,
+          "endMs": 38971,
           "speaker": "narrator"
         },
         {
           "text": "kalbinde",
-          "startMs": 39015,
-          "endMs": 39692,
+          "startMs": 38971,
+          "endMs": 39648,
           "speaker": "narrator"
         },
         {
           "text": "böyle",
-          "startMs": 39692,
-          "endMs": 40060,
+          "startMs": 39648,
+          "endMs": 40016,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 40060,
-          "endMs": 40148,
+          "startMs": 40016,
+          "endMs": 40104,
           "speaker": "narrator"
         },
         {
           "text": "kapı",
-          "startMs": 40148,
-          "endMs": 40427,
+          "startMs": 40104,
+          "endMs": 40383,
           "speaker": "narrator"
         },
         {
           "text": "vardı",
-          "startMs": 40427,
-          "endMs": 40942,
+          "startMs": 40383,
+          "endMs": 40898,
           "speaker": "narrator"
         },
         {
           "text": "Aceleyle",
-          "startMs": 43149,
-          "endMs": 43796,
+          "startMs": 43105,
+          "endMs": 43752,
           "speaker": "narrator"
         },
         {
           "text": "zorlanınca",
-          "startMs": 43796,
-          "endMs": 44502,
+          "startMs": 43752,
+          "endMs": 44458,
           "speaker": "narrator"
         },
         {
           "text": "gıcırdıyor",
-          "startMs": 44502,
-          "endMs": 45311,
+          "startMs": 44458,
+          "endMs": 45267,
           "speaker": "narrator"
         },
         {
           "text": "sabırla",
-          "startMs": 47097,
-          "endMs": 47641,
+          "startMs": 47053,
+          "endMs": 47597,
           "speaker": "narrator"
         },
         {
           "text": "açılınca",
-          "startMs": 47656,
-          "endMs": 48288,
+          "startMs": 47612,
+          "endMs": 48244,
           "speaker": "narrator"
         },
         {
           "text": "gölge",
-          "startMs": 48289,
-          "endMs": 48730,
+          "startMs": 48245,
+          "endMs": 48686,
           "speaker": "narrator"
         },
         {
           "text": "veriyordu",
-          "startMs": 48730,
-          "endMs": 49509,
+          "startMs": 48686,
+          "endMs": 49465,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Yatmadan önce defterine bir soru yazdı: \"Yarın ne ekeceğim? Tohum mu, niyet mi?\" Kalemi bırakıp gülümsedi. Cevabı biliyordu: ikisini de.",
-      "startMs": 50973,
-      "endMs": 72549,
+      "startMs": 50929,
+      "endMs": 72505,
+      "sentences": [
+        {
+          "text": "Yatmadan önce defterine bir soru yazdı:",
+          "startMs": 50929,
+          "endMs": 55009,
+          "kind": "narration"
+        },
+        {
+          "text": "\"Yarın ne ekeceğim?",
+          "startMs": 55529,
+          "endMs": 58097,
+          "kind": "narration"
+        },
+        {
+          "text": "Tohum mu,",
+          "startMs": 58937,
+          "endMs": 61025,
+          "kind": "narration"
+        },
+        {
+          "text": "niyet mi?\" Kalemi bırakıp gülümsedi.",
+          "startMs": 61445,
+          "endMs": 66317,
+          "kind": "narration"
+        },
+        {
+          "text": "Cevabı biliyordu:",
+          "startMs": 67137,
+          "endMs": 69825,
+          "kind": "narration"
+        },
+        {
+          "text": "ikisini de.",
+          "startMs": 70345,
+          "endMs": 72505,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yatmadan",
-          "startMs": 51081,
-          "endMs": 51728,
+          "startMs": 51037,
+          "endMs": 51684,
           "speaker": "narrator"
         },
         {
           "text": "önce",
-          "startMs": 51743,
-          "endMs": 52037,
+          "startMs": 51699,
+          "endMs": 51993,
           "speaker": "narrator"
         },
         {
           "text": "defterine",
-          "startMs": 52037,
-          "endMs": 52684,
+          "startMs": 51993,
+          "endMs": 52640,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 52684,
-          "endMs": 52875,
+          "startMs": 52640,
+          "endMs": 52831,
           "speaker": "narrator"
         },
         {
           "text": "soru",
-          "startMs": 52875,
-          "endMs": 53170,
+          "startMs": 52831,
+          "endMs": 53126,
           "speaker": "narrator"
         },
         {
           "text": "yazdı",
-          "startMs": 53170,
-          "endMs": 53758,
+          "startMs": 53126,
+          "endMs": 53714,
           "speaker": "narrator"
         },
         {
           "text": "Yarın",
-          "startMs": 55681,
-          "endMs": 56064,
+          "startMs": 55637,
+          "endMs": 56020,
           "speaker": "narrator"
         },
         {
           "text": "ne",
-          "startMs": 56064,
-          "endMs": 56255,
+          "startMs": 56020,
+          "endMs": 56211,
           "speaker": "narrator"
         },
         {
           "text": "ekeceğim",
-          "startMs": 56255,
-          "endMs": 56917,
+          "startMs": 56211,
+          "endMs": 56873,
           "speaker": "narrator"
         },
         {
           "text": "Tohum",
-          "startMs": 59089,
-          "endMs": 59516,
+          "startMs": 59045,
+          "endMs": 59472,
           "speaker": "narrator"
         },
         {
           "text": "mu",
-          "startMs": 59560,
-          "endMs": 59825,
+          "startMs": 59516,
+          "endMs": 59781,
           "speaker": "narrator"
         },
         {
           "text": "niyet",
-          "startMs": 61597,
-          "endMs": 61980,
+          "startMs": 61553,
+          "endMs": 61936,
           "speaker": "narrator"
         },
         {
           "text": "mi",
-          "startMs": 61994,
-          "endMs": 62230,
+          "startMs": 61950,
+          "endMs": 62186,
           "speaker": "narrator"
         },
         {
           "text": "Kalemi",
-          "startMs": 63459,
-          "endMs": 63886,
+          "startMs": 63415,
+          "endMs": 63842,
           "speaker": "narrator"
         },
         {
           "text": "bırakıp",
-          "startMs": 63886,
-          "endMs": 64341,
+          "startMs": 63842,
+          "endMs": 64297,
           "speaker": "narrator"
         },
         {
           "text": "gülümsedi",
-          "startMs": 64356,
-          "endMs": 65121,
+          "startMs": 64312,
+          "endMs": 65077,
           "speaker": "narrator"
         },
         {
           "text": "Cevabı",
-          "startMs": 67289,
-          "endMs": 67878,
+          "startMs": 67245,
+          "endMs": 67834,
           "speaker": "narrator"
         },
         {
           "text": "biliyordu",
-          "startMs": 67878,
-          "endMs": 68613,
+          "startMs": 67834,
+          "endMs": 68569,
           "speaker": "narrator"
         },
         {
           "text": "ikisini",
-          "startMs": 70497,
-          "endMs": 71041,
+          "startMs": 70453,
+          "endMs": 70997,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 71041,
-          "endMs": 71291,
+          "startMs": 70997,
+          "endMs": 71247,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "happy",
       "kind": "tag"
     }

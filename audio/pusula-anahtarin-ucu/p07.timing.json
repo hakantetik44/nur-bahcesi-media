@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Top ıslak zeminde hızlı gitti. Rüzgâr peşinden koşarken ceketinin yanını tuttu.",
       "startMs": 0,
       "endMs": 8956,
+      "sentences": [
+        {
+          "text": "Top ıslak zeminde hızlı gitti.",
+          "startMs": 0,
+          "endMs": 3408,
+          "kind": "narration"
+        },
+        {
+          "text": "Rüzgâr peşinden koşarken ceketinin yanını tuttu.",
+          "startMs": 4228,
+          "endMs": 8956,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Top",
@@ -79,6 +95,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -87,6 +110,14 @@
       "text": "Anahtarın sesi bu kez duyulmadı.",
       "startMs": 9196,
       "endMs": 12796,
+      "sentences": [
+        {
+          "text": "Anahtarın sesi bu kez duyulmadı.",
+          "startMs": 9196,
+          "endMs": 12796,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Anahtarın",
@@ -119,6 +150,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

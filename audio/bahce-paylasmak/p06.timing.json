@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,50 @@
       "text": "Ahu ayağa kalkmış, külahı iki eliyle tutmuş, bahçe yoluna bir adım atmış. Kürek sesi yakından gelmiş, toprak kokusu rüzgârla eşiğe kadar ulaşmış. Ahu Akın’u çağırmaya hazırlanmış, bahçeye doğru bir adım daha atmış.",
       "startMs": 0,
       "endMs": 29720,
+      "sentences": [
+        {
+          "text": "Ahu ayağa kalkmış,",
+          "startMs": 0,
+          "endMs": 2976,
+          "kind": "narration"
+        },
+        {
+          "text": "külahı iki eliyle tutmuş,",
+          "startMs": 3396,
+          "endMs": 6924,
+          "kind": "narration"
+        },
+        {
+          "text": "bahçe yoluna bir adım atmış.",
+          "startMs": 7344,
+          "endMs": 10872,
+          "kind": "narration"
+        },
+        {
+          "text": "Kürek sesi yakından gelmiş,",
+          "startMs": 11692,
+          "endMs": 15268,
+          "kind": "narration"
+        },
+        {
+          "text": "toprak kokusu rüzgârla eşiğe kadar ulaşmış.",
+          "startMs": 15688,
+          "endMs": 20488,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu Akın’u çağırmaya hazırlanmış,",
+          "startMs": 21308,
+          "endMs": 25292,
+          "kind": "narration"
+        },
+        {
+          "text": "bahçeye doğru bir adım daha atmış.",
+          "startMs": 25712,
+          "endMs": 29720,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ahu",
@@ -205,6 +251,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -213,6 +266,14 @@
       "text": "Şimdi götürürüm.",
       "startMs": 30270,
       "endMs": 32663,
+      "sentences": [
+        {
+          "text": "Şimdi götürürüm.",
+          "startMs": 30270,
+          "endMs": 32663,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Şimdi",
@@ -227,6 +288,14 @@
           "speaker": "ahu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.3
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -235,6 +304,50 @@
       "text": "Sonra eşiğin taşına geri oturmuş, eteğini altının altına çekmiş. Cebindeki leblebiler oturuşta birbirine değmiş, kumaşın altı hışırdamış. Ahu elini cebinin üstüne koymuş, külahı dizinde tutmuş, bakışı külahın ağzında kalmış.",
       "startMs": 33213,
       "endMs": 63509,
+      "sentences": [
+        {
+          "text": "Sonra eşiğin taşına geri oturmuş,",
+          "startMs": 33213,
+          "endMs": 37269,
+          "kind": "narration"
+        },
+        {
+          "text": "eteğini altının altına çekmiş.",
+          "startMs": 37689,
+          "endMs": 41385,
+          "kind": "narration"
+        },
+        {
+          "text": "Cebindeki leblebiler oturuşta birbirine değmiş,",
+          "startMs": 42205,
+          "endMs": 46909,
+          "kind": "narration"
+        },
+        {
+          "text": "kumaşın altı hışırdamış.",
+          "startMs": 47329,
+          "endMs": 50617,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu elini cebinin üstüne koymuş,",
+          "startMs": 51437,
+          "endMs": 55445,
+          "kind": "narration"
+        },
+        {
+          "text": "külahı dizinde tutmuş,",
+          "startMs": 55865,
+          "endMs": 59225,
+          "kind": "narration"
+        },
+        {
+          "text": "bakışı külahın ağzında kalmış.",
+          "startMs": 59645,
+          "endMs": 63509,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Sonra",
@@ -411,6 +524,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

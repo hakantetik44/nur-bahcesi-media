@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "O gece Elif'in annesi de odaya girmiş, kapının yanındaki pufa oturmuş. Elif, ninesinden öğrendiği sığınma sûrelerini annesine okumak istiyormuş.",
       "startMs": 0,
       "endMs": 17860,
+      "sentences": [
+        {
+          "text": "O gece Elif'in annesi de odaya girmiş,",
+          "startMs": 0,
+          "endMs": 4464,
+          "kind": "narration"
+        },
+        {
+          "text": "kapının yanındaki pufa oturmuş.",
+          "startMs": 4884,
+          "endMs": 8508,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif,",
+          "startMs": 9328,
+          "endMs": 11368,
+          "kind": "narration"
+        },
+        {
+          "text": "ninesinden öğrendiği sığınma sûrelerini annesine okumak istiyormuş.",
+          "startMs": 11788,
+          "endMs": 17860,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "O",
@@ -127,6 +155,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -135,6 +170,38 @@
       "text": "Önce Felak'ı, sonra Nâs'ı okumuş, en sonunda yatma duasını eklemiş. Biraz takılmış, ama ninesi fısıldayınca devam etmiş.",
       "startMs": 18100,
       "endMs": 37292,
+      "sentences": [
+        {
+          "text": "Önce Felak'ı,",
+          "startMs": 18100,
+          "endMs": 20668,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra Nâs'ı okumuş,",
+          "startMs": 21088,
+          "endMs": 24376,
+          "kind": "narration"
+        },
+        {
+          "text": "en sonunda yatma duasını eklemiş.",
+          "startMs": 24796,
+          "endMs": 28828,
+          "kind": "narration"
+        },
+        {
+          "text": "Biraz takılmış,",
+          "startMs": 29648,
+          "endMs": 32600,
+          "kind": "narration"
+        },
+        {
+          "text": "ama ninesi fısıldayınca devam etmiş.",
+          "startMs": 33020,
+          "endMs": 37292,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Önce",
@@ -239,6 +306,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -247,6 +321,26 @@
       "text": "Kul eûzü bi-rabbi’l-felak. Kul eûzü bi-rabbi’n-nâs. Bismike Allahümme emûtü ve ahyâ.",
       "startMs": 37842,
       "endMs": 49404,
+      "sentences": [
+        {
+          "text": "Kul eûzü bi-rabbi’l-felak.",
+          "startMs": 37842,
+          "endMs": 40909,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Kul eûzü bi-rabbi’n-nâs.",
+          "startMs": 41729,
+          "endMs": 44726,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bismike Allahümme emûtü ve ahyâ.",
+          "startMs": 45546,
+          "endMs": 49404,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kul",
@@ -315,6 +409,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -323,6 +425,32 @@
       "text": "Aferin, kuzum. Ben buradayım. Allah da seninle.",
       "startMs": 49954,
       "endMs": 60954,
+      "sentences": [
+        {
+          "text": "Aferin,",
+          "startMs": 49954,
+          "endMs": 51898,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 52318,
+          "endMs": 54190,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ben buradayım.",
+          "startMs": 55010,
+          "endMs": 57338,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Allah da seninle.",
+          "startMs": 58158,
+          "endMs": 60894,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Aferin",
@@ -367,6 +495,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -375,6 +510,14 @@
       "text": "Lamba sönse de dua sönmez.",
       "startMs": 61504,
       "endMs": 65476,
+      "sentences": [
+        {
+          "text": "Lamba sönse de dua sönmez.",
+          "startMs": 61504,
+          "endMs": 65416,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Lamba",
@@ -407,6 +550,13 @@
           "speaker": "nine"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "elder_female",
+      "voiceSettings": {
+        "rate": "-16%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -415,6 +565,26 @@
       "text": "Annesinin gözleri gururla parlamış. Elif o an kendini çok büyük, çok cesur hissetmiş.",
       "startMs": 66026,
       "endMs": 77994,
+      "sentences": [
+        {
+          "text": "Annesinin gözleri gururla parlamış.",
+          "startMs": 66026,
+          "endMs": 70130,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif o an kendini çok büyük,",
+          "startMs": 70950,
+          "endMs": 74622,
+          "kind": "narration"
+        },
+        {
+          "text": "çok cesur hissetmiş.",
+          "startMs": 75042,
+          "endMs": 77994,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Annesinin",
@@ -495,6 +665,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -503,6 +680,14 @@
       "text": "Bismike Allahümme emûtü ve ahyâ.",
       "startMs": 79194,
       "endMs": 83514,
+      "sentences": [
+        {
+          "text": "Bismike Allahümme emûtü ve ahyâ.",
+          "startMs": 79194,
+          "endMs": 83514,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bismike",
@@ -535,6 +720,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
@@ -543,6 +735,26 @@
       "text": "Allah’ım, Senin adınla uyur, Senin adınla uyanırım.",
       "startMs": 84714,
       "endMs": 94326,
+      "sentences": [
+        {
+          "text": "Allah’ım,",
+          "startMs": 84714,
+          "endMs": 87186,
+          "kind": "narration"
+        },
+        {
+          "text": "Senin adınla uyur,",
+          "startMs": 87666,
+          "endMs": 90690,
+          "kind": "narration"
+        },
+        {
+          "text": "Senin adınla uyanırım.",
+          "startMs": 91110,
+          "endMs": 94326,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Allah’ım",
@@ -587,6 +799,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

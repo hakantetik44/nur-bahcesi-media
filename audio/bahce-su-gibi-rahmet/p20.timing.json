@@ -1,9 +1,11 @@
 {
   "pageNumber": 20,
-  "durationMs": 42648,
+  "durationMs": 42672,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Nehir temiz bir sürahi daha doldurmuş, bu kez ölçerek. Mutfağın eşiğinde durup bakmış.",
       "startMs": 0,
       "endMs": 12376,
+      "sentences": [
+        {
+          "text": "Nehir temiz bir sürahi daha doldurmuş,",
+          "startMs": 0,
+          "endMs": 4512,
+          "kind": "narration"
+        },
+        {
+          "text": "bu kez ölçerek.",
+          "startMs": 4932,
+          "endMs": 7716,
+          "kind": "narration"
+        },
+        {
+          "text": "Mutfağın eşiğinde durup bakmış.",
+          "startMs": 8536,
+          "endMs": 12376,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nehir",
@@ -91,6 +113,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -98,155 +127,237 @@
       "speaker": "nehir",
       "text": "Anne, bir sürahi daha. Taşmadı.",
       "startMs": 12926,
-      "endMs": 20525,
+      "endMs": 20548,
+      "sentences": [
+        {
+          "text": "Anne,",
+          "startMs": 12926,
+          "endMs": 14779,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bir sürahi daha.",
+          "startMs": 15199,
+          "endMs": 17766,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Taşmadı.",
+          "startMs": 18586,
+          "endMs": 20548,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Anne",
-          "startMs": 13032,
-          "endMs": 13463,
+          "startMs": 13033,
+          "endMs": 13469,
           "speaker": "nehir"
         },
         {
           "text": "bir",
-          "startMs": 15280,
-          "endMs": 15535,
+          "startMs": 15303,
+          "endMs": 15558,
           "speaker": "nehir"
         },
         {
           "text": "sürahi",
-          "startMs": 15535,
-          "endMs": 16131,
+          "startMs": 15558,
+          "endMs": 16154,
           "speaker": "nehir"
         },
         {
           "text": "daha",
-          "startMs": 16131,
-          "endMs": 16556,
+          "startMs": 16154,
+          "endMs": 16579,
           "speaker": "nehir"
         },
         {
           "text": "Taşmadı",
-          "startMs": 18666,
-          "endMs": 19323,
+          "startMs": 18689,
+          "endMs": 19346,
           "speaker": "nehir"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.18
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "anne",
       "text": "Aferin, kuzum. Buraya koy.",
-      "startMs": 21075,
-      "endMs": 28315,
+      "startMs": 21098,
+      "endMs": 28338,
+      "sentences": [
+        {
+          "text": "Aferin,",
+          "startMs": 21098,
+          "endMs": 23042,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 23462,
+          "endMs": 25334,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Buraya koy.",
+          "startMs": 26154,
+          "endMs": 28338,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Aferin",
-          "startMs": 21183,
-          "endMs": 21816,
+          "startMs": 21206,
+          "endMs": 21839,
           "speaker": "anne"
         },
         {
           "text": "kuzum",
-          "startMs": 23547,
-          "endMs": 24047,
+          "startMs": 23570,
+          "endMs": 24070,
           "speaker": "anne"
         },
         {
           "text": "Buraya",
-          "startMs": 26239,
-          "endMs": 26695,
+          "startMs": 26262,
+          "endMs": 26718,
           "speaker": "anne"
         },
         {
           "text": "koy",
-          "startMs": 26725,
-          "endMs": 27107,
+          "startMs": 26748,
+          "endMs": 27130,
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Nehir’in annesi gülümsemiş. Nehir’in ıslak çorapları ayakkabısının içinde hâlâ üşüyormuş, o gülümsemiş.",
-      "startMs": 28865,
-      "endMs": 42585,
+      "startMs": 28888,
+      "endMs": 42608,
+      "sentences": [
+        {
+          "text": "Nehir’in annesi gülümsemiş.",
+          "startMs": 28888,
+          "endMs": 32488,
+          "kind": "narration"
+        },
+        {
+          "text": "Nehir’in ıslak çorapları ayakkabısının içinde hâlâ üşüyormuş,",
+          "startMs": 33308,
+          "endMs": 39476,
+          "kind": "narration"
+        },
+        {
+          "text": "o gülümsemiş.",
+          "startMs": 39896,
+          "endMs": 42608,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nehir’in",
-          "startMs": 28973,
-          "endMs": 29753,
+          "startMs": 28996,
+          "endMs": 29776,
           "speaker": "narrator"
         },
         {
           "text": "annesi",
-          "startMs": 29753,
-          "endMs": 30253,
+          "startMs": 29776,
+          "endMs": 30276,
           "speaker": "narrator"
         },
         {
           "text": "gülümsemiş",
-          "startMs": 30253,
-          "endMs": 31106,
+          "startMs": 30276,
+          "endMs": 31129,
           "speaker": "narrator"
         },
         {
           "text": "Nehir’in",
-          "startMs": 33393,
-          "endMs": 34305,
+          "startMs": 33416,
+          "endMs": 34328,
           "speaker": "narrator"
         },
         {
           "text": "ıslak",
-          "startMs": 34320,
-          "endMs": 34761,
+          "startMs": 34343,
+          "endMs": 34784,
           "speaker": "narrator"
         },
         {
           "text": "çorapları",
-          "startMs": 34761,
-          "endMs": 35408,
+          "startMs": 34784,
+          "endMs": 35431,
           "speaker": "narrator"
         },
         {
           "text": "ayakkabısının",
-          "startMs": 35408,
-          "endMs": 36349,
+          "startMs": 35431,
+          "endMs": 36372,
           "speaker": "narrator"
         },
         {
           "text": "içinde",
-          "startMs": 36349,
-          "endMs": 36746,
+          "startMs": 36372,
+          "endMs": 36769,
           "speaker": "narrator"
         },
         {
           "text": "hâlâ",
-          "startMs": 36746,
-          "endMs": 37217,
+          "startMs": 36769,
+          "endMs": 37240,
           "speaker": "narrator"
         },
         {
           "text": "üşüyormuş",
-          "startMs": 37217,
-          "endMs": 37923,
+          "startMs": 37240,
+          "endMs": 37946,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 39981,
-          "endMs": 40128,
+          "startMs": 40004,
+          "endMs": 40151,
           "speaker": "narrator"
         },
         {
           "text": "gülümsemiş",
-          "startMs": 40378,
-          "endMs": 41275,
+          "startMs": 40401,
+          "endMs": 41298,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

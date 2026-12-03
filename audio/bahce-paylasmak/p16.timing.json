@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,62 @@
       "text": "Ahu cebini açmış, avucuna bakmış. Leblebiler ezilmiş, birkaçı çatlamış. Kumaşın havı üstlerine yapışmış, tuzları eteğin içine dağılmış. Avuçta toz ve kırıntı kalmış, eziklerin kokusu artık taze kavrulmuş gibi değilmiş. Akın’a verecek bir tane bile temiz değilmiş.",
       "startMs": 0,
       "endMs": 38128,
+      "sentences": [
+        {
+          "text": "Ahu cebini açmış,",
+          "startMs": 0,
+          "endMs": 2976,
+          "kind": "narration"
+        },
+        {
+          "text": "avucuna bakmış.",
+          "startMs": 3396,
+          "endMs": 6156,
+          "kind": "narration"
+        },
+        {
+          "text": "Leblebiler ezilmiş,",
+          "startMs": 6976,
+          "endMs": 10096,
+          "kind": "narration"
+        },
+        {
+          "text": "birkaçı çatlamış.",
+          "startMs": 10516,
+          "endMs": 13516,
+          "kind": "narration"
+        },
+        {
+          "text": "Kumaşın havı üstlerine yapışmış,",
+          "startMs": 14336,
+          "endMs": 18128,
+          "kind": "narration"
+        },
+        {
+          "text": "tuzları eteğin içine dağılmış.",
+          "startMs": 18548,
+          "endMs": 22172,
+          "kind": "narration"
+        },
+        {
+          "text": "Avuçta toz ve kırıntı kalmış,",
+          "startMs": 22992,
+          "endMs": 26808,
+          "kind": "narration"
+        },
+        {
+          "text": "eziklerin kokusu artık taze kavrulmuş gibi değilmiş.",
+          "startMs": 27228,
+          "endMs": 32676,
+          "kind": "narration"
+        },
+        {
+          "text": "Akın’a verecek bir tane bile temiz değilmiş.",
+          "startMs": 33496,
+          "endMs": 38128,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ahu",
@@ -229,6 +287,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -237,6 +302,14 @@
       "text": "Hepsi ezilmiş.",
       "startMs": 38678,
       "endMs": 41092,
+      "sentences": [
+        {
+          "text": "Hepsi ezilmiş.",
+          "startMs": 38678,
+          "endMs": 41092,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Hepsi",
@@ -251,6 +324,14 @@
           "speaker": "ahu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.3
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -259,6 +340,56 @@
       "text": "Ahu avucunu kapatmış, ezikleri cebine geri koymuş, kumaş bir kez daha hışırdamış. Eşikteki boş külah yan yatmış, rüzgâr kâğıdın ağzını hafifçe oynatmış. Ağzında tuz varmış, ama sevinci gitmiş, avucunu eteğine silmiş.",
       "startMs": 41642,
       "endMs": 73894,
+      "sentences": [
+        {
+          "text": "Ahu avucunu kapatmış,",
+          "startMs": 41642,
+          "endMs": 44930,
+          "kind": "narration"
+        },
+        {
+          "text": "ezikleri cebine geri koymuş,",
+          "startMs": 45350,
+          "endMs": 49070,
+          "kind": "narration"
+        },
+        {
+          "text": "kumaş bir kez daha hışırdamış.",
+          "startMs": 49490,
+          "endMs": 53162,
+          "kind": "narration"
+        },
+        {
+          "text": "Eşikteki boş külah yan yatmış,",
+          "startMs": 53982,
+          "endMs": 57870,
+          "kind": "narration"
+        },
+        {
+          "text": "rüzgâr kâğıdın ağzını hafifçe oynatmış.",
+          "startMs": 58290,
+          "endMs": 62826,
+          "kind": "narration"
+        },
+        {
+          "text": "Ağzında tuz varmış,",
+          "startMs": 63646,
+          "endMs": 66766,
+          "kind": "narration"
+        },
+        {
+          "text": "ama sevinci gitmiş,",
+          "startMs": 67186,
+          "endMs": 70114,
+          "kind": "narration"
+        },
+        {
+          "text": "avucunu eteğine silmiş.",
+          "startMs": 70534,
+          "endMs": 73894,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ahu",
@@ -447,6 +578,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

@@ -1,9 +1,11 @@
 {
   "pageNumber": 9,
-  "durationMs": 61008,
+  "durationMs": 60912,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Yağmur dinince Yusuf tohumu ekti. Babası çukurun ne çok derin ne çok sığ olması gerektiğini gösterdi.",
       "startMs": 0,
       "endMs": 10252,
+      "sentences": [
+        {
+          "text": "Yağmur dinince Yusuf tohumu ekti.",
+          "startMs": 0,
+          "endMs": 3744,
+          "kind": "narration"
+        },
+        {
+          "text": "Babası çukurun ne çok derin ne çok sığ olması gerektiğini gösterdi.",
+          "startMs": 4564,
+          "endMs": 10252,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yağmur",
@@ -109,6 +125,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -117,6 +140,20 @@
       "text": "Tohum da nefes almak ister, oğlum.",
       "startMs": 10802,
       "endMs": 16670,
+      "sentences": [
+        {
+          "text": "Tohum da nefes almak ister,",
+          "startMs": 10802,
+          "endMs": 14282,
+          "kind": "dialogue"
+        },
+        {
+          "text": "oğlum.",
+          "startMs": 14702,
+          "endMs": 16670,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Tohum",
@@ -155,6 +192,13 @@
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -163,6 +207,38 @@
       "text": "Yusuf tohumu avucundan toprağa bıraktı. Üstünü parmaklarıyla yumuşakça örttü, bastırmadı. Elif yanına küçük bir taş koydu, taşın üstüne kalemle bir yaprak çizdi.",
       "startMs": 17220,
       "endMs": 37292,
+      "sentences": [
+        {
+          "text": "Yusuf tohumu avucundan toprağa bıraktı.",
+          "startMs": 17220,
+          "endMs": 21180,
+          "kind": "narration"
+        },
+        {
+          "text": "Üstünü parmaklarıyla yumuşakça örttü,",
+          "startMs": 22000,
+          "endMs": 25984,
+          "kind": "narration"
+        },
+        {
+          "text": "bastırmadı.",
+          "startMs": 26404,
+          "endMs": 28660,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif yanına küçük bir taş koydu,",
+          "startMs": 29480,
+          "endMs": 32960,
+          "kind": "narration"
+        },
+        {
+          "text": "taşın üstüne kalemle bir yaprak çizdi.",
+          "startMs": 33380,
+          "endMs": 37292,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
@@ -297,6 +373,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -305,6 +388,14 @@
       "text": "Burası Sabır Noktası.",
       "startMs": 37842,
       "endMs": 40655,
+      "sentences": [
+        {
+          "text": "Burası Sabır Noktası.",
+          "startMs": 37842,
+          "endMs": 40595,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Burası",
@@ -325,6 +416,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -333,6 +432,26 @@
       "text": "Yusuf sulama kabını yavaşça eğdi. Su şırıl şırıl aktı. İçinden fısıldadı.",
       "startMs": 41205,
       "endMs": 53393,
+      "sentences": [
+        {
+          "text": "Yusuf sulama kabını yavaşça eğdi.",
+          "startMs": 41205,
+          "endMs": 45093,
+          "kind": "narration"
+        },
+        {
+          "text": "Su şırıl şırıl aktı.",
+          "startMs": 46133,
+          "endMs": 49229,
+          "kind": "narration"
+        },
+        {
+          "text": "İçinden fısıldadı.",
+          "startMs": 50269,
+          "endMs": 53173,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
@@ -401,6 +520,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "whisper",
       "kind": null
     },
@@ -408,51 +534,73 @@
       "speaker": "yusuf",
       "text": "Allah'ın izniyle büyü. Ben her gün geleceğim.",
       "startMs": 53943,
-      "endMs": 60957,
+      "endMs": 60863,
+      "sentences": [
+        {
+          "text": "Allah'ın izniyle büyü.",
+          "startMs": 53943,
+          "endMs": 56831,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ben her gün geleceğim.",
+          "startMs": 57711,
+          "endMs": 60863,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Allah'ın",
-          "startMs": 54047,
-          "endMs": 54727,
+          "startMs": 54045,
+          "endMs": 54714,
           "speaker": "yusuf"
         },
         {
           "text": "izniyle",
-          "startMs": 54727,
-          "endMs": 55251,
+          "startMs": 54714,
+          "endMs": 55230,
           "speaker": "yusuf"
         },
         {
           "text": "büyü",
-          "startMs": 55251,
-          "endMs": 55577,
+          "startMs": 55230,
+          "endMs": 55551,
           "speaker": "yusuf"
         },
         {
           "text": "Ben",
-          "startMs": 57862,
-          "endMs": 58203,
+          "startMs": 57814,
+          "endMs": 58150,
           "speaker": "yusuf"
         },
         {
           "text": "her",
-          "startMs": 58474,
-          "endMs": 58758,
+          "startMs": 58416,
+          "endMs": 58696,
           "speaker": "yusuf"
         },
         {
           "text": "gün",
-          "startMs": 58758,
-          "endMs": 58928,
+          "startMs": 58696,
+          "endMs": 58863,
           "speaker": "yusuf"
         },
         {
           "text": "geleceğim",
-          "startMs": 58970,
-          "endMs": 59667,
+          "startMs": 58905,
+          "endMs": 59592,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

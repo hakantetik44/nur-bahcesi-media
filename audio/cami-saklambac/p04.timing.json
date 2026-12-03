@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,14 @@
       "text": "Oyuna başlamadan önce dedesi ayağa kalkmış.",
       "startMs": 0,
       "endMs": 4584,
+      "sentences": [
+        {
+          "text": "Oyuna başlamadan önce dedesi ayağa kalkmış.",
+          "startMs": 0,
+          "endMs": 4584,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Oyuna",
@@ -49,6 +59,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -57,6 +74,14 @@
       "text": "Önce ev sahibine bir selam verelim,.",
       "startMs": 5134,
       "endMs": 9478,
+      "sentences": [
+        {
+          "text": "Önce ev sahibine bir selam verelim,.",
+          "startMs": 5134,
+          "endMs": 9478,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Önce",
@@ -95,6 +120,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -103,6 +135,20 @@
       "text": "Demiş, caminin kapısını göstermiş.",
       "startMs": 10028,
       "endMs": 16184,
+      "sentences": [
+        {
+          "text": "Demiş,",
+          "startMs": 10028,
+          "endMs": 12068,
+          "kind": "narration"
+        },
+        {
+          "text": "caminin kapısını göstermiş.",
+          "startMs": 12488,
+          "endMs": 16184,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Demiş",
@@ -129,6 +175,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -137,6 +190,38 @@
       "text": "Kapının önünde ayakkabılar sıra sıra diziliymiş. Elif ayakkabılarını çıkarıp topuklarını birleştirmiş, tam dedesininkilerin yanına koymuş. Ömer'in ayakkabısının teki devrilmiş, Ayşe kıkırdayarak düzeltmiş.",
       "startMs": 16424,
       "endMs": 40456,
+      "sentences": [
+        {
+          "text": "Kapının önünde ayakkabılar sıra sıra diziliymiş.",
+          "startMs": 16424,
+          "endMs": 21200,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif ayakkabılarını çıkarıp topuklarını birleştirmiş,",
+          "startMs": 22020,
+          "endMs": 27132,
+          "kind": "narration"
+        },
+        {
+          "text": "tam dedesininkilerin yanına koymuş.",
+          "startMs": 27552,
+          "endMs": 31368,
+          "kind": "narration"
+        },
+        {
+          "text": "Ömer'in ayakkabısının teki devrilmiş,",
+          "startMs": 32188,
+          "endMs": 36412,
+          "kind": "narration"
+        },
+        {
+          "text": "Ayşe kıkırdayarak düzeltmiş.",
+          "startMs": 36832,
+          "endMs": 40456,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kapının",
@@ -271,6 +356,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -279,6 +371,38 @@
       "text": "İçeriden serin bir hava yüzlerine dokunmuş. Elif eşikte durmuş. Ayağını içeri atmaya bir türlü cesaret edememiş. Burası öyle büyük, öyle sessizmiş ki!",
       "startMs": 40696,
       "endMs": 62248,
+      "sentences": [
+        {
+          "text": "İçeriden serin bir hava yüzlerine dokunmuş.",
+          "startMs": 40696,
+          "endMs": 45280,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif eşikte durmuş.",
+          "startMs": 46100,
+          "endMs": 49196,
+          "kind": "narration"
+        },
+        {
+          "text": "Ayağını içeri atmaya bir türlü cesaret edememiş.",
+          "startMs": 50016,
+          "endMs": 55056,
+          "kind": "narration"
+        },
+        {
+          "text": "Burası öyle büyük,",
+          "startMs": 55876,
+          "endMs": 58804,
+          "kind": "narration"
+        },
+        {
+          "text": "öyle sessizmiş ki!",
+          "startMs": 59224,
+          "endMs": 62248,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İçeriden",
@@ -413,6 +537,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

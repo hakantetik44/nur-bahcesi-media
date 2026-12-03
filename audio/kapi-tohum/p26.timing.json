@@ -1,9 +1,11 @@
 {
   "pageNumber": 26,
-  "durationMs": 64848,
+  "durationMs": 64704,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Ertesi gün Kerem koşarak geldi. Yanakları kıpkırmızıydı: \"Yarışmayı kazandım! Fasulyem birinci oldu!",
       "startMs": 0,
       "endMs": 14468,
+      "sentences": [
+        {
+          "text": "Ertesi gün Kerem koşarak geldi.",
+          "startMs": 0,
+          "endMs": 3744,
+          "kind": "narration"
+        },
+        {
+          "text": "Yanakları kıpkırmızıydı:",
+          "startMs": 4564,
+          "endMs": 7468,
+          "kind": "narration"
+        },
+        {
+          "text": "\"Yarışmayı kazandım!",
+          "startMs": 7988,
+          "endMs": 10676,
+          "kind": "narration"
+        },
+        {
+          "text": "Fasulyem birinci oldu!",
+          "startMs": 11396,
+          "endMs": 14468,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ertesi",
@@ -85,6 +113,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -93,6 +128,26 @@
       "text": "Yusuf'un içinde küçük bir kıskançlık kıpırdadı. Ama onu bir nefesle yatıştırıp Kerem'i tebrik etti. Sonra onu bahçeye götürdü.",
       "startMs": 14708,
       "endMs": 28516,
+      "sentences": [
+        {
+          "text": "Yusuf'un içinde küçük bir kıskançlık kıpırdadı.",
+          "startMs": 14708,
+          "endMs": 19004,
+          "kind": "narration"
+        },
+        {
+          "text": "Ama onu bir nefesle yatıştırıp Kerem'i tebrik etti.",
+          "startMs": 19824,
+          "endMs": 24384,
+          "kind": "narration"
+        },
+        {
+          "text": "Sonra onu bahçeye götürdü.",
+          "startMs": 25204,
+          "endMs": 28516,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf'un",
@@ -203,6 +258,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -210,235 +272,349 @@
       "speaker": "yusuf",
       "text": "Bak, bizimki. Kısa ama kökü derin sanıyorum.",
       "startMs": 29066,
-      "endMs": 37615,
+      "endMs": 37476,
+      "sentences": [
+        {
+          "text": "Bak,",
+          "startMs": 29066,
+          "endMs": 30844,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bizimki.",
+          "startMs": 31264,
+          "endMs": 33265,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Kısa ama kökü derin sanıyorum.",
+          "startMs": 34085,
+          "endMs": 37476,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bak",
-          "startMs": 29172,
-          "endMs": 29589,
+          "startMs": 29169,
+          "endMs": 29574,
           "speaker": "yusuf"
         },
         {
           "text": "bizimki",
-          "startMs": 31417,
-          "endMs": 32254,
+          "startMs": 31364,
+          "endMs": 32182,
           "speaker": "yusuf"
         },
         {
           "text": "Kısa",
-          "startMs": 34285,
-          "endMs": 34712,
+          "startMs": 34188,
+          "endMs": 34609,
           "speaker": "yusuf"
         },
         {
           "text": "ama",
-          "startMs": 34726,
-          "endMs": 34982,
+          "startMs": 34623,
+          "endMs": 34876,
           "speaker": "yusuf"
         },
         {
           "text": "kökü",
-          "startMs": 34982,
-          "endMs": 35295,
+          "startMs": 34876,
+          "endMs": 35185,
           "speaker": "yusuf"
         },
         {
           "text": "derin",
-          "startMs": 35295,
-          "endMs": 35636,
+          "startMs": 35185,
+          "endMs": 35522,
           "speaker": "yusuf"
         },
         {
           "text": "sanıyorum",
-          "startMs": 35636,
-          "endMs": 36319,
+          "startMs": 35522,
+          "endMs": 36196,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Kerem eğilip uzun uzun baktı.",
-      "startMs": 38165,
-      "endMs": 41549,
+      "startMs": 38026,
+      "endMs": 41410,
+      "sentences": [
+        {
+          "text": "Kerem eğilip uzun uzun baktı.",
+          "startMs": 38026,
+          "endMs": 41410,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kerem",
-          "startMs": 38273,
-          "endMs": 38685,
+          "startMs": 38134,
+          "endMs": 38546,
           "speaker": "narrator"
         },
         {
           "text": "eğilip",
-          "startMs": 38700,
-          "endMs": 39082,
+          "startMs": 38561,
+          "endMs": 38943,
           "speaker": "narrator"
         },
         {
           "text": "uzun",
-          "startMs": 39126,
-          "endMs": 39465,
+          "startMs": 38987,
+          "endMs": 39326,
           "speaker": "narrator"
         },
         {
           "text": "uzun",
-          "startMs": 39479,
-          "endMs": 39803,
+          "startMs": 39340,
+          "endMs": 39664,
           "speaker": "narrator"
         },
         {
           "text": "baktı",
-          "startMs": 39803,
-          "endMs": 40303,
+          "startMs": 39664,
+          "endMs": 40164,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "kerem",
       "text": "Ben kazandım ama… senin bahçen daha sakin,.",
-      "startMs": 42099,
-      "endMs": 49683,
+      "startMs": 41960,
+      "endMs": 49537,
+      "sentences": [
+        {
+          "text": "Ben kazandım ama…",
+          "startMs": 41960,
+          "endMs": 44941,
+          "kind": "dialogue"
+        },
+        {
+          "text": "senin bahçen daha sakin,.",
+          "startMs": 46241,
+          "endMs": 49537,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 42203,
-          "endMs": 42573,
+          "startMs": 42064,
+          "endMs": 42433,
           "speaker": "kerem"
         },
         {
           "text": "kazandım",
-          "startMs": 42842,
-          "endMs": 43509,
+          "startMs": 42701,
+          "endMs": 43367,
           "speaker": "kerem"
         },
         {
           "text": "ama",
-          "startMs": 43509,
-          "endMs": 43849,
+          "startMs": 43367,
+          "endMs": 43707,
           "speaker": "kerem"
         },
         {
           "text": "senin",
-          "startMs": 46490,
-          "endMs": 46974,
+          "startMs": 46345,
+          "endMs": 46829,
           "speaker": "kerem"
         },
         {
           "text": "bahçen",
-          "startMs": 46974,
-          "endMs": 47515,
+          "startMs": 46829,
+          "endMs": 47370,
           "speaker": "kerem"
         },
         {
           "text": "daha",
-          "startMs": 47515,
-          "endMs": 47786,
+          "startMs": 47370,
+          "endMs": 47640,
           "speaker": "kerem"
         },
         {
           "text": "sakin",
-          "startMs": 47786,
-          "endMs": 48397,
+          "startMs": 47640,
+          "endMs": 48252,
           "speaker": "kerem"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 13.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Dedi. Birlikte su verdiler: Kerem saksıya, Yusuf toprağa.",
-      "startMs": 50233,
-      "endMs": 61569,
+      "startMs": 50087,
+      "endMs": 61423,
+      "sentences": [
+        {
+          "text": "Dedi.",
+          "startMs": 50087,
+          "endMs": 51959,
+          "kind": "narration"
+        },
+        {
+          "text": "Birlikte su verdiler:",
+          "startMs": 52779,
+          "endMs": 55707,
+          "kind": "narration"
+        },
+        {
+          "text": "Kerem saksıya,",
+          "startMs": 56227,
+          "endMs": 58699,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf toprağa.",
+          "startMs": 59119,
+          "endMs": 61423,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dedi",
-          "startMs": 50341,
-          "endMs": 50768,
+          "startMs": 50195,
+          "endMs": 50622,
           "speaker": "narrator"
         },
         {
           "text": "Birlikte",
-          "startMs": 53033,
-          "endMs": 53636,
+          "startMs": 52887,
+          "endMs": 53490,
           "speaker": "narrator"
         },
         {
           "text": "su",
-          "startMs": 53636,
-          "endMs": 53886,
+          "startMs": 53490,
+          "endMs": 53740,
           "speaker": "narrator"
         },
         {
           "text": "verdiler",
-          "startMs": 53886,
-          "endMs": 54592,
+          "startMs": 53740,
+          "endMs": 54446,
           "speaker": "narrator"
         },
         {
           "text": "Kerem",
-          "startMs": 56481,
-          "endMs": 56922,
+          "startMs": 56335,
+          "endMs": 56776,
           "speaker": "narrator"
         },
         {
           "text": "saksıya",
-          "startMs": 56937,
-          "endMs": 57570,
+          "startMs": 56791,
+          "endMs": 57424,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf",
-          "startMs": 59373,
-          "endMs": 59814,
+          "startMs": 59227,
+          "endMs": 59668,
           "speaker": "narrator"
         },
         {
           "text": "toprağa",
-          "startMs": 59829,
-          "endMs": 60359,
+          "startMs": 59683,
+          "endMs": 60213,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "elif",
       "text": "Bu bir dostluk filizi!",
-      "startMs": 62119,
-      "endMs": 64780,
+      "startMs": 61973,
+      "endMs": 64634,
+      "sentences": [
+        {
+          "text": "Bu bir dostluk filizi!",
+          "startMs": 61973,
+          "endMs": 64634,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
-          "startMs": 62223,
-          "endMs": 62379,
+          "startMs": 62077,
+          "endMs": 62233,
           "speaker": "elif"
         },
         {
           "text": "bir",
-          "startMs": 62422,
-          "endMs": 62606,
+          "startMs": 62276,
+          "endMs": 62460,
           "speaker": "elif"
         },
         {
           "text": "dostluk",
-          "startMs": 62606,
-          "endMs": 63088,
+          "startMs": 62460,
+          "endMs": 62942,
           "speaker": "elif"
         },
         {
           "text": "filizi",
-          "startMs": 63088,
-          "endMs": 63613,
+          "startMs": 62942,
+          "endMs": 63467,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

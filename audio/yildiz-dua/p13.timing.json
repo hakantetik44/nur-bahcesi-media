@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Annesi gülümseyerek sormuş: Gidip bakalım mıymış? Elif yutkunmuş, sonra başını sallamış. Annesinin elini bırakmadan dolaba yürümüşler.",
       "startMs": 0,
       "endMs": 20312,
+      "sentences": [
+        {
+          "text": "Annesi gülümseyerek sormuş:",
+          "startMs": 0,
+          "endMs": 3816,
+          "kind": "narration"
+        },
+        {
+          "text": "Gidip bakalım mıymış?",
+          "startMs": 4336,
+          "endMs": 7408,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif yutkunmuş,",
+          "startMs": 8248,
+          "endMs": 11128,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra başını sallamış.",
+          "startMs": 11548,
+          "endMs": 14788,
+          "kind": "narration"
+        },
+        {
+          "text": "Annesinin elini bırakmadan dolaba yürümüşler.",
+          "startMs": 15608,
+          "endMs": 20312,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Annesi",
@@ -109,6 +143,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -117,6 +158,50 @@
       "text": "Annesi kapağı yavaşça açmış… Ve içeriden ne çıkmış dersiniz? Elif'in oyuncak ayısı! Raftan kaymış, ters dönmüş, kolu da kapağa takılmış. Rüzgâr kapağı her ittiğinde tık diye ses çıkarıyormuş.",
       "startMs": 20552,
       "endMs": 49744,
+      "sentences": [
+        {
+          "text": "Annesi kapağı yavaşça açmış…",
+          "startMs": 20552,
+          "endMs": 24680,
+          "kind": "narration"
+        },
+        {
+          "text": "Ve içeriden ne çıkmış dersiniz?",
+          "startMs": 25980,
+          "endMs": 29772,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif'in oyuncak ayısı!",
+          "startMs": 30612,
+          "endMs": 33780,
+          "kind": "narration"
+        },
+        {
+          "text": "Raftan kaymış,",
+          "startMs": 34500,
+          "endMs": 37284,
+          "kind": "narration"
+        },
+        {
+          "text": "ters dönmüş,",
+          "startMs": 37704,
+          "endMs": 40128,
+          "kind": "narration"
+        },
+        {
+          "text": "kolu da kapağa takılmış.",
+          "startMs": 40548,
+          "endMs": 43620,
+          "kind": "narration"
+        },
+        {
+          "text": "Rüzgâr kapağı her ittiğinde tık diye ses çıkarıyormuş.",
+          "startMs": 44440,
+          "endMs": 49744,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Annesi",
@@ -287,6 +372,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -295,6 +387,26 @@
       "text": "Sen miydin, Ayıcık? Beni ne çok korkuttun!",
       "startMs": 50294,
       "endMs": 58409,
+      "sentences": [
+        {
+          "text": "Sen miydin,",
+          "startMs": 50294,
+          "endMs": 52500,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ayıcık?",
+          "startMs": 52920,
+          "endMs": 54791,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Beni ne çok korkuttun!",
+          "startMs": 55631,
+          "endMs": 58409,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Sen",
@@ -339,6 +451,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -347,6 +467,14 @@
       "text": "Elif öyle bir kahkaha atmış ki sesini yastığa gömmek zorunda kalmış.",
       "startMs": 58959,
       "endMs": 65175,
+      "sentences": [
+        {
+          "text": "Elif öyle bir kahkaha atmış ki sesini yastığa gömmek zorunda kalmış.",
+          "startMs": 58959,
+          "endMs": 65175,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -415,6 +543,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

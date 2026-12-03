@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "O gece Elif ilk kez ninesini çağırmadan yatmış. Dolap yine \"tak\" demiş.",
       "startMs": 0,
       "endMs": 9436,
+      "sentences": [
+        {
+          "text": "O gece Elif ilk kez ninesini çağırmadan yatmış.",
+          "startMs": 0,
+          "endMs": 5136,
+          "kind": "narration"
+        },
+        {
+          "text": "Dolap yine \"tak\" demiş.",
+          "startMs": 5956,
+          "endMs": 9436,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "O",
@@ -85,6 +101,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -93,6 +116,20 @@
       "text": "İyi geceler, Dolap Amca.",
       "startMs": 9986,
       "endMs": 14885,
+      "sentences": [
+        {
+          "text": "İyi geceler,",
+          "startMs": 9986,
+          "endMs": 12238,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Dolap Amca.",
+          "startMs": 12658,
+          "endMs": 14885,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İyi",
@@ -119,6 +156,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -127,6 +172,44 @@
       "text": "Musluk Hanım ise susmuş. Babası contasını değiştirmiş, ağlaması geçmiş. Elif dört sayarak nefes almış, yatma duasını okumuş. Lamba kısık kısık yanıyormuş.",
       "startMs": 15435,
       "endMs": 39735,
+      "sentences": [
+        {
+          "text": "Musluk Hanım ise susmuş.",
+          "startMs": 15435,
+          "endMs": 18915,
+          "kind": "narration"
+        },
+        {
+          "text": "Babası contasını değiştirmiş,",
+          "startMs": 19735,
+          "endMs": 23527,
+          "kind": "narration"
+        },
+        {
+          "text": "ağlaması geçmiş.",
+          "startMs": 23947,
+          "endMs": 26779,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif dört sayarak nefes almış,",
+          "startMs": 27599,
+          "endMs": 31511,
+          "kind": "narration"
+        },
+        {
+          "text": "yatma duasını okumuş.",
+          "startMs": 31931,
+          "endMs": 35219,
+          "kind": "narration"
+        },
+        {
+          "text": "Lamba kısık kısık yanıyormuş.",
+          "startMs": 36039,
+          "endMs": 39735,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Musluk",
@@ -255,6 +338,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -263,6 +353,44 @@
       "text": "Korku bir kere kapıya kadar gelmiş, Elif bunu hissetmiş. Ama içeri ev sahibi gibi girememiş. Kapıda bir misafir gibi beklemiş, sonra sessizce gitmiş. Elif gülümseyerek uykuya dalmış.",
       "startMs": 39975,
       "endMs": 65715,
+      "sentences": [
+        {
+          "text": "Korku bir kere kapıya kadar gelmiş,",
+          "startMs": 39975,
+          "endMs": 44031,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif bunu hissetmiş.",
+          "startMs": 44451,
+          "endMs": 47595,
+          "kind": "narration"
+        },
+        {
+          "text": "Ama içeri ev sahibi gibi girememiş.",
+          "startMs": 48415,
+          "endMs": 52615,
+          "kind": "narration"
+        },
+        {
+          "text": "Kapıda bir misafir gibi beklemiş,",
+          "startMs": 53435,
+          "endMs": 57299,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra sessizce gitmiş.",
+          "startMs": 57719,
+          "endMs": 61007,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif gülümseyerek uykuya dalmış.",
+          "startMs": 61827,
+          "endMs": 65715,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Korku",
@@ -427,6 +555,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

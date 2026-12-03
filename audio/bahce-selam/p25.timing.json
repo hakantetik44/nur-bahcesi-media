@@ -1,9 +1,11 @@
 {
   "pageNumber": 25,
-  "durationMs": 63792,
+  "durationMs": 63816,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Sofrada Alya ekmeğinin kenarını koparmış, yumuşak içini avucunda ezmeden yemiş. Aras suyunu içmiş, bardak tahtaya değince kısa bir ses çıkmış. Annesi tabağı biraz yaklaştırmış, Alya'nın avucundaki pembe iz henüz silinmemiş.",
       "startMs": 0,
       "endMs": 28916,
+      "sentences": [
+        {
+          "text": "Sofrada Alya ekmeğinin kenarını koparmış,",
+          "startMs": 0,
+          "endMs": 4656,
+          "kind": "narration"
+        },
+        {
+          "text": "yumuşak içini avucunda ezmeden yemiş.",
+          "startMs": 5076,
+          "endMs": 9420,
+          "kind": "narration"
+        },
+        {
+          "text": "Aras suyunu içmiş,",
+          "startMs": 10240,
+          "endMs": 13384,
+          "kind": "narration"
+        },
+        {
+          "text": "bardak tahtaya değince kısa bir ses çıkmış.",
+          "startMs": 13804,
+          "endMs": 18676,
+          "kind": "narration"
+        },
+        {
+          "text": "Annesi tabağı biraz yaklaştırmış,",
+          "startMs": 19496,
+          "endMs": 23648,
+          "kind": "narration"
+        },
+        {
+          "text": "Alya'nın avucundaki pembe iz henüz silinmemiş.",
+          "startMs": 24068,
+          "endMs": 28916,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Sofrada",
@@ -193,6 +233,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -201,6 +248,20 @@
       "text": "Avucun geçti, kuzum.",
       "startMs": 29466,
       "endMs": 34182,
+      "sentences": [
+        {
+          "text": "Avucun geçti,",
+          "startMs": 29466,
+          "endMs": 31890,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 32310,
+          "endMs": 34182,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Avucun",
@@ -221,6 +282,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -229,6 +297,20 @@
       "text": "Geçti, Anne.",
       "startMs": 34732,
       "endMs": 38838,
+      "sentences": [
+        {
+          "text": "Geçti,",
+          "startMs": 34732,
+          "endMs": 36577,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Anne.",
+          "startMs": 36997,
+          "endMs": 38838,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Geçti",
@@ -243,6 +325,14 @@
           "speaker": "alya"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -251,6 +341,44 @@
       "text": "Alya son lokmasını da yemiş, sandalyesinde biraz kaymış. Eşiğin taşını düşünmüş, dönüp geldiği adımı aklında tutmuş. Mutfak loşmuş, pencerenin önü artık kararıyormuş.",
       "startMs": 39388,
       "endMs": 63744,
+      "sentences": [
+        {
+          "text": "Alya son lokmasını da yemiş,",
+          "startMs": 39388,
+          "endMs": 43060,
+          "kind": "narration"
+        },
+        {
+          "text": "sandalyesinde biraz kaymış.",
+          "startMs": 43480,
+          "endMs": 47152,
+          "kind": "narration"
+        },
+        {
+          "text": "Eşiğin taşını düşünmüş,",
+          "startMs": 47972,
+          "endMs": 51140,
+          "kind": "narration"
+        },
+        {
+          "text": "dönüp geldiği adımı aklında tutmuş.",
+          "startMs": 51560,
+          "endMs": 55688,
+          "kind": "narration"
+        },
+        {
+          "text": "Mutfak loşmuş,",
+          "startMs": 56508,
+          "endMs": 59292,
+          "kind": "narration"
+        },
+        {
+          "text": "pencerenin önü artık kararıyormuş.",
+          "startMs": 59712,
+          "endMs": 63744,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya",
@@ -385,6 +513,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

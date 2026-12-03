@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,56 @@
       "text": "Selin bahçe eşiğine gelmiş, duvara bakmış. Taşlar loşmuş, asmanın yaprağı sarkıyormuş, üstünde top izi yokmuş. Yan evin penceresi kapalıymış, içeriden ince bir tabak sesi gelmiş, yumuşak bir sesmiş.",
       "startMs": 0,
       "endMs": 31292,
+      "sentences": [
+        {
+          "text": "Selin bahçe eşiğine gelmiş,",
+          "startMs": 0,
+          "endMs": 3408,
+          "kind": "narration"
+        },
+        {
+          "text": "duvara bakmış.",
+          "startMs": 3828,
+          "endMs": 6612,
+          "kind": "narration"
+        },
+        {
+          "text": "Taşlar loşmuş,",
+          "startMs": 7432,
+          "endMs": 10240,
+          "kind": "narration"
+        },
+        {
+          "text": "asmanın yaprağı sarkıyormuş,",
+          "startMs": 10660,
+          "endMs": 14524,
+          "kind": "narration"
+        },
+        {
+          "text": "üstünde top izi yokmuş.",
+          "startMs": 14944,
+          "endMs": 18328,
+          "kind": "narration"
+        },
+        {
+          "text": "Yan evin penceresi kapalıymış,",
+          "startMs": 19148,
+          "endMs": 23060,
+          "kind": "narration"
+        },
+        {
+          "text": "içeriden ince bir tabak sesi gelmiş,",
+          "startMs": 23480,
+          "endMs": 27776,
+          "kind": "narration"
+        },
+        {
+          "text": "yumuşak bir sesmiş.",
+          "startMs": 28196,
+          "endMs": 31292,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Selin",
@@ -181,6 +233,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -189,6 +248,14 @@
       "text": "Sessiz.",
       "startMs": 31842,
       "endMs": 33872,
+      "sentences": [
+        {
+          "text": "Sessiz.",
+          "startMs": 31842,
+          "endMs": 33872,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Sessiz",
@@ -197,6 +264,14 @@
           "speaker": "selin"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -205,6 +280,32 @@
       "text": "Eşiğin taşında bir süre bekledikten sonra ellerini kavuşturmuş. Avuçlarında topun lastik izi biraz duruyormuş, sonra içeri dönmüş. Top holdeki bankın altında kalmış.",
       "startMs": 34422,
       "endMs": 54242,
+      "sentences": [
+        {
+          "text": "Eşiğin taşında bir süre bekledikten sonra ellerini kavuşturmuş.",
+          "startMs": 34422,
+          "endMs": 40302,
+          "kind": "narration"
+        },
+        {
+          "text": "Avuçlarında topun lastik izi biraz duruyormuş,",
+          "startMs": 41122,
+          "endMs": 46042,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra içeri dönmüş.",
+          "startMs": 46462,
+          "endMs": 49486,
+          "kind": "narration"
+        },
+        {
+          "text": "Top holdeki bankın altında kalmış.",
+          "startMs": 50306,
+          "endMs": 54242,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Eşiğin",
@@ -339,6 +440,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

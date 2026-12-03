@@ -1,78 +1,101 @@
 {
   "pageNumber": 40,
-  "durationMs": 8208,
+  "durationMs": 8400,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
       "speaker": "narrator",
       "text": "Zikir, şükür ve güzel kulluk duası ile Fatiha hamdinin tekrarı.",
       "startMs": 0,
-      "endMs": 8160,
+      "endMs": 8352,
+      "sentences": [
+        {
+          "text": "Zikir,",
+          "startMs": 0,
+          "endMs": 1992,
+          "kind": "narration"
+        },
+        {
+          "text": "şükür ve güzel kulluk duası ile Fatiha hamdinin tekrarı.",
+          "startMs": 2412,
+          "endMs": 8292,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Zikir",
-          "startMs": 110,
-          "endMs": 690,
+          "startMs": 112,
+          "endMs": 706,
           "speaker": "narrator"
         },
         {
           "text": "şükür",
-          "startMs": 2478,
-          "endMs": 2974,
+          "startMs": 2527,
+          "endMs": 3037,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 2974,
-          "endMs": 3151,
+          "startMs": 3037,
+          "endMs": 3218,
           "speaker": "narrator"
         },
         {
           "text": "güzel",
-          "startMs": 3151,
-          "endMs": 3583,
+          "startMs": 3218,
+          "endMs": 3662,
           "speaker": "narrator"
         },
         {
           "text": "kulluk",
-          "startMs": 3583,
-          "endMs": 3984,
+          "startMs": 3662,
+          "endMs": 4073,
           "speaker": "narrator"
         },
         {
           "text": "duası",
-          "startMs": 4000,
-          "endMs": 4561,
+          "startMs": 4090,
+          "endMs": 4665,
           "speaker": "narrator"
         },
         {
           "text": "ile",
-          "startMs": 4561,
-          "endMs": 4833,
+          "startMs": 4665,
+          "endMs": 4945,
           "speaker": "narrator"
         },
         {
           "text": "Fatiha",
-          "startMs": 4833,
-          "endMs": 5442,
+          "startMs": 4945,
+          "endMs": 5570,
           "speaker": "narrator"
         },
         {
           "text": "hamdinin",
-          "startMs": 5442,
-          "endMs": 6035,
+          "startMs": 5570,
+          "endMs": 6179,
           "speaker": "narrator"
         },
         {
           "text": "tekrarı",
-          "startMs": 6035,
-          "endMs": 6676,
+          "startMs": 6179,
+          "endMs": 6837,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

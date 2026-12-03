@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Okuldan çıkınca gökyüzü ağırlaştı. Bora bahçe duvarının yanında topla bekliyordu.",
       "startMs": 0,
       "endMs": 8980,
+      "sentences": [
+        {
+          "text": "Okuldan çıkınca gökyüzü ağırlaştı.",
+          "startMs": 0,
+          "endMs": 3816,
+          "kind": "narration"
+        },
+        {
+          "text": "Bora bahçe duvarının yanında topla bekliyordu.",
+          "startMs": 4636,
+          "endMs": 8980,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Okuldan",
@@ -73,6 +89,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -80,39 +103,61 @@
       "speaker": "bora",
       "text": "Bir maç yapalım, yağmur başlamadan.",
       "startMs": 9530,
-      "endMs": 15515,
+      "endMs": 15508,
+      "sentences": [
+        {
+          "text": "Bir maç yapalım,",
+          "startMs": 9530,
+          "endMs": 12252,
+          "kind": "dialogue"
+        },
+        {
+          "text": "yağmur başlamadan.",
+          "startMs": 12672,
+          "endMs": 15508,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
           "startMs": 9632,
-          "endMs": 10008,
+          "endMs": 10007,
           "speaker": "bora"
         },
         {
           "text": "maç",
           "startMs": 10189,
-          "endMs": 10453,
+          "endMs": 10452,
           "speaker": "bora"
         },
         {
           "text": "yapalım",
-          "startMs": 10481,
-          "endMs": 11051,
+          "startMs": 10480,
+          "endMs": 11050,
           "speaker": "bora"
         },
         {
           "text": "yağmur",
-          "startMs": 12777,
-          "endMs": 13474,
+          "startMs": 12774,
+          "endMs": 13470,
           "speaker": "bora"
         },
         {
           "text": "başlamadan",
-          "startMs": 13474,
-          "endMs": 14323,
+          "startMs": 13470,
+          "endMs": 14318,
           "speaker": "bora"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     }

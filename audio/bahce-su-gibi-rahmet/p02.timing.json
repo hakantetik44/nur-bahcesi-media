@@ -1,9 +1,11 @@
 {
   "pageNumber": 2,
-  "durationMs": 50544,
+  "durationMs": 50520,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Nehir’in ağabeyi bahçe yolundan gelmiş, kabuğa eğilmiş. Nehir teknesini ona uzatmış.",
       "startMs": 0,
       "endMs": 12088,
+      "sentences": [
+        {
+          "text": "Nehir’in ağabeyi bahçe yolundan gelmiş,",
+          "startMs": 0,
+          "endMs": 4392,
+          "kind": "narration"
+        },
+        {
+          "text": "kabuğa eğilmiş.",
+          "startMs": 4812,
+          "endMs": 7452,
+          "kind": "narration"
+        },
+        {
+          "text": "Nehir teknesini ona uzatmış.",
+          "startMs": 8272,
+          "endMs": 12088,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nehir’in",
@@ -79,6 +101,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -86,231 +115,336 @@
       "speaker": "nehir",
       "text": "Nail, bak! Teknem.",
       "startMs": 12638,
-      "endMs": 19357,
+      "endMs": 19340,
+      "sentences": [
+        {
+          "text": "Nail,",
+          "startMs": 12638,
+          "endMs": 14494,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bak!",
+          "startMs": 14914,
+          "endMs": 16749,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Teknem.",
+          "startMs": 17469,
+          "endMs": 19340,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Nail",
-          "startMs": 12743,
-          "endMs": 13298,
+          "startMs": 12742,
+          "endMs": 13297,
           "speaker": "nehir"
         },
         {
           "text": "bak",
-          "startMs": 15022,
-          "endMs": 15354,
+          "startMs": 15020,
+          "endMs": 15352,
           "speaker": "nehir"
         },
         {
           "text": "Teknem",
-          "startMs": 17575,
-          "endMs": 18152,
+          "startMs": 17572,
+          "endMs": 18145,
           "speaker": "nehir"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.18
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "nail",
       "text": "Güzel ya! Musluğu açarsan bu koşar!",
-      "startMs": 19907,
-      "endMs": 26092,
+      "startMs": 19890,
+      "endMs": 26075,
+      "sentences": [
+        {
+          "text": "Güzel ya!",
+          "startMs": 19890,
+          "endMs": 22012,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Musluğu açarsan bu koşar!",
+          "startMs": 22732,
+          "endMs": 26075,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Güzel",
-          "startMs": 20008,
-          "endMs": 20651,
+          "startMs": 19991,
+          "endMs": 20634,
           "speaker": "nail"
         },
         {
           "text": "ya",
-          "startMs": 20652,
-          "endMs": 20815,
+          "startMs": 20635,
+          "endMs": 20798,
           "speaker": "nail"
         },
         {
           "text": "Musluğu",
-          "startMs": 22852,
-          "endMs": 23456,
+          "startMs": 22835,
+          "endMs": 23439,
           "speaker": "nail"
         },
         {
           "text": "açarsan",
-          "startMs": 23456,
-          "endMs": 24171,
+          "startMs": 23439,
+          "endMs": 24154,
           "speaker": "nail"
         },
         {
           "text": "bu",
-          "startMs": 24171,
-          "endMs": 24297,
+          "startMs": 24154,
+          "endMs": 24280,
           "speaker": "nail"
         },
         {
           "text": "koşar",
-          "startMs": 24297,
-          "endMs": 24816,
+          "startMs": 24280,
+          "endMs": 24799,
           "speaker": "nail"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "nehir",
       "text": "Ben açacağım. Büyük dere olsun.",
-      "startMs": 26642,
-      "endMs": 32156,
+      "startMs": 26625,
+      "endMs": 32139,
+      "sentences": [
+        {
+          "text": "Ben açacağım.",
+          "startMs": 26625,
+          "endMs": 28855,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Büyük dere olsun.",
+          "startMs": 29675,
+          "endMs": 32139,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 26745,
-          "endMs": 27014,
+          "startMs": 26728,
+          "endMs": 26997,
           "speaker": "nehir"
         },
         {
           "text": "açacağım",
-          "startMs": 27014,
-          "endMs": 27648,
+          "startMs": 26997,
+          "endMs": 27631,
           "speaker": "nehir"
         },
         {
           "text": "Büyük",
-          "startMs": 29796,
-          "endMs": 30134,
+          "startMs": 29779,
+          "endMs": 30117,
           "speaker": "nehir"
         },
         {
           "text": "dere",
-          "startMs": 30149,
-          "endMs": 30403,
+          "startMs": 30132,
+          "endMs": 30386,
           "speaker": "nehir"
         },
         {
           "text": "olsun",
-          "startMs": 30403,
-          "endMs": 30938,
+          "startMs": 30386,
+          "endMs": 30921,
           "speaker": "nehir"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.18
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Nehir’in parmakları musluğu çevirmeye başlamış. Nehir’in ayakları yerinde oynamış. İçinden bir an durayım mı diye geçmiş, sonra çevirmiş.",
-      "startMs": 32706,
-      "endMs": 50486,
+      "startMs": 32689,
+      "endMs": 50469,
+      "sentences": [
+        {
+          "text": "Nehir’in parmakları musluğu çevirmeye başlamış.",
+          "startMs": 32689,
+          "endMs": 37489,
+          "kind": "narration"
+        },
+        {
+          "text": "Nehir’in ayakları yerinde oynamış.",
+          "startMs": 38309,
+          "endMs": 42197,
+          "kind": "narration"
+        },
+        {
+          "text": "İçinden bir an durayım mı diye geçmiş,",
+          "startMs": 43017,
+          "endMs": 47265,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra çevirmiş.",
+          "startMs": 47685,
+          "endMs": 50469,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nehir’in",
-          "startMs": 32814,
-          "endMs": 33623,
+          "startMs": 32797,
+          "endMs": 33606,
           "speaker": "narrator"
         },
         {
           "text": "parmakları",
-          "startMs": 33623,
-          "endMs": 34373,
+          "startMs": 33606,
+          "endMs": 34356,
           "speaker": "narrator"
         },
         {
           "text": "musluğu",
-          "startMs": 34373,
-          "endMs": 34800,
+          "startMs": 34356,
+          "endMs": 34783,
           "speaker": "narrator"
         },
         {
           "text": "çevirmeye",
-          "startMs": 34800,
-          "endMs": 35417,
+          "startMs": 34783,
+          "endMs": 35400,
           "speaker": "narrator"
         },
         {
           "text": "başlamış",
-          "startMs": 35417,
-          "endMs": 36153,
+          "startMs": 35400,
+          "endMs": 36136,
           "speaker": "narrator"
         },
         {
           "text": "Nehir’in",
-          "startMs": 38434,
-          "endMs": 39199,
+          "startMs": 38417,
+          "endMs": 39182,
           "speaker": "narrator"
         },
         {
           "text": "ayakları",
-          "startMs": 39199,
-          "endMs": 39787,
+          "startMs": 39182,
+          "endMs": 39770,
           "speaker": "narrator"
         },
         {
           "text": "yerinde",
-          "startMs": 39787,
-          "endMs": 40199,
+          "startMs": 39770,
+          "endMs": 40182,
           "speaker": "narrator"
         },
         {
           "text": "oynamış",
-          "startMs": 40199,
-          "endMs": 40846,
+          "startMs": 40182,
+          "endMs": 40829,
           "speaker": "narrator"
         },
         {
           "text": "İçinden",
-          "startMs": 43142,
-          "endMs": 43995,
+          "startMs": 43125,
+          "endMs": 43978,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 44039,
-          "endMs": 44186,
+          "startMs": 44022,
+          "endMs": 44169,
           "speaker": "narrator"
         },
         {
           "text": "an",
-          "startMs": 44186,
-          "endMs": 44392,
+          "startMs": 44169,
+          "endMs": 44375,
           "speaker": "narrator"
         },
         {
           "text": "durayım",
-          "startMs": 44392,
-          "endMs": 44848,
+          "startMs": 44375,
+          "endMs": 44831,
           "speaker": "narrator"
         },
         {
           "text": "mı",
-          "startMs": 44848,
-          "endMs": 44995,
+          "startMs": 44831,
+          "endMs": 44978,
           "speaker": "narrator"
         },
         {
           "text": "diye",
-          "startMs": 44995,
-          "endMs": 45245,
+          "startMs": 44978,
+          "endMs": 45228,
           "speaker": "narrator"
         },
         {
           "text": "geçmiş",
-          "startMs": 45245,
-          "endMs": 45892,
+          "startMs": 45228,
+          "endMs": 45875,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 47810,
-          "endMs": 48399,
+          "startMs": 47793,
+          "endMs": 48382,
           "speaker": "narrator"
         },
         {
           "text": "çevirmiş",
-          "startMs": 48399,
-          "endMs": 49178,
+          "startMs": 48382,
+          "endMs": 49161,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

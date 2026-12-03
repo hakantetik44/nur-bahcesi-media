@@ -1,9 +1,11 @@
 {
   "pageNumber": 20,
-  "durationMs": 72360,
+  "durationMs": 72216,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Günler geçti. Filiz yaprak açtı, sonra bir yaprak daha. Bir sabah Yusuf ne kadar büyüdüğünü görmek için cetvel getirdi. Cetveli filizin yanına dayadı… sonra durdu.",
       "startMs": 0,
       "endMs": 23740,
+      "sentences": [
+        {
+          "text": "Günler geçti.",
+          "startMs": 0,
+          "endMs": 2376,
+          "kind": "narration"
+        },
+        {
+          "text": "Filiz yaprak açtı,",
+          "startMs": 3196,
+          "endMs": 5908,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra bir yaprak daha.",
+          "startMs": 6328,
+          "endMs": 9304,
+          "kind": "narration"
+        },
+        {
+          "text": "Bir sabah Yusuf ne kadar büyüdüğünü görmek için cetvel getirdi.",
+          "startMs": 10124,
+          "endMs": 15620,
+          "kind": "narration"
+        },
+        {
+          "text": "Cetveli filizin yanına dayadı…",
+          "startMs": 16440,
+          "endMs": 20064,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra durdu.",
+          "startMs": 21364,
+          "endMs": 23740,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Günler",
@@ -163,6 +203,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -171,6 +218,14 @@
       "text": "Elif kaşlarını kaldırmıştı.",
       "startMs": 23980,
       "endMs": 27196,
+      "sentences": [
+        {
+          "text": "Elif kaşlarını kaldırmıştı.",
+          "startMs": 23980,
+          "endMs": 27196,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -191,6 +246,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -199,6 +261,14 @@
       "text": "Ölçmek de acele olabilir.",
       "startMs": 27746,
       "endMs": 30859,
+      "sentences": [
+        {
+          "text": "Ölçmek de acele olabilir.",
+          "startMs": 27746,
+          "endMs": 30859,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ölçmek",
@@ -225,6 +295,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -233,6 +311,20 @@
       "text": "Yusuf utandı, cetveli geri çekti.",
       "startMs": 31409,
       "endMs": 36893,
+      "sentences": [
+        {
+          "text": "Yusuf utandı,",
+          "startMs": 31409,
+          "endMs": 33761,
+          "kind": "narration"
+        },
+        {
+          "text": "cetveli geri çekti.",
+          "startMs": 34181,
+          "endMs": 36893,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
@@ -265,6 +357,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -273,6 +372,44 @@
       "text": "Dedesi bu sahneyi kapı eşiğinden izliyordu, gülerek yanlarına geldi: Bakmak serbestti, boğmak değil. Su gibi olmalıydılar: yavaş ve yeterli.",
       "startMs": 37133,
       "endMs": 57857,
+      "sentences": [
+        {
+          "text": "Dedesi bu sahneyi kapı eşiğinden izliyordu,",
+          "startMs": 37133,
+          "endMs": 41453,
+          "kind": "narration"
+        },
+        {
+          "text": "gülerek yanlarına geldi:",
+          "startMs": 41873,
+          "endMs": 44945,
+          "kind": "narration"
+        },
+        {
+          "text": "Bakmak serbestti,",
+          "startMs": 45465,
+          "endMs": 48225,
+          "kind": "narration"
+        },
+        {
+          "text": "boğmak değil.",
+          "startMs": 48645,
+          "endMs": 50901,
+          "kind": "narration"
+        },
+        {
+          "text": "Su gibi olmalıydılar:",
+          "startMs": 51721,
+          "endMs": 54553,
+          "kind": "narration"
+        },
+        {
+          "text": "yavaş ve yeterli.",
+          "startMs": 55073,
+          "endMs": 57857,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dedesi",
@@ -389,6 +526,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -397,6 +541,20 @@
       "text": "Bakmak serbest, boğmak değil.",
       "startMs": 58407,
       "endMs": 63427,
+      "sentences": [
+        {
+          "text": "Bakmak serbest,",
+          "startMs": 58407,
+          "endMs": 60847,
+          "kind": "dialogue"
+        },
+        {
+          "text": "boğmak değil.",
+          "startMs": 61267,
+          "endMs": 63427,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bakmak",
@@ -423,6 +581,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -430,45 +596,73 @@
       "speaker": "yusuf",
       "text": "Suyu yavaş, bakışı da yavaş. Anladım.",
       "startMs": 63977,
-      "endMs": 72303,
+      "endMs": 72166,
+      "sentences": [
+        {
+          "text": "Suyu yavaş,",
+          "startMs": 63977,
+          "endMs": 66257,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bakışı da yavaş.",
+          "startMs": 66677,
+          "endMs": 69345,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Anladım.",
+          "startMs": 70165,
+          "endMs": 72166,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Suyu",
-          "startMs": 64080,
-          "endMs": 64528,
+          "startMs": 64078,
+          "endMs": 64516,
           "speaker": "yusuf"
         },
         {
           "text": "yavaş",
-          "startMs": 64528,
-          "endMs": 65031,
+          "startMs": 64516,
+          "endMs": 65009,
           "speaker": "yusuf"
         },
         {
           "text": "bakışı",
-          "startMs": 66828,
-          "endMs": 67547,
+          "startMs": 66779,
+          "endMs": 67485,
           "speaker": "yusuf"
         },
         {
           "text": "da",
-          "startMs": 67547,
-          "endMs": 67687,
+          "startMs": 67485,
+          "endMs": 67624,
           "speaker": "yusuf"
         },
         {
           "text": "yavaş",
-          "startMs": 67687,
-          "endMs": 68166,
+          "startMs": 67624,
+          "endMs": 68095,
           "speaker": "yusuf"
         },
         {
           "text": "Anladım",
-          "startMs": 70359,
-          "endMs": 71056,
+          "startMs": 70265,
+          "endMs": 70947,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

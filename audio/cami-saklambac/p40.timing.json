@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,56 @@
       "text": "Ve sen, bu kitabı dinleyen güzel çocuk… Oyun güzeldir, edep daha da güzeldir, ezan ise bir davettir. Saklanırken de, bulunurken de durmasını bilen bir kalp, bahçenin en güzel çiçeğidir.",
       "startMs": 0,
       "endMs": 30140,
+      "sentences": [
+        {
+          "text": "Ve sen,",
+          "startMs": 0,
+          "endMs": 2016,
+          "kind": "narration"
+        },
+        {
+          "text": "bu kitabı dinleyen güzel çocuk…",
+          "startMs": 2436,
+          "endMs": 6492,
+          "kind": "narration"
+        },
+        {
+          "text": "Oyun güzeldir,",
+          "startMs": 7792,
+          "endMs": 10432,
+          "kind": "narration"
+        },
+        {
+          "text": "edep daha da güzeldir,",
+          "startMs": 10852,
+          "endMs": 13948,
+          "kind": "narration"
+        },
+        {
+          "text": "ezan ise bir davettir.",
+          "startMs": 14368,
+          "endMs": 17776,
+          "kind": "narration"
+        },
+        {
+          "text": "Saklanırken de,",
+          "startMs": 18596,
+          "endMs": 21308,
+          "kind": "narration"
+        },
+        {
+          "text": "bulunurken de durmasını bilen bir kalp,",
+          "startMs": 21728,
+          "endMs": 25976,
+          "kind": "narration"
+        },
+        {
+          "text": "bahçenin en güzel çiçeğidir.",
+          "startMs": 26396,
+          "endMs": 30140,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ve",
@@ -187,6 +239,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -195,6 +254,20 @@
       "text": "Yarın yine geliriz. Oyun için ve dinlemek için.",
       "startMs": 30690,
       "endMs": 37260,
+      "sentences": [
+        {
+          "text": "Yarın yine geliriz.",
+          "startMs": 30690,
+          "endMs": 33397,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Oyun için ve dinlemek için.",
+          "startMs": 34217,
+          "endMs": 37260,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yarın",
@@ -245,6 +318,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -253,6 +334,32 @@
       "text": "Onlar ermiş muradına, biz çıkalım kerevetine. Selâm olsun sana, küçük edep bekçisi.",
       "startMs": 37810,
       "endMs": 51830,
+      "sentences": [
+        {
+          "text": "Onlar ermiş muradına,",
+          "startMs": 37810,
+          "endMs": 41122,
+          "kind": "narration"
+        },
+        {
+          "text": "biz çıkalım kerevetine.",
+          "startMs": 41542,
+          "endMs": 44878,
+          "kind": "narration"
+        },
+        {
+          "text": "Selâm olsun sana,",
+          "startMs": 45698,
+          "endMs": 48482,
+          "kind": "narration"
+        },
+        {
+          "text": "küçük edep bekçisi.",
+          "startMs": 48902,
+          "endMs": 51830,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Onlar",
@@ -327,6 +434,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

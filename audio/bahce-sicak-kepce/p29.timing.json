@@ -1,9 +1,11 @@
 {
   "pageNumber": 29,
-  "durationMs": 13344,
+  "durationMs": 13392,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Sokakta Yelda onun yanında yürüdü. İki kızın gölgeleri kaldırımda yan yana uzadı.",
       "startMs": 0,
       "endMs": 9604,
+      "sentences": [
+        {
+          "text": "Sokakta Yelda onun yanında yürüdü.",
+          "startMs": 0,
+          "endMs": 4056,
+          "kind": "narration"
+        },
+        {
+          "text": "İki kızın gölgeleri kaldırımda yan yana uzadı.",
+          "startMs": 4876,
+          "endMs": 9604,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Sokakta",
@@ -85,6 +101,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -92,33 +115,49 @@
       "speaker": "yelda",
       "text": "Yarın yine kaseleri tutarım.",
       "startMs": 10154,
-      "endMs": 13291,
+      "endMs": 13343,
+      "sentences": [
+        {
+          "text": "Yarın yine kaseleri tutarım.",
+          "startMs": 10154,
+          "endMs": 13343,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yarın",
-          "startMs": 10259,
-          "endMs": 10643,
+          "startMs": 10260,
+          "endMs": 10651,
           "speaker": "yelda"
         },
         {
           "text": "yine",
-          "startMs": 10657,
-          "endMs": 10971,
+          "startMs": 10666,
+          "endMs": 10985,
           "speaker": "yelda"
         },
         {
           "text": "kaseleri",
-          "startMs": 10971,
-          "endMs": 11569,
+          "startMs": 10985,
+          "endMs": 11592,
           "speaker": "yelda"
         },
         {
           "text": "tutarım",
-          "startMs": 11569,
-          "endMs": 12067,
+          "startMs": 11592,
+          "endMs": 12099,
           "speaker": "yelda"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 5.5
+      },
       "emotion": null,
       "kind": "dialogue"
     }

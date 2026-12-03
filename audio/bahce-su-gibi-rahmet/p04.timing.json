@@ -1,9 +1,11 @@
 {
   "pageNumber": 4,
-  "durationMs": 38280,
+  "durationMs": 38304,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Tekne taşların kıvrımında bir an takılmış, sonra fırlamış. Nehir peşinden koşmuş, eteği ıslanmış.",
       "startMs": 0,
       "endMs": 14836,
+      "sentences": [
+        {
+          "text": "Tekne taşların kıvrımında bir an takılmış,",
+          "startMs": 0,
+          "endMs": 4344,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra fırlamış.",
+          "startMs": 4764,
+          "endMs": 7452,
+          "kind": "narration"
+        },
+        {
+          "text": "Nehir peşinden koşmuş,",
+          "startMs": 8272,
+          "endMs": 11656,
+          "kind": "narration"
+        },
+        {
+          "text": "eteği ıslanmış.",
+          "startMs": 12076,
+          "endMs": 14836,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Tekne",
@@ -91,6 +119,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -98,7 +133,21 @@
       "speaker": "nehir",
       "text": "Dur, dur!",
       "startMs": 15386,
-      "endMs": 19451,
+      "endMs": 19463,
+      "sentences": [
+        {
+          "text": "Dur,",
+          "startMs": 15386,
+          "endMs": 17209,
+          "kind": "dialogue"
+        },
+        {
+          "text": "dur!",
+          "startMs": 17629,
+          "endMs": 19463,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Dur",
@@ -108,127 +157,184 @@
         },
         {
           "text": "dur",
-          "startMs": 17734,
-          "endMs": 18035,
+          "startMs": 17735,
+          "endMs": 18038,
           "speaker": "nehir"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.18
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "nail",
       "text": "Kaçıyor!",
-      "startMs": 20001,
-      "endMs": 21978,
+      "startMs": 20013,
+      "endMs": 21990,
+      "sentences": [
+        {
+          "text": "Kaçıyor!",
+          "startMs": 20013,
+          "endMs": 21990,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kaçıyor",
-          "startMs": 20101,
-          "endMs": 20741,
+          "startMs": 20113,
+          "endMs": 20753,
           "speaker": "nail"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Kabuk, yolun eğildiği yerde gözden kaybolmuş. Nehir soluk soluğa kalmış, arkada musluk hâlâ açık akıyormuş.",
-      "startMs": 22528,
-      "endMs": 38228,
+      "startMs": 22540,
+      "endMs": 38240,
+      "sentences": [
+        {
+          "text": "Kabuk,",
+          "startMs": 22540,
+          "endMs": 24412,
+          "kind": "narration"
+        },
+        {
+          "text": "yolun eğildiği yerde gözden kaybolmuş.",
+          "startMs": 24832,
+          "endMs": 29080,
+          "kind": "narration"
+        },
+        {
+          "text": "Nehir soluk soluğa kalmış,",
+          "startMs": 29900,
+          "endMs": 33500,
+          "kind": "narration"
+        },
+        {
+          "text": "arkada musluk hâlâ açık akıyormuş.",
+          "startMs": 33920,
+          "endMs": 38240,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kabuk",
-          "startMs": 22636,
-          "endMs": 23136,
+          "startMs": 22648,
+          "endMs": 23148,
           "speaker": "narrator"
         },
         {
           "text": "yolun",
-          "startMs": 24928,
-          "endMs": 25517,
+          "startMs": 24940,
+          "endMs": 25529,
           "speaker": "narrator"
         },
         {
           "text": "eğildiği",
-          "startMs": 25517,
-          "endMs": 26017,
+          "startMs": 25529,
+          "endMs": 26029,
           "speaker": "narrator"
         },
         {
           "text": "yerde",
-          "startMs": 26017,
-          "endMs": 26384,
+          "startMs": 26029,
+          "endMs": 26396,
           "speaker": "narrator"
         },
         {
           "text": "gözden",
-          "startMs": 26384,
-          "endMs": 26884,
+          "startMs": 26396,
+          "endMs": 26896,
           "speaker": "narrator"
         },
         {
           "text": "kaybolmuş",
-          "startMs": 26884,
-          "endMs": 27678,
+          "startMs": 26896,
+          "endMs": 27690,
           "speaker": "narrator"
         },
         {
           "text": "Nehir",
-          "startMs": 29996,
-          "endMs": 30614,
+          "startMs": 30008,
+          "endMs": 30626,
           "speaker": "narrator"
         },
         {
           "text": "soluk",
-          "startMs": 30614,
-          "endMs": 31011,
+          "startMs": 30626,
+          "endMs": 31023,
           "speaker": "narrator"
         },
         {
           "text": "soluğa",
-          "startMs": 31011,
-          "endMs": 31467,
+          "startMs": 31023,
+          "endMs": 31479,
           "speaker": "narrator"
         },
         {
           "text": "kalmış",
-          "startMs": 31467,
-          "endMs": 32085,
+          "startMs": 31479,
+          "endMs": 32097,
           "speaker": "narrator"
         },
         {
           "text": "arkada",
-          "startMs": 34016,
-          "endMs": 34825,
+          "startMs": 34028,
+          "endMs": 34837,
           "speaker": "narrator"
         },
         {
           "text": "musluk",
-          "startMs": 34825,
-          "endMs": 35281,
+          "startMs": 34837,
+          "endMs": 35293,
           "speaker": "narrator"
         },
         {
           "text": "hâlâ",
-          "startMs": 35281,
-          "endMs": 35737,
+          "startMs": 35293,
+          "endMs": 35749,
           "speaker": "narrator"
         },
         {
           "text": "açık",
-          "startMs": 35737,
-          "endMs": 36060,
+          "startMs": 35749,
+          "endMs": 36072,
           "speaker": "narrator"
         },
         {
           "text": "akıyormuş",
-          "startMs": 36060,
-          "endMs": 36840,
+          "startMs": 36072,
+          "endMs": 36852,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

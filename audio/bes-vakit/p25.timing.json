@@ -1,9 +1,11 @@
 {
   "pageNumber": 25,
-  "durationMs": 43464,
+  "durationMs": 43272,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Yatsıyı salonda ailecek kıldılar. Pencereden gelen serin hava perdeyi hafif hafif dalgalandırıyordu. Namazdan sonra Yusuf halıya uzanıp defterini açtı.",
       "startMs": 0,
       "endMs": 16568,
+      "sentences": [
+        {
+          "text": "Yatsıyı salonda ailecek kıldılar.",
+          "startMs": 0,
+          "endMs": 3864,
+          "kind": "narration"
+        },
+        {
+          "text": "Pencereden gelen serin hava perdeyi hafif hafif dalgalandırıyordu.",
+          "startMs": 4684,
+          "endMs": 11116,
+          "kind": "narration"
+        },
+        {
+          "text": "Namazdan sonra Yusuf halıya uzanıp defterini açtı.",
+          "startMs": 11936,
+          "endMs": 16568,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yatsıyı",
@@ -127,6 +149,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -135,6 +164,26 @@
       "text": "Bu artık bir harita değil, kuzum. Bu bir gün çizimi.",
       "startMs": 17118,
       "endMs": 25942,
+      "sentences": [
+        {
+          "text": "Bu artık bir harita değil,",
+          "startMs": 17118,
+          "endMs": 20214,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 20634,
+          "endMs": 22506,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bu bir gün çizimi.",
+          "startMs": 23326,
+          "endMs": 25942,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
@@ -197,6 +246,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -204,103 +260,152 @@
       "speaker": "yusuf",
       "text": "Yarın Ömer gelecek. Ona da göstereceğim. Ama koşturarak değil, durak durak.",
       "startMs": 26492,
-      "endMs": 39897,
+      "endMs": 39718,
+      "sentences": [
+        {
+          "text": "Yarın Ömer gelecek.",
+          "startMs": 26492,
+          "endMs": 29330,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ona da göstereceğim.",
+          "startMs": 30150,
+          "endMs": 33087,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ama koşturarak değil,",
+          "startMs": 33907,
+          "endMs": 36889,
+          "kind": "dialogue"
+        },
+        {
+          "text": "durak durak.",
+          "startMs": 37309,
+          "endMs": 39718,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yarın",
-          "startMs": 26596,
-          "endMs": 27148,
+          "startMs": 26594,
+          "endMs": 27137,
           "speaker": "yusuf"
         },
         {
           "text": "Ömer",
-          "startMs": 27148,
-          "endMs": 27515,
+          "startMs": 27137,
+          "endMs": 27499,
           "speaker": "yusuf"
         },
         {
           "text": "gelecek",
-          "startMs": 27515,
-          "endMs": 28067,
+          "startMs": 27499,
+          "endMs": 28042,
           "speaker": "yusuf"
         },
         {
           "text": "Ona",
-          "startMs": 30300,
-          "endMs": 30697,
+          "startMs": 30252,
+          "endMs": 30643,
           "speaker": "yusuf"
         },
         {
           "text": "da",
-          "startMs": 30781,
-          "endMs": 30937,
+          "startMs": 30727,
+          "endMs": 30880,
           "speaker": "yusuf"
         },
         {
           "text": "göstereceğim",
-          "startMs": 30937,
-          "endMs": 31915,
+          "startMs": 30880,
+          "endMs": 31843,
           "speaker": "yusuf"
         },
         {
           "text": "Ama",
-          "startMs": 34101,
-          "endMs": 34441,
+          "startMs": 34009,
+          "endMs": 34344,
           "speaker": "yusuf"
         },
         {
           "text": "koşturarak",
-          "startMs": 34527,
-          "endMs": 35291,
+          "startMs": 34429,
+          "endMs": 35182,
           "speaker": "yusuf"
         },
         {
           "text": "değil",
-          "startMs": 35304,
-          "endMs": 35743,
+          "startMs": 35195,
+          "endMs": 35628,
           "speaker": "yusuf"
         },
         {
           "text": "durak",
-          "startMs": 37547,
-          "endMs": 38207,
+          "startMs": 37410,
+          "endMs": 38059,
           "speaker": "yusuf"
         },
         {
           "text": "durak",
-          "startMs": 38222,
-          "endMs": 38643,
+          "startMs": 38073,
+          "endMs": 38486,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "baba",
       "text": "İşte şimdi anladın.",
-      "startMs": 40447,
-      "endMs": 43399,
+      "startMs": 40268,
+      "endMs": 43220,
+      "sentences": [
+        {
+          "text": "İşte şimdi anladın.",
+          "startMs": 40268,
+          "endMs": 43220,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İşte",
-          "startMs": 40555,
-          "endMs": 41011,
+          "startMs": 40376,
+          "endMs": 40832,
           "speaker": "baba"
         },
         {
           "text": "şimdi",
-          "startMs": 41041,
-          "endMs": 41438,
+          "startMs": 40862,
+          "endMs": 41259,
           "speaker": "baba"
         },
         {
           "text": "anladın",
-          "startMs": 41438,
-          "endMs": 42085,
+          "startMs": 41259,
+          "endMs": 41906,
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     }

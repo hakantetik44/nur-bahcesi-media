@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Çıkışta öğretmeni kapıyı kilitledi. Anahtar ses çıkarınca Rüzgâr başını çevirdi.",
       "startMs": 0,
       "endMs": 8908,
+      "sentences": [
+        {
+          "text": "Çıkışta öğretmeni kapıyı kilitledi.",
+          "startMs": 0,
+          "endMs": 3648,
+          "kind": "narration"
+        },
+        {
+          "text": "Anahtar ses çıkarınca Rüzgâr başını çevirdi.",
+          "startMs": 4468,
+          "endMs": 8908,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Çıkışta",
@@ -73,6 +89,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -81,6 +104,14 @@
       "text": "Yarın görüşürüz.",
       "startMs": 9458,
       "endMs": 11930,
+      "sentences": [
+        {
+          "text": "Yarın görüşürüz.",
+          "startMs": 9458,
+          "endMs": 11930,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yarın",
@@ -95,6 +126,13 @@
           "speaker": "ogretmen"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+10Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     }

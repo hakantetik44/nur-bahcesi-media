@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Fakat taş cebinde görünmedi. Nisan eteğinin cebini, minderin altını, kapının yanını kontrol etti.",
       "startMs": 0,
       "endMs": 14692,
+      "sentences": [
+        {
+          "text": "Fakat taş cebinde görünmedi.",
+          "startMs": 0,
+          "endMs": 3600,
+          "kind": "narration"
+        },
+        {
+          "text": "Nisan eteğinin cebini,",
+          "startMs": 4420,
+          "endMs": 7612,
+          "kind": "narration"
+        },
+        {
+          "text": "minderin altını,",
+          "startMs": 8032,
+          "endMs": 10792,
+          "kind": "narration"
+        },
+        {
+          "text": "kapının yanını kontrol etti.",
+          "startMs": 11212,
+          "endMs": 14692,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Fakat",
@@ -91,6 +119,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -99,6 +134,14 @@
       "text": "Mavi taşım nereye gitti?",
       "startMs": 15242,
       "endMs": 18297,
+      "sentences": [
+        {
+          "text": "Mavi taşım nereye gitti?",
+          "startMs": 15242,
+          "endMs": 18217,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Mavi",
@@ -125,6 +168,14 @@
           "speaker": "nisan"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-7%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

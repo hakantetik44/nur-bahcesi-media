@@ -1,9 +1,11 @@
 {
   "pageNumber": 32,
-  "durationMs": 76392,
+  "durationMs": 76296,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Gel zaman git zaman, mevsimler değişti. Sabah Gülü önce kocaman açtı, sonra yaprakları birer birer döküldü, kışın dalları çırılçıplak kaldı. Bahar gelince yeniden tomurcuklandı.",
       "startMs": 0,
       "endMs": 23492,
+      "sentences": [
+        {
+          "text": "Gel zaman git zaman,",
+          "startMs": 0,
+          "endMs": 2784,
+          "kind": "narration"
+        },
+        {
+          "text": "mevsimler değişti.",
+          "startMs": 3204,
+          "endMs": 5940,
+          "kind": "narration"
+        },
+        {
+          "text": "Sabah Gülü önce kocaman açtı,",
+          "startMs": 6760,
+          "endMs": 10360,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra yaprakları birer birer döküldü,",
+          "startMs": 10780,
+          "endMs": 14764,
+          "kind": "narration"
+        },
+        {
+          "text": "kışın dalları çırılçıplak kaldı.",
+          "startMs": 15184,
+          "endMs": 18664,
+          "kind": "narration"
+        },
+        {
+          "text": "Bahar gelince yeniden tomurcuklandı.",
+          "startMs": 19484,
+          "endMs": 23492,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Gel",
@@ -157,6 +197,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -164,311 +211,429 @@
       "speaker": "yusuf",
       "text": "Vakitler de böyle değil mi? Gider ama yine gelir.",
       "startMs": 24042,
-      "endMs": 31251,
+      "endMs": 31160,
+      "sentences": [
+        {
+          "text": "Vakitler de böyle değil mi?",
+          "startMs": 24042,
+          "endMs": 27383,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Gider ama yine gelir.",
+          "startMs": 28223,
+          "endMs": 31160,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Vakitler",
-          "startMs": 24146,
-          "endMs": 25000,
+          "startMs": 24145,
+          "endMs": 24987,
           "speaker": "yusuf"
         },
         {
           "text": "de",
-          "startMs": 25000,
-          "endMs": 25142,
+          "startMs": 24987,
+          "endMs": 25127,
           "speaker": "yusuf"
         },
         {
           "text": "böyle",
-          "startMs": 25142,
-          "endMs": 25554,
+          "startMs": 25127,
+          "endMs": 25533,
           "speaker": "yusuf"
         },
         {
           "text": "değil",
-          "startMs": 25554,
-          "endMs": 25925,
+          "startMs": 25533,
+          "endMs": 25898,
           "speaker": "yusuf"
         },
         {
           "text": "mi",
-          "startMs": 25953,
-          "endMs": 26137,
+          "startMs": 25926,
+          "endMs": 26108,
           "speaker": "yusuf"
         },
         {
           "text": "Gider",
-          "startMs": 28374,
-          "endMs": 28955,
+          "startMs": 28325,
+          "endMs": 28897,
           "speaker": "yusuf"
         },
         {
           "text": "ama",
-          "startMs": 28955,
-          "endMs": 29195,
+          "startMs": 28897,
+          "endMs": 29135,
           "speaker": "yusuf"
         },
         {
           "text": "yine",
-          "startMs": 29195,
-          "endMs": 29493,
+          "startMs": 29135,
+          "endMs": 29428,
           "speaker": "yusuf"
         },
         {
           "text": "gelir",
-          "startMs": 29493,
-          "endMs": 29932,
+          "startMs": 29428,
+          "endMs": 29860,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Bir sabah Yusuf haritayı evde unuttuğunu fark etti. Ama hiç dert etmedi. Durakları artık ezbere biliyordu. Gonca, çeşme, ceviz, taş, kapı… Yusuf’un ayakları yolu kendiliğinden buldu.",
-      "startMs": 31801,
-      "endMs": 62585,
+      "startMs": 31710,
+      "endMs": 62494,
+      "sentences": [
+        {
+          "text": "Bir sabah Yusuf haritayı evde unuttuğunu fark etti.",
+          "startMs": 31710,
+          "endMs": 36534,
+          "kind": "narration"
+        },
+        {
+          "text": "Ama hiç dert etmedi.",
+          "startMs": 37354,
+          "endMs": 40186,
+          "kind": "narration"
+        },
+        {
+          "text": "Durakları artık ezbere biliyordu.",
+          "startMs": 41006,
+          "endMs": 44726,
+          "kind": "narration"
+        },
+        {
+          "text": "Gonca,",
+          "startMs": 45546,
+          "endMs": 47562,
+          "kind": "narration"
+        },
+        {
+          "text": "çeşme,",
+          "startMs": 47982,
+          "endMs": 49878,
+          "kind": "narration"
+        },
+        {
+          "text": "ceviz,",
+          "startMs": 50298,
+          "endMs": 52194,
+          "kind": "narration"
+        },
+        {
+          "text": "taş,",
+          "startMs": 52614,
+          "endMs": 54486,
+          "kind": "narration"
+        },
+        {
+          "text": "kapı…",
+          "startMs": 54906,
+          "endMs": 56850,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf’un ayakları yolu kendiliğinden buldu.",
+          "startMs": 58150,
+          "endMs": 62494,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
-          "startMs": 31909,
-          "endMs": 32159,
+          "startMs": 31818,
+          "endMs": 32068,
           "speaker": "narrator"
         },
         {
           "text": "sabah",
-          "startMs": 32159,
-          "endMs": 32615,
+          "startMs": 32068,
+          "endMs": 32524,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf",
-          "startMs": 32630,
-          "endMs": 33027,
+          "startMs": 32539,
+          "endMs": 32936,
           "speaker": "narrator"
         },
         {
           "text": "haritayı",
-          "startMs": 33027,
-          "endMs": 33556,
+          "startMs": 32936,
+          "endMs": 33465,
           "speaker": "narrator"
         },
         {
           "text": "evde",
-          "startMs": 33556,
-          "endMs": 33953,
+          "startMs": 33465,
+          "endMs": 33862,
           "speaker": "narrator"
         },
         {
           "text": "unuttuğunu",
-          "startMs": 33953,
-          "endMs": 34586,
+          "startMs": 33862,
+          "endMs": 34495,
           "speaker": "narrator"
         },
         {
           "text": "fark",
-          "startMs": 34586,
-          "endMs": 34909,
+          "startMs": 34495,
+          "endMs": 34818,
           "speaker": "narrator"
         },
         {
           "text": "etti",
-          "startMs": 34909,
-          "endMs": 35365,
+          "startMs": 34818,
+          "endMs": 35274,
           "speaker": "narrator"
         },
         {
           "text": "Ama",
-          "startMs": 37553,
-          "endMs": 37833,
+          "startMs": 37462,
+          "endMs": 37742,
           "speaker": "narrator"
         },
         {
           "text": "hiç",
-          "startMs": 37833,
-          "endMs": 38097,
+          "startMs": 37742,
+          "endMs": 38006,
           "speaker": "narrator"
         },
         {
           "text": "dert",
-          "startMs": 38156,
-          "endMs": 38465,
+          "startMs": 38065,
+          "endMs": 38374,
           "speaker": "narrator"
         },
         {
           "text": "etmedi",
-          "startMs": 38480,
-          "endMs": 39053,
+          "startMs": 38389,
+          "endMs": 38962,
           "speaker": "narrator"
         },
         {
           "text": "Durakları",
-          "startMs": 41205,
-          "endMs": 41823,
+          "startMs": 41114,
+          "endMs": 41732,
           "speaker": "narrator"
         },
         {
           "text": "artık",
-          "startMs": 41852,
-          "endMs": 42323,
+          "startMs": 41761,
+          "endMs": 42232,
           "speaker": "narrator"
         },
         {
           "text": "ezbere",
-          "startMs": 42338,
-          "endMs": 42852,
+          "startMs": 42247,
+          "endMs": 42761,
           "speaker": "narrator"
         },
         {
           "text": "biliyordu",
-          "startMs": 42852,
-          "endMs": 43588,
+          "startMs": 42761,
+          "endMs": 43497,
           "speaker": "narrator"
         },
         {
           "text": "Gonca",
-          "startMs": 45745,
-          "endMs": 46363,
+          "startMs": 45654,
+          "endMs": 46272,
           "speaker": "narrator"
         },
         {
           "text": "çeşme",
-          "startMs": 48181,
-          "endMs": 48755,
+          "startMs": 48090,
+          "endMs": 48664,
           "speaker": "narrator"
         },
         {
           "text": "ceviz",
-          "startMs": 50497,
-          "endMs": 51100,
+          "startMs": 50406,
+          "endMs": 51009,
           "speaker": "narrator"
         },
         {
           "text": "taş",
-          "startMs": 52813,
-          "endMs": 53210,
+          "startMs": 52722,
+          "endMs": 53119,
           "speaker": "narrator"
         },
         {
           "text": "kapı",
-          "startMs": 55109,
-          "endMs": 55578,
+          "startMs": 55018,
+          "endMs": 55487,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf’un",
-          "startMs": 58349,
-          "endMs": 58849,
+          "startMs": 58258,
+          "endMs": 58758,
           "speaker": "narrator"
         },
         {
           "text": "ayakları",
-          "startMs": 58864,
-          "endMs": 59438,
+          "startMs": 58773,
+          "endMs": 59347,
           "speaker": "narrator"
         },
         {
           "text": "yolu",
-          "startMs": 59438,
-          "endMs": 59732,
+          "startMs": 59347,
+          "endMs": 59641,
           "speaker": "narrator"
         },
         {
           "text": "kendiliğinden",
-          "startMs": 59732,
-          "endMs": 60599,
+          "startMs": 59641,
+          "endMs": 60508,
           "speaker": "narrator"
         },
         {
           "text": "buldu",
-          "startMs": 60599,
-          "endMs": 61129,
+          "startMs": 60508,
+          "endMs": 61038,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Bahçe onu alkışlamadı. Yalnızca büyüttü. Yusuf'a göre bu, alkıştan çok daha güzeldi.",
-      "startMs": 62825,
-      "endMs": 76333,
+      "startMs": 62734,
+      "endMs": 76242,
+      "sentences": [
+        {
+          "text": "Bahçe onu alkışlamadı.",
+          "startMs": 62734,
+          "endMs": 65830,
+          "kind": "narration"
+        },
+        {
+          "text": "Yalnızca büyüttü.",
+          "startMs": 66650,
+          "endMs": 69290,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf'a göre bu,",
+          "startMs": 70110,
+          "endMs": 72558,
+          "kind": "narration"
+        },
+        {
+          "text": "alkıştan çok daha güzeldi.",
+          "startMs": 72978,
+          "endMs": 76242,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bahçe",
-          "startMs": 62933,
-          "endMs": 63404,
+          "startMs": 62842,
+          "endMs": 63313,
           "speaker": "narrator"
         },
         {
           "text": "onu",
-          "startMs": 63433,
-          "endMs": 63742,
+          "startMs": 63342,
+          "endMs": 63651,
           "speaker": "narrator"
         },
         {
           "text": "alkışlamadı",
-          "startMs": 63742,
-          "endMs": 64639,
+          "startMs": 63651,
+          "endMs": 64548,
           "speaker": "narrator"
         },
         {
           "text": "Yalnızca",
-          "startMs": 66849,
-          "endMs": 67599,
+          "startMs": 66758,
+          "endMs": 67508,
           "speaker": "narrator"
         },
         {
           "text": "büyüttü",
-          "startMs": 67599,
-          "endMs": 68202,
+          "startMs": 67508,
+          "endMs": 68111,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf'a",
-          "startMs": 70309,
-          "endMs": 70824,
+          "startMs": 70218,
+          "endMs": 70733,
           "speaker": "narrator"
         },
         {
           "text": "göre",
-          "startMs": 70824,
-          "endMs": 71162,
+          "startMs": 70733,
+          "endMs": 71071,
           "speaker": "narrator"
         },
         {
           "text": "bu",
-          "startMs": 71162,
-          "endMs": 71412,
+          "startMs": 71071,
+          "endMs": 71321,
           "speaker": "narrator"
         },
         {
           "text": "alkıştan",
-          "startMs": 73177,
-          "endMs": 73883,
+          "startMs": 73086,
+          "endMs": 73792,
           "speaker": "narrator"
         },
         {
           "text": "çok",
-          "startMs": 73883,
-          "endMs": 74133,
+          "startMs": 73792,
+          "endMs": 74042,
           "speaker": "narrator"
         },
         {
           "text": "daha",
-          "startMs": 74163,
-          "endMs": 74427,
+          "startMs": 74072,
+          "endMs": 74336,
           "speaker": "narrator"
         },
         {
           "text": "güzeldi",
-          "startMs": 74427,
-          "endMs": 75104,
+          "startMs": 74336,
+          "endMs": 75013,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Nisan eliyle duvardaki mavi ışığı yakalamaya çalıştı. Işık kaçmadı; parmaklarının arasından geçti.",
       "startMs": 0,
       "endMs": 13104,
+      "sentences": [
+        {
+          "text": "Nisan eliyle duvardaki mavi ışığı yakalamaya çalıştı.",
+          "startMs": 0,
+          "endMs": 5424,
+          "kind": "narration"
+        },
+        {
+          "text": "Işık kaçmadı;",
+          "startMs": 6244,
+          "endMs": 8860,
+          "kind": "narration"
+        },
+        {
+          "text": "parmaklarının arasından geçti.",
+          "startMs": 9360,
+          "endMs": 13104,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nisan",
@@ -85,6 +107,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -93,6 +122,14 @@
       "text": "Yardımın ışığı da böyle mi?",
       "startMs": 13654,
       "endMs": 16731,
+      "sentences": [
+        {
+          "text": "Yardımın ışığı da böyle mi?",
+          "startMs": 13654,
+          "endMs": 16651,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yardımın",
@@ -125,6 +162,14 @@
           "speaker": "nisan"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-7%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

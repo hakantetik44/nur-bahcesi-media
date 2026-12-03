@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Ahu kavanozu bir kez daha sallamış, içinden üç tane düşmüş. Avucuna tıkırdamış, taneler henüz ılıkmış. Çitteki Akif’in açık yüzü aklına gelmiş, demin ‘Bitti’ dediği de aklında kalmış.",
       "startMs": 0,
       "endMs": 25436,
+      "sentences": [
+        {
+          "text": "Ahu kavanozu bir kez daha sallamış,",
+          "startMs": 0,
+          "endMs": 4152,
+          "kind": "narration"
+        },
+        {
+          "text": "içinden üç tane düşmüş.",
+          "startMs": 4572,
+          "endMs": 8052,
+          "kind": "narration"
+        },
+        {
+          "text": "Avucuna tıkırdamış,",
+          "startMs": 8872,
+          "endMs": 11944,
+          "kind": "narration"
+        },
+        {
+          "text": "taneler henüz ılıkmış.",
+          "startMs": 12364,
+          "endMs": 15556,
+          "kind": "narration"
+        },
+        {
+          "text": "Çitteki Akif’in açık yüzü aklına gelmiş,",
+          "startMs": 16376,
+          "endMs": 20696,
+          "kind": "narration"
+        },
+        {
+          "text": "demin ‘Bitti’ dediği de aklında kalmış.",
+          "startMs": 21116,
+          "endMs": 25436,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ahu",
@@ -175,6 +215,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -182,7 +229,21 @@
       "speaker": "ahu",
       "text": "Akif’e de götüreyim, Dedeciğim.",
       "startMs": 25986,
-      "endMs": 30846,
+      "endMs": 30837,
+      "sentences": [
+        {
+          "text": "Akif’e de götüreyim,",
+          "startMs": 25986,
+          "endMs": 28530,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Dedeciğim.",
+          "startMs": 28950,
+          "endMs": 30837,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Akif’e",
@@ -204,205 +265,291 @@
         },
         {
           "text": "Dedeciğim",
-          "startMs": 29052,
-          "endMs": 29674,
+          "startMs": 29051,
+          "endMs": 29671,
           "speaker": "ahu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.3
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "dede",
       "text": "Götür, kuzum.",
-      "startMs": 31396,
-      "endMs": 35920,
+      "startMs": 31387,
+      "endMs": 35911,
+      "sentences": [
+        {
+          "text": "Götür,",
+          "startMs": 31387,
+          "endMs": 33523,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 33943,
+          "endMs": 35911,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Götür",
-          "startMs": 31506,
-          "endMs": 32223,
+          "startMs": 31497,
+          "endMs": 32214,
           "speaker": "dede"
         },
         {
           "text": "kuzum",
-          "startMs": 34062,
-          "endMs": 34733,
+          "startMs": 34053,
+          "endMs": 34724,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Ahu avucunu kapatmış, bahçe kapısına yönelmiş, eşiğin taşındaki boş külahı da görmüş. Kâğıt yan yatmış, ağzı açık. Ahu üzerinden atlamış, çitin yoluna inmiş, avucundaki taneler birbirine değmiş.",
-      "startMs": 36470,
-      "endMs": 66754,
+      "startMs": 36461,
+      "endMs": 66745,
+      "sentences": [
+        {
+          "text": "Ahu avucunu kapatmış,",
+          "startMs": 36461,
+          "endMs": 39749,
+          "kind": "narration"
+        },
+        {
+          "text": "bahçe kapısına yönelmiş,",
+          "startMs": 40169,
+          "endMs": 43601,
+          "kind": "narration"
+        },
+        {
+          "text": "eşiğin taşındaki boş külahı da görmüş.",
+          "startMs": 44021,
+          "endMs": 48293,
+          "kind": "narration"
+        },
+        {
+          "text": "Kâğıt yan yatmış,",
+          "startMs": 49113,
+          "endMs": 52017,
+          "kind": "narration"
+        },
+        {
+          "text": "ağzı açık.",
+          "startMs": 52437,
+          "endMs": 54861,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu üzerinden atlamış,",
+          "startMs": 55681,
+          "endMs": 58969,
+          "kind": "narration"
+        },
+        {
+          "text": "çitin yoluna inmiş,",
+          "startMs": 59389,
+          "endMs": 62197,
+          "kind": "narration"
+        },
+        {
+          "text": "avucundaki taneler birbirine değmiş.",
+          "startMs": 62617,
+          "endMs": 66745,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ahu",
-          "startMs": 36578,
-          "endMs": 37034,
+          "startMs": 36569,
+          "endMs": 37025,
           "speaker": "narrator"
         },
         {
           "text": "avucunu",
-          "startMs": 37034,
-          "endMs": 37608,
+          "startMs": 37025,
+          "endMs": 37599,
           "speaker": "narrator"
         },
         {
           "text": "kapatmış",
-          "startMs": 37608,
-          "endMs": 38446,
+          "startMs": 37599,
+          "endMs": 38437,
           "speaker": "narrator"
         },
         {
           "text": "bahçe",
-          "startMs": 40286,
-          "endMs": 40948,
+          "startMs": 40277,
+          "endMs": 40939,
           "speaker": "narrator"
         },
         {
           "text": "kapısına",
-          "startMs": 40948,
-          "endMs": 41551,
+          "startMs": 40939,
+          "endMs": 41542,
           "speaker": "narrator"
         },
         {
           "text": "yönelmiş",
-          "startMs": 41551,
-          "endMs": 42242,
+          "startMs": 41542,
+          "endMs": 42233,
           "speaker": "narrator"
         },
         {
           "text": "eşiğin",
-          "startMs": 44138,
-          "endMs": 44771,
+          "startMs": 44129,
+          "endMs": 44762,
           "speaker": "narrator"
         },
         {
           "text": "taşındaki",
-          "startMs": 44785,
-          "endMs": 45447,
+          "startMs": 44776,
+          "endMs": 45438,
           "speaker": "narrator"
         },
         {
           "text": "boş",
-          "startMs": 45447,
-          "endMs": 45771,
+          "startMs": 45438,
+          "endMs": 45762,
           "speaker": "narrator"
         },
         {
           "text": "külahı",
-          "startMs": 45771,
-          "endMs": 46212,
+          "startMs": 45762,
+          "endMs": 46203,
           "speaker": "narrator"
         },
         {
           "text": "da",
-          "startMs": 46212,
-          "endMs": 46374,
+          "startMs": 46203,
+          "endMs": 46365,
           "speaker": "narrator"
         },
         {
           "text": "görmüş",
-          "startMs": 46374,
-          "endMs": 46962,
+          "startMs": 46365,
+          "endMs": 46953,
           "speaker": "narrator"
         },
         {
           "text": "Kâğıt",
-          "startMs": 49230,
-          "endMs": 49701,
+          "startMs": 49221,
+          "endMs": 49692,
           "speaker": "narrator"
         },
         {
           "text": "yan",
-          "startMs": 49730,
-          "endMs": 49995,
+          "startMs": 49721,
+          "endMs": 49986,
           "speaker": "narrator"
         },
         {
           "text": "yatmış",
-          "startMs": 49995,
-          "endMs": 50642,
+          "startMs": 49986,
+          "endMs": 50633,
           "speaker": "narrator"
         },
         {
           "text": "ağzı",
-          "startMs": 52554,
-          "endMs": 53128,
+          "startMs": 52545,
+          "endMs": 53119,
           "speaker": "narrator"
         },
         {
           "text": "açık",
-          "startMs": 53128,
-          "endMs": 53554,
+          "startMs": 53119,
+          "endMs": 53545,
           "speaker": "narrator"
         },
         {
           "text": "Ahu",
-          "startMs": 55798,
-          "endMs": 56284,
+          "startMs": 55789,
+          "endMs": 56275,
           "speaker": "narrator"
         },
         {
           "text": "üzerinden",
-          "startMs": 56284,
-          "endMs": 56931,
+          "startMs": 56275,
+          "endMs": 56922,
           "speaker": "narrator"
         },
         {
           "text": "atlamış",
-          "startMs": 56931,
-          "endMs": 57563,
+          "startMs": 56922,
+          "endMs": 57554,
           "speaker": "narrator"
         },
         {
           "text": "çitin",
-          "startMs": 59506,
-          "endMs": 59889,
+          "startMs": 59497,
+          "endMs": 59880,
           "speaker": "narrator"
         },
         {
           "text": "yoluna",
-          "startMs": 59889,
-          "endMs": 60300,
+          "startMs": 59880,
+          "endMs": 60291,
           "speaker": "narrator"
         },
         {
           "text": "inmiş",
-          "startMs": 60300,
-          "endMs": 60859,
+          "startMs": 60291,
+          "endMs": 60850,
           "speaker": "narrator"
         },
         {
           "text": "avucundaki",
-          "startMs": 62734,
-          "endMs": 63661,
+          "startMs": 62725,
+          "endMs": 63652,
           "speaker": "narrator"
         },
         {
           "text": "taneler",
-          "startMs": 63661,
-          "endMs": 64308,
+          "startMs": 63652,
+          "endMs": 64299,
           "speaker": "narrator"
         },
         {
           "text": "birbirine",
-          "startMs": 64308,
-          "endMs": 64867,
+          "startMs": 64299,
+          "endMs": 64858,
           "speaker": "narrator"
         },
         {
           "text": "değmiş",
-          "startMs": 64867,
-          "endMs": 65411,
+          "startMs": 64858,
+          "endMs": 65402,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

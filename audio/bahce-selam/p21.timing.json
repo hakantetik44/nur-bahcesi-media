@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Alya eşiğin taşında bir nefes almış, bakışını içeri çevirmiş, mandaldan kızaran avucunu indirmiş. Taşın serinliği ayağının altındaymış, kapının aralığından evin kokusu sızmış.",
       "startMs": 0,
       "endMs": 22456,
+      "sentences": [
+        {
+          "text": "Alya eşiğin taşında bir nefes almış,",
+          "startMs": 0,
+          "endMs": 4248,
+          "kind": "narration"
+        },
+        {
+          "text": "bakışını içeri çevirmiş,",
+          "startMs": 4668,
+          "endMs": 8268,
+          "kind": "narration"
+        },
+        {
+          "text": "mandaldan kızaran avucunu indirmiş.",
+          "startMs": 8688,
+          "endMs": 13008,
+          "kind": "narration"
+        },
+        {
+          "text": "Taşın serinliği ayağının altındaymış,",
+          "startMs": 13828,
+          "endMs": 17908,
+          "kind": "narration"
+        },
+        {
+          "text": "kapının aralığından evin kokusu sızmış.",
+          "startMs": 18328,
+          "endMs": 22456,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya",
@@ -145,6 +179,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -153,6 +194,14 @@
       "text": "Es-selâmü aleyküm.",
       "startMs": 23006,
       "endMs": 25619,
+      "sentences": [
+        {
+          "text": "Es-selâmü aleyküm.",
+          "startMs": 23006,
+          "endMs": 25619,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Es-selâmü",
@@ -167,6 +216,14 @@
           "speaker": "alya"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -175,6 +232,20 @@
       "text": "Unuttun sandım, kuzum.",
       "startMs": 26169,
       "endMs": 31365,
+      "sentences": [
+        {
+          "text": "Unuttun sandım,",
+          "startMs": 26169,
+          "endMs": 28977,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 29397,
+          "endMs": 31365,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Unuttun",
@@ -195,6 +266,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -203,6 +281,26 @@
       "text": "Unuttum, sonra döndüm, Dedeciğim.",
       "startMs": 31915,
       "endMs": 38897,
+      "sentences": [
+        {
+          "text": "Unuttum,",
+          "startMs": 31915,
+          "endMs": 33774,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sonra döndüm,",
+          "startMs": 34194,
+          "endMs": 36539,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Dedeciğim.",
+          "startMs": 36959,
+          "endMs": 38897,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Unuttum",
@@ -229,6 +327,14 @@
           "speaker": "alya"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -237,6 +343,26 @@
       "text": "İyi, kuzum. Döndün.",
       "startMs": 39447,
       "endMs": 46639,
+      "sentences": [
+        {
+          "text": "İyi,",
+          "startMs": 39447,
+          "endMs": 41319,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 41739,
+          "endMs": 43707,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Döndün.",
+          "startMs": 44527,
+          "endMs": 46639,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İyi",
@@ -257,6 +383,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -265,6 +398,44 @@
       "text": "Alya içeri basmış, avucu bahçe kapısının mandalından kızarmış. Ev kapısını Aras tutmuş, kanat eşiğe yumuşak değmiş. Kasket masanın ucunda kalmış, dedesi de bakmış.",
       "startMs": 47189,
       "endMs": 71665,
+      "sentences": [
+        {
+          "text": "Alya içeri basmış,",
+          "startMs": 47189,
+          "endMs": 50261,
+          "kind": "narration"
+        },
+        {
+          "text": "avucu bahçe kapısının mandalından kızarmış.",
+          "startMs": 50681,
+          "endMs": 55385,
+          "kind": "narration"
+        },
+        {
+          "text": "Ev kapısını Aras tutmuş,",
+          "startMs": 56205,
+          "endMs": 59901,
+          "kind": "narration"
+        },
+        {
+          "text": "kanat eşiğe yumuşak değmiş.",
+          "startMs": 60321,
+          "endMs": 63801,
+          "kind": "narration"
+        },
+        {
+          "text": "Kasket masanın ucunda kalmış,",
+          "startMs": 64621,
+          "endMs": 68293,
+          "kind": "narration"
+        },
+        {
+          "text": "dedesi de bakmış.",
+          "startMs": 68713,
+          "endMs": 71665,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya",
@@ -405,6 +576,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

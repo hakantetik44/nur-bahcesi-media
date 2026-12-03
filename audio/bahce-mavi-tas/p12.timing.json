@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Nisan tabakla eve girdi. Mavi taş cebinde, reçelin kokusu avucundaydı.",
       "startMs": 0,
       "endMs": 11416,
+      "sentences": [
+        {
+          "text": "Nisan tabakla eve girdi.",
+          "startMs": 0,
+          "endMs": 3600,
+          "kind": "narration"
+        },
+        {
+          "text": "Mavi taş cebinde,",
+          "startMs": 4420,
+          "endMs": 7300,
+          "kind": "narration"
+        },
+        {
+          "text": "reçelin kokusu avucundaydı.",
+          "startMs": 7720,
+          "endMs": 11416,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nisan",
@@ -73,6 +95,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -81,6 +110,20 @@
       "text": "Taşım deniz oldu, sonra kapak açtı.",
       "startMs": 11966,
       "endMs": 17487,
+      "sentences": [
+        {
+          "text": "Taşım deniz oldu,",
+          "startMs": 11966,
+          "endMs": 14476,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sonra kapak açtı.",
+          "startMs": 14896,
+          "endMs": 17487,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Taşım",
@@ -119,6 +162,14 @@
           "speaker": "nisan"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-7%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

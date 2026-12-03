@@ -1,9 +1,11 @@
 {
   "pageNumber": 4,
-  "durationMs": 15696,
+  "durationMs": 15672,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Rüzgâr topa bakınca anahtarı hatırladı. Cebindeki metal, koşarken bacağına çarpabilirdi.",
       "startMs": 0,
       "endMs": 11560,
+      "sentences": [
+        {
+          "text": "Rüzgâr topa bakınca anahtarı hatırladı.",
+          "startMs": 0,
+          "endMs": 4176,
+          "kind": "narration"
+        },
+        {
+          "text": "Cebindeki metal,",
+          "startMs": 4996,
+          "endMs": 7564,
+          "kind": "narration"
+        },
+        {
+          "text": "koşarken bacağına çarpabilirdi.",
+          "startMs": 7984,
+          "endMs": 11560,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Rüzgâr",
@@ -73,6 +95,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -80,33 +109,49 @@
       "speaker": "ruzgar",
       "text": "Önce anahtarı eve bırakayım.",
       "startMs": 12110,
-      "endMs": 15624,
+      "endMs": 15613,
+      "sentences": [
+        {
+          "text": "Önce anahtarı eve bırakayım.",
+          "startMs": 12110,
+          "endMs": 15613,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Önce",
-          "startMs": 12215,
-          "endMs": 12629,
+          "startMs": 12214,
+          "endMs": 12627,
           "speaker": "ruzgar"
         },
         {
           "text": "anahtarı",
-          "startMs": 12714,
-          "endMs": 13341,
+          "startMs": 12712,
+          "endMs": 13338,
           "speaker": "ruzgar"
         },
         {
           "text": "eve",
-          "startMs": 13341,
-          "endMs": 13656,
+          "startMs": 13338,
+          "endMs": 13651,
           "speaker": "ruzgar"
         },
         {
           "text": "bırakayım",
-          "startMs": 13656,
-          "endMs": 14311,
+          "startMs": 13651,
+          "endMs": 14304,
           "speaker": "ruzgar"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 13.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

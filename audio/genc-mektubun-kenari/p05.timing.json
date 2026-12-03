@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Mektubun ilk satırı yazılınca Banu sınıfın penceresine tuttu. Harfler güneşte koyu görünüyordu.",
       "startMs": 0,
       "endMs": 10636,
+      "sentences": [
+        {
+          "text": "Mektubun ilk satırı yazılınca Banu sınıfın penceresine tuttu.",
+          "startMs": 0,
+          "endMs": 5880,
+          "kind": "narration"
+        },
+        {
+          "text": "Harfler güneşte koyu görünüyordu.",
+          "startMs": 6700,
+          "endMs": 10636,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Mektubun",
@@ -85,6 +101,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -93,6 +116,14 @@
       "text": "Benim cümlem en üstte dursun.",
       "startMs": 11186,
       "endMs": 14590,
+      "sentences": [
+        {
+          "text": "Benim cümlem en üstte dursun.",
+          "startMs": 11186,
+          "endMs": 14590,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Benim",
@@ -125,6 +156,14 @@
           "speaker": "banu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.62
+      },
       "emotion": null,
       "kind": "dialogue"
     }

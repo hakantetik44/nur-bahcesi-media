@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Nehir bahçeye dönmüş, musluğu bu kez az açmış. Sürahiye su yavaş yavaş dolmuş, taşırmamış.",
       "startMs": 0,
       "endMs": 14692,
+      "sentences": [
+        {
+          "text": "Nehir bahçeye dönmüş,",
+          "startMs": 0,
+          "endMs": 3240,
+          "kind": "narration"
+        },
+        {
+          "text": "musluğu bu kez az açmış.",
+          "startMs": 3660,
+          "endMs": 7020,
+          "kind": "narration"
+        },
+        {
+          "text": "Sürahiye su yavaş yavaş dolmuş,",
+          "startMs": 7840,
+          "endMs": 11872,
+          "kind": "narration"
+        },
+        {
+          "text": "taşırmamış.",
+          "startMs": 12292,
+          "endMs": 14692,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nehir",
@@ -97,6 +125,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -105,6 +140,32 @@
       "text": "Anne, getirdim. Özür dilerim. Musluğu sonuna kadar açmıştım.",
       "startMs": 15242,
       "endMs": 26753,
+      "sentences": [
+        {
+          "text": "Anne,",
+          "startMs": 15242,
+          "endMs": 17072,
+          "kind": "dialogue"
+        },
+        {
+          "text": "getirdim.",
+          "startMs": 17492,
+          "endMs": 19478,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Özür dilerim.",
+          "startMs": 20298,
+          "endMs": 22528,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Musluğu sonuna kadar açmıştım.",
+          "startMs": 23348,
+          "endMs": 26753,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Anne",
@@ -155,6 +216,14 @@
           "speaker": "nehir"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.18
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -163,6 +232,26 @@
       "text": "Teşekkür ederim, kuzum. Şimdi koyarım.",
       "startMs": 27303,
       "endMs": 35287,
+      "sentences": [
+        {
+          "text": "Teşekkür ederim,",
+          "startMs": 27303,
+          "endMs": 29775,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 30195,
+          "endMs": 32067,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Şimdi koyarım.",
+          "startMs": 32887,
+          "endMs": 35287,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Teşekkür",
@@ -195,6 +284,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -203,6 +299,32 @@
       "text": "Nehir’in annesi sürahiyi almış, suyu tencereye dökmüş. Nehir onun yanında, ıslak çoraplarıyla beklemiş.",
       "startMs": 35837,
       "endMs": 51273,
+      "sentences": [
+        {
+          "text": "Nehir’in annesi sürahiyi almış,",
+          "startMs": 35837,
+          "endMs": 39821,
+          "kind": "narration"
+        },
+        {
+          "text": "suyu tencereye dökmüş.",
+          "startMs": 40241,
+          "endMs": 43385,
+          "kind": "narration"
+        },
+        {
+          "text": "Nehir onun yanında,",
+          "startMs": 44205,
+          "endMs": 47205,
+          "kind": "narration"
+        },
+        {
+          "text": "ıslak çoraplarıyla beklemiş.",
+          "startMs": 47625,
+          "endMs": 51273,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nehir’in",
@@ -283,6 +405,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

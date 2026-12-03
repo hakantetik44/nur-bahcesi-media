@@ -1,9 +1,11 @@
 {
   "pageNumber": 1,
-  "durationMs": 113280,
+  "durationMs": 113256,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,62 @@
       "text": "Son zil çalınca koridor doldu. Koray merdiven boşluğuna yaklaşırken iki arkadaş, Kerim’in çantasını taklit etti. Çantanın fermuarı bozulmuştu. Kerim onu ince bir çengelli iğneyle tutturmuştu. Biri iğneyi görünce güldü, öteki aynı hareketi yaptı. Koray'ın ağzı kıpırdadı. Dudağını ısırıp evin yoluna çıktı.",
       "startMs": 0,
       "endMs": 38496,
+      "sentences": [
+        {
+          "text": "Son zil çalınca koridor doldu.",
+          "startMs": 0,
+          "endMs": 3624,
+          "kind": "narration"
+        },
+        {
+          "text": "Koray merdiven boşluğuna yaklaşırken iki arkadaş,",
+          "startMs": 4444,
+          "endMs": 9052,
+          "kind": "narration"
+        },
+        {
+          "text": "Kerim’in çantasını taklit etti.",
+          "startMs": 9472,
+          "endMs": 12880,
+          "kind": "narration"
+        },
+        {
+          "text": "Çantanın fermuarı bozulmuştu.",
+          "startMs": 13700,
+          "endMs": 17204,
+          "kind": "narration"
+        },
+        {
+          "text": "Kerim onu ince bir çengelli iğneyle tutturmuştu.",
+          "startMs": 18024,
+          "endMs": 22536,
+          "kind": "narration"
+        },
+        {
+          "text": "Biri iğneyi görünce güldü,",
+          "startMs": 23356,
+          "endMs": 26620,
+          "kind": "narration"
+        },
+        {
+          "text": "öteki aynı hareketi yaptı.",
+          "startMs": 27040,
+          "endMs": 30328,
+          "kind": "narration"
+        },
+        {
+          "text": "Koray'ın ağzı kıpırdadı.",
+          "startMs": 31148,
+          "endMs": 34196,
+          "kind": "narration"
+        },
+        {
+          "text": "Dudağını ısırıp evin yoluna çıktı.",
+          "startMs": 35016,
+          "endMs": 38496,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Son",
@@ -259,6 +317,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "happy",
       "kind": null
     },
@@ -267,6 +332,20 @@
       "text": "Yüzün evde de okulda gibi. Okulda bir şey mi oldu?",
       "startMs": 39046,
       "endMs": 46906,
+      "sentences": [
+        {
+          "text": "Yüzün evde de okulda gibi.",
+          "startMs": 39046,
+          "endMs": 42574,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Okulda bir şey mi oldu?",
+          "startMs": 43394,
+          "endMs": 46826,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yüzün",
@@ -329,6 +408,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -336,413 +422,572 @@
       "speaker": "koray",
       "text": "Koridorda Kerim’e güldüler. Ben gülmedim.",
       "startMs": 47456,
-      "endMs": 54050,
+      "endMs": 54049,
+      "sentences": [
+        {
+          "text": "Koridorda Kerim’e güldüler.",
+          "startMs": 47456,
+          "endMs": 50632,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ben gülmedim.",
+          "startMs": 51452,
+          "endMs": 54049,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Koridorda",
           "startMs": 47560,
-          "endMs": 48270,
+          "endMs": 48271,
           "speaker": "koray"
         },
         {
           "text": "Kerim’e",
-          "startMs": 48270,
-          "endMs": 48695,
+          "startMs": 48271,
+          "endMs": 48697,
           "speaker": "koray"
         },
         {
           "text": "güldüler",
-          "startMs": 48695,
-          "endMs": 49333,
+          "startMs": 48697,
+          "endMs": 49337,
           "speaker": "koray"
         },
         {
           "text": "Ben",
-          "startMs": 51550,
-          "endMs": 51931,
+          "startMs": 51555,
+          "endMs": 51936,
           "speaker": "koray"
         },
         {
           "text": "gülmedim",
-          "startMs": 52143,
-          "endMs": 52792,
+          "startMs": 52147,
+          "endMs": 52795,
           "speaker": "koray"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 13.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "dede",
       "text": "Hucurât 49/11, birini alaya almayı hoş görmez; Gülmemek yetmez, evlâdım. Alay edilenin yanında durmak da gerekir.",
-      "startMs": 54600,
-      "endMs": 74448,
+      "startMs": 54599,
+      "endMs": 74447,
+      "sentences": [
+        {
+          "text": "Hucurât 49/11,",
+          "startMs": 54599,
+          "endMs": 58151,
+          "kind": "dialogue"
+        },
+        {
+          "text": "birini alaya almayı hoş görmez;",
+          "startMs": 58571,
+          "endMs": 62843,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Gülmemek yetmez,",
+          "startMs": 63343,
+          "endMs": 66439,
+          "kind": "dialogue"
+        },
+        {
+          "text": "evlâdım.",
+          "startMs": 66859,
+          "endMs": 69235,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Alay edilenin yanında durmak da gerekir.",
+          "startMs": 70055,
+          "endMs": 74447,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Hucurât",
-          "startMs": 54710,
-          "endMs": 55427,
+          "startMs": 54709,
+          "endMs": 55426,
           "speaker": "dede"
         },
         {
           "text": "49",
-          "startMs": 55442,
-          "endMs": 56220,
+          "startMs": 55441,
+          "endMs": 56219,
           "speaker": "dede"
         },
         {
           "text": "11",
-          "startMs": 56296,
-          "endMs": 56814,
+          "startMs": 56295,
+          "endMs": 56813,
           "speaker": "dede"
         },
         {
           "text": "birini",
-          "startMs": 58682,
-          "endMs": 59399,
+          "startMs": 58681,
+          "endMs": 59398,
           "speaker": "dede"
         },
         {
           "text": "alaya",
-          "startMs": 59399,
-          "endMs": 59811,
+          "startMs": 59398,
+          "endMs": 59810,
           "speaker": "dede"
         },
         {
           "text": "almayı",
-          "startMs": 59826,
-          "endMs": 60359,
+          "startMs": 59825,
+          "endMs": 60358,
           "speaker": "dede"
         },
         {
           "text": "hoş",
-          "startMs": 60359,
-          "endMs": 60725,
+          "startMs": 60358,
+          "endMs": 60724,
           "speaker": "dede"
         },
         {
           "text": "görmez",
-          "startMs": 60725,
-          "endMs": 61381,
+          "startMs": 60724,
+          "endMs": 61380,
           "speaker": "dede"
         },
         {
           "text": "Gülmemek",
-          "startMs": 63454,
-          "endMs": 64415,
+          "startMs": 63453,
+          "endMs": 64414,
           "speaker": "dede"
         },
         {
           "text": "yetmez",
-          "startMs": 64430,
-          "endMs": 65070,
+          "startMs": 64429,
+          "endMs": 65069,
           "speaker": "dede"
         },
         {
           "text": "evlâdım",
-          "startMs": 66970,
-          "endMs": 67900,
+          "startMs": 66969,
+          "endMs": 67899,
           "speaker": "dede"
         },
         {
           "text": "Alay",
-          "startMs": 70166,
-          "endMs": 70746,
+          "startMs": 70165,
+          "endMs": 70745,
           "speaker": "dede"
         },
         {
           "text": "edilenin",
-          "startMs": 70746,
-          "endMs": 71279,
+          "startMs": 70745,
+          "endMs": 71278,
           "speaker": "dede"
         },
         {
           "text": "yanında",
-          "startMs": 71279,
-          "endMs": 71767,
+          "startMs": 71278,
+          "endMs": 71766,
           "speaker": "dede"
         },
         {
           "text": "durmak",
-          "startMs": 71767,
-          "endMs": 72270,
+          "startMs": 71766,
+          "endMs": 72269,
           "speaker": "dede"
         },
         {
           "text": "da",
-          "startMs": 72270,
-          "endMs": 72407,
+          "startMs": 72269,
+          "endMs": 72406,
           "speaker": "dede"
         },
         {
           "text": "gerekir",
-          "startMs": 72407,
-          "endMs": 73017,
+          "startMs": 72406,
+          "endMs": 73016,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "koray",
       "text": "Yanında kalsaydım onlar bana da gülerdi.",
-      "startMs": 74998,
-      "endMs": 79278,
+      "startMs": 74997,
+      "endMs": 79269,
+      "sentences": [
+        {
+          "text": "Yanında kalsaydım onlar bana da gülerdi.",
+          "startMs": 74997,
+          "endMs": 79269,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yanında",
-          "startMs": 75103,
-          "endMs": 75720,
+          "startMs": 75102,
+          "endMs": 75718,
           "speaker": "koray"
         },
         {
           "text": "kalsaydım",
-          "startMs": 75720,
-          "endMs": 76537,
+          "startMs": 75718,
+          "endMs": 76533,
           "speaker": "koray"
         },
         {
           "text": "onlar",
-          "startMs": 76537,
-          "endMs": 76966,
+          "startMs": 76533,
+          "endMs": 76962,
           "speaker": "koray"
         },
         {
           "text": "bana",
-          "startMs": 76966,
-          "endMs": 77225,
+          "startMs": 76962,
+          "endMs": 77220,
           "speaker": "koray"
         },
         {
           "text": "da",
-          "startMs": 77225,
-          "endMs": 77353,
+          "startMs": 77220,
+          "endMs": 77348,
           "speaker": "koray"
         },
         {
           "text": "gülerdi",
-          "startMs": 77353,
-          "endMs": 77956,
+          "startMs": 77348,
+          "endMs": 77949,
           "speaker": "koray"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 13.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Dedesi Koray'ın sözünü dinledi, yalnızca baktı. Koray odasına geçti. Dedesinin cümlesi aklında kaldı.",
-      "startMs": 79828,
-      "endMs": 94344,
+      "startMs": 79819,
+      "endMs": 94335,
+      "sentences": [
+        {
+          "text": "Dedesi Koray'ın sözünü dinledi,",
+          "startMs": 79819,
+          "endMs": 83203,
+          "kind": "narration"
+        },
+        {
+          "text": "yalnızca baktı.",
+          "startMs": 83623,
+          "endMs": 86239,
+          "kind": "narration"
+        },
+        {
+          "text": "Koray odasına geçti.",
+          "startMs": 87059,
+          "endMs": 89843,
+          "kind": "narration"
+        },
+        {
+          "text": "Dedesinin cümlesi aklında kaldı.",
+          "startMs": 90663,
+          "endMs": 94335,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dedesi",
-          "startMs": 79936,
-          "endMs": 80407,
+          "startMs": 79927,
+          "endMs": 80398,
           "speaker": "narrator"
         },
         {
           "text": "Koray'ın",
-          "startMs": 80407,
-          "endMs": 80877,
+          "startMs": 80398,
+          "endMs": 80868,
           "speaker": "narrator"
         },
         {
           "text": "sözünü",
-          "startMs": 80878,
-          "endMs": 81319,
+          "startMs": 80869,
+          "endMs": 81310,
           "speaker": "narrator"
         },
         {
           "text": "dinledi",
-          "startMs": 81319,
-          "endMs": 81907,
+          "startMs": 81310,
+          "endMs": 81898,
           "speaker": "narrator"
         },
         {
           "text": "yalnızca",
-          "startMs": 83740,
-          "endMs": 84476,
+          "startMs": 83731,
+          "endMs": 84467,
           "speaker": "narrator"
         },
         {
           "text": "baktı",
-          "startMs": 84476,
-          "endMs": 84990,
+          "startMs": 84467,
+          "endMs": 84981,
           "speaker": "narrator"
         },
         {
           "text": "Koray",
-          "startMs": 87176,
-          "endMs": 87588,
+          "startMs": 87167,
+          "endMs": 87579,
           "speaker": "narrator"
         },
         {
           "text": "odasına",
-          "startMs": 87603,
-          "endMs": 88088,
+          "startMs": 87594,
+          "endMs": 88079,
           "speaker": "narrator"
         },
         {
           "text": "geçti",
-          "startMs": 88088,
-          "endMs": 88617,
+          "startMs": 88079,
+          "endMs": 88608,
           "speaker": "narrator"
         },
         {
           "text": "Dedesinin",
-          "startMs": 90780,
-          "endMs": 91413,
+          "startMs": 90771,
+          "endMs": 91404,
           "speaker": "narrator"
         },
         {
           "text": "cümlesi",
-          "startMs": 91413,
-          "endMs": 91942,
+          "startMs": 91404,
+          "endMs": 91933,
           "speaker": "narrator"
         },
         {
           "text": "aklında",
-          "startMs": 91942,
-          "endMs": 92501,
+          "startMs": 91933,
+          "endMs": 92492,
           "speaker": "narrator"
         },
         {
           "text": "kaldı",
-          "startMs": 92501,
-          "endMs": 93045,
+          "startMs": 92492,
+          "endMs": 93036,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "koray",
       "text": "Yarın selâm vereceğim. Yanında yürümeyi de denerim.",
-      "startMs": 94894,
-      "endMs": 101943,
+      "startMs": 94885,
+      "endMs": 101931,
+      "sentences": [
+        {
+          "text": "Yarın selâm vereceğim.",
+          "startMs": 94885,
+          "endMs": 97912,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yanında yürümeyi de denerim.",
+          "startMs": 98732,
+          "endMs": 101931,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yarın",
-          "startMs": 94998,
-          "endMs": 95552,
+          "startMs": 94989,
+          "endMs": 95542,
           "speaker": "koray"
         },
         {
           "text": "selâm",
-          "startMs": 95552,
-          "endMs": 95964,
+          "startMs": 95542,
+          "endMs": 95952,
           "speaker": "koray"
         },
         {
           "text": "vereceğim",
-          "startMs": 95964,
-          "endMs": 96631,
+          "startMs": 95952,
+          "endMs": 96617,
           "speaker": "koray"
         },
         {
           "text": "Yanında",
-          "startMs": 98853,
-          "endMs": 99492,
+          "startMs": 98836,
+          "endMs": 99476,
           "speaker": "koray"
         },
         {
           "text": "yürümeyi",
-          "startMs": 99492,
-          "endMs": 99988,
+          "startMs": 99476,
+          "endMs": 99973,
           "speaker": "koray"
         },
         {
           "text": "de",
-          "startMs": 99988,
-          "endMs": 100144,
+          "startMs": 99973,
+          "endMs": 100130,
           "speaker": "koray"
         },
         {
           "text": "denerim",
-          "startMs": 100144,
-          "endMs": 100669,
+          "startMs": 100130,
+          "endMs": 100655,
           "speaker": "koray"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 13.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Selâmın ilk kelimesini içinden söyledi, sonra yastığa uzandı, uykusu ağır geldi.",
-      "startMs": 102493,
-      "endMs": 113221,
+      "startMs": 102481,
+      "endMs": 113209,
+      "sentences": [
+        {
+          "text": "Selâmın ilk kelimesini içinden söyledi,",
+          "startMs": 102481,
+          "endMs": 106513,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra yastığa uzandı,",
+          "startMs": 106933,
+          "endMs": 109957,
+          "kind": "narration"
+        },
+        {
+          "text": "uykusu ağır geldi.",
+          "startMs": 110377,
+          "endMs": 113209,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Selâmın",
-          "startMs": 102601,
-          "endMs": 103145,
+          "startMs": 102589,
+          "endMs": 103133,
           "speaker": "narrator"
         },
         {
           "text": "ilk",
-          "startMs": 103190,
-          "endMs": 103425,
+          "startMs": 103178,
+          "endMs": 103413,
           "speaker": "narrator"
         },
         {
           "text": "kelimesini",
-          "startMs": 103440,
-          "endMs": 104072,
+          "startMs": 103428,
+          "endMs": 104060,
           "speaker": "narrator"
         },
         {
           "text": "içinden",
-          "startMs": 104072,
-          "endMs": 104601,
+          "startMs": 104060,
+          "endMs": 104589,
           "speaker": "narrator"
         },
         {
           "text": "söyledi",
-          "startMs": 104601,
-          "endMs": 105204,
+          "startMs": 104589,
+          "endMs": 105192,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 107053,
-          "endMs": 107509,
+          "startMs": 107041,
+          "endMs": 107497,
           "speaker": "narrator"
         },
         {
           "text": "yastığa",
-          "startMs": 107509,
-          "endMs": 108053,
+          "startMs": 107497,
+          "endMs": 108041,
           "speaker": "narrator"
         },
         {
           "text": "uzandı",
-          "startMs": 108053,
-          "endMs": 108656,
+          "startMs": 108041,
+          "endMs": 108644,
           "speaker": "narrator"
         },
         {
           "text": "uykusu",
-          "startMs": 110497,
-          "endMs": 111041,
+          "startMs": 110485,
+          "endMs": 111029,
           "speaker": "narrator"
         },
         {
           "text": "ağır",
-          "startMs": 111041,
-          "endMs": 111483,
+          "startMs": 111029,
+          "endMs": 111471,
           "speaker": "narrator"
         },
         {
           "text": "geldi",
-          "startMs": 111483,
-          "endMs": 112012,
+          "startMs": 111471,
+          "endMs": 112000,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

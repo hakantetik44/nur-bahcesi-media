@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,50 @@
       "text": "Bahçe yolunun taşları biraz ıslakmış. Alya eşiğe kadar koşarken bir taşın kenarına değmiş, neredeyse kayacakmış, ama inciri bırakmamak için dengesini tutmuş. Bir dizinin ucu taşa değmiş, incir avucunda yerinden oynamış, o parmaklarını yeniden yerleştirmiş.",
       "startMs": 0,
       "endMs": 32936,
+      "sentences": [
+        {
+          "text": "Bahçe yolunun taşları biraz ıslakmış.",
+          "startMs": 0,
+          "endMs": 4320,
+          "kind": "narration"
+        },
+        {
+          "text": "Alya eşiğe kadar koşarken bir taşın kenarına değmiş,",
+          "startMs": 5140,
+          "endMs": 10492,
+          "kind": "narration"
+        },
+        {
+          "text": "neredeyse kayacakmış,",
+          "startMs": 10912,
+          "endMs": 14248,
+          "kind": "narration"
+        },
+        {
+          "text": "ama inciri bırakmamak için dengesini tutmuş.",
+          "startMs": 14668,
+          "endMs": 19252,
+          "kind": "narration"
+        },
+        {
+          "text": "Bir dizinin ucu taşa değmiş,",
+          "startMs": 20072,
+          "endMs": 23936,
+          "kind": "narration"
+        },
+        {
+          "text": "incir avucunda yerinden oynamış,",
+          "startMs": 24356,
+          "endMs": 28244,
+          "kind": "narration"
+        },
+        {
+          "text": "o parmaklarını yeniden yerleştirmiş.",
+          "startMs": 28664,
+          "endMs": 32936,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bahçe",
@@ -217,6 +263,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -224,181 +277,248 @@
       "speaker": "alya",
       "text": "Düşme, düşme.",
       "startMs": 33486,
-      "endMs": 37573,
+      "endMs": 37574,
+      "sentences": [
+        {
+          "text": "Düşme,",
+          "startMs": 33486,
+          "endMs": 35312,
+          "kind": "dialogue"
+        },
+        {
+          "text": "düşme.",
+          "startMs": 35732,
+          "endMs": 37574,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Düşme",
           "startMs": 33591,
-          "endMs": 34136,
+          "endMs": 34137,
           "speaker": "alya"
         },
         {
           "text": "düşme",
-          "startMs": 35836,
-          "endMs": 36394,
+          "startMs": 35837,
+          "endMs": 36395,
           "speaker": "alya"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Alya doğrulmuş, eşiğe üç adım kalmış. Tokmak güneşte mat duruyormuş, kapının aralığından serin bir hava sızmış. Alya omzunu kapıya doğru eğmiş, inciri bir ele almış.",
-      "startMs": 38123,
-      "endMs": 62143,
+      "startMs": 38124,
+      "endMs": 62144,
+      "sentences": [
+        {
+          "text": "Alya doğrulmuş,",
+          "startMs": 38124,
+          "endMs": 40932,
+          "kind": "narration"
+        },
+        {
+          "text": "eşiğe üç adım kalmış.",
+          "startMs": 41352,
+          "endMs": 44568,
+          "kind": "narration"
+        },
+        {
+          "text": "Tokmak güneşte mat duruyormuş,",
+          "startMs": 45388,
+          "endMs": 49084,
+          "kind": "narration"
+        },
+        {
+          "text": "kapının aralığından serin bir hava sızmış.",
+          "startMs": 49504,
+          "endMs": 53776,
+          "kind": "narration"
+        },
+        {
+          "text": "Alya omzunu kapıya doğru eğmiş,",
+          "startMs": 54596,
+          "endMs": 58580,
+          "kind": "narration"
+        },
+        {
+          "text": "inciri bir ele almış.",
+          "startMs": 59000,
+          "endMs": 62144,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya",
-          "startMs": 38231,
-          "endMs": 38761,
+          "startMs": 38232,
+          "endMs": 38762,
           "speaker": "narrator"
         },
         {
           "text": "doğrulmuş",
-          "startMs": 38790,
-          "endMs": 39540,
+          "startMs": 38791,
+          "endMs": 39541,
           "speaker": "narrator"
         },
         {
           "text": "eşiğe",
-          "startMs": 41459,
-          "endMs": 42077,
+          "startMs": 41460,
+          "endMs": 42078,
           "speaker": "narrator"
         },
         {
           "text": "üç",
-          "startMs": 42106,
-          "endMs": 42312,
+          "startMs": 42107,
+          "endMs": 42313,
           "speaker": "narrator"
         },
         {
           "text": "adım",
-          "startMs": 42312,
-          "endMs": 42577,
+          "startMs": 42313,
+          "endMs": 42578,
           "speaker": "narrator"
         },
         {
           "text": "kalmış",
-          "startMs": 42592,
-          "endMs": 43180,
+          "startMs": 42593,
+          "endMs": 43181,
           "speaker": "narrator"
         },
         {
           "text": "Tokmak",
-          "startMs": 45495,
-          "endMs": 46084,
+          "startMs": 45496,
+          "endMs": 46085,
           "speaker": "narrator"
         },
         {
           "text": "güneşte",
-          "startMs": 46084,
-          "endMs": 46628,
+          "startMs": 46085,
+          "endMs": 46629,
           "speaker": "narrator"
         },
         {
           "text": "mat",
-          "startMs": 46628,
-          "endMs": 46922,
+          "startMs": 46629,
+          "endMs": 46923,
           "speaker": "narrator"
         },
         {
           "text": "duruyormuş",
-          "startMs": 46937,
-          "endMs": 47657,
+          "startMs": 46938,
+          "endMs": 47658,
           "speaker": "narrator"
         },
         {
           "text": "kapının",
-          "startMs": 49611,
-          "endMs": 50244,
+          "startMs": 49612,
+          "endMs": 50245,
           "speaker": "narrator"
         },
         {
           "text": "aralığından",
-          "startMs": 50244,
-          "endMs": 50935,
+          "startMs": 50245,
+          "endMs": 50936,
           "speaker": "narrator"
         },
         {
           "text": "serin",
-          "startMs": 50935,
-          "endMs": 51332,
+          "startMs": 50936,
+          "endMs": 51333,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 51347,
-          "endMs": 51523,
+          "startMs": 51348,
+          "endMs": 51524,
           "speaker": "narrator"
         },
         {
           "text": "hava",
-          "startMs": 51523,
-          "endMs": 51802,
+          "startMs": 51524,
+          "endMs": 51803,
           "speaker": "narrator"
         },
         {
           "text": "sızmış",
-          "startMs": 51803,
-          "endMs": 52435,
+          "startMs": 51804,
+          "endMs": 52436,
           "speaker": "narrator"
         },
         {
           "text": "Alya",
-          "startMs": 54703,
-          "endMs": 55218,
+          "startMs": 54704,
+          "endMs": 55219,
           "speaker": "narrator"
         },
         {
           "text": "omzunu",
-          "startMs": 55321,
-          "endMs": 55792,
+          "startMs": 55322,
+          "endMs": 55793,
           "speaker": "narrator"
         },
         {
           "text": "kapıya",
-          "startMs": 55792,
-          "endMs": 56247,
+          "startMs": 55793,
+          "endMs": 56248,
           "speaker": "narrator"
         },
         {
           "text": "doğru",
-          "startMs": 56247,
-          "endMs": 56615,
+          "startMs": 56248,
+          "endMs": 56616,
           "speaker": "narrator"
         },
         {
           "text": "eğmiş",
-          "startMs": 56615,
-          "endMs": 57115,
+          "startMs": 56616,
+          "endMs": 57116,
           "speaker": "narrator"
         },
         {
           "text": "inciri",
-          "startMs": 59107,
-          "endMs": 59828,
+          "startMs": 59108,
+          "endMs": 59829,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 59828,
-          "endMs": 60019,
+          "startMs": 59829,
+          "endMs": 60020,
           "speaker": "narrator"
         },
         {
           "text": "ele",
-          "startMs": 60019,
-          "endMs": 60254,
+          "startMs": 60020,
+          "endMs": 60255,
           "speaker": "narrator"
         },
         {
           "text": "almış",
-          "startMs": 60254,
-          "endMs": 60784,
+          "startMs": 60255,
+          "endMs": 60785,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

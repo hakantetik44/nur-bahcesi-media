@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Kabuk, ıslak bir yaprağın altında kalmış, çamurluymuş. Nehir onu iki eliyle kaldırmış, bayrağı yamulmuş.",
       "startMs": 0,
       "endMs": 17344,
+      "sentences": [
+        {
+          "text": "Kabuk,",
+          "startMs": 0,
+          "endMs": 1872,
+          "kind": "narration"
+        },
+        {
+          "text": "ıslak bir yaprağın altında kalmış,",
+          "startMs": 2292,
+          "endMs": 6396,
+          "kind": "narration"
+        },
+        {
+          "text": "çamurluymuş.",
+          "startMs": 6816,
+          "endMs": 9144,
+          "kind": "narration"
+        },
+        {
+          "text": "Nehir onu iki eliyle kaldırmış,",
+          "startMs": 9964,
+          "endMs": 13948,
+          "kind": "narration"
+        },
+        {
+          "text": "bayrağı yamulmuş.",
+          "startMs": 14368,
+          "endMs": 17344,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kabuk",
@@ -97,6 +131,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -104,7 +145,21 @@
       "speaker": "nehir",
       "text": "Buldum! Ama kirlenmiş.",
       "startMs": 17894,
-      "endMs": 22785,
+      "endMs": 22784,
+      "sentences": [
+        {
+          "text": "Buldum!",
+          "startMs": 17894,
+          "endMs": 19741,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ama kirlenmiş.",
+          "startMs": 20461,
+          "endMs": 22784,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Buldum",
@@ -114,145 +169,214 @@
         },
         {
           "text": "Ama",
-          "startMs": 20566,
-          "endMs": 20792,
+          "startMs": 20565,
+          "endMs": 20791,
           "speaker": "nehir"
         },
         {
           "text": "kirlenmiş",
-          "startMs": 20792,
-          "endMs": 21609,
+          "startMs": 20791,
+          "endMs": 21608,
           "speaker": "nehir"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.18
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "nail",
       "text": "Yıkarız. Bu kez leğene koyalım, yol olmasın.",
-      "startMs": 23335,
-      "endMs": 31811,
+      "startMs": 23334,
+      "endMs": 31802,
+      "sentences": [
+        {
+          "text": "Yıkarız.",
+          "startMs": 23334,
+          "endMs": 25356,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bu kez leğene koyalım,",
+          "startMs": 26176,
+          "endMs": 29067,
+          "kind": "dialogue"
+        },
+        {
+          "text": "yol olmasın.",
+          "startMs": 29487,
+          "endMs": 31802,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yıkarız",
-          "startMs": 23435,
-          "endMs": 24159,
+          "startMs": 23434,
+          "endMs": 24156,
           "speaker": "nail"
         },
         {
           "text": "Bu",
-          "startMs": 26283,
-          "endMs": 26493,
+          "startMs": 26278,
+          "endMs": 26488,
           "speaker": "nail"
         },
         {
           "text": "kez",
-          "startMs": 26674,
-          "endMs": 26968,
+          "startMs": 26669,
+          "endMs": 26962,
           "speaker": "nail"
         },
         {
           "text": "leğene",
-          "startMs": 26968,
-          "endMs": 27288,
+          "startMs": 26962,
+          "endMs": 27283,
           "speaker": "nail"
         },
         {
           "text": "koyalım",
-          "startMs": 27288,
-          "endMs": 27846,
+          "startMs": 27283,
+          "endMs": 27841,
           "speaker": "nail"
         },
         {
           "text": "yol",
-          "startMs": 29594,
-          "endMs": 29967,
+          "startMs": 29588,
+          "endMs": 29960,
           "speaker": "nail"
         },
         {
           "text": "olmasın",
-          "startMs": 29981,
-          "endMs": 30615,
+          "startMs": 29974,
+          "endMs": 30608,
           "speaker": "nail"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Nehir kabuğu eteğine silmiş. İçinden, bir daha sonuna kadar açmam, demiş.",
-      "startMs": 32361,
-      "endMs": 45541,
+      "startMs": 32352,
+      "endMs": 45532,
+      "sentences": [
+        {
+          "text": "Nehir kabuğu eteğine silmiş.",
+          "startMs": 32352,
+          "endMs": 36000,
+          "kind": "narration"
+        },
+        {
+          "text": "İçinden,",
+          "startMs": 36820,
+          "endMs": 38980,
+          "kind": "narration"
+        },
+        {
+          "text": "bir daha sonuna kadar açmam,",
+          "startMs": 39400,
+          "endMs": 43096,
+          "kind": "narration"
+        },
+        {
+          "text": "demiş.",
+          "startMs": 43516,
+          "endMs": 45532,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nehir",
-          "startMs": 32469,
-          "endMs": 33131,
+          "startMs": 32460,
+          "endMs": 33122,
           "speaker": "narrator"
         },
         {
           "text": "kabuğu",
-          "startMs": 33131,
-          "endMs": 33513,
+          "startMs": 33122,
+          "endMs": 33504,
           "speaker": "narrator"
         },
         {
           "text": "eteğine",
-          "startMs": 33513,
-          "endMs": 34072,
+          "startMs": 33504,
+          "endMs": 34063,
           "speaker": "narrator"
         },
         {
           "text": "silmiş",
-          "startMs": 34072,
-          "endMs": 34675,
+          "startMs": 34063,
+          "endMs": 34666,
           "speaker": "narrator"
         },
         {
           "text": "İçinden",
-          "startMs": 36937,
-          "endMs": 37776,
+          "startMs": 36928,
+          "endMs": 37767,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 39517,
-          "endMs": 39885,
+          "startMs": 39508,
+          "endMs": 39876,
           "speaker": "narrator"
         },
         {
           "text": "daha",
-          "startMs": 40091,
-          "endMs": 40414,
+          "startMs": 40082,
+          "endMs": 40405,
           "speaker": "narrator"
         },
         {
           "text": "sonuna",
-          "startMs": 40414,
-          "endMs": 40841,
+          "startMs": 40405,
+          "endMs": 40832,
           "speaker": "narrator"
         },
         {
           "text": "kadar",
-          "startMs": 40841,
-          "endMs": 41194,
+          "startMs": 40832,
+          "endMs": 41185,
           "speaker": "narrator"
         },
         {
           "text": "açmam",
-          "startMs": 41194,
-          "endMs": 41767,
+          "startMs": 41185,
+          "endMs": 41758,
           "speaker": "narrator"
         },
         {
           "text": "demiş",
-          "startMs": 43633,
-          "endMs": 44354,
+          "startMs": 43624,
+          "endMs": 44345,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

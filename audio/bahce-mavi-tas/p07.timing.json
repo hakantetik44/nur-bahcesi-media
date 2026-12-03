@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Taşı vermek istemedi; taşla dere kenarında oynayacağını düşünmüştü. Sonra kavanozun kenarındaki ince boşluğu gördü.",
       "startMs": 0,
       "endMs": 13704,
+      "sentences": [
+        {
+          "text": "Taşı vermek istemedi;",
+          "startMs": 0,
+          "endMs": 3024,
+          "kind": "narration"
+        },
+        {
+          "text": "taşla dere kenarında oynayacağını düşünmüştü.",
+          "startMs": 3524,
+          "endMs": 8108,
+          "kind": "narration"
+        },
+        {
+          "text": "Sonra kavanozun kenarındaki ince boşluğu gördü.",
+          "startMs": 8928,
+          "endMs": 13704,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Taşı",
@@ -97,6 +119,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -105,6 +134,14 @@
       "text": "Bir dakika tutayım.",
       "startMs": 14254,
       "endMs": 16845,
+      "sentences": [
+        {
+          "text": "Bir dakika tutayım.",
+          "startMs": 14254,
+          "endMs": 16845,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -125,6 +162,14 @@
           "speaker": "nisan"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-7%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

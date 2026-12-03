@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Dede kitabın kapağını kapattı. Banu, mektubun kimin adına yazıldığını yeniden düşündü.",
       "startMs": 0,
       "endMs": 11824,
+      "sentences": [
+        {
+          "text": "Dede kitabın kapağını kapattı.",
+          "startMs": 0,
+          "endMs": 3696,
+          "kind": "narration"
+        },
+        {
+          "text": "Banu,",
+          "startMs": 4516,
+          "endMs": 6556,
+          "kind": "narration"
+        },
+        {
+          "text": "mektubun kimin adına yazıldığını yeniden düşündü.",
+          "startMs": 6976,
+          "endMs": 11824,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dede",
@@ -79,6 +101,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -87,6 +116,20 @@
       "text": "Özen, alkış beklemeden de büyür.",
       "startMs": 12374,
       "endMs": 18554,
+      "sentences": [
+        {
+          "text": "Özen,",
+          "startMs": 12374,
+          "endMs": 14486,
+          "kind": "dialogue"
+        },
+        {
+          "text": "alkış beklemeden de büyür.",
+          "startMs": 14906,
+          "endMs": 18554,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Özen",
@@ -119,6 +162,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     }

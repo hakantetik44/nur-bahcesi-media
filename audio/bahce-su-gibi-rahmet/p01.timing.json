@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Nehir’in avucunda küçük bir ceviz kabuğu varmış. Ortasına ince bir çöp saplamış, bir yaprağı da bayrak diye takmış.",
       "startMs": 0,
       "endMs": 14320,
+      "sentences": [
+        {
+          "text": "Nehir’in avucunda küçük bir ceviz kabuğu varmış.",
+          "startMs": 0,
+          "endMs": 4872,
+          "kind": "narration"
+        },
+        {
+          "text": "Ortasına ince bir çöp saplamış,",
+          "startMs": 5692,
+          "endMs": 9724,
+          "kind": "narration"
+        },
+        {
+          "text": "bir yaprağı da bayrak diye takmış.",
+          "startMs": 10144,
+          "endMs": 14320,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nehir’in",
@@ -121,6 +143,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -129,6 +158,20 @@
       "text": "Şimdi dere olsun. Teknem aksın.",
       "startMs": 14870,
       "endMs": 20581,
+      "sentences": [
+        {
+          "text": "Şimdi dere olsun.",
+          "startMs": 14870,
+          "endMs": 17484,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Teknem aksın.",
+          "startMs": 18304,
+          "endMs": 20581,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Şimdi",
@@ -161,6 +204,14 @@
           "speaker": "nehir"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.18
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -169,6 +220,26 @@
       "text": "Nehir’in içi kıpır kıpır olmuş. Parmağı musluğun basma yerine değmiş, henüz çevirmemiş.",
       "startMs": 21131,
       "endMs": 33171,
+      "sentences": [
+        {
+          "text": "Nehir’in içi kıpır kıpır olmuş.",
+          "startMs": 21131,
+          "endMs": 24827,
+          "kind": "narration"
+        },
+        {
+          "text": "Parmağı musluğun basma yerine değmiş,",
+          "startMs": 25647,
+          "endMs": 29871,
+          "kind": "narration"
+        },
+        {
+          "text": "henüz çevirmemiş.",
+          "startMs": 30291,
+          "endMs": 33171,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nehir’in",
@@ -243,6 +314,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

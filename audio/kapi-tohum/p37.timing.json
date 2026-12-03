@@ -1,9 +1,11 @@
 {
   "pageNumber": 37,
-  "durationMs": 62520,
+  "durationMs": 62472,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "O sabah Yusuf kütüğün yanına çömeldiğinde gözlerine inanamadı. Kurumuş sandıkları kütüğün dibinden, köklerin arasından ince, yeşil bir sürgün fışkırmıştı!",
       "startMs": 0,
       "endMs": 17068,
+      "sentences": [
+        {
+          "text": "O sabah Yusuf kütüğün yanına çömeldiğinde gözlerine inanamadı.",
+          "startMs": 0,
+          "endMs": 5496,
+          "kind": "narration"
+        },
+        {
+          "text": "Kurumuş sandıkları kütüğün dibinden,",
+          "startMs": 6316,
+          "endMs": 9724,
+          "kind": "narration"
+        },
+        {
+          "text": "köklerin arasından ince,",
+          "startMs": 10144,
+          "endMs": 13240,
+          "kind": "narration"
+        },
+        {
+          "text": "yeşil bir sürgün fışkırmıştı!",
+          "startMs": 13660,
+          "endMs": 17068,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "O",
@@ -127,6 +155,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -134,297 +169,400 @@
       "speaker": "yusuf",
       "text": "Dedeciğim!",
       "startMs": 17618,
-      "endMs": 19687,
+      "endMs": 19643,
+      "sentences": [
+        {
+          "text": "Dedeciğim!",
+          "startMs": 17618,
+          "endMs": 19643,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Dedeciğim",
-          "startMs": 17720,
-          "endMs": 18584,
+          "startMs": 17718,
+          "endMs": 18564,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Bağırdı. Dedesi koşar adım geldi. Bu kez ağır ağır değil. Eğilip sürgüne baktı ve gözleri doldu.",
-      "startMs": 20237,
-      "endMs": 35081,
+      "startMs": 20193,
+      "endMs": 35037,
+      "sentences": [
+        {
+          "text": "Bağırdı.",
+          "startMs": 20193,
+          "endMs": 22233,
+          "kind": "narration"
+        },
+        {
+          "text": "Dedesi koşar adım geldi.",
+          "startMs": 23053,
+          "endMs": 26197,
+          "kind": "narration"
+        },
+        {
+          "text": "Bu kez ağır ağır değil.",
+          "startMs": 27017,
+          "endMs": 30089,
+          "kind": "narration"
+        },
+        {
+          "text": "Eğilip sürgüne baktı ve gözleri doldu.",
+          "startMs": 30909,
+          "endMs": 35037,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bağırdı",
-          "startMs": 20345,
-          "endMs": 21036,
+          "startMs": 20301,
+          "endMs": 20992,
           "speaker": "narrator"
         },
         {
           "text": "Dedesi",
-          "startMs": 23205,
-          "endMs": 23705,
+          "startMs": 23161,
+          "endMs": 23661,
           "speaker": "narrator"
         },
         {
           "text": "koşar",
-          "startMs": 23705,
-          "endMs": 24146,
+          "startMs": 23661,
+          "endMs": 24102,
           "speaker": "narrator"
         },
         {
           "text": "adım",
-          "startMs": 24147,
-          "endMs": 24426,
+          "startMs": 24103,
+          "endMs": 24382,
           "speaker": "narrator"
         },
         {
           "text": "geldi",
-          "startMs": 24455,
-          "endMs": 24985,
+          "startMs": 24411,
+          "endMs": 24941,
           "speaker": "narrator"
         },
         {
           "text": "Bu",
-          "startMs": 27169,
-          "endMs": 27316,
+          "startMs": 27125,
+          "endMs": 27272,
           "speaker": "narrator"
         },
         {
           "text": "kez",
-          "startMs": 27331,
-          "endMs": 27669,
+          "startMs": 27287,
+          "endMs": 27625,
           "speaker": "narrator"
         },
         {
           "text": "ağır",
-          "startMs": 27684,
-          "endMs": 28052,
+          "startMs": 27640,
+          "endMs": 28008,
           "speaker": "narrator"
         },
         {
           "text": "ağır",
-          "startMs": 28066,
-          "endMs": 28478,
+          "startMs": 28022,
+          "endMs": 28434,
           "speaker": "narrator"
         },
         {
           "text": "değil",
-          "startMs": 28478,
-          "endMs": 28934,
+          "startMs": 28434,
+          "endMs": 28890,
           "speaker": "narrator"
         },
         {
           "text": "Eğilip",
-          "startMs": 31061,
-          "endMs": 31458,
+          "startMs": 31017,
+          "endMs": 31414,
           "speaker": "narrator"
         },
         {
           "text": "sürgüne",
-          "startMs": 31473,
-          "endMs": 31988,
+          "startMs": 31429,
+          "endMs": 31944,
           "speaker": "narrator"
         },
         {
           "text": "baktı",
-          "startMs": 31988,
-          "endMs": 32429,
+          "startMs": 31944,
+          "endMs": 32385,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 32444,
-          "endMs": 32620,
+          "startMs": 32400,
+          "endMs": 32576,
           "speaker": "narrator"
         },
         {
           "text": "gözleri",
-          "startMs": 32620,
-          "endMs": 33120,
+          "startMs": 32576,
+          "endMs": 33076,
           "speaker": "narrator"
         },
         {
           "text": "doldu",
-          "startMs": 33120,
-          "endMs": 33664,
+          "startMs": 33076,
+          "endMs": 33620,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "excited",
       "kind": null
     },
     {
       "speaker": "dede",
       "text": "Ben bu ağacı ölü sanmıştım. Yıllarca beklemiş… kimse sulamadığı hâlde.",
-      "startMs": 35631,
-      "endMs": 48095,
+      "startMs": 35587,
+      "endMs": 48051,
+      "sentences": [
+        {
+          "text": "Ben bu ağacı ölü sanmıştım.",
+          "startMs": 35587,
+          "endMs": 39355,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yıllarca beklemiş…",
+          "startMs": 40175,
+          "endMs": 43487,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kimse sulamadığı hâlde.",
+          "startMs": 44787,
+          "endMs": 48051,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 35741,
-          "endMs": 36062,
+          "startMs": 35697,
+          "endMs": 36018,
           "speaker": "dede"
         },
         {
           "text": "bu",
-          "startMs": 36351,
-          "endMs": 36519,
+          "startMs": 36307,
+          "endMs": 36475,
           "speaker": "dede"
         },
         {
           "text": "ağacı",
-          "startMs": 36519,
-          "endMs": 36900,
+          "startMs": 36475,
+          "endMs": 36856,
           "speaker": "dede"
         },
         {
           "text": "ölü",
-          "startMs": 36900,
-          "endMs": 37174,
+          "startMs": 36856,
+          "endMs": 37130,
           "speaker": "dede"
         },
         {
           "text": "sanmıştım",
-          "startMs": 37174,
-          "endMs": 38013,
+          "startMs": 37130,
+          "endMs": 37969,
           "speaker": "dede"
         },
         {
           "text": "Yıllarca",
-          "startMs": 40334,
-          "endMs": 41222,
+          "startMs": 40290,
+          "endMs": 41178,
           "speaker": "dede"
         },
         {
           "text": "beklemiş",
-          "startMs": 41222,
-          "endMs": 42028,
+          "startMs": 41178,
+          "endMs": 41984,
           "speaker": "dede"
         },
         {
           "text": "kimse",
-          "startMs": 44941,
-          "endMs": 45490,
+          "startMs": 44897,
+          "endMs": 45446,
           "speaker": "dede"
         },
         {
           "text": "sulamadığı",
-          "startMs": 45490,
-          "endMs": 46191,
+          "startMs": 45446,
+          "endMs": 46147,
           "speaker": "dede"
         },
         {
           "text": "hâlde",
-          "startMs": 46191,
-          "endMs": 46694,
+          "startMs": 46147,
+          "endMs": 46650,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Yusuf o an dedesinin anlattığı bahar müjdesini hatırladı. Ölmüş sanılan toprak diriliyordu. Dedesinin elini sımsıkı tuttu.",
-      "startMs": 48645,
-      "endMs": 62453,
+      "startMs": 48601,
+      "endMs": 62409,
+      "sentences": [
+        {
+          "text": "Yusuf o an dedesinin anlattığı bahar müjdesini hatırladı.",
+          "startMs": 48601,
+          "endMs": 53809,
+          "kind": "narration"
+        },
+        {
+          "text": "Ölmüş sanılan toprak diriliyordu.",
+          "startMs": 54629,
+          "endMs": 58181,
+          "kind": "narration"
+        },
+        {
+          "text": "Dedesinin elini sımsıkı tuttu.",
+          "startMs": 59001,
+          "endMs": 62409,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
-          "startMs": 48753,
-          "endMs": 49194,
+          "startMs": 48709,
+          "endMs": 49150,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 49239,
-          "endMs": 49371,
+          "startMs": 49195,
+          "endMs": 49327,
           "speaker": "narrator"
         },
         {
           "text": "an",
-          "startMs": 49386,
-          "endMs": 49621,
+          "startMs": 49342,
+          "endMs": 49577,
           "speaker": "narrator"
         },
         {
           "text": "dedesinin",
-          "startMs": 49621,
-          "endMs": 50224,
+          "startMs": 49577,
+          "endMs": 50180,
           "speaker": "narrator"
         },
         {
           "text": "anlattığı",
-          "startMs": 50224,
-          "endMs": 50871,
+          "startMs": 50180,
+          "endMs": 50827,
           "speaker": "narrator"
         },
         {
           "text": "bahar",
-          "startMs": 50886,
-          "endMs": 51283,
+          "startMs": 50842,
+          "endMs": 51239,
           "speaker": "narrator"
         },
         {
           "text": "müjdesini",
-          "startMs": 51283,
-          "endMs": 51842,
+          "startMs": 51239,
+          "endMs": 51798,
           "speaker": "narrator"
         },
         {
           "text": "hatırladı",
-          "startMs": 51842,
-          "endMs": 52533,
+          "startMs": 51798,
+          "endMs": 52489,
           "speaker": "narrator"
         },
         {
           "text": "Ölmüş",
-          "startMs": 54781,
-          "endMs": 55164,
+          "startMs": 54737,
+          "endMs": 55120,
           "speaker": "narrator"
         },
         {
           "text": "sanılan",
-          "startMs": 55164,
-          "endMs": 55693,
+          "startMs": 55120,
+          "endMs": 55649,
           "speaker": "narrator"
         },
         {
           "text": "toprak",
-          "startMs": 55693,
-          "endMs": 56149,
+          "startMs": 55649,
+          "endMs": 56105,
           "speaker": "narrator"
         },
         {
           "text": "diriliyordu",
-          "startMs": 56164,
-          "endMs": 57002,
+          "startMs": 56120,
+          "endMs": 56958,
           "speaker": "narrator"
         },
         {
           "text": "Dedesinin",
-          "startMs": 59153,
-          "endMs": 59786,
+          "startMs": 59109,
+          "endMs": 59742,
           "speaker": "narrator"
         },
         {
           "text": "elini",
-          "startMs": 59815,
-          "endMs": 60212,
+          "startMs": 59771,
+          "endMs": 60168,
           "speaker": "narrator"
         },
         {
           "text": "sımsıkı",
-          "startMs": 60212,
-          "endMs": 60742,
+          "startMs": 60168,
+          "endMs": 60698,
           "speaker": "narrator"
         },
         {
           "text": "tuttu",
-          "startMs": 60742,
-          "endMs": 61242,
+          "startMs": 60698,
+          "endMs": 61198,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

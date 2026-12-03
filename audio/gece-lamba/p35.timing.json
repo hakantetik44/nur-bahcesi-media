@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,14 @@
       "text": "Bir sabah Elif perdeyi açarken kendi kendine sormuş:",
       "startMs": 0,
       "endMs": 5592,
+      "sentences": [
+        {
+          "text": "Bir sabah Elif perdeyi açarken kendi kendine sormuş:",
+          "startMs": 0,
+          "endMs": 5592,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -61,6 +71,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -69,6 +86,14 @@
       "text": "Kıssa bitti mi acaba?",
       "startMs": 6142,
       "endMs": 9000,
+      "sentences": [
+        {
+          "text": "Kıssa bitti mi acaba?",
+          "startMs": 6142,
+          "endMs": 8920,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kıssa",
@@ -95,6 +120,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -103,6 +136,26 @@
       "text": "Cevap kalbinden gelmiş gibi olmuş: \"Kıssa bitmez. Sen her gece ona biraz daha eklersin.\" Elif bu düşünceye öyle sevinmiş ki pijamalarıyla odada fır dönmüş.",
       "startMs": 9550,
       "endMs": 28242,
+      "sentences": [
+        {
+          "text": "Cevap kalbinden gelmiş gibi olmuş:",
+          "startMs": 9550,
+          "endMs": 13798,
+          "kind": "narration"
+        },
+        {
+          "text": "\"Kıssa bitmez.",
+          "startMs": 14318,
+          "endMs": 16886,
+          "kind": "narration"
+        },
+        {
+          "text": "Sen her gece ona biraz daha eklersin.\" Elif bu düşünceye öyle sevinmiş ki pijamalarıyla odada fır dönmüş.",
+          "startMs": 17706,
+          "endMs": 28242,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Cevap",
@@ -249,6 +302,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -257,6 +317,14 @@
       "text": "O zaman benim de bir kıssam var!",
       "startMs": 28792,
       "endMs": 32103,
+      "sentences": [
+        {
+          "text": "O zaman benim de bir kıssam var!",
+          "startMs": 28792,
+          "endMs": 32103,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "O",
@@ -301,6 +369,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -309,6 +385,38 @@
       "text": "Çantasına ninesinin kartını koyup okula koşmuş. Pusulası artık sadece cebinde değil, göğsündeymiş. Gece de onun için bir düşman değil, bir derslikmiş.",
       "startMs": 32653,
       "endMs": 53613,
+      "sentences": [
+        {
+          "text": "Çantasına ninesinin kartını koyup okula koşmuş.",
+          "startMs": 32653,
+          "endMs": 37453,
+          "kind": "narration"
+        },
+        {
+          "text": "Pusulası artık sadece cebinde değil,",
+          "startMs": 38273,
+          "endMs": 42497,
+          "kind": "narration"
+        },
+        {
+          "text": "göğsündeymiş.",
+          "startMs": 42917,
+          "endMs": 45557,
+          "kind": "narration"
+        },
+        {
+          "text": "Gece de onun için bir düşman değil,",
+          "startMs": 46377,
+          "endMs": 50433,
+          "kind": "narration"
+        },
+        {
+          "text": "bir derslikmiş.",
+          "startMs": 50853,
+          "endMs": 53613,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Çantasına",
@@ -437,6 +545,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

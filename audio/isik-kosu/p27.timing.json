@@ -1,9 +1,11 @@
 {
   "pageNumber": 27,
-  "durationMs": 83592,
+  "durationMs": 83400,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Mutfakta çay demlenmiş, ocakta tencere usul usul kaynıyordu. Yusuf sandalyesine kıvrılmış, o gün uzattığı eli düşündü. Annesi onun dalgın hâlini görüp yanına oturdu.",
       "startMs": 0,
       "endMs": 20672,
+      "sentences": [
+        {
+          "text": "Mutfakta çay demlenmiş,",
+          "startMs": 0,
+          "endMs": 3072,
+          "kind": "narration"
+        },
+        {
+          "text": "ocakta tencere usul usul kaynıyordu.",
+          "startMs": 3492,
+          "endMs": 7380,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf sandalyesine kıvrılmış,",
+          "startMs": 8200,
+          "endMs": 11560,
+          "kind": "narration"
+        },
+        {
+          "text": "o gün uzattığı eli düşündü.",
+          "startMs": 11980,
+          "endMs": 15196,
+          "kind": "narration"
+        },
+        {
+          "text": "Annesi onun dalgın hâlini görüp yanına oturdu.",
+          "startMs": 16016,
+          "endMs": 20672,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Mutfakta",
@@ -151,6 +185,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -159,6 +200,32 @@
       "text": "Bir zamanlar bir çocuk varmış. Herkes ona \"Birinci ol!\" demiş. O ise bir el uzatmış. İşte sen o çocuksun.",
       "startMs": 21222,
       "endMs": 36762,
+      "sentences": [
+        {
+          "text": "Bir zamanlar bir çocuk varmış.",
+          "startMs": 21222,
+          "endMs": 24558,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Herkes ona \"Birinci ol!\" demiş.",
+          "startMs": 25378,
+          "endMs": 29170,
+          "kind": "dialogue"
+        },
+        {
+          "text": "O ise bir el uzatmış.",
+          "startMs": 29990,
+          "endMs": 32966,
+          "kind": "dialogue"
+        },
+        {
+          "text": "İşte sen o çocuksun.",
+          "startMs": 33786,
+          "endMs": 36762,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -275,6 +342,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -282,245 +356,346 @@
       "speaker": "yusuf",
       "text": "İçim tuhaf, Anneciğim. Kaybetmiş gibi değilim. Sanki bir şey bulmuşum.",
       "startMs": 37312,
-      "endMs": 51395,
+      "endMs": 51212,
+      "sentences": [
+        {
+          "text": "İçim tuhaf,",
+          "startMs": 37312,
+          "endMs": 39572,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Anneciğim.",
+          "startMs": 40352,
+          "endMs": 42472,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Kaybetmiş gibi değilim.",
+          "startMs": 43652,
+          "endMs": 46565,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sanki bir şey bulmuşum.",
+          "startMs": 47745,
+          "endMs": 50852,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İçim",
-          "startMs": 37415,
-          "endMs": 37919,
+          "startMs": 37413,
+          "endMs": 37907,
           "speaker": "yusuf"
         },
         {
           "text": "tuhaf",
-          "startMs": 37932,
-          "endMs": 38450,
+          "startMs": 37920,
+          "endMs": 38428,
           "speaker": "yusuf"
         },
         {
           "text": "Anneciğim",
-          "startMs": 40500,
-          "endMs": 41339,
+          "startMs": 40452,
+          "endMs": 41273,
           "speaker": "yusuf"
         },
         {
           "text": "Kaybetmiş",
-          "startMs": 43848,
-          "endMs": 44656,
+          "startMs": 43754,
+          "endMs": 44550,
           "speaker": "yusuf"
         },
         {
           "text": "gibi",
-          "startMs": 44656,
-          "endMs": 44882,
+          "startMs": 44550,
+          "endMs": 44773,
           "speaker": "yusuf"
         },
         {
           "text": "değilim",
-          "startMs": 44882,
-          "endMs": 45434,
+          "startMs": 44773,
+          "endMs": 45316,
           "speaker": "yusuf"
         },
         {
           "text": "Sanki",
-          "startMs": 47986,
-          "endMs": 48555,
+          "startMs": 47848,
+          "endMs": 48408,
           "speaker": "yusuf"
         },
         {
           "text": "bir",
-          "startMs": 48569,
-          "endMs": 48753,
+          "startMs": 48422,
+          "endMs": 48604,
           "speaker": "yusuf"
         },
         {
           "text": "şey",
-          "startMs": 48753,
-          "endMs": 49052,
+          "startMs": 48604,
+          "endMs": 48898,
           "speaker": "yusuf"
         },
         {
           "text": "bulmuşum",
-          "startMs": 49052,
-          "endMs": 49748,
+          "startMs": 48898,
+          "endMs": 49584,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": "suspense",
       "kind": "dialogue"
     },
     {
       "speaker": "baba",
       "text": "Bulduğun şey niyetin, oğlum. Ameller niyetlere göredir. Bu, Buhârî'deki sahih bir hadistir. Onu yavaşça taşı.",
-      "startMs": 51945,
-      "endMs": 75285,
+      "startMs": 51762,
+      "endMs": 75102,
+      "sentences": [
+        {
+          "text": "Bulduğun şey niyetin,",
+          "startMs": 51762,
+          "endMs": 55146,
+          "kind": "dialogue"
+        },
+        {
+          "text": "oğlum.",
+          "startMs": 55786,
+          "endMs": 57922,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ameller niyetlere göredir.",
+          "startMs": 58962,
+          "endMs": 62826,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bu,",
+          "startMs": 63866,
+          "endMs": 65738,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Buhârî'deki sahih bir hadistir.",
+          "startMs": 66378,
+          "endMs": 70650,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Onu yavaşça taşı.",
+          "startMs": 71690,
+          "endMs": 74882,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bulduğun",
-          "startMs": 52059,
-          "endMs": 52892,
+          "startMs": 51876,
+          "endMs": 52709,
           "speaker": "baba"
         },
         {
           "text": "şey",
-          "startMs": 52892,
-          "endMs": 53228,
+          "startMs": 52709,
+          "endMs": 53045,
           "speaker": "baba"
         },
         {
           "text": "niyetin",
-          "startMs": 53228,
-          "endMs": 53885,
+          "startMs": 53045,
+          "endMs": 53702,
           "speaker": "baba"
         },
         {
           "text": "oğlum",
-          "startMs": 56083,
-          "endMs": 56788,
+          "startMs": 55900,
+          "endMs": 56605,
           "speaker": "baba"
         },
         {
           "text": "Ameller",
-          "startMs": 59259,
-          "endMs": 60236,
+          "startMs": 59076,
+          "endMs": 60053,
           "speaker": "baba"
         },
         {
           "text": "niyetlere",
-          "startMs": 60236,
-          "endMs": 60893,
+          "startMs": 60053,
+          "endMs": 60710,
           "speaker": "baba"
         },
         {
           "text": "göredir",
-          "startMs": 60893,
-          "endMs": 61502,
+          "startMs": 60710,
+          "endMs": 61319,
           "speaker": "baba"
         },
         {
           "text": "Bu",
-          "startMs": 64163,
-          "endMs": 64531,
+          "startMs": 63980,
+          "endMs": 64348,
           "speaker": "baba"
         },
         {
           "text": "Buhârî'deki",
-          "startMs": 66675,
-          "endMs": 67844,
+          "startMs": 66492,
+          "endMs": 67661,
           "speaker": "baba"
         },
         {
           "text": "sahih",
-          "startMs": 67844,
-          "endMs": 68421,
+          "startMs": 67661,
+          "endMs": 68238,
           "speaker": "baba"
         },
         {
           "text": "bir",
-          "startMs": 68421,
-          "endMs": 68614,
+          "startMs": 68238,
+          "endMs": 68431,
           "speaker": "baba"
         },
         {
           "text": "hadistir",
-          "startMs": 68614,
-          "endMs": 69367,
+          "startMs": 68431,
+          "endMs": 69184,
           "speaker": "baba"
         },
         {
           "text": "Onu",
-          "startMs": 71987,
-          "endMs": 72371,
+          "startMs": 71804,
+          "endMs": 72188,
           "speaker": "baba"
         },
         {
           "text": "yavaşça",
-          "startMs": 72435,
-          "endMs": 73076,
+          "startMs": 72252,
+          "endMs": 72893,
           "speaker": "baba"
         },
         {
           "text": "taşı",
-          "startMs": 73076,
-          "endMs": 73605,
+          "startMs": 72893,
+          "endMs": 73422,
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": "whisper",
       "kind": "dialogue"
     },
     {
       "speaker": "elif",
       "text": "Ben de yarın birine el uzatırım! Işık izi sadece pistte değilmiş.",
-      "startMs": 75835,
-      "endMs": 83526,
+      "startMs": 75652,
+      "endMs": 83343,
+      "sentences": [
+        {
+          "text": "Ben de yarın birine el uzatırım!",
+          "startMs": 75652,
+          "endMs": 79033,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Işık izi sadece pistte değilmiş.",
+          "startMs": 79753,
+          "endMs": 83343,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 75940,
-          "endMs": 76240,
+          "startMs": 75757,
+          "endMs": 76057,
           "speaker": "elif"
         },
         {
           "text": "de",
-          "startMs": 76240,
-          "endMs": 76398,
+          "startMs": 76057,
+          "endMs": 76215,
           "speaker": "elif"
         },
         {
           "text": "yarın",
-          "startMs": 76398,
-          "endMs": 76726,
+          "startMs": 76215,
+          "endMs": 76543,
           "speaker": "elif"
         },
         {
           "text": "birine",
-          "startMs": 76726,
-          "endMs": 77126,
+          "startMs": 76543,
+          "endMs": 76943,
           "speaker": "elif"
         },
         {
           "text": "el",
-          "startMs": 77126,
-          "endMs": 77340,
+          "startMs": 76943,
+          "endMs": 77157,
           "speaker": "elif"
         },
         {
           "text": "uzatırım",
-          "startMs": 77355,
-          "endMs": 77969,
+          "startMs": 77172,
+          "endMs": 77786,
           "speaker": "elif"
         },
         {
           "text": "Işık",
-          "startMs": 80041,
-          "endMs": 80384,
+          "startMs": 79858,
+          "endMs": 80201,
           "speaker": "elif"
         },
         {
           "text": "izi",
-          "startMs": 80398,
-          "endMs": 80684,
+          "startMs": 80215,
+          "endMs": 80501,
           "speaker": "elif"
         },
         {
           "text": "sadece",
-          "startMs": 80684,
-          "endMs": 81298,
+          "startMs": 80501,
+          "endMs": 81115,
           "speaker": "elif"
         },
         {
           "text": "pistte",
-          "startMs": 81312,
-          "endMs": 81713,
+          "startMs": 81129,
+          "endMs": 81530,
           "speaker": "elif"
         },
         {
           "text": "değilmiş",
-          "startMs": 81713,
-          "endMs": 82341,
+          "startMs": 81530,
+          "endMs": 82158,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

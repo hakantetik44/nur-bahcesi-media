@@ -1,9 +1,11 @@
 {
   "pageNumber": 14,
-  "durationMs": 12672,
+  "durationMs": 12744,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Yelda boş kaseleri üst üste koydu. Ada kepçeyi yıkama kabına bıraktı.",
       "startMs": 0,
       "endMs": 9004,
+      "sentences": [
+        {
+          "text": "Yelda boş kaseleri üst üste koydu.",
+          "startMs": 0,
+          "endMs": 4176,
+          "kind": "narration"
+        },
+        {
+          "text": "Ada kepçeyi yıkama kabına bıraktı.",
+          "startMs": 4996,
+          "endMs": 9004,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yelda",
@@ -79,6 +95,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -86,33 +109,49 @@
       "speaker": "yelda",
       "text": "Kepçen bugün çok çalıştı.",
       "startMs": 9554,
-      "endMs": 12620,
+      "endMs": 12674,
+      "sentences": [
+        {
+          "text": "Kepçen bugün çok çalıştı.",
+          "startMs": 9554,
+          "endMs": 12674,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kepçen",
-          "startMs": 9659,
-          "endMs": 10185,
+          "startMs": 9660,
+          "endMs": 10196,
           "speaker": "yelda"
         },
         {
           "text": "bugün",
-          "startMs": 10185,
-          "endMs": 10556,
+          "startMs": 10196,
+          "endMs": 10573,
           "speaker": "yelda"
         },
         {
           "text": "çok",
-          "startMs": 10556,
-          "endMs": 10798,
+          "startMs": 10573,
+          "endMs": 10820,
           "speaker": "yelda"
         },
         {
           "text": "çalıştı",
-          "startMs": 10826,
-          "endMs": 11424,
+          "startMs": 10848,
+          "endMs": 11457,
           "speaker": "yelda"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 5.5
+      },
       "emotion": null,
       "kind": "dialogue"
     }

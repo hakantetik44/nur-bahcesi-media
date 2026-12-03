@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Hurmanın ardından bir yudum su içmiş, sonra bir lokma ekmek yemiş. Büyüklerin iftar duasını hatırlayınca kendi kısa dileğini de fısıldamış.",
       "startMs": 0,
       "endMs": 15496,
+      "sentences": [
+        {
+          "text": "Hurmanın ardından bir yudum su içmiş,",
+          "startMs": 0,
+          "endMs": 4296,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra bir lokma ekmek yemiş.",
+          "startMs": 4716,
+          "endMs": 8340,
+          "kind": "narration"
+        },
+        {
+          "text": "Büyüklerin iftar duasını hatırlayınca kendi kısa dileğini de fısıldamış.",
+          "startMs": 9160,
+          "endMs": 15496,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Hurmanın",
@@ -133,6 +155,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -140,249 +169,347 @@
       "speaker": "altan",
       "text": "Âmin. Bu kez kimseye bağırmadan dayandın.",
       "startMs": 16046,
-      "endMs": 22591,
+      "endMs": 22587,
+      "sentences": [
+        {
+          "text": "Âmin.",
+          "startMs": 16046,
+          "endMs": 17844,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bu kez kimseye bağırmadan dayandın.",
+          "startMs": 18664,
+          "endMs": 22587,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Âmin",
           "startMs": 16150,
-          "endMs": 16688,
+          "endMs": 16687,
           "speaker": "altan"
         },
         {
           "text": "Bu",
-          "startMs": 18771,
-          "endMs": 18955,
+          "startMs": 18768,
+          "endMs": 18951,
           "speaker": "altan"
         },
         {
           "text": "kez",
-          "startMs": 19196,
-          "endMs": 19492,
+          "startMs": 19193,
+          "endMs": 19489,
           "speaker": "altan"
         },
         {
           "text": "kimseye",
-          "startMs": 19507,
-          "endMs": 20030,
+          "startMs": 19503,
+          "endMs": 20026,
           "speaker": "altan"
         },
         {
           "text": "bağırmadan",
-          "startMs": 20030,
-          "endMs": 20694,
+          "startMs": 20026,
+          "endMs": 20691,
           "speaker": "altan"
         },
         {
           "text": "dayandın",
-          "startMs": 20694,
-          "endMs": 21317,
+          "startMs": 20691,
+          "endMs": 21313,
           "speaker": "altan"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "aleyna",
       "text": "O gün sana bağırmıştım. Bugün hiç bağırmadım.",
-      "startMs": 23141,
-      "endMs": 29609,
+      "startMs": 23137,
+      "endMs": 29605,
+      "sentences": [
+        {
+          "text": "O gün sana bağırmıştım.",
+          "startMs": 23137,
+          "endMs": 26008,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bugün hiç bağırmadım.",
+          "startMs": 26828,
+          "endMs": 29605,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "O",
-          "startMs": 23245,
-          "endMs": 23317,
+          "startMs": 23241,
+          "endMs": 23313,
           "speaker": "aleyna"
         },
         {
           "text": "gün",
-          "startMs": 23373,
-          "endMs": 23643,
+          "startMs": 23369,
+          "endMs": 23639,
           "speaker": "aleyna"
         },
         {
           "text": "sana",
-          "startMs": 23643,
-          "endMs": 23983,
+          "startMs": 23639,
+          "endMs": 23979,
           "speaker": "aleyna"
         },
         {
           "text": "bağırmıştım",
-          "startMs": 23983,
-          "endMs": 24764,
+          "startMs": 23979,
+          "endMs": 24760,
           "speaker": "aleyna"
         },
         {
           "text": "Bugün",
-          "startMs": 26936,
-          "endMs": 27348,
+          "startMs": 26932,
+          "endMs": 27344,
           "speaker": "aleyna"
         },
         {
           "text": "hiç",
-          "startMs": 27348,
-          "endMs": 27617,
+          "startMs": 27344,
+          "endMs": 27613,
           "speaker": "aleyna"
         },
         {
           "text": "bağırmadım",
-          "startMs": 27674,
-          "endMs": 28355,
+          "startMs": 27670,
+          "endMs": 28351,
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "dede",
       "text": "Hayırlı olsun, evlâdım. Hurman tatlı gelsin.",
-      "startMs": 30159,
-      "endMs": 39799,
+      "startMs": 30155,
+      "endMs": 39795,
+      "sentences": [
+        {
+          "text": "Hayırlı olsun,",
+          "startMs": 30155,
+          "endMs": 32891,
+          "kind": "dialogue"
+        },
+        {
+          "text": "evlâdım.",
+          "startMs": 33311,
+          "endMs": 35687,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Hurman tatlı gelsin.",
+          "startMs": 36507,
+          "endMs": 39795,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Hayırlı",
-          "startMs": 30269,
-          "endMs": 30955,
+          "startMs": 30265,
+          "endMs": 30951,
           "speaker": "dede"
         },
         {
           "text": "olsun",
-          "startMs": 30955,
-          "endMs": 31550,
+          "startMs": 30951,
+          "endMs": 31546,
           "speaker": "dede"
         },
         {
           "text": "evlâdım",
-          "startMs": 33425,
-          "endMs": 34355,
+          "startMs": 33421,
+          "endMs": 34351,
           "speaker": "dede"
         },
         {
           "text": "Hurman",
-          "startMs": 36621,
-          "endMs": 37384,
+          "startMs": 36617,
+          "endMs": 37380,
           "speaker": "dede"
         },
         {
           "text": "tatlı",
-          "startMs": 37399,
-          "endMs": 37810,
+          "startMs": 37395,
+          "endMs": 37806,
           "speaker": "dede"
         },
         {
           "text": "gelsin",
-          "startMs": 37811,
-          "endMs": 38451,
+          "startMs": 37807,
+          "endMs": 38447,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Aleyna ekmeğin kenarını bırakıp suyunun sonunu içmiş. Sofra henüz kalkmamış. İkindi ışığı odayı altın rengine boyamış.",
-      "startMs": 40349,
-      "endMs": 54829,
+      "startMs": 40345,
+      "endMs": 54825,
+      "sentences": [
+        {
+          "text": "Aleyna ekmeğin kenarını bırakıp suyunun sonunu içmiş.",
+          "startMs": 40345,
+          "endMs": 45505,
+          "kind": "narration"
+        },
+        {
+          "text": "Sofra henüz kalkmamış.",
+          "startMs": 46325,
+          "endMs": 49613,
+          "kind": "narration"
+        },
+        {
+          "text": "İkindi ışığı odayı altın rengine boyamış.",
+          "startMs": 50433,
+          "endMs": 54825,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Aleyna",
-          "startMs": 40457,
-          "endMs": 41222,
+          "startMs": 40453,
+          "endMs": 41218,
           "speaker": "narrator"
         },
         {
           "text": "ekmeğin",
-          "startMs": 41222,
-          "endMs": 41722,
+          "startMs": 41218,
+          "endMs": 41718,
           "speaker": "narrator"
         },
         {
           "text": "kenarını",
-          "startMs": 41722,
-          "endMs": 42310,
+          "startMs": 41718,
+          "endMs": 42306,
           "speaker": "narrator"
         },
         {
           "text": "bırakıp",
-          "startMs": 42310,
-          "endMs": 42766,
+          "startMs": 42306,
+          "endMs": 42762,
           "speaker": "narrator"
         },
         {
           "text": "suyunun",
-          "startMs": 42766,
-          "endMs": 43193,
+          "startMs": 42762,
+          "endMs": 43189,
           "speaker": "narrator"
         },
         {
           "text": "sonunu",
-          "startMs": 43193,
-          "endMs": 43590,
+          "startMs": 43189,
+          "endMs": 43586,
           "speaker": "narrator"
         },
         {
           "text": "içmiş",
-          "startMs": 43590,
-          "endMs": 44178,
+          "startMs": 43586,
+          "endMs": 44174,
           "speaker": "narrator"
         },
         {
           "text": "Sofra",
-          "startMs": 46437,
-          "endMs": 47040,
+          "startMs": 46433,
+          "endMs": 47036,
           "speaker": "narrator"
         },
         {
           "text": "henüz",
-          "startMs": 47040,
-          "endMs": 47452,
+          "startMs": 47036,
+          "endMs": 47448,
           "speaker": "narrator"
         },
         {
           "text": "kalkmamış",
-          "startMs": 47452,
-          "endMs": 48246,
+          "startMs": 47448,
+          "endMs": 48242,
           "speaker": "narrator"
         },
         {
           "text": "İkindi",
-          "startMs": 50545,
-          "endMs": 51163,
+          "startMs": 50541,
+          "endMs": 51159,
           "speaker": "narrator"
         },
         {
           "text": "ışığı",
-          "startMs": 51163,
-          "endMs": 51531,
+          "startMs": 51159,
+          "endMs": 51527,
           "speaker": "narrator"
         },
         {
           "text": "odayı",
-          "startMs": 51531,
-          "endMs": 51913,
+          "startMs": 51527,
+          "endMs": 51909,
           "speaker": "narrator"
         },
         {
           "text": "altın",
-          "startMs": 51913,
-          "endMs": 52369,
+          "startMs": 51909,
+          "endMs": 52365,
           "speaker": "narrator"
         },
         {
           "text": "rengine",
-          "startMs": 52369,
-          "endMs": 52854,
+          "startMs": 52365,
+          "endMs": 52850,
           "speaker": "narrator"
         },
         {
           "text": "boyamış",
-          "startMs": 52854,
-          "endMs": 53472,
+          "startMs": 52850,
+          "endMs": 53468,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

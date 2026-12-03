@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Banu yeni kâğıda bakarken içinin sıcaklığını fark etti. Başlık için acele ettiğini söylemek kolay gelmedi.",
       "startMs": 0,
       "endMs": 11428,
+      "sentences": [
+        {
+          "text": "Banu yeni kâğıda bakarken içinin sıcaklığını fark etti.",
+          "startMs": 0,
+          "endMs": 5448,
+          "kind": "narration"
+        },
+        {
+          "text": "Başlık için acele ettiğini söylemek kolay gelmedi.",
+          "startMs": 6268,
+          "endMs": 11428,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Banu",
@@ -103,6 +119,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -111,6 +134,14 @@
       "text": "Önce emeği yazalım.",
       "startMs": 11978,
       "endMs": 14731,
+      "sentences": [
+        {
+          "text": "Önce emeği yazalım.",
+          "startMs": 11978,
+          "endMs": 14731,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Önce",
@@ -131,6 +162,14 @@
           "speaker": "banu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.62
+      },
       "emotion": null,
       "kind": "dialogue"
     }

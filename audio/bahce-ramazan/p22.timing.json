@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "O gece Aleyna erkenden yatmış, çünkü sahura kalkacakmış. Dedesi kapının eşiğine kadar gelip yatma duasını Arapçasıyla yavaşça okumuş, sonra anlamını da söylemiş.",
       "startMs": 0,
       "endMs": 22124,
+      "sentences": [
+        {
+          "text": "O gece Aleyna erkenden yatmış,",
+          "startMs": 0,
+          "endMs": 4488,
+          "kind": "narration"
+        },
+        {
+          "text": "çünkü sahura kalkacakmış.",
+          "startMs": 5128,
+          "endMs": 8824,
+          "kind": "narration"
+        },
+        {
+          "text": "Dedesi kapının eşiğine kadar gelip yatma duasını Arapçasıyla yavaşça okumuş,",
+          "startMs": 9864,
+          "endMs": 17400,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra anlamını da söylemiş.",
+          "startMs": 18040,
+          "endMs": 21904,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "O",
@@ -145,6 +173,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "whisper",
       "kind": null
     },
@@ -153,6 +188,26 @@
       "text": "Allah’ım, Senin adınla ölür, Senin adınla dirilirim.",
       "startMs": 22674,
       "endMs": 32046,
+      "sentences": [
+        {
+          "text": "Allah’ım,",
+          "startMs": 22674,
+          "endMs": 25074,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Senin adınla ölür,",
+          "startMs": 25554,
+          "endMs": 28482,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Senin adınla dirilirim.",
+          "startMs": 28902,
+          "endMs": 32046,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Allah’ım",
@@ -197,6 +252,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -204,307 +266,443 @@
       "speaker": "aleyna",
       "text": "Âmin. Yarın sahura kalkacağım, Dede. Öğlene kadar, belki ikindiye kadar tutacağım.",
       "startMs": 32596,
-      "endMs": 47062,
+      "endMs": 47059,
+      "sentences": [
+        {
+          "text": "Âmin.",
+          "startMs": 32596,
+          "endMs": 34424,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yarın sahura kalkacağım,",
+          "startMs": 35244,
+          "endMs": 38045,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Dede.",
+          "startMs": 38465,
+          "endMs": 40288,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Öğlene kadar,",
+          "startMs": 41108,
+          "endMs": 43211,
+          "kind": "dialogue"
+        },
+        {
+          "text": "belki ikindiye kadar tutacağım.",
+          "startMs": 43631,
+          "endMs": 47059,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Âmin",
           "startMs": 32701,
-          "endMs": 33189,
+          "endMs": 33190,
           "speaker": "aleyna"
         },
         {
           "text": "Yarın",
-          "startMs": 35347,
-          "endMs": 35702,
+          "startMs": 35348,
+          "endMs": 35703,
           "speaker": "aleyna"
         },
         {
           "text": "sahura",
-          "startMs": 35702,
-          "endMs": 36113,
+          "startMs": 35703,
+          "endMs": 36114,
           "speaker": "aleyna"
         },
         {
           "text": "kalkacağım",
-          "startMs": 36113,
-          "endMs": 36865,
+          "startMs": 36114,
+          "endMs": 36866,
           "speaker": "aleyna"
         },
         {
           "text": "Dede",
-          "startMs": 38569,
+          "startMs": 38570,
           "endMs": 38986,
           "speaker": "aleyna"
         },
         {
           "text": "Öğlene",
-          "startMs": 41214,
-          "endMs": 41592,
+          "startMs": 41211,
+          "endMs": 41589,
           "speaker": "aleyna"
         },
         {
           "text": "kadar",
-          "startMs": 41592,
-          "endMs": 42068,
+          "startMs": 41589,
+          "endMs": 42065,
           "speaker": "aleyna"
         },
         {
           "text": "belki",
-          "startMs": 43739,
-          "endMs": 44182,
+          "startMs": 43736,
+          "endMs": 44179,
           "speaker": "aleyna"
         },
         {
           "text": "ikindiye",
-          "startMs": 44197,
-          "endMs": 44753,
+          "startMs": 44194,
+          "endMs": 44750,
           "speaker": "aleyna"
         },
         {
           "text": "kadar",
-          "startMs": 44768,
-          "endMs": 45154,
+          "startMs": 44765,
+          "endMs": 45151,
           "speaker": "aleyna"
         },
         {
           "text": "tutacağım",
-          "startMs": 45154,
-          "endMs": 45782,
+          "startMs": 45151,
+          "endMs": 45779,
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "anne",
       "text": "Kalkarız, kuzum. Şimdi uyu.",
-      "startMs": 47612,
-      "endMs": 55044,
+      "startMs": 47609,
+      "endMs": 55041,
+      "sentences": [
+        {
+          "text": "Kalkarız,",
+          "startMs": 47609,
+          "endMs": 49649,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 50069,
+          "endMs": 51941,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Şimdi uyu.",
+          "startMs": 52761,
+          "endMs": 55041,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kalkarız",
-          "startMs": 47720,
-          "endMs": 48470,
+          "startMs": 47717,
+          "endMs": 48467,
           "speaker": "anne"
         },
         {
           "text": "kuzum",
-          "startMs": 50180,
-          "endMs": 50680,
+          "startMs": 50177,
+          "endMs": 50677,
           "speaker": "anne"
         },
         {
           "text": "Şimdi",
-          "startMs": 52872,
-          "endMs": 53402,
+          "startMs": 52869,
+          "endMs": 53399,
           "speaker": "anne"
         },
         {
           "text": "uyu",
-          "startMs": 53416,
-          "endMs": 53813,
+          "startMs": 53413,
+          "endMs": 53810,
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Aleyna gözlerini kapamış. Odada yalnızca kısık lâmbanın ışığı kalmış, perdenin tülü de hafif hafif sallanmış.",
-      "startMs": 55594,
-      "endMs": 69410,
+      "startMs": 55591,
+      "endMs": 69407,
+      "sentences": [
+        {
+          "text": "Aleyna gözlerini kapamış.",
+          "startMs": 55591,
+          "endMs": 59095,
+          "kind": "narration"
+        },
+        {
+          "text": "Odada yalnızca kısık lâmbanın ışığı kalmış,",
+          "startMs": 59915,
+          "endMs": 64691,
+          "kind": "narration"
+        },
+        {
+          "text": "perdenin tülü de hafif hafif sallanmış.",
+          "startMs": 65111,
+          "endMs": 69407,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Aleyna",
-          "startMs": 55702,
-          "endMs": 56438,
+          "startMs": 55699,
+          "endMs": 56435,
           "speaker": "narrator"
         },
         {
           "text": "gözlerini",
-          "startMs": 56438,
-          "endMs": 57055,
+          "startMs": 56435,
+          "endMs": 57052,
           "speaker": "narrator"
         },
         {
           "text": "kapamış",
-          "startMs": 57055,
-          "endMs": 57732,
+          "startMs": 57052,
+          "endMs": 57729,
           "speaker": "narrator"
         },
         {
           "text": "Odada",
-          "startMs": 60026,
-          "endMs": 60673,
+          "startMs": 60023,
+          "endMs": 60670,
           "speaker": "narrator"
         },
         {
           "text": "yalnızca",
-          "startMs": 60688,
-          "endMs": 61320,
+          "startMs": 60685,
+          "endMs": 61317,
           "speaker": "narrator"
         },
         {
           "text": "kısık",
-          "startMs": 61320,
-          "endMs": 61717,
+          "startMs": 61317,
+          "endMs": 61714,
           "speaker": "narrator"
         },
         {
           "text": "lâmbanın",
-          "startMs": 61732,
-          "endMs": 62335,
+          "startMs": 61729,
+          "endMs": 62332,
           "speaker": "narrator"
         },
         {
           "text": "ışığı",
-          "startMs": 62335,
-          "endMs": 62629,
+          "startMs": 62332,
+          "endMs": 62626,
           "speaker": "narrator"
         },
         {
           "text": "kalmış",
-          "startMs": 62629,
-          "endMs": 63247,
+          "startMs": 62626,
+          "endMs": 63244,
           "speaker": "narrator"
         },
         {
           "text": "perdenin",
-          "startMs": 65222,
-          "endMs": 66046,
+          "startMs": 65219,
+          "endMs": 66043,
           "speaker": "narrator"
         },
         {
           "text": "tülü",
-          "startMs": 66061,
-          "endMs": 66340,
+          "startMs": 66058,
+          "endMs": 66337,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 66340,
-          "endMs": 66487,
+          "startMs": 66337,
+          "endMs": 66484,
           "speaker": "narrator"
         },
         {
           "text": "hafif",
-          "startMs": 66487,
-          "endMs": 66928,
+          "startMs": 66484,
+          "endMs": 66925,
           "speaker": "narrator"
         },
         {
           "text": "hafif",
-          "startMs": 66928,
-          "endMs": 67237,
+          "startMs": 66925,
+          "endMs": 67234,
           "speaker": "narrator"
         },
         {
           "text": "sallanmış",
-          "startMs": 67237,
-          "endMs": 68046,
+          "startMs": 67234,
+          "endMs": 68043,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Bismike Allahümme emûtü ve ahyâ.",
-      "startMs": 70610,
-      "endMs": 74930,
+      "startMs": 70607,
+      "endMs": 74927,
+      "sentences": [
+        {
+          "text": "Bismike Allahümme emûtü ve ahyâ.",
+          "startMs": 70607,
+          "endMs": 74927,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bismike",
-          "startMs": 70722,
-          "endMs": 71675,
+          "startMs": 70719,
+          "endMs": 71672,
           "speaker": "narrator"
         },
         {
           "text": "Allahümme",
-          "startMs": 71675,
-          "endMs": 72347,
+          "startMs": 71672,
+          "endMs": 72344,
           "speaker": "narrator"
         },
         {
           "text": "emûtü",
-          "startMs": 72347,
-          "endMs": 72800,
+          "startMs": 72344,
+          "endMs": 72797,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 72800,
-          "endMs": 72956,
+          "startMs": 72797,
+          "endMs": 72953,
           "speaker": "narrator"
         },
         {
           "text": "ahyâ",
-          "startMs": 72956,
-          "endMs": 73519,
+          "startMs": 72953,
+          "endMs": 73516,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
     {
       "speaker": "narrator",
       "text": "Allah’ım, Senin adınla ölür ve dirilirim. (Yatma duası.)",
-      "startMs": 76130,
-      "endMs": 86622,
+      "startMs": 76127,
+      "endMs": 86619,
+      "sentences": [
+        {
+          "text": "Allah’ım,",
+          "startMs": 76127,
+          "endMs": 78599,
+          "kind": "narration"
+        },
+        {
+          "text": "Senin adınla ölür ve dirilirim.",
+          "startMs": 79079,
+          "endMs": 82943,
+          "kind": "narration"
+        },
+        {
+          "text": "(Yatma duası.)",
+          "startMs": 83763,
+          "endMs": 86619,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Allah’ım",
-          "startMs": 76245,
-          "endMs": 77166,
+          "startMs": 76242,
+          "endMs": 77163,
           "speaker": "narrator"
         },
         {
           "text": "Senin",
-          "startMs": 79194,
-          "endMs": 79741,
+          "startMs": 79191,
+          "endMs": 79738,
           "speaker": "narrator"
         },
         {
           "text": "adınla",
-          "startMs": 79741,
-          "endMs": 80257,
+          "startMs": 79738,
+          "endMs": 80254,
           "speaker": "narrator"
         },
         {
           "text": "ölür",
-          "startMs": 80288,
-          "endMs": 80710,
+          "startMs": 80285,
+          "endMs": 80707,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 80710,
-          "endMs": 80866,
+          "startMs": 80707,
+          "endMs": 80863,
           "speaker": "narrator"
         },
         {
           "text": "dirilirim",
-          "startMs": 80866,
-          "endMs": 81553,
+          "startMs": 80863,
+          "endMs": 81550,
           "speaker": "narrator"
         },
         {
           "text": "Yatma",
-          "startMs": 83878,
-          "endMs": 84534,
+          "startMs": 83875,
+          "endMs": 84531,
           "speaker": "narrator"
         },
         {
           "text": "duası",
-          "startMs": 84534,
-          "endMs": 85159,
+          "startMs": 84531,
+          "endMs": 85156,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

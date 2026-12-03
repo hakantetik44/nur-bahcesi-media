@@ -1,96 +1,119 @@
 {
   "pageNumber": 30,
-  "durationMs": 10248,
+  "durationMs": 10872,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
       "speaker": "narrator",
       "text": "Ertesi gün Banu sınıfa girince yerdeki kalemleri topladı. Başak görmeden kalemliği yerine koydu.",
       "startMs": 0,
-      "endMs": 10180,
+      "endMs": 10804,
+      "sentences": [
+        {
+          "text": "Ertesi gün Banu sınıfa girince yerdeki kalemleri topladı.",
+          "startMs": 0,
+          "endMs": 5664,
+          "kind": "narration"
+        },
+        {
+          "text": "Başak görmeden kalemliği yerine koydu.",
+          "startMs": 6484,
+          "endMs": 10804,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ertesi",
           "startMs": 108,
-          "endMs": 682,
+          "endMs": 976,
           "speaker": "narrator"
         },
         {
           "text": "gün",
-          "startMs": 682,
-          "endMs": 932,
+          "startMs": 976,
+          "endMs": 1226,
           "speaker": "narrator"
         },
         {
           "text": "Banu",
-          "startMs": 932,
-          "endMs": 1358,
+          "startMs": 1226,
+          "endMs": 1623,
           "speaker": "narrator"
         },
         {
           "text": "sınıfa",
-          "startMs": 1358,
-          "endMs": 1770,
+          "startMs": 1623,
+          "endMs": 2079,
           "speaker": "narrator"
         },
         {
           "text": "girince",
-          "startMs": 1770,
-          "endMs": 2270,
+          "startMs": 2079,
+          "endMs": 2579,
           "speaker": "narrator"
         },
         {
           "text": "yerdeki",
-          "startMs": 2270,
-          "endMs": 2785,
+          "startMs": 2579,
+          "endMs": 3079,
           "speaker": "narrator"
         },
         {
           "text": "kalemleri",
-          "startMs": 2785,
-          "endMs": 3358,
+          "startMs": 3079,
+          "endMs": 3682,
           "speaker": "narrator"
         },
         {
           "text": "topladı",
-          "startMs": 3358,
-          "endMs": 3961,
+          "startMs": 3682,
+          "endMs": 4285,
           "speaker": "narrator"
         },
         {
           "text": "Başak",
-          "startMs": 6232,
-          "endMs": 6644,
+          "startMs": 6592,
+          "endMs": 7342,
           "speaker": "narrator"
         },
         {
           "text": "görmeden",
-          "startMs": 6659,
-          "endMs": 7321,
+          "startMs": 7342,
+          "endMs": 7989,
           "speaker": "narrator"
         },
         {
           "text": "kalemliği",
-          "startMs": 7321,
-          "endMs": 7879,
+          "startMs": 7989,
+          "endMs": 8519,
           "speaker": "narrator"
         },
         {
           "text": "yerine",
-          "startMs": 7879,
-          "endMs": 8262,
+          "startMs": 8519,
+          "endMs": 8901,
           "speaker": "narrator"
         },
         {
           "text": "koydu",
-          "startMs": 8276,
-          "endMs": 8821,
+          "startMs": 8901,
+          "endMs": 9386,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

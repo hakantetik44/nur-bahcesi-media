@@ -1,9 +1,11 @@
 {
   "pageNumber": 4,
-  "durationMs": 14544,
+  "durationMs": 14616,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "İlk kaseyi doldururken çorba kenara bir damla sıçradı. Ada damlanın masa örtüsünde yuvarlandığını gördü.",
       "startMs": 0,
       "endMs": 11212,
+      "sentences": [
+        {
+          "text": "İlk kaseyi doldururken çorba kenara bir damla sıçradı.",
+          "startMs": 0,
+          "endMs": 5400,
+          "kind": "narration"
+        },
+        {
+          "text": "Ada damlanın masa örtüsünde yuvarlandığını gördü.",
+          "startMs": 6220,
+          "endMs": 11212,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İlk",
@@ -97,6 +113,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -104,27 +127,43 @@
       "speaker": "ada",
       "text": "Kepçe benden kaçtı.",
       "startMs": 11762,
-      "endMs": 14492,
+      "endMs": 14547,
+      "sentences": [
+        {
+          "text": "Kepçe benden kaçtı.",
+          "startMs": 11762,
+          "endMs": 14547,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kepçe",
-          "startMs": 11866,
-          "endMs": 12249,
+          "startMs": 11868,
+          "endMs": 12259,
           "speaker": "ada"
         },
         {
           "text": "benden",
-          "startMs": 12249,
-          "endMs": 12745,
+          "startMs": 12259,
+          "endMs": 12765,
           "speaker": "ada"
         },
         {
           "text": "kaçtı",
-          "startMs": 12745,
-          "endMs": 13299,
+          "startMs": 12765,
+          "endMs": 13330,
           "speaker": "ada"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

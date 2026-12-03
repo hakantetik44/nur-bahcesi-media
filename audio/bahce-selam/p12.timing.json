@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,50 @@
       "text": "Alya incirin sapına bakmış, parmağını çekmiş. Aras da bakmış, elini masanın kenarına koymuş, incire uzanmamış. İkisinin arasında masanın tahtası serinmiş, incirin kokusu yeni yeni açılıyormuş.",
       "startMs": 0,
       "endMs": 28352,
+      "sentences": [
+        {
+          "text": "Alya incirin sapına bakmış,",
+          "startMs": 0,
+          "endMs": 3600,
+          "kind": "narration"
+        },
+        {
+          "text": "parmağını çekmiş.",
+          "startMs": 4020,
+          "endMs": 6900,
+          "kind": "narration"
+        },
+        {
+          "text": "Aras da bakmış,",
+          "startMs": 7720,
+          "endMs": 10528,
+          "kind": "narration"
+        },
+        {
+          "text": "elini masanın kenarına koymuş,",
+          "startMs": 10948,
+          "endMs": 14812,
+          "kind": "narration"
+        },
+        {
+          "text": "incire uzanmamış.",
+          "startMs": 15232,
+          "endMs": 18208,
+          "kind": "narration"
+        },
+        {
+          "text": "İkisinin arasında masanın tahtası serinmiş,",
+          "startMs": 19028,
+          "endMs": 23684,
+          "kind": "narration"
+        },
+        {
+          "text": "incirin kokusu yeni yeni açılıyormuş.",
+          "startMs": 24104,
+          "endMs": 28352,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya",
@@ -163,6 +209,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -171,6 +224,26 @@
       "text": "Sen de istedin, Abiciğim. Dalda kalmıştı.",
       "startMs": 28902,
       "endMs": 37004,
+      "sentences": [
+        {
+          "text": "Sen de istedin,",
+          "startMs": 28902,
+          "endMs": 31294,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Abiciğim.",
+          "startMs": 31714,
+          "endMs": 33652,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Dalda kalmıştı.",
+          "startMs": 34472,
+          "endMs": 37004,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Sen",
@@ -209,6 +282,14 @@
           "speaker": "alya"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -216,181 +297,236 @@
       "speaker": "aras",
       "text": "Kendi incirimi sonra ararım.",
       "startMs": 37554,
-      "endMs": 40779,
+      "endMs": 40776,
+      "sentences": [
+        {
+          "text": "Kendi incirimi sonra ararım.",
+          "startMs": 37554,
+          "endMs": 40776,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kendi",
           "startMs": 37658,
-          "endMs": 38057,
+          "endMs": 38056,
           "speaker": "aras"
         },
         {
           "text": "incirimi",
-          "startMs": 38057,
-          "endMs": 38568,
+          "startMs": 38056,
+          "endMs": 38567,
           "speaker": "aras"
         },
         {
           "text": "sonra",
-          "startMs": 38569,
-          "endMs": 39009,
+          "startMs": 38568,
+          "endMs": 39008,
           "speaker": "aras"
         },
         {
           "text": "ararım",
-          "startMs": 39009,
-          "endMs": 39492,
+          "startMs": 39008,
+          "endMs": 39490,
           "speaker": "aras"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 12.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Alya başını sallamış, bekleyişi biraz uzun gelmiş, ayağının ucu eşiğin taşına değmiş. Dışarıdan hafif bir rüzgâr kapının altından süzülmüş, incirin sapı sessiz durmuş.",
-      "startMs": 41329,
-      "endMs": 63425,
+      "startMs": 41326,
+      "endMs": 63422,
+      "sentences": [
+        {
+          "text": "Alya başını sallamış,",
+          "startMs": 41326,
+          "endMs": 44542,
+          "kind": "narration"
+        },
+        {
+          "text": "bekleyişi biraz uzun gelmiş,",
+          "startMs": 44962,
+          "endMs": 48826,
+          "kind": "narration"
+        },
+        {
+          "text": "ayağının ucu eşiğin taşına değmiş.",
+          "startMs": 49246,
+          "endMs": 53110,
+          "kind": "narration"
+        },
+        {
+          "text": "Dışarıdan hafif bir rüzgâr kapının altından süzülmüş,",
+          "startMs": 53930,
+          "endMs": 59354,
+          "kind": "narration"
+        },
+        {
+          "text": "incirin sapı sessiz durmuş.",
+          "startMs": 59774,
+          "endMs": 63422,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya",
-          "startMs": 41437,
-          "endMs": 41893,
+          "startMs": 41434,
+          "endMs": 41890,
           "speaker": "narrator"
         },
         {
           "text": "başını",
-          "startMs": 41923,
-          "endMs": 42364,
+          "startMs": 41920,
+          "endMs": 42361,
           "speaker": "narrator"
         },
         {
           "text": "sallamış",
-          "startMs": 42364,
-          "endMs": 43143,
+          "startMs": 42361,
+          "endMs": 43140,
           "speaker": "narrator"
         },
         {
           "text": "bekleyişi",
-          "startMs": 45073,
-          "endMs": 46103,
+          "startMs": 45070,
+          "endMs": 46100,
           "speaker": "narrator"
         },
         {
           "text": "biraz",
-          "startMs": 46103,
-          "endMs": 46544,
+          "startMs": 46100,
+          "endMs": 46541,
           "speaker": "narrator"
         },
         {
           "text": "uzun",
-          "startMs": 46573,
-          "endMs": 46823,
+          "startMs": 46570,
+          "endMs": 46820,
           "speaker": "narrator"
         },
         {
           "text": "gelmiş",
-          "startMs": 46853,
-          "endMs": 47456,
+          "startMs": 46850,
+          "endMs": 47453,
           "speaker": "narrator"
         },
         {
           "text": "ayağının",
-          "startMs": 49357,
-          "endMs": 50078,
+          "startMs": 49354,
+          "endMs": 50075,
           "speaker": "narrator"
         },
         {
           "text": "ucu",
-          "startMs": 50093,
-          "endMs": 50343,
+          "startMs": 50090,
+          "endMs": 50340,
           "speaker": "narrator"
         },
         {
           "text": "eşiğin",
-          "startMs": 50343,
-          "endMs": 50754,
+          "startMs": 50340,
+          "endMs": 50751,
           "speaker": "narrator"
         },
         {
           "text": "taşına",
-          "startMs": 50769,
-          "endMs": 51225,
+          "startMs": 50766,
+          "endMs": 51222,
           "speaker": "narrator"
         },
         {
           "text": "değmiş",
-          "startMs": 51225,
-          "endMs": 51769,
+          "startMs": 51222,
+          "endMs": 51766,
           "speaker": "narrator"
         },
         {
           "text": "Dışarıdan",
-          "startMs": 54041,
-          "endMs": 55100,
+          "startMs": 54038,
+          "endMs": 55097,
           "speaker": "narrator"
         },
         {
           "text": "hafif",
-          "startMs": 55100,
-          "endMs": 55482,
+          "startMs": 55097,
+          "endMs": 55479,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 55483,
-          "endMs": 55703,
+          "startMs": 55480,
+          "endMs": 55700,
           "speaker": "narrator"
         },
         {
           "text": "rüzgâr",
-          "startMs": 55703,
-          "endMs": 56188,
+          "startMs": 55700,
+          "endMs": 56185,
           "speaker": "narrator"
         },
         {
           "text": "kapının",
-          "startMs": 56188,
-          "endMs": 56644,
+          "startMs": 56185,
+          "endMs": 56641,
           "speaker": "narrator"
         },
         {
           "text": "altından",
-          "startMs": 56644,
-          "endMs": 57233,
+          "startMs": 56641,
+          "endMs": 57230,
           "speaker": "narrator"
         },
         {
           "text": "süzülmüş",
-          "startMs": 57233,
-          "endMs": 57909,
+          "startMs": 57230,
+          "endMs": 57906,
           "speaker": "narrator"
         },
         {
           "text": "incirin",
-          "startMs": 59885,
-          "endMs": 60635,
+          "startMs": 59882,
+          "endMs": 60632,
           "speaker": "narrator"
         },
         {
           "text": "sapı",
-          "startMs": 60635,
-          "endMs": 60988,
+          "startMs": 60632,
+          "endMs": 60985,
           "speaker": "narrator"
         },
         {
           "text": "sessiz",
-          "startMs": 60988,
-          "endMs": 61488,
+          "startMs": 60985,
+          "endMs": 61485,
           "speaker": "narrator"
         },
         {
           "text": "durmuş",
-          "startMs": 61488,
-          "endMs": 62047,
+          "startMs": 61485,
+          "endMs": 62044,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

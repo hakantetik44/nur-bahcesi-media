@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Koray eve girdi, çantasını askıya astı, ayakkabılarını çıkardı. Melis koridordaydı. Abisinin yüzüne baktı ve sordu.",
       "startMs": 0,
       "endMs": 18312,
+      "sentences": [
+        {
+          "text": "Koray eve girdi,",
+          "startMs": 0,
+          "endMs": 2736,
+          "kind": "narration"
+        },
+        {
+          "text": "çantasını askıya astı,",
+          "startMs": 3236,
+          "endMs": 6428,
+          "kind": "narration"
+        },
+        {
+          "text": "ayakkabılarını çıkardı.",
+          "startMs": 6928,
+          "endMs": 9832,
+          "kind": "narration"
+        },
+        {
+          "text": "Melis koridordaydı.",
+          "startMs": 10732,
+          "endMs": 13540,
+          "kind": "narration"
+        },
+        {
+          "text": "Abisinin yüzüne baktı ve sordu.",
+          "startMs": 14440,
+          "endMs": 18232,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Koray",
@@ -103,6 +137,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "question",
       "kind": null
     },
@@ -111,6 +152,20 @@
       "text": "Maça gitmedin, değil mi;",
       "startMs": 18862,
       "endMs": 23401,
+      "sentences": [
+        {
+          "text": "Maça gitmedin,",
+          "startMs": 18862,
+          "endMs": 21089,
+          "kind": "dialogue"
+        },
+        {
+          "text": "değil mi;",
+          "startMs": 21509,
+          "endMs": 23401,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Maça",
@@ -137,6 +192,14 @@
           "speaker": "melis"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.3
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -145,6 +208,20 @@
       "text": "Gitmedim; Kerim’le kaldım;",
       "startMs": 23951,
       "endMs": 29169,
+      "sentences": [
+        {
+          "text": "Gitmedim;",
+          "startMs": 23951,
+          "endMs": 26095,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Kerim’le kaldım;",
+          "startMs": 26595,
+          "endMs": 29169,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Gitmedim",
@@ -165,6 +242,14 @@
           "speaker": "koray"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 13.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -173,6 +258,14 @@
       "text": "İyi olmuş;",
       "startMs": 29719,
       "endMs": 31845,
+      "sentences": [
+        {
+          "text": "İyi olmuş;",
+          "startMs": 29719,
+          "endMs": 31845,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İyi",
@@ -187,6 +280,14 @@
           "speaker": "melis"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.3
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -195,6 +296,104 @@
       "text": "Melis abisine su uzattı, Koray bir yudum aldı, bardağı tezgâha bıraktı; Mutfaktan yemek kokusu geldi; Babası sofradan seslendi, gelin, yemek soğumasın, dedi; Koray ellerini yıkayıp içeri geçti, sandalyesini çekti, sofranın başına oturdu; Melis ekmek sepetini çekti, bir dilim uzattı; Koray ekmeği aldı, bir ısırık aldı, bir şey daha söylemedi;",
       "startMs": 32395,
       "endMs": 84911,
+      "sentences": [
+        {
+          "text": "Melis abisine su uzattı,",
+          "startMs": 32395,
+          "endMs": 35731,
+          "kind": "narration"
+        },
+        {
+          "text": "Koray bir yudum aldı,",
+          "startMs": 36151,
+          "endMs": 38983,
+          "kind": "narration"
+        },
+        {
+          "text": "bardağı tezgâha bıraktı;",
+          "startMs": 39403,
+          "endMs": 42475,
+          "kind": "narration"
+        },
+        {
+          "text": "Mutfaktan yemek kokusu geldi;",
+          "startMs": 42975,
+          "endMs": 46407,
+          "kind": "narration"
+        },
+        {
+          "text": "Babası sofradan seslendi,",
+          "startMs": 46907,
+          "endMs": 50219,
+          "kind": "narration"
+        },
+        {
+          "text": "gelin,",
+          "startMs": 50639,
+          "endMs": 52511,
+          "kind": "narration"
+        },
+        {
+          "text": "yemek soğumasın,",
+          "startMs": 52931,
+          "endMs": 55427,
+          "kind": "narration"
+        },
+        {
+          "text": "dedi;",
+          "startMs": 55847,
+          "endMs": 57719,
+          "kind": "narration"
+        },
+        {
+          "text": "Koray ellerini yıkayıp içeri geçti,",
+          "startMs": 58219,
+          "endMs": 61819,
+          "kind": "narration"
+        },
+        {
+          "text": "sandalyesini çekti,",
+          "startMs": 62239,
+          "endMs": 65143,
+          "kind": "narration"
+        },
+        {
+          "text": "sofranın başına oturdu;",
+          "startMs": 65563,
+          "endMs": 68515,
+          "kind": "narration"
+        },
+        {
+          "text": "Melis ekmek sepetini çekti,",
+          "startMs": 69015,
+          "endMs": 72303,
+          "kind": "narration"
+        },
+        {
+          "text": "bir dilim uzattı;",
+          "startMs": 72723,
+          "endMs": 75363,
+          "kind": "narration"
+        },
+        {
+          "text": "Koray ekmeği aldı,",
+          "startMs": 75863,
+          "endMs": 78551,
+          "kind": "narration"
+        },
+        {
+          "text": "bir ısırık aldı,",
+          "startMs": 78971,
+          "endMs": 81515,
+          "kind": "narration"
+        },
+        {
+          "text": "bir şey daha söylemedi;",
+          "startMs": 81935,
+          "endMs": 84911,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Melis",
@@ -491,6 +690,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "excited",
       "kind": null
     }

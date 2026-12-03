@@ -1,9 +1,11 @@
 {
   "pageNumber": 38,
-  "durationMs": 75528,
+  "durationMs": 75384,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Bir yıl sonra Akşam Kapısı'nın üstüne küçük, tahta bir levha asıldı. Yusuf'la dedesi onu birlikte yapmıştı. Yusuf'un başparmağında hâlâ çekicin bıraktığı mor bir iz vardı. Gösterişsiz, sade bir levhaydı.",
       "startMs": 0,
       "endMs": 25476,
+      "sentences": [
+        {
+          "text": "Bir yıl sonra Akşam Kapısı'nın üstüne küçük,",
+          "startMs": 0,
+          "endMs": 4296,
+          "kind": "narration"
+        },
+        {
+          "text": "tahta bir levha asıldı.",
+          "startMs": 4716,
+          "endMs": 7716,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf'la dedesi onu birlikte yapmıştı.",
+          "startMs": 8536,
+          "endMs": 12520,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf'un başparmağında hâlâ çekicin bıraktığı mor bir iz vardı.",
+          "startMs": 13340,
+          "endMs": 19052,
+          "kind": "narration"
+        },
+        {
+          "text": "Gösterişsiz,",
+          "startMs": 19872,
+          "endMs": 22224,
+          "kind": "narration"
+        },
+        {
+          "text": "sade bir levhaydı.",
+          "startMs": 22644,
+          "endMs": 25476,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -187,6 +227,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -195,6 +242,26 @@
       "text": "Dedesi levhaya uzun uzun baktı, sonra Yusuf'a döndü. Yusuf göğsüne dokundu.",
       "startMs": 25716,
       "endMs": 36364,
+      "sentences": [
+        {
+          "text": "Dedesi levhaya uzun uzun baktı,",
+          "startMs": 25716,
+          "endMs": 29388,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra Yusuf'a döndü.",
+          "startMs": 29808,
+          "endMs": 32664,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf göğsüne dokundu.",
+          "startMs": 33484,
+          "endMs": 36364,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dedesi",
@@ -263,6 +330,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -270,221 +344,315 @@
       "speaker": "yusuf",
       "text": "Harita da burada, asıl pusula da. Vakit omurgadır.",
       "startMs": 36914,
-      "endMs": 46106,
+      "endMs": 45971,
+      "sentences": [
+        {
+          "text": "Harita da burada,",
+          "startMs": 36914,
+          "endMs": 39533,
+          "kind": "dialogue"
+        },
+        {
+          "text": "asıl pusula da.",
+          "startMs": 39953,
+          "endMs": 42552,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Vakit omurgadır.",
+          "startMs": 43372,
+          "endMs": 45971,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Harita",
-          "startMs": 37017,
-          "endMs": 37637,
+          "startMs": 37016,
+          "endMs": 37624,
           "speaker": "yusuf"
         },
         {
           "text": "da",
-          "startMs": 37637,
-          "endMs": 37778,
+          "startMs": 37624,
+          "endMs": 37763,
           "speaker": "yusuf"
         },
         {
           "text": "burada",
-          "startMs": 37778,
-          "endMs": 38271,
+          "startMs": 37763,
+          "endMs": 38247,
           "speaker": "yusuf"
         },
         {
           "text": "asıl",
-          "startMs": 40103,
-          "endMs": 40710,
+          "startMs": 40055,
+          "endMs": 40651,
           "speaker": "yusuf"
         },
         {
           "text": "pusula",
-          "startMs": 40710,
-          "endMs": 41174,
+          "startMs": 40651,
+          "endMs": 41107,
           "speaker": "yusuf"
         },
         {
           "text": "da",
-          "startMs": 41174,
-          "endMs": 41371,
+          "startMs": 41107,
+          "endMs": 41301,
           "speaker": "yusuf"
         },
         {
           "text": "Vakit",
-          "startMs": 43566,
-          "endMs": 44102,
+          "startMs": 43474,
+          "endMs": 44000,
           "speaker": "yusuf"
         },
         {
           "text": "omurgadır",
-          "startMs": 44102,
-          "endMs": 44820,
+          "startMs": 44000,
+          "endMs": 44706,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "dede",
       "text": "Güzel pusula. Şimdi onu her güne taşı, torunum. Bir gün sen de torunlarına anlatırsın.",
-      "startMs": 46656,
-      "endMs": 61460,
+      "startMs": 46521,
+      "endMs": 61325,
+      "sentences": [
+        {
+          "text": "Güzel pusula.",
+          "startMs": 46521,
+          "endMs": 49209,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Şimdi onu her güne taşı,",
+          "startMs": 50029,
+          "endMs": 53533,
+          "kind": "dialogue"
+        },
+        {
+          "text": "torunum.",
+          "startMs": 53953,
+          "endMs": 56065,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bir gün sen de torunlarına anlatırsın.",
+          "startMs": 56885,
+          "endMs": 61325,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Güzel",
-          "startMs": 46766,
-          "endMs": 47422,
+          "startMs": 46631,
+          "endMs": 47287,
           "speaker": "dede"
         },
         {
           "text": "pusula",
-          "startMs": 47422,
-          "endMs": 47971,
+          "startMs": 47287,
+          "endMs": 47836,
           "speaker": "dede"
         },
         {
           "text": "Şimdi",
-          "startMs": 50274,
-          "endMs": 50732,
+          "startMs": 50139,
+          "endMs": 50597,
           "speaker": "dede"
         },
         {
           "text": "onu",
-          "startMs": 50732,
-          "endMs": 51037,
+          "startMs": 50597,
+          "endMs": 50902,
           "speaker": "dede"
         },
         {
           "text": "her",
-          "startMs": 51037,
-          "endMs": 51402,
+          "startMs": 50902,
+          "endMs": 51267,
           "speaker": "dede"
         },
         {
           "text": "güne",
-          "startMs": 51403,
-          "endMs": 51692,
+          "startMs": 51268,
+          "endMs": 51557,
           "speaker": "dede"
         },
         {
           "text": "taşı",
-          "startMs": 51692,
-          "endMs": 52226,
+          "startMs": 51557,
+          "endMs": 52091,
           "speaker": "dede"
         },
         {
           "text": "torunum",
-          "startMs": 54198,
-          "endMs": 54869,
+          "startMs": 54063,
+          "endMs": 54734,
           "speaker": "dede"
         },
         {
           "text": "Bir",
-          "startMs": 57130,
-          "endMs": 57496,
+          "startMs": 56995,
+          "endMs": 57361,
           "speaker": "dede"
         },
         {
           "text": "gün",
-          "startMs": 57816,
-          "endMs": 58045,
+          "startMs": 57681,
+          "endMs": 57910,
           "speaker": "dede"
         },
         {
           "text": "sen",
-          "startMs": 58045,
-          "endMs": 58365,
+          "startMs": 57910,
+          "endMs": 58230,
           "speaker": "dede"
         },
         {
           "text": "de",
-          "startMs": 58380,
-          "endMs": 58472,
+          "startMs": 58245,
+          "endMs": 58337,
           "speaker": "dede"
         },
         {
           "text": "torunlarına",
-          "startMs": 58487,
-          "endMs": 59188,
+          "startMs": 58352,
+          "endMs": 59053,
           "speaker": "dede"
         },
         {
           "text": "anlatırsın",
-          "startMs": 59188,
-          "endMs": 60073,
+          "startMs": 59053,
+          "endMs": 59938,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Kapı açıldı. Çiğ yine oradaydı. Hikâye bitmemişti. Bir alışkanlığa dönüşmüştü.",
-      "startMs": 62010,
-      "endMs": 75462,
+      "startMs": 61875,
+      "endMs": 75327,
+      "sentences": [
+        {
+          "text": "Kapı açıldı.",
+          "startMs": 61875,
+          "endMs": 64083,
+          "kind": "narration"
+        },
+        {
+          "text": "Çiğ yine oradaydı.",
+          "startMs": 64903,
+          "endMs": 67711,
+          "kind": "narration"
+        },
+        {
+          "text": "Hikâye bitmemişti.",
+          "startMs": 68531,
+          "endMs": 71291,
+          "kind": "narration"
+        },
+        {
+          "text": "Bir alışkanlığa dönüşmüştü.",
+          "startMs": 72111,
+          "endMs": 75327,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kapı",
-          "startMs": 62118,
-          "endMs": 62412,
+          "startMs": 61983,
+          "endMs": 62277,
           "speaker": "narrator"
         },
         {
           "text": "açıldı",
-          "startMs": 62427,
-          "endMs": 63030,
+          "startMs": 62292,
+          "endMs": 62895,
           "speaker": "narrator"
         },
         {
           "text": "Çiğ",
-          "startMs": 65146,
-          "endMs": 65367,
+          "startMs": 65011,
+          "endMs": 65232,
           "speaker": "narrator"
         },
         {
           "text": "yine",
-          "startMs": 65382,
-          "endMs": 65764,
+          "startMs": 65247,
+          "endMs": 65629,
           "speaker": "narrator"
         },
         {
           "text": "oradaydı",
-          "startMs": 65779,
-          "endMs": 66543,
+          "startMs": 65644,
+          "endMs": 66408,
           "speaker": "narrator"
         },
         {
           "text": "Hikâye",
-          "startMs": 68774,
-          "endMs": 69348,
+          "startMs": 68639,
+          "endMs": 69213,
           "speaker": "narrator"
         },
         {
           "text": "bitmemişti",
-          "startMs": 69348,
-          "endMs": 70186,
+          "startMs": 69213,
+          "endMs": 70051,
           "speaker": "narrator"
         },
         {
           "text": "Bir",
-          "startMs": 72354,
-          "endMs": 72604,
+          "startMs": 72219,
+          "endMs": 72469,
           "speaker": "narrator"
         },
         {
           "text": "alışkanlığa",
-          "startMs": 72604,
-          "endMs": 73398,
+          "startMs": 72469,
+          "endMs": 73263,
           "speaker": "narrator"
         },
         {
           "text": "dönüşmüştü",
-          "startMs": 73398,
-          "endMs": 74251,
+          "startMs": 73263,
+          "endMs": 74116,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

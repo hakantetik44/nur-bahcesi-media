@@ -1,9 +1,11 @@
 {
   "pageNumber": 18,
-  "durationMs": 68904,
+  "durationMs": 68808,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Elif de taşın yanına gelip minik avucunu abisinin elinin yanına koydu. Uzaktan bir başka caminin ezanının son sesleri geliyordu.",
       "startMs": 0,
       "endMs": 13468,
+      "sentences": [
+        {
+          "text": "Elif de taşın yanına gelip minik avucunu abisinin elinin yanına koydu.",
+          "startMs": 0,
+          "endMs": 7272,
+          "kind": "narration"
+        },
+        {
+          "text": "Uzaktan bir başka caminin ezanının son sesleri geliyordu.",
+          "startMs": 8092,
+          "endMs": 13468,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -127,6 +143,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -134,383 +157,529 @@
       "speaker": "elif",
       "text": "Abi, bu taş çok büyük, ben çok küçüğüm.",
       "startMs": 14018,
-      "endMs": 21487,
+      "endMs": 21498,
+      "sentences": [
+        {
+          "text": "Abi,",
+          "startMs": 14018,
+          "endMs": 15853,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bu taş çok büyük,",
+          "startMs": 16273,
+          "endMs": 18734,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ben çok küçüğüm.",
+          "startMs": 19154,
+          "endMs": 21498,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Abi",
-          "startMs": 14123,
-          "endMs": 14510,
+          "startMs": 14124,
+          "endMs": 14513,
           "speaker": "elif"
         },
         {
           "text": "bu",
-          "startMs": 16366,
-          "endMs": 16549,
+          "startMs": 16377,
+          "endMs": 16560,
           "speaker": "elif"
         },
         {
           "text": "taş",
-          "startMs": 16550,
-          "endMs": 16859,
+          "startMs": 16561,
+          "endMs": 16870,
           "speaker": "elif"
         },
         {
           "text": "çok",
-          "startMs": 16873,
-          "endMs": 17113,
+          "startMs": 16884,
+          "endMs": 17124,
           "speaker": "elif"
         },
         {
           "text": "büyük",
-          "startMs": 17113,
-          "endMs": 17508,
+          "startMs": 17124,
+          "endMs": 17519,
           "speaker": "elif"
         },
         {
           "text": "ben",
-          "startMs": 19246,
-          "endMs": 19542,
+          "startMs": 19257,
+          "endMs": 19553,
           "speaker": "elif"
         },
         {
           "text": "çok",
-          "startMs": 19542,
-          "endMs": 19782,
+          "startMs": 19553,
+          "endMs": 19793,
           "speaker": "elif"
         },
         {
           "text": "küçüğüm",
-          "startMs": 19782,
-          "endMs": 20289,
+          "startMs": 19793,
+          "endMs": 20300,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "yusuf",
       "text": "Ben de az önce öyle hissettim. Baba, tekbir bizi küçültmez mi?",
-      "startMs": 22037,
-      "endMs": 32064,
+      "startMs": 22048,
+      "endMs": 31969,
+      "sentences": [
+        {
+          "text": "Ben de az önce öyle hissettim.",
+          "startMs": 22048,
+          "endMs": 25728,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Baba,",
+          "startMs": 26548,
+          "endMs": 28362,
+          "kind": "dialogue"
+        },
+        {
+          "text": "tekbir bizi küçültmez mi?",
+          "startMs": 28782,
+          "endMs": 31889,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 22142,
-          "endMs": 22471,
+          "startMs": 22152,
+          "endMs": 22476,
           "speaker": "yusuf"
         },
         {
           "text": "de",
-          "startMs": 22699,
-          "endMs": 22784,
+          "startMs": 22702,
+          "endMs": 22786,
           "speaker": "yusuf"
         },
         {
           "text": "az",
-          "startMs": 22841,
-          "endMs": 23127,
+          "startMs": 22842,
+          "endMs": 23124,
           "speaker": "yusuf"
         },
         {
           "text": "önce",
-          "startMs": 23127,
-          "endMs": 23412,
+          "startMs": 23124,
+          "endMs": 23406,
           "speaker": "yusuf"
         },
         {
           "text": "öyle",
-          "startMs": 23412,
-          "endMs": 23740,
+          "startMs": 23406,
+          "endMs": 23730,
           "speaker": "yusuf"
         },
         {
           "text": "hissettim",
-          "startMs": 23740,
-          "endMs": 24454,
+          "startMs": 23730,
+          "endMs": 24435,
           "speaker": "yusuf"
         },
         {
           "text": "Baba",
-          "startMs": 26688,
-          "endMs": 27177,
+          "startMs": 26653,
+          "endMs": 27137,
           "speaker": "yusuf"
         },
         {
           "text": "tekbir",
-          "startMs": 28935,
-          "endMs": 29433,
+          "startMs": 28885,
+          "endMs": 29375,
           "speaker": "yusuf"
         },
         {
           "text": "bizi",
-          "startMs": 29433,
-          "endMs": 29731,
+          "startMs": 29375,
+          "endMs": 29669,
           "speaker": "yusuf"
         },
         {
           "text": "küçültmez",
-          "startMs": 29731,
-          "endMs": 30513,
+          "startMs": 29669,
+          "endMs": 30439,
           "speaker": "yusuf"
         },
         {
           "text": "mi",
-          "startMs": 30513,
-          "endMs": 30712,
+          "startMs": 30439,
+          "endMs": 30635,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "baba",
       "text": "Tekbir seni küçültmez, kalbini yerli yerine koyar. Allah en büyüktür. Sen de O'nun merhametinin içinde büyürsün.",
-      "startMs": 32614,
-      "endMs": 48774,
+      "startMs": 32519,
+      "endMs": 48679,
+      "sentences": [
+        {
+          "text": "Tekbir seni küçültmez,",
+          "startMs": 32519,
+          "endMs": 35735,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kalbini yerli yerine koyar.",
+          "startMs": 36155,
+          "endMs": 39539,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Allah en büyüktür.",
+          "startMs": 40359,
+          "endMs": 43431,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sen de O'nun merhametinin içinde büyürsün.",
+          "startMs": 44311,
+          "endMs": 48679,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Tekbir",
-          "startMs": 32722,
-          "endMs": 33252,
+          "startMs": 32627,
+          "endMs": 33157,
           "speaker": "baba"
         },
         {
           "text": "seni",
-          "startMs": 33252,
-          "endMs": 33590,
+          "startMs": 33157,
+          "endMs": 33495,
           "speaker": "baba"
         },
         {
           "text": "küçültmez",
-          "startMs": 33590,
-          "endMs": 34472,
+          "startMs": 33495,
+          "endMs": 34377,
           "speaker": "baba"
         },
         {
           "text": "kalbini",
-          "startMs": 36358,
-          "endMs": 37064,
+          "startMs": 36263,
+          "endMs": 36969,
           "speaker": "baba"
         },
         {
           "text": "yerli",
-          "startMs": 37064,
-          "endMs": 37447,
+          "startMs": 36969,
+          "endMs": 37352,
           "speaker": "baba"
         },
         {
           "text": "yerine",
-          "startMs": 37447,
-          "endMs": 37814,
+          "startMs": 37352,
+          "endMs": 37719,
           "speaker": "baba"
         },
         {
           "text": "koyar",
-          "startMs": 37814,
-          "endMs": 38255,
+          "startMs": 37719,
+          "endMs": 38160,
           "speaker": "baba"
         },
         {
           "text": "Allah",
-          "startMs": 40564,
-          "endMs": 41266,
+          "startMs": 40469,
+          "endMs": 41171,
           "speaker": "baba"
         },
         {
           "text": "en",
-          "startMs": 41281,
-          "endMs": 41494,
+          "startMs": 41186,
+          "endMs": 41399,
           "speaker": "baba"
         },
         {
           "text": "büyüktür",
-          "startMs": 41510,
-          "endMs": 42119,
+          "startMs": 41415,
+          "endMs": 42024,
           "speaker": "baba"
         },
         {
           "text": "Sen",
-          "startMs": 44514,
-          "endMs": 44808,
+          "startMs": 44419,
+          "endMs": 44713,
           "speaker": "baba"
         },
         {
           "text": "de",
-          "startMs": 44985,
-          "endMs": 45058,
+          "startMs": 44890,
+          "endMs": 44963,
           "speaker": "baba"
         },
         {
           "text": "O'nun",
-          "startMs": 45191,
-          "endMs": 45529,
+          "startMs": 45096,
+          "endMs": 45434,
           "speaker": "baba"
         },
         {
           "text": "merhametinin",
-          "startMs": 45529,
-          "endMs": 46382,
+          "startMs": 45434,
+          "endMs": 46287,
           "speaker": "baba"
         },
         {
           "text": "içinde",
-          "startMs": 46382,
-          "endMs": 46794,
+          "startMs": 46287,
+          "endMs": 46699,
           "speaker": "baba"
         },
         {
           "text": "büyürsün",
-          "startMs": 46794,
-          "endMs": 47426,
+          "startMs": 46699,
+          "endMs": 47331,
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Taş yerinde kaldı. Ama iki çocuk o akşamüstü, kimse fark etmeden bir adım büyüdü.",
-      "startMs": 49324,
-      "endMs": 60356,
+      "startMs": 49229,
+      "endMs": 60261,
+      "sentences": [
+        {
+          "text": "Taş yerinde kaldı.",
+          "startMs": 49229,
+          "endMs": 51989,
+          "kind": "narration"
+        },
+        {
+          "text": "Ama iki çocuk o akşamüstü,",
+          "startMs": 52809,
+          "endMs": 56145,
+          "kind": "narration"
+        },
+        {
+          "text": "kimse fark etmeden bir adım büyüdü.",
+          "startMs": 56565,
+          "endMs": 60261,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Taş",
-          "startMs": 49432,
-          "endMs": 49800,
+          "startMs": 49337,
+          "endMs": 49705,
           "speaker": "narrator"
         },
         {
           "text": "yerinde",
-          "startMs": 49800,
-          "endMs": 50256,
+          "startMs": 49705,
+          "endMs": 50161,
           "speaker": "narrator"
         },
         {
           "text": "kaldı",
-          "startMs": 50271,
-          "endMs": 50829,
+          "startMs": 50176,
+          "endMs": 50734,
           "speaker": "narrator"
         },
         {
           "text": "Ama",
-          "startMs": 53012,
-          "endMs": 53262,
+          "startMs": 52917,
+          "endMs": 53167,
           "speaker": "narrator"
         },
         {
           "text": "iki",
-          "startMs": 53262,
-          "endMs": 53527,
+          "startMs": 53167,
+          "endMs": 53432,
           "speaker": "narrator"
         },
         {
           "text": "çocuk",
-          "startMs": 53542,
-          "endMs": 53924,
+          "startMs": 53447,
+          "endMs": 53829,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 53968,
-          "endMs": 54115,
+          "startMs": 53873,
+          "endMs": 54020,
           "speaker": "narrator"
         },
         {
           "text": "akşamüstü",
-          "startMs": 54130,
-          "endMs": 54939,
+          "startMs": 54035,
+          "endMs": 54844,
           "speaker": "narrator"
         },
         {
           "text": "kimse",
-          "startMs": 56768,
-          "endMs": 57224,
+          "startMs": 56673,
+          "endMs": 57129,
           "speaker": "narrator"
         },
         {
           "text": "fark",
-          "startMs": 57224,
-          "endMs": 57562,
+          "startMs": 57129,
+          "endMs": 57467,
           "speaker": "narrator"
         },
         {
           "text": "etmeden",
-          "startMs": 57562,
-          "endMs": 58151,
+          "startMs": 57467,
+          "endMs": 58056,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 58151,
-          "endMs": 58342,
+          "startMs": 58056,
+          "endMs": 58247,
           "speaker": "narrator"
         },
         {
           "text": "adım",
-          "startMs": 58342,
-          "endMs": 58607,
+          "startMs": 58247,
+          "endMs": 58512,
           "speaker": "narrator"
         },
         {
           "text": "büyüdü",
-          "startMs": 58607,
-          "endMs": 59121,
+          "startMs": 58512,
+          "endMs": 59026,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Allahu ekber.",
-      "startMs": 61556,
-      "endMs": 64520,
+      "startMs": 61461,
+      "endMs": 64425,
+      "sentences": [
+        {
+          "text": "Allahu ekber.",
+          "startMs": 61461,
+          "endMs": 64365,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Allahu",
-          "startMs": 61671,
-          "endMs": 62411,
+          "startMs": 61576,
+          "endMs": 62316,
           "speaker": "narrator"
         },
         {
           "text": "ekber",
-          "startMs": 62411,
-          "endMs": 63086,
+          "startMs": 62316,
+          "endMs": 62991,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
     {
       "speaker": "narrator",
       "text": "Allah en büyüktür.",
-      "startMs": 65720,
-      "endMs": 68852,
+      "startMs": 65625,
+      "endMs": 68757,
+      "sentences": [
+        {
+          "text": "Allah en büyüktür.",
+          "startMs": 65625,
+          "endMs": 68697,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Allah",
-          "startMs": 65835,
-          "endMs": 66378,
+          "startMs": 65740,
+          "endMs": 66283,
           "speaker": "narrator"
         },
         {
           "text": "en",
-          "startMs": 66411,
-          "endMs": 66674,
+          "startMs": 66316,
+          "endMs": 66579,
           "speaker": "narrator"
         },
         {
           "text": "büyüktür",
-          "startMs": 66691,
-          "endMs": 67398,
+          "startMs": 66596,
+          "endMs": 67303,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

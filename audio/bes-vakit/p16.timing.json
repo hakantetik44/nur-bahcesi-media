@@ -1,9 +1,11 @@
 {
   "pageNumber": 16,
-  "durationMs": 72072,
+  "durationMs": 72024,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "İkindi Taşı bahçenin en sessiz köşesindeydi. Taşın üstü yeşil yosunla kaplıydı. Biraz eğri, çok eski bir taştı bu. Gün boyu güneşte ısınmış, şimdi o sıcaklığı yavaş yavaş geri veriyordu.",
       "startMs": 0,
       "endMs": 24444,
+      "sentences": [
+        {
+          "text": "İkindi Taşı bahçenin en sessiz köşesindeydi.",
+          "startMs": 0,
+          "endMs": 4464,
+          "kind": "narration"
+        },
+        {
+          "text": "Taşın üstü yeşil yosunla kaplıydı.",
+          "startMs": 5284,
+          "endMs": 9100,
+          "kind": "narration"
+        },
+        {
+          "text": "Biraz eğri,",
+          "startMs": 9920,
+          "endMs": 12296,
+          "kind": "narration"
+        },
+        {
+          "text": "çok eski bir taştı bu.",
+          "startMs": 12716,
+          "endMs": 15548,
+          "kind": "narration"
+        },
+        {
+          "text": "Gün boyu güneşte ısınmış,",
+          "startMs": 16368,
+          "endMs": 19416,
+          "kind": "narration"
+        },
+        {
+          "text": "şimdi o sıcaklığı yavaş yavaş geri veriyordu.",
+          "startMs": 19836,
+          "endMs": 24444,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İkindi",
@@ -187,6 +227,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -195,6 +242,44 @@
       "text": "İkindi, günün eğildiği vakittir. Gölgeler uzar, insan da yorulur, biraz eğilir. İkindi namazı doğrulma vaktidir.",
       "startMs": 24994,
       "endMs": 45102,
+      "sentences": [
+        {
+          "text": "İkindi,",
+          "startMs": 24994,
+          "endMs": 26962,
+          "kind": "dialogue"
+        },
+        {
+          "text": "günün eğildiği vakittir.",
+          "startMs": 27382,
+          "endMs": 30742,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Gölgeler uzar,",
+          "startMs": 31562,
+          "endMs": 34322,
+          "kind": "dialogue"
+        },
+        {
+          "text": "insan da yorulur,",
+          "startMs": 34742,
+          "endMs": 37502,
+          "kind": "dialogue"
+        },
+        {
+          "text": "biraz eğilir.",
+          "startMs": 37922,
+          "endMs": 40610,
+          "kind": "dialogue"
+        },
+        {
+          "text": "İkindi namazı doğrulma vaktidir.",
+          "startMs": 41430,
+          "endMs": 45102,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İkindi",
@@ -287,6 +372,13 @@
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -294,197 +386,261 @@
       "speaker": "yusuf",
       "text": "Bu taş kaç yaşındadır acaba?",
       "startMs": 45652,
-      "endMs": 49212,
+      "endMs": 49168,
+      "sentences": [
+        {
+          "text": "Bu taş kaç yaşındadır acaba?",
+          "startMs": 45652,
+          "endMs": 49088,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
-          "startMs": 45756,
-          "endMs": 46013,
+          "startMs": 45755,
+          "endMs": 46008,
           "speaker": "yusuf"
         },
         {
           "text": "taş",
-          "startMs": 46127,
-          "endMs": 46453,
+          "startMs": 46121,
+          "endMs": 46443,
           "speaker": "yusuf"
         },
         {
           "text": "kaç",
-          "startMs": 46468,
-          "endMs": 46723,
+          "startMs": 46458,
+          "endMs": 46710,
           "speaker": "yusuf"
         },
         {
           "text": "yaşındadır",
-          "startMs": 46738,
-          "endMs": 47363,
+          "startMs": 46724,
+          "endMs": 47341,
           "speaker": "yusuf"
         },
         {
           "text": "acaba",
-          "startMs": 47363,
-          "endMs": 47861,
+          "startMs": 47341,
+          "endMs": 47833,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "baba",
       "text": "Deden çocukken de buradaymış. Yıllardır yerinden kıpırdamadan sabırla duruyor.",
-      "startMs": 49762,
-      "endMs": 59246,
+      "startMs": 49718,
+      "endMs": 59202,
+      "sentences": [
+        {
+          "text": "Deden çocukken de buradaymış.",
+          "startMs": 49718,
+          "endMs": 53582,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yıllardır yerinden kıpırdamadan sabırla duruyor.",
+          "startMs": 54402,
+          "endMs": 59202,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Deden",
-          "startMs": 49870,
-          "endMs": 50606,
+          "startMs": 49826,
+          "endMs": 50562,
           "speaker": "baba"
         },
         {
           "text": "çocukken",
-          "startMs": 50606,
-          "endMs": 51267,
+          "startMs": 50562,
+          "endMs": 51223,
           "speaker": "baba"
         },
         {
           "text": "de",
-          "startMs": 51282,
-          "endMs": 51385,
+          "startMs": 51238,
+          "endMs": 51341,
           "speaker": "baba"
         },
         {
           "text": "buradaymış",
-          "startMs": 51385,
-          "endMs": 52267,
+          "startMs": 51341,
+          "endMs": 52223,
           "speaker": "baba"
         },
         {
           "text": "Yıllardır",
-          "startMs": 54554,
-          "endMs": 55466,
+          "startMs": 54510,
+          "endMs": 55422,
           "speaker": "baba"
         },
         {
           "text": "yerinden",
-          "startMs": 55466,
-          "endMs": 56054,
+          "startMs": 55422,
+          "endMs": 56010,
           "speaker": "baba"
         },
         {
           "text": "kıpırdamadan",
-          "startMs": 56054,
-          "endMs": 56878,
+          "startMs": 56010,
+          "endMs": 56834,
           "speaker": "baba"
         },
         {
           "text": "sabırla",
-          "startMs": 56878,
-          "endMs": 57393,
+          "startMs": 56834,
+          "endMs": 57349,
           "speaker": "baba"
         },
         {
           "text": "duruyor",
-          "startMs": 57393,
-          "endMs": 57834,
+          "startMs": 57349,
+          "endMs": 57790,
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Yusuf avucunu taşın üstüne koydu. Taş sıcak ve ağırdı. Insana \"Acele etme,\" der gibiydi.",
-      "startMs": 59796,
-      "endMs": 72020,
+      "startMs": 59752,
+      "endMs": 71976,
+      "sentences": [
+        {
+          "text": "Yusuf avucunu taşın üstüne koydu.",
+          "startMs": 59752,
+          "endMs": 63448,
+          "kind": "narration"
+        },
+        {
+          "text": "Taş sıcak ve ağırdı.",
+          "startMs": 64268,
+          "endMs": 67268,
+          "kind": "narration"
+        },
+        {
+          "text": "Insana \"Acele etme,\" der gibiydi.",
+          "startMs": 68088,
+          "endMs": 71976,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
-          "startMs": 59904,
-          "endMs": 60301,
+          "startMs": 59860,
+          "endMs": 60257,
           "speaker": "narrator"
         },
         {
           "text": "avucunu",
-          "startMs": 60301,
-          "endMs": 60816,
+          "startMs": 60257,
+          "endMs": 60772,
           "speaker": "narrator"
         },
         {
           "text": "taşın",
-          "startMs": 60831,
-          "endMs": 61213,
+          "startMs": 60787,
+          "endMs": 61169,
           "speaker": "narrator"
         },
         {
           "text": "üstüne",
-          "startMs": 61228,
-          "endMs": 61684,
+          "startMs": 61184,
+          "endMs": 61640,
           "speaker": "narrator"
         },
         {
           "text": "koydu",
-          "startMs": 61698,
-          "endMs": 62228,
+          "startMs": 61654,
+          "endMs": 62184,
           "speaker": "narrator"
         },
         {
           "text": "Taş",
-          "startMs": 64420,
-          "endMs": 64700,
+          "startMs": 64376,
+          "endMs": 64656,
           "speaker": "narrator"
         },
         {
           "text": "sıcak",
-          "startMs": 64700,
-          "endMs": 65170,
+          "startMs": 64656,
+          "endMs": 65126,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 65214,
-          "endMs": 65420,
+          "startMs": 65170,
+          "endMs": 65376,
           "speaker": "narrator"
         },
         {
           "text": "ağırdı",
-          "startMs": 65435,
-          "endMs": 66067,
+          "startMs": 65391,
+          "endMs": 66023,
           "speaker": "narrator"
         },
         {
           "text": "Insana",
-          "startMs": 68240,
-          "endMs": 68784,
+          "startMs": 68196,
+          "endMs": 68740,
           "speaker": "narrator"
         },
         {
           "text": "Acele",
-          "startMs": 68843,
-          "endMs": 69226,
+          "startMs": 68799,
+          "endMs": 69182,
           "speaker": "narrator"
         },
         {
           "text": "etme",
-          "startMs": 69226,
-          "endMs": 69696,
+          "startMs": 69182,
+          "endMs": 69652,
           "speaker": "narrator"
         },
         {
           "text": "der",
-          "startMs": 69858,
-          "endMs": 70226,
+          "startMs": 69814,
+          "endMs": 70182,
           "speaker": "narrator"
         },
         {
           "text": "gibiydi",
-          "startMs": 70226,
-          "endMs": 70784,
+          "startMs": 70182,
+          "endMs": 70740,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     }

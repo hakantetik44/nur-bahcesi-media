@@ -1,90 +1,119 @@
 {
   "pageNumber": 25,
-  "durationMs": 11616,
+  "durationMs": 12576,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
       "speaker": "narrator",
       "text": "Banu kılıfı kitap kapağına geçirirken acele etmedi. Şeffaf kenar, çizginin üstünü kapattı.",
       "startMs": 0,
-      "endMs": 11560,
+      "endMs": 12520,
+      "sentences": [
+        {
+          "text": "Banu kılıfı kitap kapağına geçirirken acele etmedi.",
+          "startMs": 0,
+          "endMs": 5352,
+          "kind": "narration"
+        },
+        {
+          "text": "Şeffaf kenar,",
+          "startMs": 6172,
+          "endMs": 8860,
+          "kind": "narration"
+        },
+        {
+          "text": "çizginin üstünü kapattı.",
+          "startMs": 9280,
+          "endMs": 12520,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Banu",
           "startMs": 108,
-          "endMs": 505,
+          "endMs": 785,
           "speaker": "narrator"
         },
         {
           "text": "kılıfı",
-          "startMs": 505,
-          "endMs": 917,
+          "startMs": 858,
+          "endMs": 1329,
           "speaker": "narrator"
         },
         {
           "text": "kitap",
-          "startMs": 917,
-          "endMs": 1314,
+          "startMs": 1329,
+          "endMs": 1755,
           "speaker": "narrator"
         },
         {
           "text": "kapağına",
-          "startMs": 1329,
-          "endMs": 1814,
+          "startMs": 1785,
+          "endMs": 2285,
           "speaker": "narrator"
         },
         {
           "text": "geçirirken",
-          "startMs": 1814,
-          "endMs": 2535,
+          "startMs": 2285,
+          "endMs": 3020,
           "speaker": "narrator"
         },
         {
           "text": "acele",
-          "startMs": 2550,
-          "endMs": 2947,
+          "startMs": 3020,
+          "endMs": 3417,
           "speaker": "narrator"
         },
         {
           "text": "etmedi",
-          "startMs": 2947,
-          "endMs": 3505,
+          "startMs": 3417,
+          "endMs": 4005,
           "speaker": "narrator"
         },
         {
           "text": "Şeffaf",
-          "startMs": 5656,
-          "endMs": 6303,
+          "startMs": 6280,
+          "endMs": 6986,
           "speaker": "narrator"
         },
         {
           "text": "kenar",
-          "startMs": 6318,
-          "endMs": 6833,
+          "startMs": 7001,
+          "endMs": 7471,
           "speaker": "narrator"
         },
         {
           "text": "çizginin",
-          "startMs": 8572,
-          "endMs": 9161,
+          "startMs": 9388,
+          "endMs": 10021,
           "speaker": "narrator"
         },
         {
           "text": "üstünü",
-          "startMs": 9205,
-          "endMs": 9631,
+          "startMs": 10035,
+          "endMs": 10462,
           "speaker": "narrator"
         },
         {
           "text": "kapattı",
-          "startMs": 9631,
-          "endMs": 10308,
+          "startMs": 10462,
+          "endMs": 11153,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

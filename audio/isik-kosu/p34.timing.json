@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,14 @@
       "text": "Bir öğleden sonra dedesiyle bahçede otururken dedesi birden sordu:",
       "startMs": 0,
       "endMs": 6512,
+      "sentences": [
+        {
+          "text": "Bir öğleden sonra dedesiyle bahçede otururken dedesi birden sordu:",
+          "startMs": 0,
+          "endMs": 6432,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -67,6 +77,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "question",
       "kind": null
     },
@@ -75,6 +92,20 @@
       "text": "Bir dahaki yarışta içinden ne diyeceksin, torunum?",
       "startMs": 7062,
       "endMs": 14354,
+      "sentences": [
+        {
+          "text": "Bir dahaki yarışta içinden ne diyeceksin,",
+          "startMs": 7062,
+          "endMs": 11694,
+          "kind": "dialogue"
+        },
+        {
+          "text": "torunum?",
+          "startMs": 12114,
+          "endMs": 14274,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -119,6 +150,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -127,6 +165,32 @@
       "text": "Sıralama çok doğru. Çok insan \"koş\"u başa koyar. Sen \"gör\"ü ortaya koydun. İşte ışık bu.",
       "startMs": 14594,
       "endMs": 30350,
+      "sentences": [
+        {
+          "text": "Sıralama çok doğru.",
+          "startMs": 14594,
+          "endMs": 17546,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Çok insan \"koş\"u başa koyar.",
+          "startMs": 18366,
+          "endMs": 22326,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sen \"gör\"ü ortaya koydun.",
+          "startMs": 23146,
+          "endMs": 26914,
+          "kind": "dialogue"
+        },
+        {
+          "text": "İşte ışık bu.",
+          "startMs": 27734,
+          "endMs": 30350,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Sıralama",
@@ -231,6 +295,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -239,6 +310,26 @@
       "text": "Gündüzdü, fenere gerek yoktu. Ama Yusuf'un içi aydınlıktı.",
       "startMs": 30900,
       "endMs": 40228,
+      "sentences": [
+        {
+          "text": "Gündüzdü,",
+          "startMs": 30900,
+          "endMs": 33012,
+          "kind": "narration"
+        },
+        {
+          "text": "fenere gerek yoktu.",
+          "startMs": 33432,
+          "endMs": 36120,
+          "kind": "narration"
+        },
+        {
+          "text": "Ama Yusuf'un içi aydınlıktı.",
+          "startMs": 36940,
+          "endMs": 40228,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Gündüzdü",
@@ -289,6 +380,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

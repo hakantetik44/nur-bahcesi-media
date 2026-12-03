@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Annesi sonra Felak sûresinin ilk âyetini öğretmiş. Bu sûrede tan yerini, yani sabahın ilk ışığını yaratan Rabbimize sığınırmışız. Karanlıktan da, korkutan şeylerden de.",
       "startMs": 0,
       "endMs": 22400,
+      "sentences": [
+        {
+          "text": "Annesi sonra Felak sûresinin ilk âyetini öğretmiş.",
+          "startMs": 0,
+          "endMs": 5232,
+          "kind": "narration"
+        },
+        {
+          "text": "Bu sûrede tan yerini,",
+          "startMs": 6052,
+          "endMs": 9196,
+          "kind": "narration"
+        },
+        {
+          "text": "yani sabahın ilk ışığını yaratan Rabbimize sığınırmışız.",
+          "startMs": 9616,
+          "endMs": 15280,
+          "kind": "narration"
+        },
+        {
+          "text": "Karanlıktan da,",
+          "startMs": 16100,
+          "endMs": 18740,
+          "kind": "narration"
+        },
+        {
+          "text": "korkutan şeylerden de.",
+          "startMs": 19160,
+          "endMs": 22400,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Annesi",
@@ -151,6 +185,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -159,6 +200,20 @@
       "text": "Kul eûzü bi-rabbi’l-felak. Tan yerinin Rabbine sığınırım.",
       "startMs": 22950,
       "endMs": 30274,
+      "sentences": [
+        {
+          "text": "Kul eûzü bi-rabbi’l-felak.",
+          "startMs": 22950,
+          "endMs": 26118,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Tan yerinin Rabbine sığınırım.",
+          "startMs": 26938,
+          "endMs": 30274,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kul",
@@ -203,6 +258,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -211,6 +273,20 @@
       "text": "Allah’ım, korkutan şeylerden Sana sığınırım.",
       "startMs": 30824,
       "endMs": 36815,
+      "sentences": [
+        {
+          "text": "Allah’ım,",
+          "startMs": 30824,
+          "endMs": 32695,
+          "kind": "dialogue"
+        },
+        {
+          "text": "korkutan şeylerden Sana sığınırım.",
+          "startMs": 33175,
+          "endMs": 36815,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Allah’ım",
@@ -243,6 +319,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -251,6 +335,26 @@
       "text": "Allah'a sığınmak korkuyu büyütmüyormuş, küçültüyormuş. Duvardaki gölge bile daha evcil görünmeye başlamış.",
       "startMs": 37365,
       "endMs": 50977,
+      "sentences": [
+        {
+          "text": "Allah'a sığınmak korkuyu büyütmüyormuş,",
+          "startMs": 37365,
+          "endMs": 41781,
+          "kind": "narration"
+        },
+        {
+          "text": "küçültüyormuş.",
+          "startMs": 42261,
+          "endMs": 44877,
+          "kind": "narration"
+        },
+        {
+          "text": "Duvardaki gölge bile daha evcil görünmeye başlamış.",
+          "startMs": 45697,
+          "endMs": 50977,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Allah'a",
@@ -325,6 +429,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -333,6 +444,14 @@
       "text": "Kul eûzü bi-rabbi’l-felak.",
       "startMs": 52177,
       "endMs": 55633,
+      "sentences": [
+        {
+          "text": "Kul eûzü bi-rabbi’l-felak.",
+          "startMs": 52177,
+          "endMs": 55633,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kul",
@@ -353,6 +472,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
@@ -361,6 +487,20 @@
       "text": "De ki: Tan yerinin Rabbine sığınırım.",
       "startMs": 56833,
       "endMs": 63161,
+      "sentences": [
+        {
+          "text": "De ki:",
+          "startMs": 56833,
+          "endMs": 58849,
+          "kind": "narration"
+        },
+        {
+          "text": "Tan yerinin Rabbine sığınırım.",
+          "startMs": 59369,
+          "endMs": 63161,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "De",
@@ -399,6 +539,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

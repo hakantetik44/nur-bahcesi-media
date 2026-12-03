@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Nail evden alçak bir leğen getirmiş, musluğun altına koymuş. Nehir’in eli musluğa gitmiş.",
       "startMs": 0,
       "endMs": 12352,
+      "sentences": [
+        {
+          "text": "Nail evden alçak bir leğen getirmiş,",
+          "startMs": 0,
+          "endMs": 4320,
+          "kind": "narration"
+        },
+        {
+          "text": "musluğun altına koymuş.",
+          "startMs": 4740,
+          "endMs": 7980,
+          "kind": "narration"
+        },
+        {
+          "text": "Nehir’in eli musluğa gitmiş.",
+          "startMs": 8800,
+          "endMs": 12352,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nail",
@@ -91,6 +113,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -99,6 +128,20 @@
       "text": "Biraz açayım, çabuk dolsun.",
       "startMs": 12902,
       "endMs": 17758,
+      "sentences": [
+        {
+          "text": "Biraz açayım,",
+          "startMs": 12902,
+          "endMs": 15132,
+          "kind": "dialogue"
+        },
+        {
+          "text": "çabuk dolsun.",
+          "startMs": 15552,
+          "endMs": 17758,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Biraz",
@@ -125,6 +168,14 @@
           "speaker": "nehir"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.18
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -132,125 +183,184 @@
       "speaker": "nail",
       "text": "Çabuk doldurma. Yol olmasın.",
       "startMs": 18308,
-      "endMs": 23811,
+      "endMs": 23803,
+      "sentences": [
+        {
+          "text": "Çabuk doldurma.",
+          "startMs": 18308,
+          "endMs": 20668,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yol olmasın.",
+          "startMs": 21488,
+          "endMs": 23803,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Çabuk",
           "startMs": 18409,
-          "endMs": 18782,
+          "endMs": 18781,
           "speaker": "nail"
         },
         {
           "text": "doldurma",
-          "startMs": 18796,
-          "endMs": 19417,
+          "startMs": 18795,
+          "endMs": 19415,
           "speaker": "nail"
         },
         {
           "text": "Yol",
-          "startMs": 21594,
-          "endMs": 21967,
+          "startMs": 21589,
+          "endMs": 21961,
           "speaker": "nail"
         },
         {
           "text": "olmasın",
-          "startMs": 21981,
-          "endMs": 22615,
+          "startMs": 21975,
+          "endMs": 22609,
           "speaker": "nail"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Nehir musluğu sonuna kadar açacak gibi olmuş, sonra parmaklarını tutmuş.",
-      "startMs": 24361,
-      "endMs": 33061,
+      "startMs": 24353,
+      "endMs": 33053,
+      "sentences": [
+        {
+          "text": "Nehir musluğu sonuna kadar açacak gibi olmuş,",
+          "startMs": 24353,
+          "endMs": 29105,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra parmaklarını tutmuş.",
+          "startMs": 29525,
+          "endMs": 33053,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nehir",
-          "startMs": 24469,
-          "endMs": 25146,
+          "startMs": 24461,
+          "endMs": 25138,
           "speaker": "narrator"
         },
         {
           "text": "musluğu",
-          "startMs": 25146,
-          "endMs": 25602,
+          "startMs": 25138,
+          "endMs": 25594,
           "speaker": "narrator"
         },
         {
           "text": "sonuna",
-          "startMs": 25602,
-          "endMs": 26028,
+          "startMs": 25594,
+          "endMs": 26020,
           "speaker": "narrator"
         },
         {
           "text": "kadar",
-          "startMs": 26028,
-          "endMs": 26366,
+          "startMs": 26020,
+          "endMs": 26358,
           "speaker": "narrator"
         },
         {
           "text": "açacak",
-          "startMs": 26366,
-          "endMs": 26881,
+          "startMs": 26358,
+          "endMs": 26873,
           "speaker": "narrator"
         },
         {
           "text": "gibi",
-          "startMs": 26881,
-          "endMs": 27116,
+          "startMs": 26873,
+          "endMs": 27108,
           "speaker": "narrator"
         },
         {
           "text": "olmuş",
-          "startMs": 27116,
-          "endMs": 27616,
+          "startMs": 27108,
+          "endMs": 27608,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 29641,
-          "endMs": 30230,
+          "startMs": 29633,
+          "endMs": 30222,
           "speaker": "narrator"
         },
         {
           "text": "parmaklarını",
-          "startMs": 30244,
-          "endMs": 31097,
+          "startMs": 30236,
+          "endMs": 31089,
           "speaker": "narrator"
         },
         {
           "text": "tutmuş",
-          "startMs": 31097,
-          "endMs": 31700,
+          "startMs": 31089,
+          "endMs": 31692,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "nehir",
       "text": "Az açacağım.",
-      "startMs": 33611,
-      "endMs": 35817,
+      "startMs": 33603,
+      "endMs": 35809,
+      "sentences": [
+        {
+          "text": "Az açacağım.",
+          "startMs": 33603,
+          "endMs": 35809,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Az",
-          "startMs": 33714,
-          "endMs": 33954,
+          "startMs": 33706,
+          "endMs": 33946,
           "speaker": "nehir"
         },
         {
           "text": "açacağım",
-          "startMs": 33968,
-          "endMs": 34588,
+          "startMs": 33960,
+          "endMs": 34580,
           "speaker": "nehir"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.18
+      },
       "emotion": null,
       "kind": "dialogue"
     }

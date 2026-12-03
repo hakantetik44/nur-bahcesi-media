@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Bora topu bir kez sektirdi. Yağmurun ilk damlası Rüzgâr’ın koluna düştü.",
       "startMs": 0,
       "endMs": 8332,
+      "sentences": [
+        {
+          "text": "Bora topu bir kez sektirdi.",
+          "startMs": 0,
+          "endMs": 3192,
+          "kind": "narration"
+        },
+        {
+          "text": "Yağmurun ilk damlası Rüzgâr’ın koluna düştü.",
+          "startMs": 4012,
+          "endMs": 8332,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bora",
@@ -79,6 +95,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -86,7 +109,15 @@
       "speaker": "bora",
       "text": "Beş dakika sürer.",
       "startMs": 8882,
-      "endMs": 11699,
+      "endMs": 11698,
+      "sentences": [
+        {
+          "text": "Beş dakika sürer.",
+          "startMs": 8882,
+          "endMs": 11698,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Beş",
@@ -96,7 +127,7 @@
         },
         {
           "text": "dakika",
-          "startMs": 9528,
+          "startMs": 9527,
           "endMs": 9972,
           "speaker": "bora"
         },
@@ -107,6 +138,14 @@
           "speaker": "bora"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     }

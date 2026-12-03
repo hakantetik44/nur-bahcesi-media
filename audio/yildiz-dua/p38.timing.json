@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Dedesi pencereden göğe bakmış. Elif de onun yanına geçmiş, dedesi çok yumuşak bir sesle konuşmuş.",
       "startMs": 0,
       "endMs": 13336,
+      "sentences": [
+        {
+          "text": "Dedesi pencereden göğe bakmış.",
+          "startMs": 0,
+          "endMs": 3936,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif de onun yanına geçmiş,",
+          "startMs": 4756,
+          "endMs": 8380,
+          "kind": "narration"
+        },
+        {
+          "text": "dedesi çok yumuşak bir sesle konuşmuş.",
+          "startMs": 8800,
+          "endMs": 13336,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dedesi",
@@ -103,6 +125,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -111,6 +140,50 @@
       "text": "Gece biter, sabah gelir. Uyku biter, uyanış gelir. Allah merhametlidir. Korkma, evlâdım.",
       "startMs": 13886,
       "endMs": 35666,
+      "sentences": [
+        {
+          "text": "Gece biter,",
+          "startMs": 13886,
+          "endMs": 16406,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sabah gelir.",
+          "startMs": 16826,
+          "endMs": 19346,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Uyku biter,",
+          "startMs": 20166,
+          "endMs": 22638,
+          "kind": "dialogue"
+        },
+        {
+          "text": "uyanış gelir.",
+          "startMs": 23058,
+          "endMs": 25698,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Allah merhametlidir.",
+          "startMs": 26518,
+          "endMs": 29878,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Korkma,",
+          "startMs": 30758,
+          "endMs": 32870,
+          "kind": "dialogue"
+        },
+        {
+          "text": "evlâdım.",
+          "startMs": 33290,
+          "endMs": 35666,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Gece",
@@ -185,6 +258,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -193,6 +273,32 @@
       "text": "Yıldızlar yerlerinde duruyormuş. Ama Elif biliyormuş, onları yerinde tutan da, onu uyurken koruyan da aynıymış.",
       "startMs": 36216,
       "endMs": 52036,
+      "sentences": [
+        {
+          "text": "Yıldızlar yerlerinde duruyormuş.",
+          "startMs": 36216,
+          "endMs": 40008,
+          "kind": "narration"
+        },
+        {
+          "text": "Ama Elif biliyormuş,",
+          "startMs": 40828,
+          "endMs": 43924,
+          "kind": "narration"
+        },
+        {
+          "text": "onları yerinde tutan da,",
+          "startMs": 44344,
+          "endMs": 47680,
+          "kind": "narration"
+        },
+        {
+          "text": "onu uyurken koruyan da aynıymış.",
+          "startMs": 48100,
+          "endMs": 52036,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yıldızlar",
@@ -285,6 +391,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

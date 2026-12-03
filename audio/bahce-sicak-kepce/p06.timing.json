@@ -1,9 +1,11 @@
 {
   "pageNumber": 6,
-  "durationMs": 16800,
+  "durationMs": 16920,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Ada önce kepçeyi paylaşmayı düşünmedi. Sonra Yelda'nın iki eliyle kasesini dikkatle tuttuğunu fark etti.",
       "startMs": 0,
       "endMs": 11188,
+      "sentences": [
+        {
+          "text": "Ada önce kepçeyi paylaşmayı düşünmedi.",
+          "startMs": 0,
+          "endMs": 4296,
+          "kind": "narration"
+        },
+        {
+          "text": "Sonra Yelda'nın iki eliyle kasesini dikkatle tuttuğunu fark etti.",
+          "startMs": 5116,
+          "endMs": 11188,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ada",
@@ -97,6 +113,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -104,39 +127,61 @@
       "speaker": "ada",
       "text": "Sen kaseyi tut, ben dökeyim.",
       "startMs": 11738,
-      "endMs": 16744,
+      "endMs": 16861,
+      "sentences": [
+        {
+          "text": "Sen kaseyi tut,",
+          "startMs": 11738,
+          "endMs": 14257,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ben dökeyim.",
+          "startMs": 14677,
+          "endMs": 16861,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Sen",
-          "startMs": 11842,
-          "endMs": 12138,
+          "startMs": 11844,
+          "endMs": 12147,
           "speaker": "ada"
         },
         {
           "text": "kaseyi",
-          "startMs": 12152,
-          "endMs": 12659,
+          "startMs": 12162,
+          "endMs": 12681,
           "speaker": "ada"
         },
         {
           "text": "tut",
-          "startMs": 12673,
-          "endMs": 12983,
+          "startMs": 12695,
+          "endMs": 13012,
           "speaker": "ada"
         },
         {
           "text": "ben",
-          "startMs": 14722,
-          "endMs": 15002,
+          "startMs": 14783,
+          "endMs": 15070,
           "speaker": "ada"
         },
         {
           "text": "dökeyim",
-          "startMs": 15002,
-          "endMs": 15534,
+          "startMs": 15070,
+          "endMs": 15617,
           "speaker": "ada"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

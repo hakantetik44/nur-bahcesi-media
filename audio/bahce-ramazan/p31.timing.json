@@ -1,9 +1,11 @@
 {
   "pageNumber": 31,
-  "durationMs": 78216,
+  "durationMs": 78192,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Kapı aralanınca karşılarında Aleyna’le neredeyse aynı boyda bir çocuk belirmiş. Çocuğun saçları dümdüzmüş, ayakkabısının biri de bağlanmamış. Aleyna zarfı ona uzatmış.",
       "startMs": 0,
       "endMs": 20084,
+      "sentences": [
+        {
+          "text": "Kapı aralanınca karşılarında Aleyna’le neredeyse aynı boyda bir çocuk belirmiş.",
+          "startMs": 0,
+          "endMs": 6984,
+          "kind": "narration"
+        },
+        {
+          "text": "Çocuğun saçları dümdüzmüş,",
+          "startMs": 7804,
+          "endMs": 11188,
+          "kind": "narration"
+        },
+        {
+          "text": "ayakkabısının biri de bağlanmamış.",
+          "startMs": 11608,
+          "endMs": 15592,
+          "kind": "narration"
+        },
+        {
+          "text": "Aleyna zarfı ona uzatmış.",
+          "startMs": 16412,
+          "endMs": 20084,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kapı",
@@ -139,6 +167,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -146,7 +181,33 @@
       "speaker": "aleyna",
       "text": "Hayırlı bayramlar. Bu, evimizden fitre. Annemle babam da arkada.",
       "startMs": 20634,
-      "endMs": 32609,
+      "endMs": 32610,
+      "sentences": [
+        {
+          "text": "Hayırlı bayramlar.",
+          "startMs": 20634,
+          "endMs": 23294,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bu,",
+          "startMs": 24114,
+          "endMs": 25932,
+          "kind": "dialogue"
+        },
+        {
+          "text": "evimizden fitre.",
+          "startMs": 26352,
+          "endMs": 28838,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Annemle babam da arkada.",
+          "startMs": 29658,
+          "endMs": 32610,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Hayırlı",
@@ -168,321 +229,438 @@
         },
         {
           "text": "evimizden",
-          "startMs": 26455,
-          "endMs": 27174,
+          "startMs": 26456,
+          "endMs": 27175,
           "speaker": "aleyna"
         },
         {
           "text": "fitre",
-          "startMs": 27174,
-          "endMs": 27668,
+          "startMs": 27175,
+          "endMs": 27669,
           "speaker": "aleyna"
         },
         {
           "text": "Annemle",
-          "startMs": 29762,
-          "endMs": 30303,
+          "startMs": 29763,
+          "endMs": 30304,
           "speaker": "aleyna"
         },
         {
           "text": "babam",
-          "startMs": 30303,
-          "endMs": 30673,
+          "startMs": 30304,
+          "endMs": 30674,
           "speaker": "aleyna"
         },
         {
           "text": "da",
-          "startMs": 30702,
-          "endMs": 30816,
+          "startMs": 30703,
+          "endMs": 30817,
           "speaker": "aleyna"
         },
         {
           "text": "arkada",
-          "startMs": 30816,
-          "endMs": 31386,
+          "startMs": 30817,
+          "endMs": 31387,
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Çocuk zarfı iki eliyle almış. Aleyna'nın parmakları bir an Aleyna'nın parmaklarına değmiş. Sonra içeri dönüp sevinçle annesini çağırmış.",
-      "startMs": 33159,
-      "endMs": 48791,
+      "startMs": 33160,
+      "endMs": 48792,
+      "sentences": [
+        {
+          "text": "Çocuk zarfı iki eliyle almış.",
+          "startMs": 33160,
+          "endMs": 36784,
+          "kind": "narration"
+        },
+        {
+          "text": "Aleyna'nın parmakları bir an Aleyna'nın parmaklarına değmiş.",
+          "startMs": 37604,
+          "endMs": 43100,
+          "kind": "narration"
+        },
+        {
+          "text": "Sonra içeri dönüp sevinçle annesini çağırmış.",
+          "startMs": 43920,
+          "endMs": 48792,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Çocuk",
-          "startMs": 33267,
-          "endMs": 33664,
+          "startMs": 33268,
+          "endMs": 33665,
           "speaker": "narrator"
         },
         {
           "text": "zarfı",
-          "startMs": 33664,
-          "endMs": 34194,
+          "startMs": 33665,
+          "endMs": 34195,
           "speaker": "narrator"
         },
         {
           "text": "iki",
-          "startMs": 34194,
-          "endMs": 34488,
+          "startMs": 34195,
+          "endMs": 34489,
           "speaker": "narrator"
         },
         {
           "text": "eliyle",
-          "startMs": 34488,
-          "endMs": 34900,
+          "startMs": 34489,
+          "endMs": 34901,
           "speaker": "narrator"
         },
         {
           "text": "almış",
-          "startMs": 34900,
-          "endMs": 35429,
+          "startMs": 34901,
+          "endMs": 35430,
           "speaker": "narrator"
         },
         {
           "text": "Aleyna'nın",
-          "startMs": 37711,
-          "endMs": 38623,
+          "startMs": 37712,
+          "endMs": 38624,
           "speaker": "narrator"
         },
         {
           "text": "parmakları",
-          "startMs": 38623,
-          "endMs": 39388,
+          "startMs": 38624,
+          "endMs": 39389,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 39417,
-          "endMs": 39608,
+          "startMs": 39418,
+          "endMs": 39609,
           "speaker": "narrator"
         },
         {
           "text": "an",
-          "startMs": 39608,
-          "endMs": 39800,
+          "startMs": 39609,
+          "endMs": 39801,
           "speaker": "narrator"
         },
         {
           "text": "Aleyna'nın",
-          "startMs": 39800,
-          "endMs": 40388,
+          "startMs": 39801,
+          "endMs": 40389,
           "speaker": "narrator"
         },
         {
           "text": "parmaklarına",
-          "startMs": 40388,
-          "endMs": 41226,
+          "startMs": 40389,
+          "endMs": 41227,
           "speaker": "narrator"
         },
         {
           "text": "değmiş",
-          "startMs": 41226,
-          "endMs": 41770,
+          "startMs": 41227,
+          "endMs": 41771,
           "speaker": "narrator"
         },
         {
           "text": "Sonra",
-          "startMs": 44027,
-          "endMs": 44601,
+          "startMs": 44028,
+          "endMs": 44602,
           "speaker": "narrator"
         },
         {
           "text": "içeri",
-          "startMs": 44601,
-          "endMs": 45042,
+          "startMs": 44602,
+          "endMs": 45043,
           "speaker": "narrator"
         },
         {
           "text": "dönüp",
-          "startMs": 45042,
-          "endMs": 45380,
+          "startMs": 45043,
+          "endMs": 45381,
           "speaker": "narrator"
         },
         {
           "text": "sevinçle",
-          "startMs": 45380,
-          "endMs": 46027,
+          "startMs": 45381,
+          "endMs": 46028,
           "speaker": "narrator"
         },
         {
           "text": "annesini",
-          "startMs": 46057,
-          "endMs": 46674,
+          "startMs": 46058,
+          "endMs": 46675,
           "speaker": "narrator"
         },
         {
           "text": "çağırmış",
-          "startMs": 46674,
-          "endMs": 47424,
+          "startMs": 46675,
+          "endMs": 47425,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "excited",
       "kind": null
     },
     {
       "speaker": "altan",
       "text": "Aldı, Aleyna. Kapıyı o açtı.",
-      "startMs": 49341,
-      "endMs": 57028,
+      "startMs": 49342,
+      "endMs": 57015,
+      "sentences": [
+        {
+          "text": "Aldı,",
+          "startMs": 49342,
+          "endMs": 51179,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Aleyna.",
+          "startMs": 51599,
+          "endMs": 53666,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Kapıyı o açtı.",
+          "startMs": 54486,
+          "endMs": 57015,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Aldı",
-          "startMs": 49442,
-          "endMs": 49966,
+          "startMs": 49443,
+          "endMs": 49965,
           "speaker": "altan"
         },
         {
           "text": "Aleyna",
-          "startMs": 51706,
-          "endMs": 52443,
+          "startMs": 51699,
+          "endMs": 52434,
           "speaker": "altan"
         },
         {
           "text": "Kapıyı",
-          "startMs": 54599,
-          "endMs": 55098,
+          "startMs": 54588,
+          "endMs": 55086,
           "speaker": "altan"
         },
         {
           "text": "o",
-          "startMs": 55098,
-          "endMs": 55292,
+          "startMs": 55086,
+          "endMs": 55280,
           "speaker": "altan"
         },
         {
           "text": "açtı",
-          "startMs": 55292,
-          "endMs": 55748,
+          "startMs": 55280,
+          "endMs": 55736,
           "speaker": "altan"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "anne",
       "text": "Yeter, kuzularım. Selamınız ulaştı. Dönelim.",
-      "startMs": 57578,
-      "endMs": 68158,
+      "startMs": 57565,
+      "endMs": 68145,
+      "sentences": [
+        {
+          "text": "Yeter,",
+          "startMs": 57565,
+          "endMs": 59437,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzularım.",
+          "startMs": 59857,
+          "endMs": 61897,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Selamınız ulaştı.",
+          "startMs": 62717,
+          "endMs": 65405,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Dönelim.",
+          "startMs": 66225,
+          "endMs": 68145,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yeter",
-          "startMs": 57686,
-          "endMs": 58260,
+          "startMs": 57673,
+          "endMs": 58247,
           "speaker": "anne"
         },
         {
           "text": "kuzularım",
-          "startMs": 59978,
-          "endMs": 60640,
+          "startMs": 59965,
+          "endMs": 60627,
           "speaker": "anne"
         },
         {
           "text": "Selamınız",
-          "startMs": 62838,
-          "endMs": 63544,
+          "startMs": 62825,
+          "endMs": 63531,
           "speaker": "anne"
         },
         {
           "text": "ulaştı",
-          "startMs": 63574,
-          "endMs": 64191,
+          "startMs": 63561,
+          "endMs": 64178,
           "speaker": "anne"
         },
         {
           "text": "Dönelim",
-          "startMs": 66346,
-          "endMs": 66905,
+          "startMs": 66333,
+          "endMs": 66892,
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Kapının aralığından evin içi loş görünüyormuş. Zarf da artık o çocuğun elindeymiş.",
-      "startMs": 68708,
-      "endMs": 78144,
+      "startMs": 68695,
+      "endMs": 78131,
+      "sentences": [
+        {
+          "text": "Kapının aralığından evin içi loş görünüyormuş.",
+          "startMs": 68695,
+          "endMs": 73231,
+          "kind": "narration"
+        },
+        {
+          "text": "Zarf da artık o çocuğun elindeymiş.",
+          "startMs": 74051,
+          "endMs": 78131,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kapının",
-          "startMs": 68816,
-          "endMs": 69449,
+          "startMs": 68803,
+          "endMs": 69436,
           "speaker": "narrator"
         },
         {
           "text": "aralığından",
-          "startMs": 69449,
-          "endMs": 70155,
+          "startMs": 69436,
+          "endMs": 70142,
           "speaker": "narrator"
         },
         {
           "text": "evin",
-          "startMs": 70169,
-          "endMs": 70463,
+          "startMs": 70156,
+          "endMs": 70450,
           "speaker": "narrator"
         },
         {
           "text": "içi",
-          "startMs": 70463,
-          "endMs": 70699,
+          "startMs": 70450,
+          "endMs": 70686,
           "speaker": "narrator"
         },
         {
           "text": "loş",
-          "startMs": 70699,
-          "endMs": 71007,
+          "startMs": 70686,
+          "endMs": 70994,
           "speaker": "narrator"
         },
         {
           "text": "görünüyormuş",
-          "startMs": 71008,
-          "endMs": 71860,
+          "startMs": 70995,
+          "endMs": 71847,
           "speaker": "narrator"
         },
         {
           "text": "Zarf",
-          "startMs": 74172,
-          "endMs": 74702,
+          "startMs": 74159,
+          "endMs": 74689,
           "speaker": "narrator"
         },
         {
           "text": "da",
-          "startMs": 74716,
-          "endMs": 74863,
+          "startMs": 74703,
+          "endMs": 74850,
           "speaker": "narrator"
         },
         {
           "text": "artık",
-          "startMs": 74893,
-          "endMs": 75334,
+          "startMs": 74880,
+          "endMs": 75321,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 75334,
-          "endMs": 75511,
+          "startMs": 75321,
+          "endMs": 75498,
           "speaker": "narrator"
         },
         {
           "text": "çocuğun",
-          "startMs": 75511,
-          "endMs": 75996,
+          "startMs": 75498,
+          "endMs": 75983,
           "speaker": "narrator"
         },
         {
           "text": "elindeymiş",
-          "startMs": 75996,
-          "endMs": 76790,
+          "startMs": 75983,
+          "endMs": 76777,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

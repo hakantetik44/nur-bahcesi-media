@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,50 @@
       "text": "Şimdi gel, sen de Elif'le birlikte tekrar et. Yatma duası, sabır duası, Felak ve Nâs… Acele yok. Lamba sönse de kelimeler yanar.",
       "startMs": 0,
       "endMs": 24660,
+      "sentences": [
+        {
+          "text": "Şimdi gel,",
+          "startMs": 0,
+          "endMs": 2184,
+          "kind": "narration"
+        },
+        {
+          "text": "sen de Elif'le birlikte tekrar et.",
+          "startMs": 2604,
+          "endMs": 6396,
+          "kind": "narration"
+        },
+        {
+          "text": "Yatma duası,",
+          "startMs": 7216,
+          "endMs": 9904,
+          "kind": "narration"
+        },
+        {
+          "text": "sabır duası,",
+          "startMs": 10324,
+          "endMs": 13060,
+          "kind": "narration"
+        },
+        {
+          "text": "Felak ve Nâs…",
+          "startMs": 13540,
+          "endMs": 16372,
+          "kind": "narration"
+        },
+        {
+          "text": "Acele yok.",
+          "startMs": 17672,
+          "endMs": 19952,
+          "kind": "narration"
+        },
+        {
+          "text": "Lamba sönse de kelimeler yanar.",
+          "startMs": 20772,
+          "endMs": 24660,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Şimdi",
@@ -145,6 +191,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -153,6 +206,20 @@
       "text": "Ninecim, hepsini doğru söyledim mi?",
       "startMs": 25210,
       "endMs": 30645,
+      "sentences": [
+        {
+          "text": "Ninecim,",
+          "startMs": 25210,
+          "endMs": 27148,
+          "kind": "dialogue"
+        },
+        {
+          "text": "hepsini doğru söyledim mi?",
+          "startMs": 27568,
+          "endMs": 30565,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ninecim",
@@ -185,6 +252,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -193,6 +268,26 @@
       "text": "Hem dilinle hem kalbinle söyledin, kuzum. MaşAllah.",
       "startMs": 31195,
       "endMs": 40343,
+      "sentences": [
+        {
+          "text": "Hem dilinle hem kalbinle söyledin,",
+          "startMs": 31195,
+          "endMs": 34843,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 35263,
+          "endMs": 37159,
+          "kind": "dialogue"
+        },
+        {
+          "text": "MaşAllah.",
+          "startMs": 37979,
+          "endMs": 40283,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Hem",
@@ -237,6 +332,13 @@
           "speaker": "nine"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "elder_female",
+      "voiceSettings": {
+        "rate": "-16%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -245,6 +347,26 @@
       "text": "Elif'in annesi de kapıdan gülümseyerek dinliyormuş. Elif ona el sallamış, annesi de elini kalbinin üstüne koymuş.",
       "startMs": 40893,
       "endMs": 54901,
+      "sentences": [
+        {
+          "text": "Elif'in annesi de kapıdan gülümseyerek dinliyormuş.",
+          "startMs": 40893,
+          "endMs": 45885,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif ona el sallamış,",
+          "startMs": 46705,
+          "endMs": 50017,
+          "kind": "narration"
+        },
+        {
+          "text": "annesi de elini kalbinin üstüne koymuş.",
+          "startMs": 50437,
+          "endMs": 54901,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif'in",
@@ -343,6 +465,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -351,6 +480,26 @@
       "text": "Yatma, sabır, Felak ve Nâs tekrarları.",
       "startMs": 56101,
       "endMs": 65305,
+      "sentences": [
+        {
+          "text": "Yatma,",
+          "startMs": 56101,
+          "endMs": 58357,
+          "kind": "narration"
+        },
+        {
+          "text": "sabır,",
+          "startMs": 58777,
+          "endMs": 61081,
+          "kind": "narration"
+        },
+        {
+          "text": "Felak ve Nâs tekrarları.",
+          "startMs": 61561,
+          "endMs": 65305,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yatma",
@@ -389,6 +538,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

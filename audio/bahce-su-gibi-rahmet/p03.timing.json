@@ -1,9 +1,11 @@
 {
   "pageNumber": 3,
-  "durationMs": 39408,
+  "durationMs": 39384,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Musluk sonuna kadar açılınca su, taşların üzerinden birden coşmuş. Soğuk su Nehir’in ayaklarını ıslatmış, o gülmüş.",
       "startMs": 0,
       "endMs": 15964,
+      "sentences": [
+        {
+          "text": "Musluk sonuna kadar açılınca su,",
+          "startMs": 0,
+          "endMs": 3864,
+          "kind": "narration"
+        },
+        {
+          "text": "taşların üzerinden birden coşmuş.",
+          "startMs": 4284,
+          "endMs": 8316,
+          "kind": "narration"
+        },
+        {
+          "text": "Soğuk su Nehir’in ayaklarını ıslatmış,",
+          "startMs": 9136,
+          "endMs": 13264,
+          "kind": "narration"
+        },
+        {
+          "text": "o gülmüş.",
+          "startMs": 13684,
+          "endMs": 15964,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Musluk",
@@ -109,6 +137,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -116,7 +151,27 @@
       "speaker": "nehir",
       "text": "Koşuyor, Nail! Görüyor musun?",
       "startMs": 16514,
-      "endMs": 23738,
+      "endMs": 23736,
+      "sentences": [
+        {
+          "text": "Koşuyor,",
+          "startMs": 16514,
+          "endMs": 18407,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Nail!",
+          "startMs": 18827,
+          "endMs": 20659,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Görüyor musun?",
+          "startMs": 21379,
+          "endMs": 23656,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Koşuyor",
@@ -132,121 +187,172 @@
         },
         {
           "text": "Görüyor",
-          "startMs": 21485,
-          "endMs": 22049,
+          "startMs": 21483,
+          "endMs": 22047,
           "speaker": "nehir"
         },
         {
           "text": "musun",
-          "startMs": 22049,
-          "endMs": 22514,
+          "startMs": 22047,
+          "endMs": 22512,
           "speaker": "nehir"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.18
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "nail",
       "text": "Hızlı gidiyor!",
-      "startMs": 24288,
-      "endMs": 26675,
+      "startMs": 24286,
+      "endMs": 26670,
+      "sentences": [
+        {
+          "text": "Hızlı gidiyor!",
+          "startMs": 24286,
+          "endMs": 26670,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Hızlı",
-          "startMs": 24389,
-          "endMs": 24955,
+          "startMs": 24387,
+          "endMs": 24952,
           "speaker": "nail"
         },
         {
           "text": "gidiyor",
-          "startMs": 24955,
-          "endMs": 25452,
+          "startMs": 24952,
+          "endMs": 25449,
           "speaker": "nail"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Ceviz kabuğu suyun ortasında salınmış, sonra hızlanmış. Nehir’in içi de onunla hoplamış.",
-      "startMs": 27225,
-      "endMs": 39337,
+      "startMs": 27220,
+      "endMs": 39332,
+      "sentences": [
+        {
+          "text": "Ceviz kabuğu suyun ortasında salınmış,",
+          "startMs": 27220,
+          "endMs": 31372,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra hızlanmış.",
+          "startMs": 31792,
+          "endMs": 34672,
+          "kind": "narration"
+        },
+        {
+          "text": "Nehir’in içi de onunla hoplamış.",
+          "startMs": 35492,
+          "endMs": 39332,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ceviz",
-          "startMs": 27333,
-          "endMs": 27936,
+          "startMs": 27328,
+          "endMs": 27931,
           "speaker": "narrator"
         },
         {
           "text": "kabuğu",
-          "startMs": 27936,
-          "endMs": 28260,
+          "startMs": 27931,
+          "endMs": 28255,
           "speaker": "narrator"
         },
         {
           "text": "suyun",
-          "startMs": 28260,
-          "endMs": 28627,
+          "startMs": 28255,
+          "endMs": 28622,
           "speaker": "narrator"
         },
         {
           "text": "ortasında",
-          "startMs": 28627,
-          "endMs": 29260,
+          "startMs": 28622,
+          "endMs": 29255,
           "speaker": "narrator"
         },
         {
           "text": "salınmış",
-          "startMs": 29260,
-          "endMs": 29980,
+          "startMs": 29255,
+          "endMs": 29975,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 31905,
-          "endMs": 32494,
+          "startMs": 31900,
+          "endMs": 32489,
           "speaker": "narrator"
         },
         {
           "text": "hızlanmış",
-          "startMs": 32494,
-          "endMs": 33346,
+          "startMs": 32489,
+          "endMs": 33341,
           "speaker": "narrator"
         },
         {
           "text": "Nehir’in",
-          "startMs": 35605,
-          "endMs": 36429,
+          "startMs": 35600,
+          "endMs": 36424,
           "speaker": "narrator"
         },
         {
           "text": "içi",
-          "startMs": 36444,
-          "endMs": 36664,
+          "startMs": 36439,
+          "endMs": 36659,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 36664,
-          "endMs": 36811,
+          "startMs": 36659,
+          "endMs": 36806,
           "speaker": "narrator"
         },
         {
           "text": "onunla",
-          "startMs": 36811,
-          "endMs": 37296,
+          "startMs": 36806,
+          "endMs": 37291,
           "speaker": "narrator"
         },
         {
           "text": "hoplamış",
-          "startMs": 37297,
-          "endMs": 37973,
+          "startMs": 37292,
+          "endMs": 37968,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Az sonra bahçe kapısından iki tanıdık yüz görünmüş. Elif'in arkadaşı Ayşe, iki örgüsünün ucunda kırmızı kurdelelerle. Yanında da Ömer, mavi gömleğiyle koşa koşa geliyormuş.",
       "startMs": 0,
       "endMs": 22592,
+      "sentences": [
+        {
+          "text": "Az sonra bahçe kapısından iki tanıdık yüz görünmüş.",
+          "startMs": 0,
+          "endMs": 5328,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif'in arkadaşı Ayşe,",
+          "startMs": 6148,
+          "endMs": 9388,
+          "kind": "narration"
+        },
+        {
+          "text": "iki örgüsünün ucunda kırmızı kurdelelerle.",
+          "startMs": 9808,
+          "endMs": 14320,
+          "kind": "narration"
+        },
+        {
+          "text": "Yanında da Ömer,",
+          "startMs": 15140,
+          "endMs": 17852,
+          "kind": "narration"
+        },
+        {
+          "text": "mavi gömleğiyle koşa koşa geliyormuş.",
+          "startMs": 18272,
+          "endMs": 22592,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Az",
@@ -157,6 +191,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -165,6 +206,26 @@
       "text": "Elif öyle sevinmiş ki az kalsın zıplayıp bağıracakmış. Sonra nerede olduğunu hatırlayıp sesini yutmuş, yalnızca ellerini çırpmış.",
       "startMs": 22832,
       "endMs": 38040,
+      "sentences": [
+        {
+          "text": "Elif öyle sevinmiş ki az kalsın zıplayıp bağıracakmış.",
+          "startMs": 22832,
+          "endMs": 28280,
+          "kind": "narration"
+        },
+        {
+          "text": "Sonra nerede olduğunu hatırlayıp sesini yutmuş,",
+          "startMs": 29100,
+          "endMs": 33852,
+          "kind": "narration"
+        },
+        {
+          "text": "yalnızca ellerini çırpmış.",
+          "startMs": 34272,
+          "endMs": 38040,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -269,6 +330,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -277,6 +345,20 @@
       "text": "Burada mı oynayacağız, Elif?",
       "startMs": 38590,
       "endMs": 43647,
+      "sentences": [
+        {
+          "text": "Burada mı oynayacağız,",
+          "startMs": 38590,
+          "endMs": 41319,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Elif?",
+          "startMs": 41739,
+          "endMs": 43567,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Burada",
@@ -303,6 +385,14 @@
           "speaker": "ayse"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -311,6 +401,26 @@
       "text": "Elif'in abisi Yusuf hemen atılmış: dedesi izin vermiş ama usulünce oynamak şartıyla. Cami bahçesi de caminin bir parçasıymış çünkü.",
       "startMs": 44197,
       "endMs": 59913,
+      "sentences": [
+        {
+          "text": "Elif'in abisi Yusuf hemen atılmış:",
+          "startMs": 44197,
+          "endMs": 48325,
+          "kind": "narration"
+        },
+        {
+          "text": "dedesi izin vermiş ama usulünce oynamak şartıyla.",
+          "startMs": 48845,
+          "endMs": 54101,
+          "kind": "narration"
+        },
+        {
+          "text": "Cami bahçesi de caminin bir parçasıymış çünkü.",
+          "startMs": 54921,
+          "endMs": 59913,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif'in",
@@ -427,6 +537,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

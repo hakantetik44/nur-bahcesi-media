@@ -1,9 +1,11 @@
 {
   "pageNumber": 15,
-  "durationMs": 13128,
+  "durationMs": 13176,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Ada kepçenin sapında kendi parmak izini gördü. Yanında Yelda'nın küçük izi de kalmıştı.",
       "startMs": 0,
       "endMs": 9868,
+      "sentences": [
+        {
+          "text": "Ada kepçenin sapında kendi parmak izini gördü.",
+          "startMs": 0,
+          "endMs": 4800,
+          "kind": "narration"
+        },
+        {
+          "text": "Yanında Yelda'nın küçük izi de kalmıştı.",
+          "startMs": 5620,
+          "endMs": 9868,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ada",
@@ -91,6 +107,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -98,33 +121,49 @@
       "speaker": "ada",
       "text": "İki iz daha güzel.",
       "startMs": 10418,
-      "endMs": 13077,
+      "endMs": 13126,
+      "sentences": [
+        {
+          "text": "İki iz daha güzel.",
+          "startMs": 10418,
+          "endMs": 13126,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İki",
-          "startMs": 10522,
-          "endMs": 10820,
+          "startMs": 10524,
+          "endMs": 10827,
           "speaker": "ada"
         },
         {
           "text": "iz",
-          "startMs": 10834,
-          "endMs": 11075,
+          "startMs": 10842,
+          "endMs": 11087,
           "speaker": "ada"
         },
         {
           "text": "daha",
-          "startMs": 11075,
-          "endMs": 11386,
+          "startMs": 11087,
+          "endMs": 11404,
           "speaker": "ada"
         },
         {
           "text": "güzel",
-          "startMs": 11386,
-          "endMs": 11911,
+          "startMs": 11404,
+          "endMs": 11939,
           "speaker": "ada"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

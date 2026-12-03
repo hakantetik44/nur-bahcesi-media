@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Elif ninesine dolaptaki ayıcığı, korktuğunu, hatta biraz ağladığını anlatmış. Anlatırken yanakları kızarmış. Biraz utanıyormuş.",
       "startMs": 0,
       "endMs": 19688,
+      "sentences": [
+        {
+          "text": "Elif ninesine dolaptaki ayıcığı,",
+          "startMs": 0,
+          "endMs": 3936,
+          "kind": "narration"
+        },
+        {
+          "text": "korktuğunu,",
+          "startMs": 4356,
+          "endMs": 6612,
+          "kind": "narration"
+        },
+        {
+          "text": "hatta biraz ağladığını anlatmış.",
+          "startMs": 7032,
+          "endMs": 11016,
+          "kind": "narration"
+        },
+        {
+          "text": "Anlatırken yanakları kızarmış.",
+          "startMs": 11836,
+          "endMs": 15772,
+          "kind": "narration"
+        },
+        {
+          "text": "Biraz utanıyormuş.",
+          "startMs": 16592,
+          "endMs": 19688,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -97,6 +131,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -105,6 +146,20 @@
       "text": "Ninesi onun elini tutmuş. Peygamberimizin arkadaşları da gecelerini Allah'a sığınarak geçirirmiş.",
       "startMs": 19928,
       "endMs": 30816,
+      "sentences": [
+        {
+          "text": "Ninesi onun elini tutmuş.",
+          "startMs": 19928,
+          "endMs": 23456,
+          "kind": "narration"
+        },
+        {
+          "text": "Peygamberimizin arkadaşları da gecelerini Allah'a sığınarak geçirirmiş.",
+          "startMs": 24276,
+          "endMs": 30756,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ninesi",
@@ -173,6 +228,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -181,6 +243,32 @@
       "text": "Korku ayıp değil. Cesaret, korkmamak değil. Korkunca doğru kapıyı çalmaktır.",
       "startMs": 31366,
       "endMs": 44178,
+      "sentences": [
+        {
+          "text": "Korku ayıp değil.",
+          "startMs": 31366,
+          "endMs": 33886,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Cesaret,",
+          "startMs": 34706,
+          "endMs": 36866,
+          "kind": "dialogue"
+        },
+        {
+          "text": "korkmamak değil.",
+          "startMs": 37286,
+          "endMs": 39710,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Korkunca doğru kapıyı çalmaktır.",
+          "startMs": 40530,
+          "endMs": 44178,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Korku",
@@ -243,6 +331,13 @@
           "speaker": "nine"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "elder_female",
+      "voiceSettings": {
+        "rate": "-16%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -251,6 +346,26 @@
       "text": "Benim kapım dua. Bir de sen, annem ve Allah.",
       "startMs": 44728,
       "endMs": 53170,
+      "sentences": [
+        {
+          "text": "Benim kapım dua.",
+          "startMs": 44728,
+          "endMs": 47143,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bir de sen,",
+          "startMs": 48023,
+          "endMs": 50124,
+          "kind": "dialogue"
+        },
+        {
+          "text": "annem ve Allah.",
+          "startMs": 50544,
+          "endMs": 53110,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Benim",
@@ -307,6 +422,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

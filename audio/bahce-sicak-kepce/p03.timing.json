@@ -1,9 +1,11 @@
 {
   "pageNumber": 3,
-  "durationMs": 14232,
+  "durationMs": 14304,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Mahalle mutfağının kapısında iki çocuk bekliyordu. Ada onları görünce kepçeyi daha sıkı kavradı.",
       "startMs": 0,
       "endMs": 10588,
+      "sentences": [
+        {
+          "text": "Mahalle mutfağının kapısında iki çocuk bekliyordu.",
+          "startMs": 0,
+          "endMs": 5112,
+          "kind": "narration"
+        },
+        {
+          "text": "Ada onları görünce kepçeyi daha sıkı kavradı.",
+          "startMs": 5932,
+          "endMs": 10588,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Mahalle",
@@ -91,6 +107,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -98,27 +121,43 @@
       "speaker": "ada",
       "text": "Sırayı ben başlatacağım.",
       "startMs": 11138,
-      "endMs": 14182,
+      "endMs": 14232,
+      "sentences": [
+        {
+          "text": "Sırayı ben başlatacağım.",
+          "startMs": 11138,
+          "endMs": 14232,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Sırayı",
-          "startMs": 11243,
-          "endMs": 11741,
+          "startMs": 11244,
+          "endMs": 11751,
           "speaker": "ada"
         },
         {
           "text": "ben",
-          "startMs": 11741,
-          "endMs": 11998,
+          "startMs": 11751,
+          "endMs": 12012,
           "speaker": "ada"
         },
         {
           "text": "başlatacağım",
-          "startMs": 11998,
-          "endMs": 12909,
+          "startMs": 12012,
+          "endMs": 12938,
           "speaker": "ada"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

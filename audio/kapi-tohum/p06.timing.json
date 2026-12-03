@@ -1,9 +1,11 @@
 {
   "pageNumber": 6,
-  "durationMs": 65376,
+  "durationMs": 65328,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Dedesi kütüğün yanına diz çöktü. Beyaz sakalı güneşte gümüş gibi parladı.",
       "startMs": 0,
       "endMs": 8308,
+      "sentences": [
+        {
+          "text": "Dedesi kütüğün yanına diz çöktü.",
+          "startMs": 0,
+          "endMs": 3480,
+          "kind": "narration"
+        },
+        {
+          "text": "Beyaz sakalı güneşte gümüş gibi parladı.",
+          "startMs": 4300,
+          "endMs": 8308,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dedesi",
@@ -79,6 +95,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -87,6 +110,44 @@
       "text": "Bu ağaç bir zamanlar koca bir gölge verirdi. Komşular altında oturur, çocuklar etrafında koşardı. Sonra bir kuraklık geldi. Ben de yaşlandım, bahçeyi kilitledim.",
       "startMs": 8858,
       "endMs": 33278,
+      "sentences": [
+        {
+          "text": "Bu ağaç bir zamanlar koca bir gölge verirdi.",
+          "startMs": 8858,
+          "endMs": 13562,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Komşular altında oturur,",
+          "startMs": 14382,
+          "endMs": 17694,
+          "kind": "dialogue"
+        },
+        {
+          "text": "çocuklar etrafında koşardı.",
+          "startMs": 18114,
+          "endMs": 21714,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sonra bir kuraklık geldi.",
+          "startMs": 22534,
+          "endMs": 25966,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ben de yaşlandım,",
+          "startMs": 26786,
+          "endMs": 29714,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bahçeyi kilitledim.",
+          "startMs": 30134,
+          "endMs": 33278,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
@@ -227,6 +288,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -235,6 +303,20 @@
       "text": "Yusuf dedesinin sesindeki o küçük kırılmayı duydu ve boğazı düğümlendi. Dedesinin elini tuttu.",
       "startMs": 33828,
       "endMs": 43768,
+      "sentences": [
+        {
+          "text": "Yusuf dedesinin sesindeki o küçük kırılmayı duydu ve boğazı düğümlendi.",
+          "startMs": 33828,
+          "endMs": 40068,
+          "kind": "narration"
+        },
+        {
+          "text": "Dedesinin elini tuttu.",
+          "startMs": 40888,
+          "endMs": 43768,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
@@ -315,6 +397,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -322,167 +411,225 @@
       "speaker": "yusuf",
       "text": "Peki şimdi ne yapacağız?",
       "startMs": 44318,
-      "endMs": 47448,
+      "endMs": 47401,
+      "sentences": [
+        {
+          "text": "Peki şimdi ne yapacağız?",
+          "startMs": 44318,
+          "endMs": 47321,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Peki",
-          "startMs": 44422,
-          "endMs": 44776,
+          "startMs": 44420,
+          "endMs": 44769,
           "speaker": "yusuf"
         },
         {
           "text": "şimdi",
-          "startMs": 44791,
-          "endMs": 45186,
+          "startMs": 44783,
+          "endMs": 45173,
           "speaker": "yusuf"
         },
         {
           "text": "ne",
-          "startMs": 45186,
-          "endMs": 45371,
+          "startMs": 45173,
+          "endMs": 45355,
           "speaker": "yusuf"
         },
         {
           "text": "yapacağız",
-          "startMs": 45371,
-          "endMs": 46121,
+          "startMs": 45355,
+          "endMs": 46093,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "dede",
       "text": "Önce toprağı dinleyeceğiz. Toprak acele etmez. Biz de etmeyeceğiz.",
-      "startMs": 47998,
-      "endMs": 59550,
+      "startMs": 47951,
+      "endMs": 59503,
+      "sentences": [
+        {
+          "text": "Önce toprağı dinleyeceğiz.",
+          "startMs": 47951,
+          "endMs": 51551,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Toprak acele etmez.",
+          "startMs": 52371,
+          "endMs": 55515,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Biz de etmeyeceğiz.",
+          "startMs": 56335,
+          "endMs": 59503,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Önce",
-          "startMs": 48108,
-          "endMs": 48581,
+          "startMs": 48061,
+          "endMs": 48534,
           "speaker": "dede"
         },
         {
           "text": "toprağı",
-          "startMs": 48688,
-          "endMs": 49252,
+          "startMs": 48641,
+          "endMs": 49205,
           "speaker": "dede"
         },
         {
           "text": "dinleyeceğiz",
-          "startMs": 49252,
-          "endMs": 50212,
+          "startMs": 49205,
+          "endMs": 50165,
           "speaker": "dede"
         },
         {
           "text": "Toprak",
-          "startMs": 52528,
-          "endMs": 53169,
+          "startMs": 52481,
+          "endMs": 53122,
           "speaker": "dede"
         },
         {
           "text": "acele",
-          "startMs": 53169,
-          "endMs": 53611,
+          "startMs": 53122,
+          "endMs": 53564,
           "speaker": "dede"
         },
         {
           "text": "etmez",
-          "startMs": 53611,
-          "endMs": 54221,
+          "startMs": 53564,
+          "endMs": 54174,
           "speaker": "dede"
         },
         {
           "text": "Biz",
-          "startMs": 56492,
-          "endMs": 56935,
+          "startMs": 56445,
+          "endMs": 56888,
           "speaker": "dede"
         },
         {
           "text": "de",
-          "startMs": 57057,
-          "endMs": 57194,
+          "startMs": 57010,
+          "endMs": 57147,
           "speaker": "dede"
         },
         {
           "text": "etmeyeceğiz",
-          "startMs": 57209,
-          "endMs": 58200,
+          "startMs": 57162,
+          "endMs": 58153,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Elif hemen resim defterini açıp ilk sayfaya bir kütük çizdi.",
-      "startMs": 60100,
-      "endMs": 65308,
+      "startMs": 60053,
+      "endMs": 65261,
+      "sentences": [
+        {
+          "text": "Elif hemen resim defterini açıp ilk sayfaya bir kütük çizdi.",
+          "startMs": 60053,
+          "endMs": 65261,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
-          "startMs": 60208,
-          "endMs": 60502,
+          "startMs": 60161,
+          "endMs": 60455,
           "speaker": "narrator"
         },
         {
           "text": "hemen",
-          "startMs": 60502,
-          "endMs": 60914,
+          "startMs": 60455,
+          "endMs": 60867,
           "speaker": "narrator"
         },
         {
           "text": "resim",
-          "startMs": 60914,
-          "endMs": 61267,
+          "startMs": 60867,
+          "endMs": 61220,
           "speaker": "narrator"
         },
         {
           "text": "defterini",
-          "startMs": 61267,
-          "endMs": 61870,
+          "startMs": 61220,
+          "endMs": 61823,
           "speaker": "narrator"
         },
         {
           "text": "açıp",
-          "startMs": 61870,
-          "endMs": 62267,
+          "startMs": 61823,
+          "endMs": 62220,
           "speaker": "narrator"
         },
         {
           "text": "ilk",
-          "startMs": 62311,
-          "endMs": 62502,
+          "startMs": 62264,
+          "endMs": 62455,
           "speaker": "narrator"
         },
         {
           "text": "sayfaya",
-          "startMs": 62502,
-          "endMs": 63047,
+          "startMs": 62455,
+          "endMs": 63000,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 63047,
-          "endMs": 63164,
+          "startMs": 63000,
+          "endMs": 63117,
           "speaker": "narrator"
         },
         {
           "text": "kütük",
-          "startMs": 63164,
-          "endMs": 63517,
+          "startMs": 63117,
+          "endMs": 63470,
           "speaker": "narrator"
         },
         {
           "text": "çizdi",
-          "startMs": 63547,
-          "endMs": 64047,
+          "startMs": 63500,
+          "endMs": 64000,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

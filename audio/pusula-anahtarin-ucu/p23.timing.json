@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Rüzgâr gülümsedi. Topu sevdiğini ama anahtarın önce geldiğini artık daha iyi biliyordu.",
       "startMs": 0,
       "endMs": 9892,
+      "sentences": [
+        {
+          "text": "Rüzgâr gülümsedi.",
+          "startMs": 0,
+          "endMs": 2664,
+          "kind": "narration"
+        },
+        {
+          "text": "Topu sevdiğini ama anahtarın önce geldiğini artık daha iyi biliyordu.",
+          "startMs": 3484,
+          "endMs": 9892,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Rüzgâr",
@@ -85,6 +101,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "happy",
       "kind": null
     },
@@ -92,7 +115,15 @@
       "speaker": "ruzgar",
       "text": "Top sonra da oynanır.",
       "startMs": 10442,
-      "endMs": 13356,
+      "endMs": 13354,
+      "sentences": [
+        {
+          "text": "Top sonra da oynanır.",
+          "startMs": 10442,
+          "endMs": 13354,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Top",
@@ -102,23 +133,31 @@
         },
         {
           "text": "sonra",
-          "startMs": 10901,
-          "endMs": 11326,
+          "startMs": 10900,
+          "endMs": 11325,
           "speaker": "ruzgar"
         },
         {
           "text": "da",
-          "startMs": 11326,
+          "startMs": 11325,
           "endMs": 11467,
           "speaker": "ruzgar"
         },
         {
           "text": "oynanır",
           "startMs": 11467,
-          "endMs": 12034,
+          "endMs": 12033,
           "speaker": "ruzgar"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 13.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

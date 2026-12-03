@@ -1,9 +1,11 @@
 {
   "pageNumber": 21,
-  "durationMs": 65592,
+  "durationMs": 65448,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Ertesi gün okulda birkaç çocuk Yusuf'a takıldı: \"Ne o, sondan ikinci olup alkış mı topladın?\" Yusuf'un kulakları kızardı. Içinde küçük bir öfke kıvılcımı çaktı.",
       "startMs": 0,
       "endMs": 18704,
+      "sentences": [
+        {
+          "text": "Ertesi gün okulda birkaç çocuk Yusuf'a takıldı:",
+          "startMs": 0,
+          "endMs": 4416,
+          "kind": "narration"
+        },
+        {
+          "text": "\"Ne o,",
+          "startMs": 4936,
+          "endMs": 6856,
+          "kind": "narration"
+        },
+        {
+          "text": "sondan ikinci olup alkış mı topladın?\" Yusuf'un kulakları kızardı.",
+          "startMs": 7276,
+          "endMs": 14068,
+          "kind": "narration"
+        },
+        {
+          "text": "Içinde küçük bir öfke kıvılcımı çaktı.",
+          "startMs": 14888,
+          "endMs": 18704,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ertesi",
@@ -157,6 +185,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -165,6 +200,26 @@
       "text": "Ama sonra annesinin sözünü hatırladı: Işıkta kal. Derin bir nefes aldı.",
       "startMs": 18944,
       "endMs": 29188,
+      "sentences": [
+        {
+          "text": "Ama sonra annesinin sözünü hatırladı:",
+          "startMs": 18944,
+          "endMs": 22856,
+          "kind": "narration"
+        },
+        {
+          "text": "Işıkta kal.",
+          "startMs": 23376,
+          "endMs": 25560,
+          "kind": "narration"
+        },
+        {
+          "text": "Derin bir nefes aldı.",
+          "startMs": 26380,
+          "endMs": 29188,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ama",
@@ -233,6 +288,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -240,229 +302,296 @@
       "speaker": "yusuf",
       "text": "Sondan ikinci olmayı ben seçtim. Can'ı bırakabilirdim. Bırakmadım.",
       "startMs": 29738,
-      "endMs": 40394,
+      "endMs": 40260,
+      "sentences": [
+        {
+          "text": "Sondan ikinci olmayı ben seçtim.",
+          "startMs": 29738,
+          "endMs": 33582,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Can'ı bırakabilirdim.",
+          "startMs": 34402,
+          "endMs": 37125,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bırakmadım.",
+          "startMs": 37945,
+          "endMs": 40260,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Sondan",
-          "startMs": 29843,
-          "endMs": 30557,
+          "startMs": 29842,
+          "endMs": 30547,
           "speaker": "yusuf"
         },
         {
           "text": "ikinci",
-          "startMs": 30599,
-          "endMs": 31027,
+          "startMs": 30590,
+          "endMs": 31013,
           "speaker": "yusuf"
         },
         {
           "text": "olmayı",
-          "startMs": 31027,
-          "endMs": 31469,
+          "startMs": 31013,
+          "endMs": 31450,
           "speaker": "yusuf"
         },
         {
           "text": "ben",
-          "startMs": 31469,
-          "endMs": 31725,
+          "startMs": 31450,
+          "endMs": 31703,
           "speaker": "yusuf"
         },
         {
           "text": "seçtim",
-          "startMs": 31726,
-          "endMs": 32339,
+          "startMs": 31704,
+          "endMs": 32310,
           "speaker": "yusuf"
         },
         {
           "text": "Can'ı",
-          "startMs": 34549,
-          "endMs": 34945,
+          "startMs": 34504,
+          "endMs": 34894,
           "speaker": "yusuf"
         },
         {
           "text": "bırakabilirdim",
-          "startMs": 34959,
-          "endMs": 35934,
+          "startMs": 34908,
+          "endMs": 35867,
           "speaker": "yusuf"
         },
         {
           "text": "Bırakmadım",
-          "startMs": 38136,
-          "endMs": 39106,
+          "startMs": 38046,
+          "endMs": 38997,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Selim hemen yanında bitiverdi: \"Hem hâlâ sınıfın en hızlısı o. Sadece biraz daha… insan.\" Takılan çocuklar birbirine bakıp sustu. Yusuf'un içindeki kıvılcım yerini sıcak bir gurura bıraktı.",
-      "startMs": 40944,
-      "endMs": 65524,
+      "startMs": 40810,
+      "endMs": 65390,
+      "sentences": [
+        {
+          "text": "Selim hemen yanında bitiverdi:",
+          "startMs": 40810,
+          "endMs": 44410,
+          "kind": "narration"
+        },
+        {
+          "text": "\"Hem hâlâ sınıfın en hızlısı o.",
+          "startMs": 44930,
+          "endMs": 48938,
+          "kind": "narration"
+        },
+        {
+          "text": "Sadece biraz daha…",
+          "startMs": 49758,
+          "endMs": 52782,
+          "kind": "narration"
+        },
+        {
+          "text": "insan.\" Takılan çocuklar birbirine bakıp sustu.",
+          "startMs": 54082,
+          "endMs": 59794,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf'un içindeki kıvılcım yerini sıcak bir gurura bıraktı.",
+          "startMs": 60614,
+          "endMs": 65390,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Selim",
-          "startMs": 41052,
-          "endMs": 41493,
+          "startMs": 40918,
+          "endMs": 41359,
           "speaker": "narrator"
         },
         {
           "text": "hemen",
-          "startMs": 41494,
-          "endMs": 41920,
+          "startMs": 41360,
+          "endMs": 41786,
           "speaker": "narrator"
         },
         {
           "text": "yanında",
-          "startMs": 41920,
-          "endMs": 42391,
+          "startMs": 41786,
+          "endMs": 42257,
           "speaker": "narrator"
         },
         {
           "text": "bitiverdi",
-          "startMs": 42391,
-          "endMs": 43199,
+          "startMs": 42257,
+          "endMs": 43065,
           "speaker": "narrator"
         },
         {
           "text": "Hem",
-          "startMs": 45172,
-          "endMs": 45452,
+          "startMs": 45038,
+          "endMs": 45318,
           "speaker": "narrator"
         },
         {
           "text": "hâlâ",
-          "startMs": 45511,
-          "endMs": 45996,
+          "startMs": 45377,
+          "endMs": 45862,
           "speaker": "narrator"
         },
         {
           "text": "sınıfın",
-          "startMs": 46084,
-          "endMs": 46599,
+          "startMs": 45950,
+          "endMs": 46465,
           "speaker": "narrator"
         },
         {
           "text": "en",
-          "startMs": 46672,
-          "endMs": 46863,
+          "startMs": 46538,
+          "endMs": 46729,
           "speaker": "narrator"
         },
         {
           "text": "hızlısı",
-          "startMs": 46878,
-          "endMs": 47511,
+          "startMs": 46744,
+          "endMs": 47377,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 47658,
-          "endMs": 47849,
+          "startMs": 47524,
+          "endMs": 47715,
           "speaker": "narrator"
         },
         {
           "text": "Sadece",
-          "startMs": 50004,
-          "endMs": 50676,
+          "startMs": 49870,
+          "endMs": 50542,
           "speaker": "narrator"
         },
         {
           "text": "biraz",
-          "startMs": 50676,
-          "endMs": 51176,
+          "startMs": 50542,
+          "endMs": 51042,
           "speaker": "narrator"
         },
         {
           "text": "daha",
-          "startMs": 51176,
-          "endMs": 51551,
+          "startMs": 51042,
+          "endMs": 51417,
           "speaker": "narrator"
         },
         {
           "text": "insan",
-          "startMs": 54324,
-          "endMs": 54986,
+          "startMs": 54190,
+          "endMs": 54852,
           "speaker": "narrator"
         },
         {
           "text": "Takılan",
-          "startMs": 56201,
-          "endMs": 56715,
+          "startMs": 56067,
+          "endMs": 56581,
           "speaker": "narrator"
         },
         {
           "text": "çocuklar",
-          "startMs": 56716,
-          "endMs": 57318,
+          "startMs": 56582,
+          "endMs": 57184,
           "speaker": "narrator"
         },
         {
           "text": "birbirine",
-          "startMs": 57318,
-          "endMs": 57833,
+          "startMs": 57184,
+          "endMs": 57699,
           "speaker": "narrator"
         },
         {
           "text": "bakıp",
-          "startMs": 57833,
-          "endMs": 58157,
+          "startMs": 57699,
+          "endMs": 58023,
           "speaker": "narrator"
         },
         {
           "text": "sustu",
-          "startMs": 58171,
-          "endMs": 58716,
+          "startMs": 58037,
+          "endMs": 58582,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf'un",
-          "startMs": 60856,
-          "endMs": 61356,
+          "startMs": 60722,
+          "endMs": 61222,
           "speaker": "narrator"
         },
         {
           "text": "içindeki",
-          "startMs": 61356,
-          "endMs": 61871,
+          "startMs": 61222,
+          "endMs": 61737,
           "speaker": "narrator"
         },
         {
           "text": "kıvılcım",
-          "startMs": 61886,
-          "endMs": 62430,
+          "startMs": 61752,
+          "endMs": 62296,
           "speaker": "narrator"
         },
         {
           "text": "yerini",
-          "startMs": 62430,
-          "endMs": 62797,
+          "startMs": 62296,
+          "endMs": 62663,
           "speaker": "narrator"
         },
         {
           "text": "sıcak",
-          "startMs": 62798,
-          "endMs": 63195,
+          "startMs": 62664,
+          "endMs": 63061,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 63195,
-          "endMs": 63327,
+          "startMs": 63061,
+          "endMs": 63193,
           "speaker": "narrator"
         },
         {
           "text": "gurura",
-          "startMs": 63327,
-          "endMs": 63695,
+          "startMs": 63193,
+          "endMs": 63561,
           "speaker": "narrator"
         },
         {
           "text": "bıraktı",
-          "startMs": 63695,
-          "endMs": 64253,
+          "startMs": 63561,
+          "endMs": 64119,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     }

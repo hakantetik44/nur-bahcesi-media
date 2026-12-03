@@ -1,9 +1,11 @@
 {
   "pageNumber": 9,
-  "durationMs": 14784,
+  "durationMs": 14808,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Ada ikinci kaseyi doldururken kepçeyi iki eliyle tuttu. Yelda de kasesini yaklaşınca masada yer açıldı.",
       "startMs": 0,
       "endMs": 11140,
+      "sentences": [
+        {
+          "text": "Ada ikinci kaseyi doldururken kepçeyi iki eliyle tuttu.",
+          "startMs": 0,
+          "endMs": 5496,
+          "kind": "narration"
+        },
+        {
+          "text": "Yelda de kasesini yaklaşınca masada yer açıldı.",
+          "startMs": 6316,
+          "endMs": 11140,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ada",
@@ -103,6 +119,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -110,33 +133,49 @@
       "speaker": "ada",
       "text": "Bu kez birlikte yapıyoruz.",
       "startMs": 11690,
-      "endMs": 14712,
+      "endMs": 14758,
+      "sentences": [
+        {
+          "text": "Bu kez birlikte yapıyoruz.",
+          "startMs": 11690,
+          "endMs": 14758,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
-          "startMs": 11795,
-          "endMs": 11952,
+          "startMs": 11796,
+          "endMs": 11956,
           "speaker": "ada"
         },
         {
           "text": "kez",
-          "startMs": 11966,
-          "endMs": 12293,
+          "startMs": 11970,
+          "endMs": 12303,
           "speaker": "ada"
         },
         {
           "text": "birlikte",
-          "startMs": 12293,
-          "endMs": 12820,
+          "startMs": 12303,
+          "endMs": 12838,
           "speaker": "ada"
         },
         {
           "text": "yapıyoruz",
-          "startMs": 12820,
-          "endMs": 13490,
+          "startMs": 12838,
+          "endMs": 13517,
           "speaker": "ada"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

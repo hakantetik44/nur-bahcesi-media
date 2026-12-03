@@ -1,9 +1,11 @@
 {
   "pageNumber": 31,
-  "durationMs": 58896,
+  "durationMs": 58752,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "O gece Yusuf uyumadan önce defterini yastığının altına koydu. Dışarısı karanlıktı ama bahçenin yolu artık onun içindeydi.",
       "startMs": 0,
       "endMs": 12700,
+      "sentences": [
+        {
+          "text": "O gece Yusuf uyumadan önce defterini yastığının altına koydu.",
+          "startMs": 0,
+          "endMs": 6408,
+          "kind": "narration"
+        },
+        {
+          "text": "Dışarısı karanlıktı ama bahçenin yolu artık onun içindeydi.",
+          "startMs": 7228,
+          "endMs": 12700,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "O",
@@ -115,6 +131,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -123,6 +146,50 @@
       "text": "Gözlerini kapayınca hepsini sırayla gördü: sabah gül uyanacak, kuşlukta çeşme akacak, öğle gölgesi serinletecek, ikindi taşı bekleyecek, akşam kapısı günü mühürleyecek, yatsıda yıldızlar yanacaktı.",
       "startMs": 12940,
       "endMs": 38504,
+      "sentences": [
+        {
+          "text": "Gözlerini kapayınca hepsini sırayla gördü:",
+          "startMs": 12940,
+          "endMs": 17188,
+          "kind": "narration"
+        },
+        {
+          "text": "sabah gül uyanacak,",
+          "startMs": 17708,
+          "endMs": 20516,
+          "kind": "narration"
+        },
+        {
+          "text": "kuşlukta çeşme akacak,",
+          "startMs": 20936,
+          "endMs": 23840,
+          "kind": "narration"
+        },
+        {
+          "text": "öğle gölgesi serinletecek,",
+          "startMs": 24260,
+          "endMs": 27476,
+          "kind": "narration"
+        },
+        {
+          "text": "ikindi taşı bekleyecek,",
+          "startMs": 27896,
+          "endMs": 30776,
+          "kind": "narration"
+        },
+        {
+          "text": "akşam kapısı günü mühürleyecek,",
+          "startMs": 31196,
+          "endMs": 34628,
+          "kind": "narration"
+        },
+        {
+          "text": "yatsıda yıldızlar yanacaktı.",
+          "startMs": 35048,
+          "endMs": 38504,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Gözlerini",
@@ -269,6 +336,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -276,157 +350,206 @@
       "speaker": "yusuf",
       "text": "Allah'ım, beni dosdoğru kıl. Vakitlerimi bereketli eyle.",
       "startMs": 39054,
-      "endMs": 48556,
+      "endMs": 48419,
+      "sentences": [
+        {
+          "text": "Allah'ım,",
+          "startMs": 39054,
+          "endMs": 41100,
+          "kind": "dialogue"
+        },
+        {
+          "text": "beni dosdoğru kıl.",
+          "startMs": 41580,
+          "endMs": 44348,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Vakitlerimi bereketli eyle.",
+          "startMs": 45168,
+          "endMs": 48419,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Allah'ım",
-          "startMs": 39156,
-          "endMs": 39937,
+          "startMs": 39154,
+          "endMs": 39918,
           "speaker": "yusuf"
         },
         {
           "text": "beni",
-          "startMs": 41730,
-          "endMs": 42253,
+          "startMs": 41682,
+          "endMs": 42196,
           "speaker": "yusuf"
         },
         {
           "text": "dosdoğru",
-          "startMs": 42253,
-          "endMs": 42861,
+          "startMs": 42196,
+          "endMs": 42795,
           "speaker": "yusuf"
         },
         {
           "text": "kıl",
-          "startMs": 42861,
-          "endMs": 43171,
+          "startMs": 42795,
+          "endMs": 43100,
           "speaker": "yusuf"
         },
         {
           "text": "Vakitlerimi",
-          "startMs": 45364,
-          "endMs": 46246,
+          "startMs": 45271,
+          "endMs": 46141,
           "speaker": "yusuf"
         },
         {
           "text": "bereketli",
-          "startMs": 46246,
-          "endMs": 46858,
+          "startMs": 46141,
+          "endMs": 46744,
           "speaker": "yusuf"
         },
         {
           "text": "eyle",
-          "startMs": 46858,
-          "endMs": 47214,
+          "startMs": 46744,
+          "endMs": 47095,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Uyku onu usulca alıp götürdü. O gece rüyasında beş durak el ele tutuşup onu yarına taşıdı.",
-      "startMs": 49106,
-      "endMs": 58830,
+      "startMs": 48969,
+      "endMs": 58693,
+      "sentences": [
+        {
+          "text": "Uyku onu usulca alıp götürdü.",
+          "startMs": 48969,
+          "endMs": 52449,
+          "kind": "narration"
+        },
+        {
+          "text": "O gece rüyasında beş durak el ele tutuşup onu yarına taşıdı.",
+          "startMs": 53269,
+          "endMs": 58693,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Uyku",
-          "startMs": 49214,
-          "endMs": 49597,
+          "startMs": 49077,
+          "endMs": 49460,
           "speaker": "narrator"
         },
         {
           "text": "onu",
-          "startMs": 49611,
-          "endMs": 49920,
+          "startMs": 49474,
+          "endMs": 49783,
           "speaker": "narrator"
         },
         {
           "text": "usulca",
-          "startMs": 49920,
-          "endMs": 50494,
+          "startMs": 49783,
+          "endMs": 50357,
           "speaker": "narrator"
         },
         {
           "text": "alıp",
-          "startMs": 50494,
-          "endMs": 50803,
+          "startMs": 50357,
+          "endMs": 50666,
           "speaker": "narrator"
         },
         {
           "text": "götürdü",
-          "startMs": 50817,
-          "endMs": 51420,
+          "startMs": 50680,
+          "endMs": 51283,
           "speaker": "narrator"
         },
         {
           "text": "O",
-          "startMs": 53514,
-          "endMs": 53588,
+          "startMs": 53377,
+          "endMs": 53451,
           "speaker": "narrator"
         },
         {
           "text": "gece",
-          "startMs": 53647,
-          "endMs": 53985,
+          "startMs": 53510,
+          "endMs": 53848,
           "speaker": "narrator"
         },
         {
           "text": "rüyasında",
-          "startMs": 53985,
-          "endMs": 54750,
+          "startMs": 53848,
+          "endMs": 54613,
           "speaker": "narrator"
         },
         {
           "text": "beş",
-          "startMs": 54750,
-          "endMs": 55044,
+          "startMs": 54613,
+          "endMs": 54907,
           "speaker": "narrator"
         },
         {
           "text": "durak",
-          "startMs": 55044,
-          "endMs": 55382,
+          "startMs": 54907,
+          "endMs": 55245,
           "speaker": "narrator"
         },
         {
           "text": "el",
-          "startMs": 55411,
-          "endMs": 55647,
+          "startMs": 55274,
+          "endMs": 55510,
           "speaker": "narrator"
         },
         {
           "text": "ele",
-          "startMs": 55647,
-          "endMs": 55853,
+          "startMs": 55510,
+          "endMs": 55716,
           "speaker": "narrator"
         },
         {
           "text": "tutuşup",
-          "startMs": 55853,
-          "endMs": 56323,
+          "startMs": 55716,
+          "endMs": 56186,
           "speaker": "narrator"
         },
         {
           "text": "onu",
-          "startMs": 56367,
-          "endMs": 56617,
+          "startMs": 56230,
+          "endMs": 56480,
           "speaker": "narrator"
         },
         {
           "text": "yarına",
-          "startMs": 56617,
-          "endMs": 56970,
+          "startMs": 56480,
+          "endMs": 56833,
           "speaker": "narrator"
         },
         {
           "text": "taşıdı",
-          "startMs": 56970,
-          "endMs": 57544,
+          "startMs": 56833,
+          "endMs": 57407,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

@@ -1,9 +1,11 @@
 {
   "pageNumber": 20,
-  "durationMs": 58896,
+  "durationMs": 58848,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Selin duvarın taşına ayağını koymuş, tırmanacak gibi eğilmiş, eteği taşı sıyırmış. Eren ‘çıkma’ demek üzereymiş, Selin ayağını kendiliğinden indirmiş, taşın tozu ayakkabısında kalmış.",
       "startMs": 0,
       "endMs": 24820,
+      "sentences": [
+        {
+          "text": "Selin duvarın taşına ayağını koymuş,",
+          "startMs": 0,
+          "endMs": 4080,
+          "kind": "narration"
+        },
+        {
+          "text": "tırmanacak gibi eğilmiş,",
+          "startMs": 4500,
+          "endMs": 7812,
+          "kind": "narration"
+        },
+        {
+          "text": "eteği taşı sıyırmış.",
+          "startMs": 8232,
+          "endMs": 11328,
+          "kind": "narration"
+        },
+        {
+          "text": "Eren ‘çıkma’ demek üzereymiş,",
+          "startMs": 12148,
+          "endMs": 16156,
+          "kind": "narration"
+        },
+        {
+          "text": "Selin ayağını kendiliğinden indirmiş,",
+          "startMs": 16576,
+          "endMs": 20536,
+          "kind": "narration"
+        },
+        {
+          "text": "taşın tozu ayakkabısında kalmış.",
+          "startMs": 20956,
+          "endMs": 24820,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Selin",
@@ -151,6 +191,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -159,6 +206,14 @@
       "text": "Kapıdan isterim.",
       "startMs": 25370,
       "endMs": 27808,
+      "sentences": [
+        {
+          "text": "Kapıdan isterim.",
+          "startMs": 25370,
+          "endMs": 27808,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kapıdan",
@@ -173,6 +228,14 @@
           "speaker": "selin"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -180,187 +243,254 @@
       "speaker": "eren",
       "text": "Ben de geleyim.",
       "startMs": 28358,
-      "endMs": 30860,
+      "endMs": 30812,
+      "sentences": [
+        {
+          "text": "Ben de geleyim.",
+          "startMs": 28358,
+          "endMs": 30812,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 28461,
-          "endMs": 28799,
+          "startMs": 28459,
+          "endMs": 28790,
           "speaker": "eren"
         },
         {
           "text": "de",
-          "startMs": 28954,
-          "endMs": 29038,
+          "startMs": 28942,
+          "endMs": 29025,
           "speaker": "eren"
         },
         {
           "text": "geleyim",
-          "startMs": 29067,
-          "endMs": 29587,
+          "startMs": 29053,
+          "endMs": 29563,
           "speaker": "eren"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-3%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 14.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Selin yan evin yoluna dönmüş, bu kez kâse yokmuş. Elleri boşmuş, avuçları tozluymuş. Eren arkasından gelmiş, ikisi kapının önüne kadar yürümüş. Tokmak güneşte mat duruyormuş.",
-      "startMs": 31410,
-      "endMs": 58842,
+      "startMs": 31362,
+      "endMs": 58794,
+      "sentences": [
+        {
+          "text": "Selin yan evin yoluna dönmüş,",
+          "startMs": 31362,
+          "endMs": 34938,
+          "kind": "narration"
+        },
+        {
+          "text": "bu kez kâse yokmuş.",
+          "startMs": 35358,
+          "endMs": 38598,
+          "kind": "narration"
+        },
+        {
+          "text": "Elleri boşmuş,",
+          "startMs": 39418,
+          "endMs": 42250,
+          "kind": "narration"
+        },
+        {
+          "text": "avuçları tozluymuş.",
+          "startMs": 42670,
+          "endMs": 45790,
+          "kind": "narration"
+        },
+        {
+          "text": "Eren arkasından gelmiş,",
+          "startMs": 46610,
+          "endMs": 50090,
+          "kind": "narration"
+        },
+        {
+          "text": "ikisi kapının önüne kadar yürümüş.",
+          "startMs": 50510,
+          "endMs": 54326,
+          "kind": "narration"
+        },
+        {
+          "text": "Tokmak güneşte mat duruyormuş.",
+          "startMs": 55146,
+          "endMs": 58794,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Selin",
-          "startMs": 31518,
-          "endMs": 32048,
+          "startMs": 31470,
+          "endMs": 32000,
           "speaker": "narrator"
         },
         {
           "text": "yan",
-          "startMs": 32048,
-          "endMs": 32342,
+          "startMs": 32000,
+          "endMs": 32294,
           "speaker": "narrator"
         },
         {
           "text": "evin",
-          "startMs": 32357,
-          "endMs": 32621,
+          "startMs": 32309,
+          "endMs": 32573,
           "speaker": "narrator"
         },
         {
           "text": "yoluna",
-          "startMs": 32621,
-          "endMs": 33018,
+          "startMs": 32573,
+          "endMs": 32970,
           "speaker": "narrator"
         },
         {
           "text": "dönmüş",
-          "startMs": 33018,
-          "endMs": 33577,
+          "startMs": 32970,
+          "endMs": 33529,
           "speaker": "narrator"
         },
         {
           "text": "bu",
-          "startMs": 35514,
-          "endMs": 35720,
+          "startMs": 35466,
+          "endMs": 35672,
           "speaker": "narrator"
         },
         {
           "text": "kez",
-          "startMs": 35926,
-          "endMs": 36250,
+          "startMs": 35878,
+          "endMs": 36202,
           "speaker": "narrator"
         },
         {
           "text": "kâse",
-          "startMs": 36264,
-          "endMs": 36720,
+          "startMs": 36216,
+          "endMs": 36672,
           "speaker": "narrator"
         },
         {
           "text": "yokmuş",
-          "startMs": 36720,
-          "endMs": 37308,
+          "startMs": 36672,
+          "endMs": 37260,
           "speaker": "narrator"
         },
         {
           "text": "Elleri",
-          "startMs": 39574,
-          "endMs": 40310,
+          "startMs": 39526,
+          "endMs": 40262,
           "speaker": "narrator"
         },
         {
           "text": "boşmuş",
-          "startMs": 40310,
-          "endMs": 40913,
+          "startMs": 40262,
+          "endMs": 40865,
           "speaker": "narrator"
         },
         {
           "text": "avuçları",
-          "startMs": 42826,
-          "endMs": 43665,
+          "startMs": 42778,
+          "endMs": 43617,
           "speaker": "narrator"
         },
         {
           "text": "tozluymuş",
-          "startMs": 43665,
-          "endMs": 44444,
+          "startMs": 43617,
+          "endMs": 44396,
           "speaker": "narrator"
         },
         {
           "text": "Eren",
-          "startMs": 46766,
-          "endMs": 47384,
+          "startMs": 46718,
+          "endMs": 47336,
           "speaker": "narrator"
         },
         {
           "text": "arkasından",
-          "startMs": 47384,
-          "endMs": 48163,
+          "startMs": 47336,
+          "endMs": 48115,
           "speaker": "narrator"
         },
         {
           "text": "gelmiş",
-          "startMs": 48178,
-          "endMs": 48766,
+          "startMs": 48130,
+          "endMs": 48718,
           "speaker": "narrator"
         },
         {
           "text": "ikisi",
-          "startMs": 50666,
-          "endMs": 51196,
+          "startMs": 50618,
+          "endMs": 51148,
           "speaker": "narrator"
         },
         {
           "text": "kapının",
-          "startMs": 51196,
-          "endMs": 51725,
+          "startMs": 51148,
+          "endMs": 51677,
           "speaker": "narrator"
         },
         {
           "text": "önüne",
-          "startMs": 51725,
-          "endMs": 52063,
+          "startMs": 51677,
+          "endMs": 52015,
           "speaker": "narrator"
         },
         {
           "text": "kadar",
-          "startMs": 52063,
-          "endMs": 52475,
+          "startMs": 52015,
+          "endMs": 52427,
           "speaker": "narrator"
         },
         {
           "text": "yürümüş",
-          "startMs": 52475,
-          "endMs": 53034,
+          "startMs": 52427,
+          "endMs": 52986,
           "speaker": "narrator"
         },
         {
           "text": "Tokmak",
-          "startMs": 55302,
-          "endMs": 55891,
+          "startMs": 55254,
+          "endMs": 55843,
           "speaker": "narrator"
         },
         {
           "text": "güneşte",
-          "startMs": 55891,
-          "endMs": 56435,
+          "startMs": 55843,
+          "endMs": 56387,
           "speaker": "narrator"
         },
         {
           "text": "mat",
-          "startMs": 56435,
-          "endMs": 56729,
+          "startMs": 56387,
+          "endMs": 56681,
           "speaker": "narrator"
         },
         {
           "text": "duruyormuş",
-          "startMs": 56744,
-          "endMs": 57479,
+          "startMs": 56696,
+          "endMs": 57431,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

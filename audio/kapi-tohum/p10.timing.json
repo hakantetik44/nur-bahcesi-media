@@ -1,9 +1,11 @@
 {
   "pageNumber": 10,
-  "durationMs": 60840,
+  "durationMs": 60744,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Güneş batarken dedesi taşın yanına çömeldi. Yusuf'a Kur'an'dan bir âyeti hatırlattı: Allah ölmüş toprağı nasıl diriltir; rahmetinin izlerine bakın, demiş.",
       "startMs": 0,
       "endMs": 20264,
+      "sentences": [
+        {
+          "text": "Güneş batarken dedesi taşın yanına çömeldi.",
+          "startMs": 0,
+          "endMs": 4416,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf'a Kur'an'dan bir âyeti hatırlattı:",
+          "startMs": 5316,
+          "endMs": 9252,
+          "kind": "narration"
+        },
+        {
+          "text": "Allah ölmüş toprağı nasıl diriltir;",
+          "startMs": 9852,
+          "endMs": 13980,
+          "kind": "narration"
+        },
+        {
+          "text": "rahmetinin izlerine bakın,",
+          "startMs": 14620,
+          "endMs": 17812,
+          "kind": "narration"
+        },
+        {
+          "text": "demiş.",
+          "startMs": 18312,
+          "endMs": 20184,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Güneş",
@@ -133,6 +167,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "explain",
       "kind": null
     },
@@ -141,6 +182,26 @@
       "text": "Kış uykusundan uyanan bahar, büyük bir müjdenin küçük bir örneğiydi. Allah uyuyanı uyandırırdı.",
       "startMs": 20504,
       "endMs": 32316,
+      "sentences": [
+        {
+          "text": "Kış uykusundan uyanan bahar,",
+          "startMs": 20504,
+          "endMs": 23840,
+          "kind": "narration"
+        },
+        {
+          "text": "büyük bir müjdenin küçük bir örneğiydi.",
+          "startMs": 24260,
+          "endMs": 28052,
+          "kind": "narration"
+        },
+        {
+          "text": "Allah uyuyanı uyandırırdı.",
+          "startMs": 28872,
+          "endMs": 32256,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kış",
@@ -221,6 +282,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -229,6 +297,26 @@
       "text": "Yeri ölümünden sonra dirilten Allah, merhametlidir. Bu bahçe o haberin bir sayfasıdır.",
       "startMs": 32866,
       "endMs": 45806,
+      "sentences": [
+        {
+          "text": "Yeri ölümünden sonra dirilten Allah,",
+          "startMs": 32866,
+          "endMs": 37354,
+          "kind": "dialogue"
+        },
+        {
+          "text": "merhametlidir.",
+          "startMs": 37834,
+          "endMs": 40618,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bu bahçe o haberin bir sayfasıdır.",
+          "startMs": 41438,
+          "endMs": 45806,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yeri",
@@ -303,6 +391,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -310,129 +405,192 @@
       "speaker": "yusuf",
       "text": "Yani tohumum da bir haber mi?",
       "startMs": 46356,
-      "endMs": 49916,
+      "endMs": 49872,
+      "sentences": [
+        {
+          "text": "Yani tohumum da bir haber mi?",
+          "startMs": 46356,
+          "endMs": 49792,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yani",
-          "startMs": 46460,
-          "endMs": 47100,
+          "startMs": 46459,
+          "endMs": 47091,
           "speaker": "yusuf"
         },
         {
           "text": "tohumum",
-          "startMs": 47100,
-          "endMs": 47598,
+          "startMs": 47091,
+          "endMs": 47582,
           "speaker": "yusuf"
         },
         {
           "text": "da",
-          "startMs": 47598,
-          "endMs": 47740,
+          "startMs": 47582,
+          "endMs": 47723,
           "speaker": "yusuf"
         },
         {
           "text": "bir",
-          "startMs": 47755,
-          "endMs": 47939,
+          "startMs": 47737,
+          "endMs": 47919,
           "speaker": "yusuf"
         },
         {
           "text": "haber",
-          "startMs": 47939,
-          "endMs": 48366,
+          "startMs": 47919,
+          "endMs": 48340,
           "speaker": "yusuf"
         },
         {
           "text": "mi",
-          "startMs": 48366,
-          "endMs": 48550,
+          "startMs": 48340,
+          "endMs": 48523,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "elif",
       "text": "Okumasını öğrenirsek.",
-      "startMs": 50466,
-      "endMs": 53244,
+      "startMs": 50422,
+      "endMs": 53200,
+      "sentences": [
+        {
+          "text": "Okumasını öğrenirsek.",
+          "startMs": 50422,
+          "endMs": 53200,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Okumasını",
-          "startMs": 50570,
-          "endMs": 51209,
+          "startMs": 50526,
+          "endMs": 51165,
           "speaker": "elif"
         },
         {
           "text": "öğrenirsek",
-          "startMs": 51209,
-          "endMs": 52017,
+          "startMs": 51165,
+          "endMs": 51973,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Yusuf defterine kocaman harflerle yazdı:",
-      "startMs": 53794,
-      "endMs": 57898,
+      "startMs": 53750,
+      "endMs": 57854,
+      "sentences": [
+        {
+          "text": "Yusuf defterine kocaman harflerle yazdı:",
+          "startMs": 53750,
+          "endMs": 57854,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
-          "startMs": 53902,
-          "endMs": 54270,
+          "startMs": 53858,
+          "endMs": 54226,
           "speaker": "narrator"
         },
         {
           "text": "defterine",
-          "startMs": 54270,
-          "endMs": 54888,
+          "startMs": 54226,
+          "endMs": 54844,
           "speaker": "narrator"
         },
         {
           "text": "kocaman",
-          "startMs": 54902,
-          "endMs": 55432,
+          "startMs": 54858,
+          "endMs": 55388,
           "speaker": "narrator"
         },
         {
           "text": "harflerle",
-          "startMs": 55432,
-          "endMs": 56079,
+          "startMs": 55388,
+          "endMs": 56035,
           "speaker": "narrator"
         },
         {
           "text": "yazdı",
-          "startMs": 56079,
-          "endMs": 56638,
+          "startMs": 56035,
+          "endMs": 56594,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "yusuf",
       "text": "Bahar = ümit.",
-      "startMs": 58448,
-      "endMs": 60776,
+      "startMs": 58404,
+      "endMs": 60684,
+      "sentences": [
+        {
+          "text": "Bahar = ümit.",
+          "startMs": 58404,
+          "endMs": 60684,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bahar",
-          "startMs": 58551,
-          "endMs": 59180,
+          "startMs": 58505,
+          "endMs": 59121,
           "speaker": "yusuf"
         },
         {
           "text": "ümit",
-          "startMs": 59180,
-          "endMs": 59502,
+          "startMs": 59121,
+          "endMs": 59436,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

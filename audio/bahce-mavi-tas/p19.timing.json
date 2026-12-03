@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Nisan eve dönerken taşı sıkmadan tuttu. Dereyi, kavanozu ve çilek kokusunu aynı taşta hatırladı.",
       "startMs": 0,
       "endMs": 12976,
+      "sentences": [
+        {
+          "text": "Nisan eve dönerken taşı sıkmadan tuttu.",
+          "startMs": 0,
+          "endMs": 4752,
+          "kind": "narration"
+        },
+        {
+          "text": "Dereyi,",
+          "startMs": 5572,
+          "endMs": 7684,
+          "kind": "narration"
+        },
+        {
+          "text": "kavanozu ve çilek kokusunu aynı taşta hatırladı.",
+          "startMs": 8104,
+          "endMs": 12976,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nisan",
@@ -97,6 +119,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -105,6 +134,14 @@
       "text": "Yarın dereye de götürürüm.",
       "startMs": 13526,
       "endMs": 16501,
+      "sentences": [
+        {
+          "text": "Yarın dereye de götürürüm.",
+          "startMs": 13526,
+          "endMs": 16501,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yarın",
@@ -131,6 +168,14 @@
           "speaker": "nisan"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-7%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

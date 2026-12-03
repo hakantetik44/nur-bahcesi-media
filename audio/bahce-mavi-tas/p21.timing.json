@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Nisan taşın yanına bir çiçek yaprağı bıraktı. Yaprak ile taş birbirine değmeden durdu.",
       "startMs": 0,
       "endMs": 10252,
+      "sentences": [
+        {
+          "text": "Nisan taşın yanına bir çiçek yaprağı bıraktı.",
+          "startMs": 0,
+          "endMs": 4920,
+          "kind": "narration"
+        },
+        {
+          "text": "Yaprak ile taş birbirine değmeden durdu.",
+          "startMs": 5740,
+          "endMs": 10252,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nisan",
@@ -91,6 +107,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -99,6 +122,14 @@
       "text": "İkisi de burada beklesin.",
       "startMs": 10802,
       "endMs": 13626,
+      "sentences": [
+        {
+          "text": "İkisi de burada beklesin.",
+          "startMs": 10802,
+          "endMs": 13626,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İkisi",
@@ -125,6 +156,14 @@
           "speaker": "nisan"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-7%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

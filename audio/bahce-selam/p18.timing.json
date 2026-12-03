@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Bahçe kapısına bir rüzgâr çarpmış, kanat tahtaya sert vurmuş. Alya irkilmiş, kapıya koşmuş. Ev kapısı da rüzgârda kapanacakmış, Aras geri dönüp tokmağı yakalamış.",
       "startMs": 0,
       "endMs": 24284,
+      "sentences": [
+        {
+          "text": "Bahçe kapısına bir rüzgâr çarpmış,",
+          "startMs": 0,
+          "endMs": 4200,
+          "kind": "narration"
+        },
+        {
+          "text": "kanat tahtaya sert vurmuş.",
+          "startMs": 4620,
+          "endMs": 8052,
+          "kind": "narration"
+        },
+        {
+          "text": "Alya irkilmiş,",
+          "startMs": 8872,
+          "endMs": 11632,
+          "kind": "narration"
+        },
+        {
+          "text": "kapıya koşmuş.",
+          "startMs": 12052,
+          "endMs": 14668,
+          "kind": "narration"
+        },
+        {
+          "text": "Ev kapısı da rüzgârda kapanacakmış,",
+          "startMs": 15488,
+          "endMs": 19856,
+          "kind": "narration"
+        },
+        {
+          "text": "Aras geri dönüp tokmağı yakalamış.",
+          "startMs": 20276,
+          "endMs": 24284,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bahçe",
@@ -151,6 +191,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -158,209 +205,280 @@
       "speaker": "aras",
       "text": "Bahçe kapısı!",
       "startMs": 24834,
-      "endMs": 27486,
+      "endMs": 27481,
+      "sentences": [
+        {
+          "text": "Bahçe kapısı!",
+          "startMs": 24834,
+          "endMs": 27481,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bahçe",
           "startMs": 24938,
-          "endMs": 25631,
+          "endMs": 25629,
           "speaker": "aras"
         },
         {
           "text": "kapısı",
-          "startMs": 25631,
-          "endMs": 26238,
+          "startMs": 25629,
+          "endMs": 26235,
           "speaker": "aras"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 12.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "alya",
       "text": "Ben tutayım!",
-      "startMs": 28036,
-      "endMs": 30160,
+      "startMs": 28031,
+      "endMs": 30155,
+      "sentences": [
+        {
+          "text": "Ben tutayım!",
+          "startMs": 28031,
+          "endMs": 30155,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 28140,
-          "endMs": 28437,
+          "startMs": 28135,
+          "endMs": 28432,
           "speaker": "alya"
         },
         {
           "text": "tutayım",
-          "startMs": 28437,
-          "endMs": 28933,
+          "startMs": 28432,
+          "endMs": 28928,
           "speaker": "alya"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Alya bahçe yoluna fırlamış. Avucundaki incir yapışkanı henüz gitmemiş, taşların üstünde neredeyse bir kez daha kayacakmış, bu kez dengesini tutmuş. Bahçe kapısı bir kez daha salınmış.",
-      "startMs": 30710,
-      "endMs": 54238,
+      "startMs": 30705,
+      "endMs": 54233,
+      "sentences": [
+        {
+          "text": "Alya bahçe yoluna fırlamış.",
+          "startMs": 30705,
+          "endMs": 34257,
+          "kind": "narration"
+        },
+        {
+          "text": "Avucundaki incir yapışkanı henüz gitmemiş,",
+          "startMs": 35077,
+          "endMs": 39685,
+          "kind": "narration"
+        },
+        {
+          "text": "taşların üstünde neredeyse bir kez daha kayacakmış,",
+          "startMs": 40105,
+          "endMs": 45409,
+          "kind": "narration"
+        },
+        {
+          "text": "bu kez dengesini tutmuş.",
+          "startMs": 45829,
+          "endMs": 49285,
+          "kind": "narration"
+        },
+        {
+          "text": "Bahçe kapısı bir kez daha salınmış.",
+          "startMs": 50105,
+          "endMs": 54233,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya",
-          "startMs": 30818,
-          "endMs": 31289,
+          "startMs": 30813,
+          "endMs": 31284,
           "speaker": "narrator"
         },
         {
           "text": "bahçe",
-          "startMs": 31407,
-          "endMs": 31848,
+          "startMs": 31402,
+          "endMs": 31843,
           "speaker": "narrator"
         },
         {
           "text": "yoluna",
-          "startMs": 31848,
-          "endMs": 32201,
+          "startMs": 31843,
+          "endMs": 32196,
           "speaker": "narrator"
         },
         {
           "text": "fırlamış",
-          "startMs": 32201,
-          "endMs": 32892,
+          "startMs": 32196,
+          "endMs": 32887,
           "speaker": "narrator"
         },
         {
           "text": "Avucundaki",
-          "startMs": 35190,
-          "endMs": 36131,
+          "startMs": 35185,
+          "endMs": 36126,
           "speaker": "narrator"
         },
         {
           "text": "incir",
-          "startMs": 36132,
-          "endMs": 36529,
+          "startMs": 36127,
+          "endMs": 36524,
           "speaker": "narrator"
         },
         {
           "text": "yapışkanı",
-          "startMs": 36529,
-          "endMs": 37176,
+          "startMs": 36524,
+          "endMs": 37171,
           "speaker": "narrator"
         },
         {
           "text": "henüz",
-          "startMs": 37176,
-          "endMs": 37602,
+          "startMs": 37171,
+          "endMs": 37597,
           "speaker": "narrator"
         },
         {
           "text": "gitmemiş",
-          "startMs": 37602,
-          "endMs": 38279,
+          "startMs": 37597,
+          "endMs": 38274,
           "speaker": "narrator"
         },
         {
           "text": "taşların",
-          "startMs": 40218,
-          "endMs": 41042,
+          "startMs": 40213,
+          "endMs": 41037,
           "speaker": "narrator"
         },
         {
           "text": "üstünde",
-          "startMs": 41057,
-          "endMs": 41601,
+          "startMs": 41052,
+          "endMs": 41596,
           "speaker": "narrator"
         },
         {
           "text": "neredeyse",
-          "startMs": 41601,
-          "endMs": 42321,
+          "startMs": 41596,
+          "endMs": 42316,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 42321,
-          "endMs": 42527,
+          "startMs": 42316,
+          "endMs": 42522,
           "speaker": "narrator"
         },
         {
           "text": "kez",
-          "startMs": 42527,
-          "endMs": 42807,
+          "startMs": 42522,
+          "endMs": 42802,
           "speaker": "narrator"
         },
         {
           "text": "daha",
-          "startMs": 42807,
-          "endMs": 43057,
+          "startMs": 42802,
+          "endMs": 43052,
           "speaker": "narrator"
         },
         {
           "text": "kayacakmış",
-          "startMs": 43057,
-          "endMs": 43983,
+          "startMs": 43052,
+          "endMs": 43978,
           "speaker": "narrator"
         },
         {
           "text": "bu",
-          "startMs": 45942,
-          "endMs": 46133,
+          "startMs": 45937,
+          "endMs": 46128,
           "speaker": "narrator"
         },
         {
           "text": "kez",
-          "startMs": 46369,
-          "endMs": 46663,
+          "startMs": 46364,
+          "endMs": 46658,
           "speaker": "narrator"
         },
         {
           "text": "dengesini",
-          "startMs": 46678,
-          "endMs": 47325,
+          "startMs": 46673,
+          "endMs": 47320,
           "speaker": "narrator"
         },
         {
           "text": "tutmuş",
-          "startMs": 47325,
-          "endMs": 47913,
+          "startMs": 47320,
+          "endMs": 47908,
           "speaker": "narrator"
         },
         {
           "text": "Bahçe",
-          "startMs": 50218,
-          "endMs": 50880,
+          "startMs": 50213,
+          "endMs": 50875,
           "speaker": "narrator"
         },
         {
           "text": "kapısı",
-          "startMs": 50895,
-          "endMs": 51395,
+          "startMs": 50890,
+          "endMs": 51390,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 51395,
-          "endMs": 51615,
+          "startMs": 51390,
+          "endMs": 51610,
           "speaker": "narrator"
         },
         {
           "text": "kez",
-          "startMs": 51615,
-          "endMs": 51910,
+          "startMs": 51610,
+          "endMs": 51905,
           "speaker": "narrator"
         },
         {
           "text": "daha",
-          "startMs": 51910,
-          "endMs": 52189,
+          "startMs": 51905,
+          "endMs": 52184,
           "speaker": "narrator"
         },
         {
           "text": "salınmış",
-          "startMs": 52189,
-          "endMs": 52895,
+          "startMs": 52184,
+          "endMs": 52890,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

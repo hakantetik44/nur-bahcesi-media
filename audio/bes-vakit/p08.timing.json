@@ -1,9 +1,11 @@
 {
   "pageNumber": 8,
-  "durationMs": 87576,
+  "durationMs": 87480,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Kuşluk Çeşmesi bahçenin en serin köşesindeydi. Taş musluktan ince bir su akıyor, yosunlu teknede şırıl şırıl bir ses çıkarıyordu.",
       "startMs": 0,
       "endMs": 13960,
+      "sentences": [
+        {
+          "text": "Kuşluk Çeşmesi bahçenin en serin köşesindeydi.",
+          "startMs": 0,
+          "endMs": 4584,
+          "kind": "narration"
+        },
+        {
+          "text": "Taş musluktan ince bir su akıyor,",
+          "startMs": 5404,
+          "endMs": 8980,
+          "kind": "narration"
+        },
+        {
+          "text": "yosunlu teknede şırıl şırıl bir ses çıkarıyordu.",
+          "startMs": 9400,
+          "endMs": 13960,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kuşluk",
@@ -127,6 +149,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -135,6 +164,62 @@
       "text": "Güneş epey yükselmişti. Işte kuşluk vakti buydu. Babası kollarını sıvayınca Yusuf da hemen onu taklit etti. Yusuf’un elleri, ağzı, burnu, yüzü… Su o kadar soğuktu ki Yusuf her avuçta \"Hıh!\" diye irkildi, ama son kalan uykusu da suyla birlikte akıp gitti.",
       "startMs": 14200,
       "endMs": 49064,
+      "sentences": [
+        {
+          "text": "Güneş epey yükselmişti.",
+          "startMs": 14200,
+          "endMs": 17320,
+          "kind": "narration"
+        },
+        {
+          "text": "Işte kuşluk vakti buydu.",
+          "startMs": 18140,
+          "endMs": 21164,
+          "kind": "narration"
+        },
+        {
+          "text": "Babası kollarını sıvayınca Yusuf da hemen onu taklit etti.",
+          "startMs": 21984,
+          "endMs": 27096,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf’un elleri,",
+          "startMs": 27916,
+          "endMs": 30460,
+          "kind": "narration"
+        },
+        {
+          "text": "ağzı,",
+          "startMs": 30880,
+          "endMs": 32752,
+          "kind": "narration"
+        },
+        {
+          "text": "burnu,",
+          "startMs": 33172,
+          "endMs": 35044,
+          "kind": "narration"
+        },
+        {
+          "text": "yüzü…",
+          "startMs": 35464,
+          "endMs": 37336,
+          "kind": "narration"
+        },
+        {
+          "text": "Su o kadar soğuktu ki Yusuf her avuçta \"Hıh!\" diye irkildi,",
+          "startMs": 38636,
+          "endMs": 44084,
+          "kind": "narration"
+        },
+        {
+          "text": "ama son kalan uykusu da suyla birlikte akıp gitti.",
+          "startMs": 44504,
+          "endMs": 49064,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Güneş",
@@ -383,6 +468,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -391,6 +483,26 @@
       "text": "Kuşluk vakti farz bir namaz vakti değil, oğlum. Ama gönlü olan burada iki rekât nafile namaz kılar ya da abdestini tazeleyip Allah'ı anar.",
       "startMs": 49614,
       "endMs": 65386,
+      "sentences": [
+        {
+          "text": "Kuşluk vakti farz bir namaz vakti değil,",
+          "startMs": 49614,
+          "endMs": 53982,
+          "kind": "dialogue"
+        },
+        {
+          "text": "oğlum.",
+          "startMs": 54402,
+          "endMs": 56370,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ama gönlü olan burada iki rekât nafile namaz kılar ya da abdestini tazeleyip Allah'ı anar.",
+          "startMs": 57190,
+          "endMs": 65326,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kuşluk",
@@ -531,6 +643,13 @@
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -538,127 +657,182 @@
       "speaker": "yusuf",
       "text": "Abdest alınca kafam daha berrak oluyor, biliyor musun?",
       "startMs": 65936,
-      "endMs": 73046,
+      "endMs": 72953,
+      "sentences": [
+        {
+          "text": "Abdest alınca kafam daha berrak oluyor,",
+          "startMs": 65936,
+          "endMs": 70024,
+          "kind": "dialogue"
+        },
+        {
+          "text": "biliyor musun?",
+          "startMs": 70444,
+          "endMs": 72873,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Abdest",
-          "startMs": 66041,
-          "endMs": 66728,
+          "startMs": 66040,
+          "endMs": 66719,
           "speaker": "yusuf"
         },
         {
           "text": "alınca",
-          "startMs": 66743,
-          "endMs": 67129,
+          "startMs": 66734,
+          "endMs": 67116,
           "speaker": "yusuf"
         },
         {
           "text": "kafam",
-          "startMs": 67129,
-          "endMs": 67601,
+          "startMs": 67116,
+          "endMs": 67583,
           "speaker": "yusuf"
         },
         {
           "text": "daha",
-          "startMs": 67601,
-          "endMs": 67859,
+          "startMs": 67583,
+          "endMs": 67838,
           "speaker": "yusuf"
         },
         {
           "text": "berrak",
-          "startMs": 67859,
-          "endMs": 68288,
+          "startMs": 67838,
+          "endMs": 68262,
           "speaker": "yusuf"
         },
         {
           "text": "oluyor",
-          "startMs": 68288,
-          "endMs": 68689,
+          "startMs": 68262,
+          "endMs": 68658,
           "speaker": "yusuf"
         },
         {
           "text": "biliyor",
-          "startMs": 70593,
-          "endMs": 71253,
+          "startMs": 70545,
+          "endMs": 71193,
           "speaker": "yusuf"
         },
         {
           "text": "musun",
-          "startMs": 71254,
-          "endMs": 71745,
+          "startMs": 71194,
+          "endMs": 71675,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "baba",
       "text": "Temizlik, berraklığın kardeşidir. Bu suya da şükredelim. Yağmuru gönderen O.",
-      "startMs": 73596,
-      "endMs": 87512,
+      "startMs": 73503,
+      "endMs": 87419,
+      "sentences": [
+        {
+          "text": "Temizlik,",
+          "startMs": 73503,
+          "endMs": 75663,
+          "kind": "dialogue"
+        },
+        {
+          "text": "berraklığın kardeşidir.",
+          "startMs": 76083,
+          "endMs": 79491,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bu suya da şükredelim.",
+          "startMs": 80311,
+          "endMs": 83407,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yağmuru gönderen O.",
+          "startMs": 84227,
+          "endMs": 87419,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Temizlik",
-          "startMs": 73704,
-          "endMs": 74425,
+          "startMs": 73611,
+          "endMs": 74332,
           "speaker": "baba"
         },
         {
           "text": "berraklığın",
-          "startMs": 76284,
-          "endMs": 77314,
+          "startMs": 76191,
+          "endMs": 77221,
           "speaker": "baba"
         },
         {
           "text": "kardeşidir",
-          "startMs": 77314,
-          "endMs": 78196,
+          "startMs": 77221,
+          "endMs": 78103,
           "speaker": "baba"
         },
         {
           "text": "Bu",
-          "startMs": 80512,
-          "endMs": 80836,
+          "startMs": 80419,
+          "endMs": 80743,
           "speaker": "baba"
         },
         {
           "text": "suya",
-          "startMs": 80880,
-          "endMs": 81233,
+          "startMs": 80787,
+          "endMs": 81140,
           "speaker": "baba"
         },
         {
           "text": "da",
-          "startMs": 81233,
-          "endMs": 81380,
+          "startMs": 81140,
+          "endMs": 81287,
           "speaker": "baba"
         },
         {
           "text": "şükredelim",
-          "startMs": 81380,
-          "endMs": 82189,
+          "startMs": 81287,
+          "endMs": 82096,
           "speaker": "baba"
         },
         {
           "text": "Yağmuru",
-          "startMs": 84428,
-          "endMs": 85252,
+          "startMs": 84335,
+          "endMs": 85159,
           "speaker": "baba"
         },
         {
           "text": "gönderen",
-          "startMs": 85252,
-          "endMs": 85943,
+          "startMs": 85159,
+          "endMs": 85850,
           "speaker": "baba"
         },
         {
           "text": "O",
-          "startMs": 85958,
-          "endMs": 86134,
+          "startMs": 85865,
+          "endMs": 86041,
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     }

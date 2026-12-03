@@ -1,9 +1,11 @@
 {
   "pageNumber": 36,
-  "durationMs": 72792,
+  "durationMs": 72624,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Bir gün sabahtan akşama kadar yağmur yağdı. Duraklar ıslandı, patikada çamurdan küçük göller oluştu. Yusuf pencerenin önünde surat astı.",
       "startMs": 0,
       "endMs": 16964,
+      "sentences": [
+        {
+          "text": "Bir gün sabahtan akşama kadar yağmur yağdı.",
+          "startMs": 0,
+          "endMs": 4392,
+          "kind": "narration"
+        },
+        {
+          "text": "Duraklar ıslandı,",
+          "startMs": 5212,
+          "endMs": 7876,
+          "kind": "narration"
+        },
+        {
+          "text": "patikada çamurdan küçük göller oluştu.",
+          "startMs": 8296,
+          "endMs": 12232,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf pencerenin önünde surat astı.",
+          "startMs": 13052,
+          "endMs": 16964,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -127,6 +155,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -134,357 +169,479 @@
       "speaker": "yusuf",
       "text": "Bugün bahçeye çıkamıyoruz, Anne. Duraklarımız yağmurda kaldı.",
       "startMs": 17514,
-      "endMs": 27576,
+      "endMs": 27459,
+      "sentences": [
+        {
+          "text": "Bugün bahçeye çıkamıyoruz,",
+          "startMs": 17514,
+          "endMs": 20905,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Anne.",
+          "startMs": 21325,
+          "endMs": 23124,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Duraklarımız yağmurda kaldı.",
+          "startMs": 23944,
+          "endMs": 27459,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bugün",
-          "startMs": 17618,
-          "endMs": 18301,
+          "startMs": 17617,
+          "endMs": 18291,
           "speaker": "yusuf"
         },
         {
           "text": "bahçeye",
-          "startMs": 18315,
-          "endMs": 18841,
+          "startMs": 18305,
+          "endMs": 18825,
           "speaker": "yusuf"
         },
         {
           "text": "çıkamıyoruz",
-          "startMs": 18841,
-          "endMs": 19709,
+          "startMs": 18825,
+          "endMs": 19681,
           "speaker": "yusuf"
         },
         {
           "text": "Anne",
-          "startMs": 21473,
-          "endMs": 22019,
+          "startMs": 21429,
+          "endMs": 21966,
           "speaker": "yusuf"
         },
         {
           "text": "Duraklarımız",
-          "startMs": 24121,
-          "endMs": 25233,
+          "startMs": 24047,
+          "endMs": 25145,
           "speaker": "yusuf"
         },
         {
           "text": "yağmurda",
-          "startMs": 25233,
-          "endMs": 25775,
+          "startMs": 25145,
+          "endMs": 25680,
           "speaker": "yusuf"
         },
         {
           "text": "kaldı",
-          "startMs": 25775,
-          "endMs": 26231,
+          "startMs": 25680,
+          "endMs": 26131,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "anne",
       "text": "Namaz yağmura kalmaz, kuzum. Seccadeni içeri al, kalbini açık tut. Bahçe ıslanır ama senin içindeki bahçe kupkuru.",
-      "startMs": 28126,
-      "endMs": 45342,
+      "startMs": 28009,
+      "endMs": 45225,
+      "sentences": [
+        {
+          "text": "Namaz yağmura kalmaz,",
+          "startMs": 28009,
+          "endMs": 30913,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 31333,
+          "endMs": 33205,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Seccadeni içeri al,",
+          "startMs": 34025,
+          "endMs": 36905,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kalbini açık tut.",
+          "startMs": 37325,
+          "endMs": 39893,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bahçe ıslanır ama senin içindeki bahçe kupkuru.",
+          "startMs": 40713,
+          "endMs": 45225,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Namaz",
-          "startMs": 28234,
-          "endMs": 28705,
+          "startMs": 28117,
+          "endMs": 28588,
           "speaker": "anne"
         },
         {
           "text": "yağmura",
-          "startMs": 28705,
-          "endMs": 29190,
+          "startMs": 28588,
+          "endMs": 29073,
           "speaker": "anne"
         },
         {
           "text": "kalmaz",
-          "startMs": 29205,
-          "endMs": 29867,
+          "startMs": 29088,
+          "endMs": 29750,
           "speaker": "anne"
         },
         {
           "text": "kuzum",
-          "startMs": 31558,
-          "endMs": 32058,
+          "startMs": 31441,
+          "endMs": 31941,
           "speaker": "anne"
         },
         {
           "text": "Seccadeni",
-          "startMs": 34250,
-          "endMs": 35089,
+          "startMs": 34133,
+          "endMs": 34972,
           "speaker": "anne"
         },
         {
           "text": "içeri",
-          "startMs": 35089,
-          "endMs": 35456,
+          "startMs": 34972,
+          "endMs": 35339,
           "speaker": "anne"
         },
         {
           "text": "al",
-          "startMs": 35456,
-          "endMs": 35794,
+          "startMs": 35339,
+          "endMs": 35677,
           "speaker": "anne"
         },
         {
           "text": "kalbini",
-          "startMs": 37550,
-          "endMs": 38124,
+          "startMs": 37433,
+          "endMs": 38007,
           "speaker": "anne"
         },
         {
           "text": "açık",
-          "startMs": 38124,
-          "endMs": 38477,
+          "startMs": 38007,
+          "endMs": 38360,
           "speaker": "anne"
         },
         {
           "text": "tut",
-          "startMs": 38506,
-          "endMs": 38786,
+          "startMs": 38389,
+          "endMs": 38669,
           "speaker": "anne"
         },
         {
           "text": "Bahçe",
-          "startMs": 40938,
-          "endMs": 41365,
+          "startMs": 40821,
+          "endMs": 41248,
           "speaker": "anne"
         },
         {
           "text": "ıslanır",
-          "startMs": 41380,
-          "endMs": 41953,
+          "startMs": 41263,
+          "endMs": 41836,
           "speaker": "anne"
         },
         {
           "text": "ama",
-          "startMs": 42027,
-          "endMs": 42277,
+          "startMs": 41910,
+          "endMs": 42160,
           "speaker": "anne"
         },
         {
           "text": "senin",
-          "startMs": 42277,
-          "endMs": 42644,
+          "startMs": 42160,
+          "endMs": 42527,
           "speaker": "anne"
         },
         {
           "text": "içindeki",
-          "startMs": 42644,
-          "endMs": 43159,
+          "startMs": 42527,
+          "endMs": 43042,
           "speaker": "anne"
         },
         {
           "text": "bahçe",
-          "startMs": 43159,
-          "endMs": 43541,
+          "startMs": 43042,
+          "endMs": 43424,
           "speaker": "anne"
         },
         {
           "text": "kupkuru",
-          "startMs": 43556,
-          "endMs": 44115,
+          "startMs": 43439,
+          "endMs": 43998,
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Yusuf seccadesini pencerenin önüne serdi. Öğle namazını kılarken yağmurun Sabah Gülü'nü suladığını gördü. Namazdan sonra yağmur dindi. Gül, sanki yıkanmış gibi pırıl pırıl parladı.",
-      "startMs": 45892,
-      "endMs": 68044,
+      "startMs": 45775,
+      "endMs": 67927,
+      "sentences": [
+        {
+          "text": "Yusuf seccadesini pencerenin önüne serdi.",
+          "startMs": 45775,
+          "endMs": 50215,
+          "kind": "narration"
+        },
+        {
+          "text": "Öğle namazını kılarken yağmurun Sabah Gülü'nü suladığını gördü.",
+          "startMs": 51035,
+          "endMs": 56459,
+          "kind": "narration"
+        },
+        {
+          "text": "Namazdan sonra yağmur dindi.",
+          "startMs": 57279,
+          "endMs": 60711,
+          "kind": "narration"
+        },
+        {
+          "text": "Gül,",
+          "startMs": 61531,
+          "endMs": 63403,
+          "kind": "narration"
+        },
+        {
+          "text": "sanki yıkanmış gibi pırıl pırıl parladı.",
+          "startMs": 63823,
+          "endMs": 67927,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
-          "startMs": 46000,
-          "endMs": 46368,
+          "startMs": 45883,
+          "endMs": 46251,
           "speaker": "narrator"
         },
         {
           "text": "seccadesini",
-          "startMs": 46368,
-          "endMs": 47339,
+          "startMs": 46251,
+          "endMs": 47222,
           "speaker": "narrator"
         },
         {
           "text": "pencerenin",
-          "startMs": 47353,
-          "endMs": 48044,
+          "startMs": 47236,
+          "endMs": 47927,
           "speaker": "narrator"
         },
         {
           "text": "önüne",
-          "startMs": 48074,
-          "endMs": 48456,
+          "startMs": 47957,
+          "endMs": 48339,
           "speaker": "narrator"
         },
         {
           "text": "serdi",
-          "startMs": 48456,
-          "endMs": 49059,
+          "startMs": 48339,
+          "endMs": 48942,
           "speaker": "narrator"
         },
         {
           "text": "Öğle",
-          "startMs": 51260,
-          "endMs": 51525,
+          "startMs": 51143,
+          "endMs": 51408,
           "speaker": "narrator"
         },
         {
           "text": "namazını",
-          "startMs": 51525,
-          "endMs": 52054,
+          "startMs": 51408,
+          "endMs": 51937,
           "speaker": "narrator"
         },
         {
           "text": "kılarken",
-          "startMs": 52069,
-          "endMs": 52746,
+          "startMs": 51952,
+          "endMs": 52629,
           "speaker": "narrator"
         },
         {
           "text": "yağmurun",
-          "startMs": 52775,
-          "endMs": 53349,
+          "startMs": 52658,
+          "endMs": 53232,
           "speaker": "narrator"
         },
         {
           "text": "Sabah",
-          "startMs": 53349,
-          "endMs": 53746,
+          "startMs": 53232,
+          "endMs": 53629,
           "speaker": "narrator"
         },
         {
           "text": "Gülü'nü",
-          "startMs": 53746,
-          "endMs": 54113,
+          "startMs": 53629,
+          "endMs": 53996,
           "speaker": "narrator"
         },
         {
           "text": "suladığını",
-          "startMs": 54113,
-          "endMs": 54746,
+          "startMs": 53996,
+          "endMs": 54629,
           "speaker": "narrator"
         },
         {
           "text": "gördü",
-          "startMs": 54746,
-          "endMs": 55275,
+          "startMs": 54629,
+          "endMs": 55158,
           "speaker": "narrator"
         },
         {
           "text": "Namazdan",
-          "startMs": 57504,
-          "endMs": 58166,
+          "startMs": 57387,
+          "endMs": 58049,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 58166,
-          "endMs": 58563,
+          "startMs": 58049,
+          "endMs": 58446,
           "speaker": "narrator"
         },
         {
           "text": "yağmur",
-          "startMs": 58563,
-          "endMs": 59063,
+          "startMs": 58446,
+          "endMs": 58946,
           "speaker": "narrator"
         },
         {
           "text": "dindi",
-          "startMs": 59063,
-          "endMs": 59563,
+          "startMs": 58946,
+          "endMs": 59446,
           "speaker": "narrator"
         },
         {
           "text": "Gül",
-          "startMs": 61756,
-          "endMs": 62139,
+          "startMs": 61639,
+          "endMs": 62022,
           "speaker": "narrator"
         },
         {
           "text": "sanki",
-          "startMs": 64048,
-          "endMs": 64563,
+          "startMs": 63931,
+          "endMs": 64446,
           "speaker": "narrator"
         },
         {
           "text": "yıkanmış",
-          "startMs": 64578,
-          "endMs": 65210,
+          "startMs": 64461,
+          "endMs": 65093,
           "speaker": "narrator"
         },
         {
           "text": "gibi",
-          "startMs": 65210,
-          "endMs": 65489,
+          "startMs": 65093,
+          "endMs": 65372,
           "speaker": "narrator"
         },
         {
           "text": "pırıl",
-          "startMs": 65519,
-          "endMs": 65842,
+          "startMs": 65402,
+          "endMs": 65725,
           "speaker": "narrator"
         },
         {
           "text": "pırıl",
-          "startMs": 65842,
-          "endMs": 66166,
+          "startMs": 65725,
+          "endMs": 66049,
           "speaker": "narrator"
         },
         {
           "text": "parladı",
-          "startMs": 66166,
-          "endMs": 66798,
+          "startMs": 66049,
+          "endMs": 66681,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "yusuf",
       "text": "Durak ıslansa da namaz ıslanmıyor.",
-      "startMs": 68594,
-      "endMs": 72728,
+      "startMs": 68477,
+      "endMs": 72565,
+      "sentences": [
+        {
+          "text": "Durak ıslansa da namaz ıslanmıyor.",
+          "startMs": 68477,
+          "endMs": 72565,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Durak",
-          "startMs": 68699,
-          "endMs": 69415,
+          "startMs": 68581,
+          "endMs": 69289,
           "speaker": "yusuf"
         },
         {
           "text": "ıslansa",
-          "startMs": 69429,
-          "endMs": 70059,
+          "startMs": 69303,
+          "endMs": 69925,
           "speaker": "yusuf"
         },
         {
           "text": "da",
-          "startMs": 70059,
-          "endMs": 70202,
+          "startMs": 69925,
+          "endMs": 70067,
           "speaker": "yusuf"
         },
         {
           "text": "namaz",
-          "startMs": 70202,
-          "endMs": 70617,
+          "startMs": 70067,
+          "endMs": 70478,
           "speaker": "yusuf"
         },
         {
           "text": "ıslanmıyor",
-          "startMs": 70617,
-          "endMs": 71332,
+          "startMs": 70478,
+          "endMs": 71185,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

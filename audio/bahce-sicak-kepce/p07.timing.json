@@ -1,9 +1,11 @@
 {
   "pageNumber": 7,
-  "durationMs": 15840,
+  "durationMs": 15888,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Kepçe iki küçük elin arasında daha sakin hareket etti. Çorba, kasenin içine sıcak bir daire çizerek doldu.",
       "startMs": 0,
       "endMs": 13168,
+      "sentences": [
+        {
+          "text": "Kepçe iki küçük elin arasında daha sakin hareket etti.",
+          "startMs": 0,
+          "endMs": 5256,
+          "kind": "narration"
+        },
+        {
+          "text": "Çorba,",
+          "startMs": 6076,
+          "endMs": 8068,
+          "kind": "narration"
+        },
+        {
+          "text": "kasenin içine sıcak bir daire çizerek doldu.",
+          "startMs": 8488,
+          "endMs": 13168,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kepçe",
@@ -115,6 +137,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -122,15 +151,31 @@
       "speaker": "yelda",
       "text": "Taşırmadık.",
       "startMs": 13718,
-      "endMs": 15773,
+      "endMs": 15825,
+      "sentences": [
+        {
+          "text": "Taşırmadık.",
+          "startMs": 13718,
+          "endMs": 15825,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Taşırmadık",
-          "startMs": 13821,
-          "endMs": 14521,
+          "startMs": 13823,
+          "endMs": 14541,
           "speaker": "yelda"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 5.5
+      },
       "emotion": null,
       "kind": "dialogue"
     }

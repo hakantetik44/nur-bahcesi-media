@@ -1,9 +1,11 @@
 {
   "pageNumber": 12,
-  "durationMs": 59904,
+  "durationMs": 59880,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Ahu taşın üstünde kıpırdanmış, eteğinin cebi sıkışmış. İçinden iri bir leblebi kaymış, taşa tık diye değmiş, çite doğru bir parmak yuvarlanmış. Tuzun kokusu bir kez daha yükselmiş.",
       "startMs": 0,
       "endMs": 24620,
+      "sentences": [
+        {
+          "text": "Ahu taşın üstünde kıpırdanmış,",
+          "startMs": 0,
+          "endMs": 3792,
+          "kind": "narration"
+        },
+        {
+          "text": "eteğinin cebi sıkışmış.",
+          "startMs": 4212,
+          "endMs": 7428,
+          "kind": "narration"
+        },
+        {
+          "text": "İçinden iri bir leblebi kaymış,",
+          "startMs": 8248,
+          "endMs": 12064,
+          "kind": "narration"
+        },
+        {
+          "text": "taşa tık diye değmiş,",
+          "startMs": 12484,
+          "endMs": 15508,
+          "kind": "narration"
+        },
+        {
+          "text": "çite doğru bir parmak yuvarlanmış.",
+          "startMs": 15928,
+          "endMs": 19744,
+          "kind": "narration"
+        },
+        {
+          "text": "Tuzun kokusu bir kez daha yükselmiş.",
+          "startMs": 20564,
+          "endMs": 24620,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ahu",
@@ -175,6 +215,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -182,175 +229,254 @@
       "speaker": "akif",
       "text": "İşte, bir tane!",
       "startMs": 25170,
-      "endMs": 29570,
+      "endMs": 29555,
+      "sentences": [
+        {
+          "text": "İşte,",
+          "startMs": 25170,
+          "endMs": 26944,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bir tane!",
+          "startMs": 27364,
+          "endMs": 29555,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İşte",
-          "startMs": 25273,
-          "endMs": 25751,
+          "startMs": 25272,
+          "endMs": 25746,
           "speaker": "akif"
         },
         {
           "text": "bir",
-          "startMs": 27479,
-          "endMs": 27890,
+          "startMs": 27465,
+          "endMs": 27875,
           "speaker": "akif"
         },
         {
           "text": "tane",
-          "startMs": 28014,
-          "endMs": 28425,
+          "startMs": 27999,
+          "endMs": 28410,
           "speaker": "akif"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-3%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Akif çitin aralığından taneye bakmış, kaşı kalkmış. Ahu eğilmiş, taneyi avuçlamış. Lastiği tozluymuş, bir yanı çatlamış. Yüreği eşiğin taşında hızlı atmış, parmakları kapanmış.",
-      "startMs": 30120,
-      "endMs": 59844,
+      "startMs": 30105,
+      "endMs": 59829,
+      "sentences": [
+        {
+          "text": "Akif çitin aralığından taneye bakmış,",
+          "startMs": 30105,
+          "endMs": 34497,
+          "kind": "narration"
+        },
+        {
+          "text": "kaşı kalkmış.",
+          "startMs": 34917,
+          "endMs": 37437,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu eğilmiş,",
+          "startMs": 38257,
+          "endMs": 40897,
+          "kind": "narration"
+        },
+        {
+          "text": "taneyi avuçlamış.",
+          "startMs": 41317,
+          "endMs": 44197,
+          "kind": "narration"
+        },
+        {
+          "text": "Lastiği tozluymuş,",
+          "startMs": 45017,
+          "endMs": 47921,
+          "kind": "narration"
+        },
+        {
+          "text": "bir yanı çatlamış.",
+          "startMs": 48341,
+          "endMs": 51485,
+          "kind": "narration"
+        },
+        {
+          "text": "Yüreği eşiğin taşında hızlı atmış,",
+          "startMs": 52305,
+          "endMs": 56265,
+          "kind": "narration"
+        },
+        {
+          "text": "parmakları kapanmış.",
+          "startMs": 56685,
+          "endMs": 59829,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Akif",
-          "startMs": 30228,
-          "endMs": 30905,
+          "startMs": 30213,
+          "endMs": 30890,
           "speaker": "narrator"
         },
         {
           "text": "çitin",
-          "startMs": 30934,
-          "endMs": 31317,
+          "startMs": 30919,
+          "endMs": 31302,
           "speaker": "narrator"
         },
         {
           "text": "aralığından",
-          "startMs": 31317,
-          "endMs": 31993,
+          "startMs": 31302,
+          "endMs": 31978,
           "speaker": "narrator"
         },
         {
           "text": "taneye",
-          "startMs": 32037,
-          "endMs": 32478,
+          "startMs": 32022,
+          "endMs": 32463,
           "speaker": "narrator"
         },
         {
           "text": "bakmış",
-          "startMs": 32478,
-          "endMs": 33096,
+          "startMs": 32463,
+          "endMs": 33081,
           "speaker": "narrator"
         },
         {
           "text": "kaşı",
-          "startMs": 35040,
-          "endMs": 35437,
+          "startMs": 35025,
+          "endMs": 35422,
           "speaker": "narrator"
         },
         {
           "text": "kalkmış",
-          "startMs": 35437,
-          "endMs": 36114,
+          "startMs": 35422,
+          "endMs": 36099,
           "speaker": "narrator"
         },
         {
           "text": "Ahu",
-          "startMs": 38380,
-          "endMs": 38866,
+          "startMs": 38365,
+          "endMs": 38851,
           "speaker": "narrator"
         },
         {
           "text": "eğilmiş",
-          "startMs": 38880,
-          "endMs": 39601,
+          "startMs": 38865,
+          "endMs": 39586,
           "speaker": "narrator"
         },
         {
           "text": "taneyi",
-          "startMs": 41440,
-          "endMs": 42029,
+          "startMs": 41425,
+          "endMs": 42014,
           "speaker": "narrator"
         },
         {
           "text": "avuçlamış",
-          "startMs": 42029,
-          "endMs": 42867,
+          "startMs": 42014,
+          "endMs": 42852,
           "speaker": "narrator"
         },
         {
           "text": "Lastiği",
-          "startMs": 45140,
-          "endMs": 45787,
+          "startMs": 45125,
+          "endMs": 45772,
           "speaker": "narrator"
         },
         {
           "text": "tozluymuş",
-          "startMs": 45802,
-          "endMs": 46581,
+          "startMs": 45787,
+          "endMs": 46566,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 48464,
-          "endMs": 48876,
+          "startMs": 48449,
+          "endMs": 48861,
           "speaker": "narrator"
         },
         {
           "text": "yanı",
-          "startMs": 49111,
-          "endMs": 49376,
+          "startMs": 49096,
+          "endMs": 49361,
           "speaker": "narrator"
         },
         {
           "text": "çatlamış",
-          "startMs": 49376,
-          "endMs": 50155,
+          "startMs": 49361,
+          "endMs": 50140,
           "speaker": "narrator"
         },
         {
           "text": "Yüreği",
-          "startMs": 52428,
-          "endMs": 53031,
+          "startMs": 52413,
+          "endMs": 53016,
           "speaker": "narrator"
         },
         {
           "text": "eşiğin",
-          "startMs": 53031,
-          "endMs": 53428,
+          "startMs": 53016,
+          "endMs": 53413,
           "speaker": "narrator"
         },
         {
           "text": "taşında",
-          "startMs": 53443,
-          "endMs": 53943,
+          "startMs": 53428,
+          "endMs": 53928,
           "speaker": "narrator"
         },
         {
           "text": "hızlı",
-          "startMs": 53943,
-          "endMs": 54311,
+          "startMs": 53928,
+          "endMs": 54296,
           "speaker": "narrator"
         },
         {
           "text": "atmış",
-          "startMs": 54311,
-          "endMs": 54869,
+          "startMs": 54296,
+          "endMs": 54854,
           "speaker": "narrator"
         },
         {
           "text": "parmakları",
-          "startMs": 56808,
-          "endMs": 57691,
+          "startMs": 56793,
+          "endMs": 57676,
           "speaker": "narrator"
         },
         {
           "text": "kapanmış",
-          "startMs": 57691,
-          "endMs": 58470,
+          "startMs": 57676,
+          "endMs": 58455,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

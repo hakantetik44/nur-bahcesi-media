@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Sonra Asr sûresini hatırla: hakkı ve sabrı tavsiye etmek. Acele yok.",
       "startMs": 0,
       "endMs": 10460,
+      "sentences": [
+        {
+          "text": "Sonra Asr sûresini hatırla:",
+          "startMs": 0,
+          "endMs": 3408,
+          "kind": "narration"
+        },
+        {
+          "text": "hakkı ve sabrı tavsiye etmek.",
+          "startMs": 3928,
+          "endMs": 7432,
+          "kind": "narration"
+        },
+        {
+          "text": "Acele yok.",
+          "startMs": 8252,
+          "endMs": 10460,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Sonra",
@@ -79,6 +101,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -87,6 +116,26 @@
       "text": "Ameller niyetlere göredir. Unutma, torunum.",
       "startMs": 11010,
       "endMs": 20194,
+      "sentences": [
+        {
+          "text": "Ameller niyetlere göredir.",
+          "startMs": 11010,
+          "endMs": 14682,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Unutma,",
+          "startMs": 15502,
+          "endMs": 17662,
+          "kind": "dialogue"
+        },
+        {
+          "text": "torunum.",
+          "startMs": 18082,
+          "endMs": 20194,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ameller",
@@ -119,6 +168,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -127,6 +183,14 @@
       "text": "Salavat ve niyet hadisinin hatırlatılması.",
       "startMs": 21394,
       "endMs": 25834,
+      "sentences": [
+        {
+          "text": "Salavat ve niyet hadisinin hatırlatılması.",
+          "startMs": 21394,
+          "endMs": 25834,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Salavat",
@@ -159,6 +223,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Öğle arasında Banu kitaplığa gitti. Dün Başak'ın bulduğu iade kartını yerinde gördü.",
       "startMs": 0,
       "endMs": 9700,
+      "sentences": [
+        {
+          "text": "Öğle arasında Banu kitaplığa gitti.",
+          "startMs": 0,
+          "endMs": 4032,
+          "kind": "narration"
+        },
+        {
+          "text": "Dün Başak'ın bulduğu iade kartını yerinde gördü.",
+          "startMs": 4852,
+          "endMs": 9700,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Öğle",
@@ -85,6 +101,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -93,6 +116,14 @@
       "text": "Küçük ayrıntılar da işi taşır.",
       "startMs": 10250,
       "endMs": 13584,
+      "sentences": [
+        {
+          "text": "Küçük ayrıntılar da işi taşır.",
+          "startMs": 10250,
+          "endMs": 13584,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Küçük",
@@ -125,6 +156,14 @@
           "speaker": "banu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.62
+      },
       "emotion": null,
       "kind": "dialogue"
     }

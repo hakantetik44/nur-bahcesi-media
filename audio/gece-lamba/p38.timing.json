@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "O gün ninesi masada Elif'e Kur'an'dan bir dua daha öğretmiş. Elif'e göre bu dua, bütün duaların bir araya toplandığı bir sepet gibiymiş.",
       "startMs": 0,
       "endMs": 15400,
+      "sentences": [
+        {
+          "text": "O gün ninesi masada Elif'e Kur'an'dan bir dua daha öğretmiş.",
+          "startMs": 0,
+          "endMs": 5832,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif'e göre bu dua,",
+          "startMs": 6712,
+          "endMs": 9664,
+          "kind": "narration"
+        },
+        {
+          "text": "bütün duaların bir araya toplandığı bir sepet gibiymiş.",
+          "startMs": 10144,
+          "endMs": 15400,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "O",
@@ -145,6 +167,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -153,6 +182,20 @@
       "text": "Rabbimiz, bize dünyada da ahirette de güzellik ver.",
       "startMs": 15950,
       "endMs": 22778,
+      "sentences": [
+        {
+          "text": "Rabbimiz,",
+          "startMs": 15950,
+          "endMs": 18086,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bize dünyada da ahirette de güzellik ver.",
+          "startMs": 18506,
+          "endMs": 22778,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Rabbimiz",
@@ -203,6 +246,13 @@
           "speaker": "nine"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "elder_female",
+      "voiceSettings": {
+        "rate": "-16%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -211,6 +261,20 @@
       "text": "Ninecim, ahiret neresi?",
       "startMs": 23328,
       "endMs": 28064,
+      "sentences": [
+        {
+          "text": "Ninecim,",
+          "startMs": 23328,
+          "endMs": 25266,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ahiret neresi?",
+          "startMs": 25686,
+          "endMs": 27984,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ninecim",
@@ -231,6 +295,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -239,6 +311,38 @@
       "text": "Allah'ın merhametinin bizi beklediği yurt, kuzum. İyilerin sevinçle kavuşacağı yer. Biz hem burada hem orada güzellik isteriz, O'nun korumasını da isteriz.",
       "startMs": 28614,
       "endMs": 48278,
+      "sentences": [
+        {
+          "text": "Allah'ın merhametinin bizi beklediği yurt,",
+          "startMs": 28614,
+          "endMs": 32742,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 33162,
+          "endMs": 35034,
+          "kind": "dialogue"
+        },
+        {
+          "text": "İyilerin sevinçle kavuşacağı yer.",
+          "startMs": 35854,
+          "endMs": 39454,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Biz hem burada hem orada güzellik isteriz,",
+          "startMs": 40274,
+          "endMs": 44666,
+          "kind": "dialogue"
+        },
+        {
+          "text": "O'nun korumasını da isteriz.",
+          "startMs": 45086,
+          "endMs": 48278,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Allah'ın",
@@ -367,6 +471,13 @@
           "speaker": "nine"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "elder_female",
+      "voiceSettings": {
+        "rate": "-16%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "excited",
       "kind": "dialogue"
     },
@@ -375,6 +486,26 @@
       "text": "Güzellik iste, korunma iste, merhamete güven.",
       "startMs": 48828,
       "endMs": 56636,
+      "sentences": [
+        {
+          "text": "Güzellik iste,",
+          "startMs": 48828,
+          "endMs": 51126,
+          "kind": "dialogue"
+        },
+        {
+          "text": "korunma iste,",
+          "startMs": 51546,
+          "endMs": 53823,
+          "kind": "dialogue"
+        },
+        {
+          "text": "merhamete güven.",
+          "startMs": 54243,
+          "endMs": 56636,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Güzellik",
@@ -413,6 +544,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -421,6 +560,14 @@
       "text": "Ninesi Elif'in özetine öyle sevinmiş ki onu yanaklarından öpüp durmuş.",
       "startMs": 57186,
       "endMs": 63714,
+      "sentences": [
+        {
+          "text": "Ninesi Elif'in özetine öyle sevinmiş ki onu yanaklarından öpüp durmuş.",
+          "startMs": 57186,
+          "endMs": 63714,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ninesi",
@@ -483,6 +630,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -491,6 +645,14 @@
       "text": "Rabbenâ âtinâ fi’d-dünyâ haseneten ve fi’l-âhireti haseneten.",
       "startMs": 64914,
       "endMs": 70938,
+      "sentences": [
+        {
+          "text": "Rabbenâ âtinâ fi’d-dünyâ haseneten ve fi’l-âhireti haseneten.",
+          "startMs": 64914,
+          "endMs": 70938,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Rabbenâ",
@@ -535,6 +697,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
@@ -543,6 +712,26 @@
       "text": "Rabbimiz! Bize dünyada da iyilik ver, âhirette de iyilik ver.",
       "startMs": 72138,
       "endMs": 82758,
+      "sentences": [
+        {
+          "text": "Rabbimiz!",
+          "startMs": 72138,
+          "endMs": 74514,
+          "kind": "narration"
+        },
+        {
+          "text": "Bize dünyada da iyilik ver,",
+          "startMs": 75234,
+          "endMs": 78930,
+          "kind": "narration"
+        },
+        {
+          "text": "âhirette de iyilik ver.",
+          "startMs": 79350,
+          "endMs": 82758,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Rabbimiz",
@@ -605,6 +794,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

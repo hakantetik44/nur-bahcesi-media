@@ -1,9 +1,11 @@
 {
   "pageNumber": 22,
-  "durationMs": 57360,
+  "durationMs": 57336,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Tan biraz sonra dönmüş, top koltuğunun altında, lastiği tozluymuş, bir asma yaprağı izi üstünde kalmış. Selin’e uzatmış, top avucuna düşünce kısa bir ses çıkarmış.",
       "startMs": 0,
       "endMs": 23524,
+      "sentences": [
+        {
+          "text": "Tan biraz sonra dönmüş,",
+          "startMs": 0,
+          "endMs": 3360,
+          "kind": "narration"
+        },
+        {
+          "text": "top koltuğunun altında,",
+          "startMs": 3780,
+          "endMs": 6876,
+          "kind": "narration"
+        },
+        {
+          "text": "lastiği tozluymuş,",
+          "startMs": 7296,
+          "endMs": 10200,
+          "kind": "narration"
+        },
+        {
+          "text": "bir asma yaprağı izi üstünde kalmış.",
+          "startMs": 10620,
+          "endMs": 14940,
+          "kind": "narration"
+        },
+        {
+          "text": "Selin’e uzatmış,",
+          "startMs": 15760,
+          "endMs": 18568,
+          "kind": "narration"
+        },
+        {
+          "text": "top avucuna düşünce kısa bir ses çıkarmış.",
+          "startMs": 18988,
+          "endMs": 23524,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Tan",
@@ -157,6 +197,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -164,221 +211,304 @@
       "speaker": "tan",
       "text": "Alın. Bizim sebzelere değmemiş.",
       "startMs": 24074,
-      "endMs": 29989,
+      "endMs": 29992,
+      "sentences": [
+        {
+          "text": "Alın.",
+          "startMs": 24074,
+          "endMs": 25851,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bizim sebzelere değmemiş.",
+          "startMs": 26671,
+          "endMs": 29992,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Alın",
-          "startMs": 24176,
-          "endMs": 24637,
+          "startMs": 24177,
+          "endMs": 24638,
           "speaker": "tan"
         },
         {
           "text": "Bizim",
-          "startMs": 26771,
-          "endMs": 27361,
+          "startMs": 26774,
+          "endMs": 27364,
           "speaker": "tan"
         },
         {
           "text": "sebzelere",
-          "startMs": 27361,
-          "endMs": 28049,
+          "startMs": 27364,
+          "endMs": 28052,
           "speaker": "tan"
         },
         {
           "text": "değmemiş",
-          "startMs": 28049,
-          "endMs": 28722,
+          "startMs": 28052,
+          "endMs": 28725,
           "speaker": "tan"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 16.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "selin",
       "text": "Sağ ol, Tan.",
-      "startMs": 30539,
-      "endMs": 34749,
+      "startMs": 30542,
+      "endMs": 34741,
+      "sentences": [
+        {
+          "text": "Sağ ol,",
+          "startMs": 30542,
+          "endMs": 32477,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Tan.",
+          "startMs": 32897,
+          "endMs": 34741,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Sağ",
-          "startMs": 30644,
-          "endMs": 30929,
+          "startMs": 30647,
+          "endMs": 30932,
           "speaker": "selin"
         },
         {
           "text": "ol",
-          "startMs": 31030,
-          "endMs": 31359,
+          "startMs": 31033,
+          "endMs": 31362,
           "speaker": "selin"
         },
         {
           "text": "Tan",
-          "startMs": 33001,
+          "startMs": 33003,
           "endMs": 33351,
           "speaker": "selin"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Selin topu göğsüne çekmiş, tozunu elinin tersine silmiş. Eren teşekkür için başını sallamış, üçü bir an eşiğin iki yanında kalmış. Sonra Selin evlerinin yoluna dönmüş.",
-      "startMs": 35299,
-      "endMs": 57291,
+      "startMs": 35291,
+      "endMs": 57283,
+      "sentences": [
+        {
+          "text": "Selin topu göğsüne çekmiş,",
+          "startMs": 35291,
+          "endMs": 38771,
+          "kind": "narration"
+        },
+        {
+          "text": "tozunu elinin tersine silmiş.",
+          "startMs": 39191,
+          "endMs": 42863,
+          "kind": "narration"
+        },
+        {
+          "text": "Eren teşekkür için başını sallamış,",
+          "startMs": 43683,
+          "endMs": 47955,
+          "kind": "narration"
+        },
+        {
+          "text": "üçü bir an eşiğin iki yanında kalmış.",
+          "startMs": 48375,
+          "endMs": 52407,
+          "kind": "narration"
+        },
+        {
+          "text": "Sonra Selin evlerinin yoluna dönmüş.",
+          "startMs": 53227,
+          "endMs": 57283,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Selin",
-          "startMs": 35407,
-          "endMs": 35922,
+          "startMs": 35399,
+          "endMs": 35914,
           "speaker": "narrator"
         },
         {
           "text": "topu",
-          "startMs": 35922,
-          "endMs": 36275,
+          "startMs": 35914,
+          "endMs": 36267,
           "speaker": "narrator"
         },
         {
           "text": "göğsüne",
-          "startMs": 36275,
-          "endMs": 36790,
+          "startMs": 36267,
+          "endMs": 36782,
           "speaker": "narrator"
         },
         {
           "text": "çekmiş",
-          "startMs": 36790,
-          "endMs": 37422,
+          "startMs": 36782,
+          "endMs": 37414,
           "speaker": "narrator"
         },
         {
           "text": "tozunu",
-          "startMs": 39307,
-          "endMs": 39896,
+          "startMs": 39299,
+          "endMs": 39888,
           "speaker": "narrator"
         },
         {
           "text": "elinin",
-          "startMs": 39896,
-          "endMs": 40366,
+          "startMs": 39888,
+          "endMs": 40358,
           "speaker": "narrator"
         },
         {
           "text": "tersine",
-          "startMs": 40366,
-          "endMs": 40954,
+          "startMs": 40358,
+          "endMs": 40946,
           "speaker": "narrator"
         },
         {
           "text": "silmiş",
-          "startMs": 40954,
-          "endMs": 41557,
+          "startMs": 40946,
+          "endMs": 41549,
           "speaker": "narrator"
         },
         {
           "text": "Eren",
-          "startMs": 43799,
-          "endMs": 44490,
+          "startMs": 43791,
+          "endMs": 44482,
           "speaker": "narrator"
         },
         {
           "text": "teşekkür",
-          "startMs": 44505,
-          "endMs": 45079,
+          "startMs": 44497,
+          "endMs": 45071,
           "speaker": "narrator"
         },
         {
           "text": "için",
-          "startMs": 45079,
-          "endMs": 45343,
+          "startMs": 45071,
+          "endMs": 45335,
           "speaker": "narrator"
         },
         {
           "text": "başını",
-          "startMs": 45343,
-          "endMs": 45770,
+          "startMs": 45335,
+          "endMs": 45762,
           "speaker": "narrator"
         },
         {
           "text": "sallamış",
-          "startMs": 45770,
-          "endMs": 46535,
+          "startMs": 45762,
+          "endMs": 46527,
           "speaker": "narrator"
         },
         {
           "text": "üçü",
-          "startMs": 48491,
-          "endMs": 48830,
+          "startMs": 48483,
+          "endMs": 48822,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 48918,
-          "endMs": 49109,
+          "startMs": 48910,
+          "endMs": 49101,
           "speaker": "narrator"
         },
         {
           "text": "an",
-          "startMs": 49109,
-          "endMs": 49300,
+          "startMs": 49101,
+          "endMs": 49292,
           "speaker": "narrator"
         },
         {
           "text": "eşiğin",
-          "startMs": 49300,
-          "endMs": 49712,
+          "startMs": 49292,
+          "endMs": 49704,
           "speaker": "narrator"
         },
         {
           "text": "iki",
-          "startMs": 49785,
-          "endMs": 50035,
+          "startMs": 49777,
+          "endMs": 50027,
           "speaker": "narrator"
         },
         {
           "text": "yanında",
-          "startMs": 50035,
-          "endMs": 50432,
+          "startMs": 50027,
+          "endMs": 50424,
           "speaker": "narrator"
         },
         {
           "text": "kalmış",
-          "startMs": 50433,
-          "endMs": 51050,
+          "startMs": 50425,
+          "endMs": 51042,
           "speaker": "narrator"
         },
         {
           "text": "Sonra",
-          "startMs": 53343,
-          "endMs": 53932,
+          "startMs": 53335,
+          "endMs": 53924,
           "speaker": "narrator"
         },
         {
           "text": "Selin",
-          "startMs": 53946,
-          "endMs": 54387,
+          "startMs": 53938,
+          "endMs": 54379,
           "speaker": "narrator"
         },
         {
           "text": "evlerinin",
-          "startMs": 54387,
-          "endMs": 54946,
+          "startMs": 54379,
+          "endMs": 54938,
           "speaker": "narrator"
         },
         {
           "text": "yoluna",
-          "startMs": 54946,
-          "endMs": 55373,
+          "startMs": 54938,
+          "endMs": 55365,
           "speaker": "narrator"
         },
         {
           "text": "dönmüş",
-          "startMs": 55373,
-          "endMs": 55932,
+          "startMs": 55365,
+          "endMs": 55924,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Başak ona yeni bir kitap uzattı. Kitabın kapağında çizik vardı; ikisi koruyucu kılıf buldu.",
       "startMs": 0,
       "endMs": 12264,
+      "sentences": [
+        {
+          "text": "Başak ona yeni bir kitap uzattı.",
+          "startMs": 0,
+          "endMs": 3960,
+          "kind": "narration"
+        },
+        {
+          "text": "Kitabın kapağında çizik vardı;",
+          "startMs": 4780,
+          "endMs": 8452,
+          "kind": "narration"
+        },
+        {
+          "text": "ikisi koruyucu kılıf buldu.",
+          "startMs": 8952,
+          "endMs": 12264,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Başak",
@@ -97,6 +119,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -105,6 +134,14 @@
       "text": "Bunu da birlikte koruyalım.",
       "startMs": 12814,
       "endMs": 15741,
+      "sentences": [
+        {
+          "text": "Bunu da birlikte koruyalım.",
+          "startMs": 12814,
+          "endMs": 15741,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bunu",
@@ -131,6 +168,14 @@
           "speaker": "başak"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.74
+      },
       "emotion": null,
       "kind": "dialogue"
     }

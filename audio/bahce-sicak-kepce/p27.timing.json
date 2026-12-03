@@ -1,72 +1,101 @@
 {
   "pageNumber": 27,
-  "durationMs": 10440,
+  "durationMs": 11304,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
       "speaker": "narrator",
       "text": "Sonra mutfak sessizleşti. Kaseler raflarına gitti, bezler ipe asıldı.",
       "startMs": 0,
-      "endMs": 10384,
+      "endMs": 11248,
+      "sentences": [
+        {
+          "text": "Sonra mutfak sessizleşti.",
+          "startMs": 0,
+          "endMs": 3600,
+          "kind": "narration"
+        },
+        {
+          "text": "Kaseler raflarına gitti,",
+          "startMs": 4420,
+          "endMs": 7708,
+          "kind": "narration"
+        },
+        {
+          "text": "bezler ipe asıldı.",
+          "startMs": 8128,
+          "endMs": 11248,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Sonra",
           "startMs": 108,
-          "endMs": 594,
+          "endMs": 711,
           "speaker": "narrator"
         },
         {
           "text": "mutfak",
-          "startMs": 608,
-          "endMs": 1064,
+          "startMs": 711,
+          "endMs": 1226,
           "speaker": "narrator"
         },
         {
           "text": "sessizleşti",
-          "startMs": 1064,
-          "endMs": 2035,
+          "startMs": 1226,
+          "endMs": 2226,
           "speaker": "narrator"
         },
         {
           "text": "Kaseler",
-          "startMs": 4216,
-          "endMs": 4790,
+          "startMs": 4528,
+          "endMs": 5190,
           "speaker": "narrator"
         },
         {
           "text": "raflarına",
-          "startMs": 4790,
-          "endMs": 5393,
+          "startMs": 5190,
+          "endMs": 5822,
           "speaker": "narrator"
         },
         {
           "text": "gitti",
-          "startMs": 5393,
-          "endMs": 5878,
+          "startMs": 5822,
+          "endMs": 6322,
           "speaker": "narrator"
         },
         {
           "text": "bezler",
-          "startMs": 7708,
-          "endMs": 8282,
+          "startMs": 8236,
+          "endMs": 9045,
           "speaker": "narrator"
         },
         {
           "text": "ipe",
-          "startMs": 8282,
-          "endMs": 8532,
+          "startMs": 9045,
+          "endMs": 9266,
           "speaker": "narrator"
         },
         {
           "text": "asıldı",
-          "startMs": 8547,
-          "endMs": 9149,
+          "startMs": 9266,
+          "endMs": 9854,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

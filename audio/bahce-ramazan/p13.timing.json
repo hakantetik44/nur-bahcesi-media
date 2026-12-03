@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Dedesi gelip yanlarına oturmuş, kitabını dizine almış. Bir âyeti Arapçasıyla okumuş, sonra Aleyna'ya dönmüş. Aleyna ise ekmeği elinde, ne diyeceğini merakla beklemiş.",
       "startMs": 0,
       "endMs": 24620,
+      "sentences": [
+        {
+          "text": "Dedesi gelip yanlarına oturmuş,",
+          "startMs": 0,
+          "endMs": 3960,
+          "kind": "narration"
+        },
+        {
+          "text": "kitabını dizine almış.",
+          "startMs": 4380,
+          "endMs": 7476,
+          "kind": "narration"
+        },
+        {
+          "text": "Bir âyeti Arapçasıyla okumuş,",
+          "startMs": 8296,
+          "endMs": 12256,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra Aleyna'ya dönmüş.",
+          "startMs": 12676,
+          "endMs": 15988,
+          "kind": "narration"
+        },
+        {
+          "text": "Aleyna ise ekmeği elinde,",
+          "startMs": 16808,
+          "endMs": 20456,
+          "kind": "narration"
+        },
+        {
+          "text": "ne diyeceğini merakla beklemiş.",
+          "startMs": 20876,
+          "endMs": 24620,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dedesi",
@@ -145,6 +185,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -153,6 +200,26 @@
       "text": "Bu âyetin anlamı şu: Allah, hiçbir kimseye gücünün yettiğinden fazlasını yüklemez.",
       "startMs": 25170,
       "endMs": 37138,
+      "sentences": [
+        {
+          "text": "Bu âyetin anlamı şu:",
+          "startMs": 25170,
+          "endMs": 28458,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Allah,",
+          "startMs": 28978,
+          "endMs": 31210,
+          "kind": "dialogue"
+        },
+        {
+          "text": "hiçbir kimseye gücünün yettiğinden fazlasını yüklemez.",
+          "startMs": 31690,
+          "endMs": 37138,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
@@ -221,6 +288,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -228,7 +302,21 @@
       "speaker": "aleyna",
       "text": "Yani ben tutamadım diye mi, Dede?",
       "startMs": 37688,
-      "endMs": 43176,
+      "endMs": 43177,
+      "sentences": [
+        {
+          "text": "Yani ben tutamadım diye mi,",
+          "startMs": 37688,
+          "endMs": 40850,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Dede?",
+          "startMs": 41270,
+          "endMs": 43097,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yani",
@@ -267,140 +355,209 @@
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "dede",
       "text": "Gücün yettiği kadar tutarsın, evlâdım. Yetmeyince yersin. Bunda utanacak bir şey yok. Haydi ekmeğini bitir, suyunu da iç.",
-      "startMs": 43726,
-      "endMs": 65698,
+      "startMs": 43727,
+      "endMs": 65699,
+      "sentences": [
+        {
+          "text": "Gücün yettiği kadar tutarsın,",
+          "startMs": 43727,
+          "endMs": 47495,
+          "kind": "dialogue"
+        },
+        {
+          "text": "evlâdım.",
+          "startMs": 47915,
+          "endMs": 50291,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yetmeyince yersin.",
+          "startMs": 51111,
+          "endMs": 54207,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bunda utanacak bir şey yok.",
+          "startMs": 55027,
+          "endMs": 58675,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Haydi ekmeğini bitir,",
+          "startMs": 59495,
+          "endMs": 62735,
+          "kind": "dialogue"
+        },
+        {
+          "text": "suyunu da iç.",
+          "startMs": 63155,
+          "endMs": 65699,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Gücün",
-          "startMs": 43836,
-          "endMs": 44522,
+          "startMs": 43837,
+          "endMs": 44523,
           "speaker": "dede"
         },
         {
           "text": "yettiği",
-          "startMs": 44522,
-          "endMs": 44934,
+          "startMs": 44523,
+          "endMs": 44935,
           "speaker": "dede"
         },
         {
           "text": "kadar",
-          "startMs": 44934,
-          "endMs": 45376,
+          "startMs": 44935,
+          "endMs": 45377,
           "speaker": "dede"
         },
         {
           "text": "tutarsın",
-          "startMs": 45376,
-          "endMs": 46154,
+          "startMs": 45377,
+          "endMs": 46155,
           "speaker": "dede"
         },
         {
           "text": "evlâdım",
-          "startMs": 48024,
-          "endMs": 48954,
+          "startMs": 48025,
+          "endMs": 48955,
           "speaker": "dede"
         },
         {
           "text": "Yetmeyince",
-          "startMs": 51220,
-          "endMs": 52257,
+          "startMs": 51221,
+          "endMs": 52258,
           "speaker": "dede"
         },
         {
           "text": "yersin",
-          "startMs": 52257,
-          "endMs": 52836,
+          "startMs": 52258,
+          "endMs": 52837,
           "speaker": "dede"
         },
         {
           "text": "Bunda",
-          "startMs": 55136,
-          "endMs": 55700,
+          "startMs": 55137,
+          "endMs": 55701,
           "speaker": "dede"
         },
         {
           "text": "utanacak",
-          "startMs": 55731,
-          "endMs": 56432,
+          "startMs": 55732,
+          "endMs": 56433,
           "speaker": "dede"
         },
         {
           "text": "bir",
-          "startMs": 56432,
-          "endMs": 56630,
+          "startMs": 56433,
+          "endMs": 56631,
           "speaker": "dede"
         },
         {
           "text": "şey",
-          "startMs": 56630,
-          "endMs": 56966,
+          "startMs": 56631,
+          "endMs": 56967,
           "speaker": "dede"
         },
         {
           "text": "yok",
-          "startMs": 56966,
-          "endMs": 57255,
+          "startMs": 56967,
+          "endMs": 57256,
           "speaker": "dede"
         },
         {
           "text": "Haydi",
-          "startMs": 59604,
-          "endMs": 60229,
+          "startMs": 59605,
+          "endMs": 60230,
           "speaker": "dede"
         },
         {
           "text": "ekmeğini",
-          "startMs": 60229,
-          "endMs": 60839,
+          "startMs": 60230,
+          "endMs": 60840,
           "speaker": "dede"
         },
         {
           "text": "bitir",
-          "startMs": 60839,
-          "endMs": 61312,
+          "startMs": 60840,
+          "endMs": 61313,
           "speaker": "dede"
         },
         {
           "text": "suyunu",
-          "startMs": 63264,
-          "endMs": 63813,
+          "startMs": 63265,
+          "endMs": 63814,
           "speaker": "dede"
         },
         {
           "text": "da",
-          "startMs": 63813,
-          "endMs": 63981,
+          "startMs": 63814,
+          "endMs": 63982,
           "speaker": "dede"
         },
         {
           "text": "iç",
-          "startMs": 64011,
-          "endMs": 64316,
+          "startMs": 64012,
+          "endMs": 64317,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "aleyna",
       "text": "Âmin.",
-      "startMs": 66248,
+      "startMs": 66249,
       "endMs": 68078,
+      "sentences": [
+        {
+          "text": "Âmin.",
+          "startMs": 66249,
+          "endMs": 68078,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Âmin",
-          "startMs": 66354,
-          "endMs": 66842,
+          "startMs": 66355,
+          "endMs": 66843,
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -409,6 +566,26 @@
       "text": "Aleyna ekmeğini bitirmiş, suyunu da içmiş. Dedesi kitabın kapağını usulca kapatınca Aleyna'nın içi de biraz rahatlamış.",
       "startMs": 68628,
       "endMs": 82972,
+      "sentences": [
+        {
+          "text": "Aleyna ekmeğini bitirmiş,",
+          "startMs": 68628,
+          "endMs": 72156,
+          "kind": "narration"
+        },
+        {
+          "text": "suyunu da içmiş.",
+          "startMs": 72576,
+          "endMs": 75312,
+          "kind": "narration"
+        },
+        {
+          "text": "Dedesi kitabın kapağını usulca kapatınca Aleyna'nın içi de biraz rahatlamış.",
+          "startMs": 76132,
+          "endMs": 82972,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Aleyna",
@@ -507,6 +684,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -515,6 +699,14 @@
       "text": "Lâ yükellifullâhu nefsen illâ vus‘ahâ.",
       "startMs": 84172,
       "endMs": 88804,
+      "sentences": [
+        {
+          "text": "Lâ yükellifullâhu nefsen illâ vus‘ahâ.",
+          "startMs": 84172,
+          "endMs": 88804,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Lâ",
@@ -547,6 +739,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
@@ -555,6 +754,20 @@
       "text": "Allah, hiçbir kimseye gücünün yettiğinden fazlasını yüklemez.",
       "startMs": 90004,
       "endMs": 98356,
+      "sentences": [
+        {
+          "text": "Allah,",
+          "startMs": 90004,
+          "endMs": 92308,
+          "kind": "narration"
+        },
+        {
+          "text": "hiçbir kimseye gücünün yettiğinden fazlasını yüklemez.",
+          "startMs": 92788,
+          "endMs": 98356,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Allah",
@@ -599,6 +812,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

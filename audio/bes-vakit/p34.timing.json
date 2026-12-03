@@ -1,9 +1,11 @@
 {
   "pageNumber": 34,
-  "durationMs": 58104,
+  "durationMs": 58056,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Yeni bir cumartesi geldi. Yusuf babası kapıyı açmadan uyanmış, ayakkabılarını bağlamıştı bile. Babası kapıda durup şaşkınlıkla güldü.",
       "startMs": 0,
       "endMs": 16004,
+      "sentences": [
+        {
+          "text": "Yeni bir cumartesi geldi.",
+          "startMs": 0,
+          "endMs": 3096,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf babası kapıyı açmadan uyanmış,",
+          "startMs": 3916,
+          "endMs": 7708,
+          "kind": "narration"
+        },
+        {
+          "text": "ayakkabılarını bağlamıştı bile.",
+          "startMs": 8128,
+          "endMs": 11368,
+          "kind": "narration"
+        },
+        {
+          "text": "Babası kapıda durup şaşkınlıkla güldü.",
+          "startMs": 12188,
+          "endMs": 16004,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yeni",
@@ -115,6 +143,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "happy",
       "kind": null
     },
@@ -123,6 +158,20 @@
       "text": "Bu ne hız! Harita nerede?",
       "startMs": 16554,
       "endMs": 22298,
+      "sentences": [
+        {
+          "text": "Bu ne hız!",
+          "startMs": 16554,
+          "endMs": 18810,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Harita nerede?",
+          "startMs": 19530,
+          "endMs": 22218,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
@@ -155,6 +204,13 @@
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -163,6 +219,14 @@
       "text": "Yusuf parmağıyla göğsüne dokundu.",
       "startMs": 22848,
       "endMs": 26376,
+      "sentences": [
+        {
+          "text": "Yusuf parmağıyla göğsüne dokundu.",
+          "startMs": 22848,
+          "endMs": 26376,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
@@ -189,6 +253,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -196,215 +267,297 @@
       "speaker": "yusuf",
       "text": "Burada.",
       "startMs": 26926,
-      "endMs": 28926,
+      "endMs": 28881,
+      "sentences": [
+        {
+          "text": "Burada.",
+          "startMs": 26926,
+          "endMs": 28881,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Burada",
-          "startMs": 27028,
-          "endMs": 27683,
+          "startMs": 27026,
+          "endMs": 27666,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "baba",
       "text": "O zaman buyur bakalım, beş vakitli gün.",
-      "startMs": 29476,
-      "endMs": 36040,
+      "startMs": 29431,
+      "endMs": 35995,
+      "sentences": [
+        {
+          "text": "O zaman buyur bakalım,",
+          "startMs": 29431,
+          "endMs": 32695,
+          "kind": "dialogue"
+        },
+        {
+          "text": "beş vakitli gün.",
+          "startMs": 33115,
+          "endMs": 35995,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "O",
-          "startMs": 29584,
-          "endMs": 29731,
+          "startMs": 29539,
+          "endMs": 29686,
           "speaker": "baba"
         },
         {
           "text": "zaman",
-          "startMs": 29878,
-          "endMs": 30467,
+          "startMs": 29833,
+          "endMs": 30422,
           "speaker": "baba"
         },
         {
           "text": "buyur",
-          "startMs": 30467,
-          "endMs": 30790,
+          "startMs": 30422,
+          "endMs": 30745,
           "speaker": "baba"
         },
         {
           "text": "bakalım",
-          "startMs": 30790,
-          "endMs": 31423,
+          "startMs": 30745,
+          "endMs": 31378,
           "speaker": "baba"
         },
         {
           "text": "beş",
-          "startMs": 33268,
-          "endMs": 33739,
+          "startMs": 33223,
+          "endMs": 33694,
           "speaker": "baba"
         },
         {
           "text": "vakitli",
-          "startMs": 33901,
-          "endMs": 34386,
+          "startMs": 33856,
+          "endMs": 34341,
           "speaker": "baba"
         },
         {
           "text": "gün",
-          "startMs": 34386,
-          "endMs": 34709,
+          "startMs": 34341,
+          "endMs": 34664,
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Kapı açıldı. Çiğ yine otların ucundaydı, gül yine ışığa eğilmişti. Ve Yusuf da oradaydı: bir yıl öncesinden biraz daha uzun, biraz daha sabırlı.",
-      "startMs": 36590,
-      "endMs": 58046,
+      "startMs": 36545,
+      "endMs": 58001,
+      "sentences": [
+        {
+          "text": "Kapı açıldı.",
+          "startMs": 36545,
+          "endMs": 38753,
+          "kind": "narration"
+        },
+        {
+          "text": "Çiğ yine otların ucundaydı,",
+          "startMs": 39573,
+          "endMs": 42933,
+          "kind": "narration"
+        },
+        {
+          "text": "gül yine ışığa eğilmişti.",
+          "startMs": 43353,
+          "endMs": 46641,
+          "kind": "narration"
+        },
+        {
+          "text": "Ve Yusuf da oradaydı:",
+          "startMs": 47461,
+          "endMs": 50413,
+          "kind": "narration"
+        },
+        {
+          "text": "bir yıl öncesinden biraz daha uzun,",
+          "startMs": 50933,
+          "endMs": 54821,
+          "kind": "narration"
+        },
+        {
+          "text": "biraz daha sabırlı.",
+          "startMs": 55241,
+          "endMs": 58001,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kapı",
-          "startMs": 36698,
-          "endMs": 36992,
+          "startMs": 36653,
+          "endMs": 36947,
           "speaker": "narrator"
         },
         {
           "text": "açıldı",
-          "startMs": 37007,
-          "endMs": 37610,
+          "startMs": 36962,
+          "endMs": 37565,
           "speaker": "narrator"
         },
         {
           "text": "Çiğ",
-          "startMs": 39726,
-          "endMs": 39932,
+          "startMs": 39681,
+          "endMs": 39887,
           "speaker": "narrator"
         },
         {
           "text": "yine",
-          "startMs": 39962,
-          "endMs": 40329,
+          "startMs": 39917,
+          "endMs": 40284,
           "speaker": "narrator"
         },
         {
           "text": "otların",
-          "startMs": 40359,
-          "endMs": 40873,
+          "startMs": 40314,
+          "endMs": 40828,
           "speaker": "narrator"
         },
         {
           "text": "ucundaydı",
-          "startMs": 40873,
-          "endMs": 41682,
+          "startMs": 40828,
+          "endMs": 41637,
           "speaker": "narrator"
         },
         {
           "text": "gül",
-          "startMs": 43506,
-          "endMs": 43830,
+          "startMs": 43461,
+          "endMs": 43785,
           "speaker": "narrator"
         },
         {
           "text": "yine",
-          "startMs": 43830,
-          "endMs": 44168,
+          "startMs": 43785,
+          "endMs": 44123,
           "speaker": "narrator"
         },
         {
           "text": "ışığa",
-          "startMs": 44168,
-          "endMs": 44668,
+          "startMs": 44123,
+          "endMs": 44623,
           "speaker": "narrator"
         },
         {
           "text": "eğilmişti",
-          "startMs": 44683,
-          "endMs": 45462,
+          "startMs": 44638,
+          "endMs": 45417,
           "speaker": "narrator"
         },
         {
           "text": "Ve",
-          "startMs": 47614,
-          "endMs": 47805,
+          "startMs": 47569,
+          "endMs": 47760,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf",
-          "startMs": 47806,
-          "endMs": 48217,
+          "startMs": 47761,
+          "endMs": 48172,
           "speaker": "narrator"
         },
         {
           "text": "da",
-          "startMs": 48217,
-          "endMs": 48379,
+          "startMs": 48172,
+          "endMs": 48334,
           "speaker": "narrator"
         },
         {
           "text": "oradaydı",
-          "startMs": 48394,
-          "endMs": 49173,
+          "startMs": 48349,
+          "endMs": 49128,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 51086,
-          "endMs": 51351,
+          "startMs": 51041,
+          "endMs": 51306,
           "speaker": "narrator"
         },
         {
           "text": "yıl",
-          "startMs": 51351,
-          "endMs": 51557,
+          "startMs": 51306,
+          "endMs": 51512,
           "speaker": "narrator"
         },
         {
           "text": "öncesinden",
-          "startMs": 51557,
-          "endMs": 52395,
+          "startMs": 51512,
+          "endMs": 52350,
           "speaker": "narrator"
         },
         {
           "text": "biraz",
-          "startMs": 52395,
-          "endMs": 52807,
+          "startMs": 52350,
+          "endMs": 52762,
           "speaker": "narrator"
         },
         {
           "text": "daha",
-          "startMs": 52807,
-          "endMs": 53130,
+          "startMs": 52762,
+          "endMs": 53085,
           "speaker": "narrator"
         },
         {
           "text": "uzun",
-          "startMs": 53130,
-          "endMs": 53586,
+          "startMs": 53085,
+          "endMs": 53541,
           "speaker": "narrator"
         },
         {
           "text": "biraz",
-          "startMs": 55394,
-          "endMs": 55894,
+          "startMs": 55349,
+          "endMs": 55849,
           "speaker": "narrator"
         },
         {
           "text": "daha",
-          "startMs": 55894,
-          "endMs": 56203,
+          "startMs": 55849,
+          "endMs": 56158,
           "speaker": "narrator"
         },
         {
           "text": "sabırlı",
-          "startMs": 56203,
-          "endMs": 56806,
+          "startMs": 56158,
+          "endMs": 56761,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

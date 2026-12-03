@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,50 @@
       "text": "Alya inciri masanın kenarına bırakmış, eşiğe dönmüş, kapıyı tutmuş. İçinin sıkışması biraz geçmiş. Kapı kanadı avucunun altında ağırmış, menteşe kısa bir ses vermiş, tahtanın damarı avucuna değmiş.",
       "startMs": 0,
       "endMs": 28064,
+      "sentences": [
+        {
+          "text": "Alya inciri masanın kenarına bırakmış,",
+          "startMs": 0,
+          "endMs": 4176,
+          "kind": "narration"
+        },
+        {
+          "text": "eşiğe dönmüş,",
+          "startMs": 4596,
+          "endMs": 7164,
+          "kind": "narration"
+        },
+        {
+          "text": "kapıyı tutmuş.",
+          "startMs": 7584,
+          "endMs": 10128,
+          "kind": "narration"
+        },
+        {
+          "text": "İçinin sıkışması biraz geçmiş.",
+          "startMs": 10948,
+          "endMs": 14836,
+          "kind": "narration"
+        },
+        {
+          "text": "Kapı kanadı avucunun altında ağırmış,",
+          "startMs": 15656,
+          "endMs": 19784,
+          "kind": "narration"
+        },
+        {
+          "text": "menteşe kısa bir ses vermiş,",
+          "startMs": 20204,
+          "endMs": 23996,
+          "kind": "narration"
+        },
+        {
+          "text": "tahtanın damarı avucuna değmiş.",
+          "startMs": 24416,
+          "endMs": 28064,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya",
@@ -175,6 +221,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -183,6 +236,32 @@
       "text": "Özür dilerim, Anne. Kapıyı çarptım. Selâmı da unuttum.",
       "startMs": 28614,
       "endMs": 39701,
+      "sentences": [
+        {
+          "text": "Özür dilerim,",
+          "startMs": 28614,
+          "endMs": 30842,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Anne.",
+          "startMs": 31262,
+          "endMs": 33103,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Kapıyı çarptım.",
+          "startMs": 33923,
+          "endMs": 36268,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Selâmı da unuttum.",
+          "startMs": 37088,
+          "endMs": 39701,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Özür",
@@ -233,6 +312,14 @@
           "speaker": "alya"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -241,6 +328,32 @@
       "text": "Özrünü aldım, kuzum. Kapıyı yavaş aç. İçeri girince sözünü de unutma.",
       "startMs": 40251,
       "endMs": 52679,
+      "sentences": [
+        {
+          "text": "Özrünü aldım,",
+          "startMs": 40251,
+          "endMs": 42531,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 42951,
+          "endMs": 44823,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Kapıyı yavaş aç.",
+          "startMs": 45643,
+          "endMs": 48331,
+          "kind": "dialogue"
+        },
+        {
+          "text": "İçeri girince sözünü de unutma.",
+          "startMs": 49151,
+          "endMs": 52679,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Özrünü",
@@ -309,6 +422,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -317,6 +437,44 @@
       "text": "Alya başını sallamış, eşiğin taşında kalmış, henüz içeri basmamış. Annesinin sesi yumuşamış, sürahi masanın ortasında duruyormuş, tepsideki damlalar yerinde parıldıyormuş.",
       "startMs": 53229,
       "endMs": 77569,
+      "sentences": [
+        {
+          "text": "Alya başını sallamış,",
+          "startMs": 53229,
+          "endMs": 56445,
+          "kind": "narration"
+        },
+        {
+          "text": "eşiğin taşında kalmış,",
+          "startMs": 56865,
+          "endMs": 60081,
+          "kind": "narration"
+        },
+        {
+          "text": "henüz içeri basmamış.",
+          "startMs": 60501,
+          "endMs": 63717,
+          "kind": "narration"
+        },
+        {
+          "text": "Annesinin sesi yumuşamış,",
+          "startMs": 64537,
+          "endMs": 68113,
+          "kind": "narration"
+        },
+        {
+          "text": "sürahi masanın ortasında duruyormuş,",
+          "startMs": 68533,
+          "endMs": 72733,
+          "kind": "narration"
+        },
+        {
+          "text": "tepsideki damlalar yerinde parıldıyormuş.",
+          "startMs": 73153,
+          "endMs": 77569,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya",
@@ -439,6 +597,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

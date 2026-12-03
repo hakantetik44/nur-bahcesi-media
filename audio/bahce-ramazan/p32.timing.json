@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Çocuk içeri koşarken kapıyı tam kapatmamış, kapı bir karış aralık kalmış. Aleyna eşiğin önünde beklemiş. Zarfı artık göremiyormuş, ama gözü o aralıktan ayrılmıyormuş.",
       "startMs": 0,
       "endMs": 22136,
+      "sentences": [
+        {
+          "text": "Çocuk içeri koşarken kapıyı tam kapatmamış,",
+          "startMs": 0,
+          "endMs": 4656,
+          "kind": "narration"
+        },
+        {
+          "text": "kapı bir karış aralık kalmış.",
+          "startMs": 5076,
+          "endMs": 8508,
+          "kind": "narration"
+        },
+        {
+          "text": "Aleyna eşiğin önünde beklemiş.",
+          "startMs": 9328,
+          "endMs": 13072,
+          "kind": "narration"
+        },
+        {
+          "text": "Zarfı artık göremiyormuş,",
+          "startMs": 13892,
+          "endMs": 17492,
+          "kind": "narration"
+        },
+        {
+          "text": "ama gözü o aralıktan ayrılmıyormuş.",
+          "startMs": 17912,
+          "endMs": 22136,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Çocuk",
@@ -151,6 +185,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -158,7 +199,27 @@
       "speaker": "aleyna",
       "text": "Zarf gitti, Altan. Kapı hâlâ aralık.",
       "startMs": 22686,
-      "endMs": 30499,
+      "endMs": 30511,
+      "sentences": [
+        {
+          "text": "Zarf gitti,",
+          "startMs": 22686,
+          "endMs": 24846,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Altan.",
+          "startMs": 25266,
+          "endMs": 27100,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Kapı hâlâ aralık.",
+          "startMs": 27920,
+          "endMs": 30511,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Zarf",
@@ -174,299 +235,390 @@
         },
         {
           "text": "Altan",
-          "startMs": 25371,
-          "endMs": 25930,
+          "startMs": 25372,
+          "endMs": 25934,
           "speaker": "aleyna"
         },
         {
           "text": "Kapı",
-          "startMs": 28012,
-          "endMs": 28295,
+          "startMs": 28024,
+          "endMs": 28307,
           "speaker": "aleyna"
         },
         {
           "text": "hâlâ",
-          "startMs": 28295,
-          "endMs": 28764,
+          "startMs": 28307,
+          "endMs": 28776,
           "speaker": "aleyna"
         },
         {
           "text": "aralık",
-          "startMs": 28834,
-          "endMs": 29231,
+          "startMs": 28846,
+          "endMs": 29243,
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "altan",
       "text": "Gitti. Biz de gidelim mi?",
-      "startMs": 31049,
-      "endMs": 36371,
+      "startMs": 31061,
+      "endMs": 36372,
+      "sentences": [
+        {
+          "text": "Gitti.",
+          "startMs": 31061,
+          "endMs": 32854,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Biz de gidelim mi?",
+          "startMs": 33674,
+          "endMs": 36292,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Gitti",
-          "startMs": 31153,
-          "endMs": 31690,
+          "startMs": 31164,
+          "endMs": 31700,
           "speaker": "altan"
         },
         {
           "text": "Biz",
-          "startMs": 33770,
-          "endMs": 34172,
+          "startMs": 33776,
+          "endMs": 34177,
           "speaker": "altan"
         },
         {
           "text": "de",
-          "startMs": 34214,
-          "endMs": 34352,
+          "startMs": 34218,
+          "endMs": 34357,
           "speaker": "altan"
         },
         {
           "text": "gidelim",
-          "startMs": 34366,
-          "endMs": 34850,
+          "startMs": 34371,
+          "endMs": 34854,
           "speaker": "altan"
         },
         {
           "text": "mi",
-          "startMs": 34865,
-          "endMs": 35045,
+          "startMs": 34868,
+          "endMs": 35048,
           "speaker": "altan"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "aleyna",
       "text": "Kapının aralığına bir göz atayım. Sonra gideriz.",
-      "startMs": 36921,
-      "endMs": 43320,
+      "startMs": 36922,
+      "endMs": 43321,
+      "sentences": [
+        {
+          "text": "Kapının aralığına bir göz atayım.",
+          "startMs": 36922,
+          "endMs": 40154,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sonra gideriz.",
+          "startMs": 40974,
+          "endMs": 43321,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kapının",
-          "startMs": 37026,
-          "endMs": 37467,
+          "startMs": 37027,
+          "endMs": 37468,
           "speaker": "aleyna"
         },
         {
           "text": "aralığına",
-          "startMs": 37482,
-          "endMs": 38037,
+          "startMs": 37483,
+          "endMs": 38038,
           "speaker": "aleyna"
         },
         {
           "text": "bir",
-          "startMs": 38037,
-          "endMs": 38180,
+          "startMs": 38038,
+          "endMs": 38181,
           "speaker": "aleyna"
         },
         {
           "text": "göz",
-          "startMs": 38180,
-          "endMs": 38465,
+          "startMs": 38181,
+          "endMs": 38466,
           "speaker": "aleyna"
         },
         {
           "text": "atayım",
-          "startMs": 38465,
-          "endMs": 38921,
+          "startMs": 38466,
+          "endMs": 38922,
           "speaker": "aleyna"
         },
         {
           "text": "Sonra",
-          "startMs": 41077,
-          "endMs": 41514,
+          "startMs": 41078,
+          "endMs": 41515,
           "speaker": "aleyna"
         },
         {
           "text": "gideriz",
-          "startMs": 41514,
-          "endMs": 42148,
+          "startMs": 41515,
+          "endMs": 42149,
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "İçeriden çocuğun annesinin teşekkür edip bayramlarını kutlayan sesi duyulmuş, ardından kapı usulca kapanmış. Aleyna eşikten bir adım geri çekilmiş. Ramazan bitmiş, ama Aleyna'nın içinde bıraktığı tatlılık hiç bitmeyecekmiş.",
-      "startMs": 43870,
-      "endMs": 69606,
+      "startMs": 43871,
+      "endMs": 69607,
+      "sentences": [
+        {
+          "text": "İçeriden çocuğun annesinin teşekkür edip bayramlarını kutlayan sesi duyulmuş,",
+          "startMs": 43871,
+          "endMs": 50615,
+          "kind": "narration"
+        },
+        {
+          "text": "ardından kapı usulca kapanmış.",
+          "startMs": 51035,
+          "endMs": 54971,
+          "kind": "narration"
+        },
+        {
+          "text": "Aleyna eşikten bir adım geri çekilmiş.",
+          "startMs": 55791,
+          "endMs": 60135,
+          "kind": "narration"
+        },
+        {
+          "text": "Ramazan bitmiş,",
+          "startMs": 60955,
+          "endMs": 63715,
+          "kind": "narration"
+        },
+        {
+          "text": "ama Aleyna'nın içinde bıraktığı tatlılık hiç bitmeyecekmiş.",
+          "startMs": 64135,
+          "endMs": 69607,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İçeriden",
-          "startMs": 43978,
-          "endMs": 44890,
+          "startMs": 43979,
+          "endMs": 44891,
           "speaker": "narrator"
         },
         {
           "text": "çocuğun",
-          "startMs": 44890,
-          "endMs": 45346,
+          "startMs": 44891,
+          "endMs": 45347,
           "speaker": "narrator"
         },
         {
           "text": "annesinin",
-          "startMs": 45346,
-          "endMs": 45978,
+          "startMs": 45347,
+          "endMs": 45979,
           "speaker": "narrator"
         },
         {
           "text": "teşekkür",
-          "startMs": 45978,
-          "endMs": 46596,
+          "startMs": 45979,
+          "endMs": 46597,
           "speaker": "narrator"
         },
         {
           "text": "edip",
-          "startMs": 46596,
-          "endMs": 46846,
+          "startMs": 46597,
+          "endMs": 46847,
           "speaker": "narrator"
         },
         {
           "text": "bayramlarını",
-          "startMs": 46861,
-          "endMs": 47611,
+          "startMs": 46862,
+          "endMs": 47612,
           "speaker": "narrator"
         },
         {
           "text": "kutlayan",
-          "startMs": 47611,
-          "endMs": 48169,
+          "startMs": 47612,
+          "endMs": 48170,
           "speaker": "narrator"
         },
         {
           "text": "sesi",
-          "startMs": 48170,
-          "endMs": 48508,
+          "startMs": 48171,
+          "endMs": 48509,
           "speaker": "narrator"
         },
         {
           "text": "duyulmuş",
-          "startMs": 48508,
-          "endMs": 49111,
+          "startMs": 48509,
+          "endMs": 49112,
           "speaker": "narrator"
         },
         {
           "text": "ardından",
-          "startMs": 51142,
-          "endMs": 52039,
+          "startMs": 51143,
+          "endMs": 52040,
           "speaker": "narrator"
         },
         {
           "text": "kapı",
-          "startMs": 52039,
-          "endMs": 52334,
+          "startMs": 52040,
+          "endMs": 52335,
           "speaker": "narrator"
         },
         {
           "text": "usulca",
-          "startMs": 52334,
-          "endMs": 52863,
+          "startMs": 52335,
+          "endMs": 52864,
           "speaker": "narrator"
         },
         {
           "text": "kapanmış",
-          "startMs": 52863,
-          "endMs": 53613,
+          "startMs": 52864,
+          "endMs": 53614,
           "speaker": "narrator"
         },
         {
           "text": "Aleyna",
-          "startMs": 55898,
-          "endMs": 56648,
+          "startMs": 55899,
+          "endMs": 56649,
           "speaker": "narrator"
         },
         {
           "text": "eşikten",
-          "startMs": 56648,
-          "endMs": 57310,
+          "startMs": 56649,
+          "endMs": 57311,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 57325,
-          "endMs": 57487,
+          "startMs": 57326,
+          "endMs": 57488,
           "speaker": "narrator"
         },
         {
           "text": "adım",
-          "startMs": 57487,
-          "endMs": 57751,
+          "startMs": 57488,
+          "endMs": 57752,
           "speaker": "narrator"
         },
         {
           "text": "geri",
-          "startMs": 57766,
-          "endMs": 58031,
+          "startMs": 57767,
+          "endMs": 58032,
           "speaker": "narrator"
         },
         {
           "text": "çekilmiş",
-          "startMs": 58031,
-          "endMs": 58781,
+          "startMs": 58032,
+          "endMs": 58782,
           "speaker": "narrator"
         },
         {
           "text": "Ramazan",
-          "startMs": 61062,
-          "endMs": 61856,
+          "startMs": 61063,
+          "endMs": 61857,
           "speaker": "narrator"
         },
         {
           "text": "bitmiş",
-          "startMs": 61871,
-          "endMs": 62401,
+          "startMs": 61872,
+          "endMs": 62402,
           "speaker": "narrator"
         },
         {
           "text": "ama",
-          "startMs": 64242,
-          "endMs": 64551,
+          "startMs": 64243,
+          "endMs": 64552,
           "speaker": "narrator"
         },
         {
           "text": "Aleyna'nın",
-          "startMs": 64757,
-          "endMs": 65419,
+          "startMs": 64758,
+          "endMs": 65420,
           "speaker": "narrator"
         },
         {
           "text": "içinde",
-          "startMs": 65419,
-          "endMs": 65831,
+          "startMs": 65420,
+          "endMs": 65832,
           "speaker": "narrator"
         },
         {
           "text": "bıraktığı",
-          "startMs": 65831,
-          "endMs": 66331,
+          "startMs": 65832,
+          "endMs": 66332,
           "speaker": "narrator"
         },
         {
           "text": "tatlılık",
-          "startMs": 66345,
-          "endMs": 66919,
+          "startMs": 66346,
+          "endMs": 66920,
           "speaker": "narrator"
         },
         {
           "text": "hiç",
-          "startMs": 66919,
-          "endMs": 67183,
+          "startMs": 66920,
+          "endMs": 67184,
           "speaker": "narrator"
         },
         {
           "text": "bitmeyecekmiş",
-          "startMs": 67184,
-          "endMs": 68257,
+          "startMs": 67185,
+          "endMs": 68258,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

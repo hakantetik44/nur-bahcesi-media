@@ -1,9 +1,11 @@
 {
   "pageNumber": 17,
-  "durationMs": 73776,
+  "durationMs": 73752,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Bir başka gün Aleyna avluda çakıl taşlarından bir yol dizmiş. Altan koşarken ayağı taşlardan birine çarpmış ve yolun yarısı dağılmış.",
       "startMs": 0,
       "endMs": 13708,
+      "sentences": [
+        {
+          "text": "Bir başka gün Aleyna avluda çakıl taşlarından bir yol dizmiş.",
+          "startMs": 0,
+          "endMs": 5856,
+          "kind": "narration"
+        },
+        {
+          "text": "Altan koşarken ayağı taşlardan birine çarpmış ve yolun yarısı dağılmış.",
+          "startMs": 6676,
+          "endMs": 13708,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -133,6 +149,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -141,6 +164,26 @@
       "text": "Yine mi sen! Dizimi bozdun, dikkat etseydin!",
       "startMs": 14258,
       "endMs": 22169,
+      "sentences": [
+        {
+          "text": "Yine mi sen!",
+          "startMs": 14258,
+          "endMs": 16383,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Dizimi bozdun,",
+          "startMs": 17103,
+          "endMs": 19380,
+          "kind": "dialogue"
+        },
+        {
+          "text": "dikkat etseydin!",
+          "startMs": 19800,
+          "endMs": 22169,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yine",
@@ -185,6 +228,14 @@
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -193,6 +244,26 @@
       "text": "Söz ağzından çıkar çıkmaz Aleyna eliyle ağzını kapatmış. Aleyna'nın yanakları kızarmış, çünkü dilini tutacağına söz vermiş.",
       "startMs": 22719,
       "endMs": 37447,
+      "sentences": [
+        {
+          "text": "Söz ağzından çıkar çıkmaz Aleyna eliyle ağzını kapatmış.",
+          "startMs": 22719,
+          "endMs": 28479,
+          "kind": "narration"
+        },
+        {
+          "text": "Aleyna'nın yanakları kızarmış,",
+          "startMs": 29299,
+          "endMs": 33139,
+          "kind": "narration"
+        },
+        {
+          "text": "çünkü dilini tutacağına söz vermiş.",
+          "startMs": 33559,
+          "endMs": 37447,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Söz",
@@ -291,6 +362,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -298,7 +376,39 @@
       "speaker": "aleyna",
       "text": "Dur. Bunu söylememeliydim. Özür dilerim, Altan. Hadi yeniden dizelim.",
       "startMs": 37997,
-      "endMs": 52186,
+      "endMs": 52187,
+      "sentences": [
+        {
+          "text": "Dur.",
+          "startMs": 37997,
+          "endMs": 39830,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bunu söylememeliydim.",
+          "startMs": 40650,
+          "endMs": 43310,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Özür dilerim,",
+          "startMs": 44130,
+          "endMs": 46336,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Altan.",
+          "startMs": 46756,
+          "endMs": 48590,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Hadi yeniden dizelim.",
+          "startMs": 49410,
+          "endMs": 52187,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Dur",
@@ -308,211 +418,268 @@
         },
         {
           "text": "Bunu",
-          "startMs": 40752,
-          "endMs": 41064,
+          "startMs": 40754,
+          "endMs": 41066,
           "speaker": "aleyna"
         },
         {
           "text": "söylememeliydim",
-          "startMs": 41064,
-          "endMs": 42098,
+          "startMs": 41066,
+          "endMs": 42100,
           "speaker": "aleyna"
         },
         {
           "text": "Özür",
-          "startMs": 44231,
-          "endMs": 44598,
+          "startMs": 44233,
+          "endMs": 44600,
           "speaker": "aleyna"
         },
         {
           "text": "dilerim",
-          "startMs": 44598,
-          "endMs": 45119,
+          "startMs": 44600,
+          "endMs": 45121,
           "speaker": "aleyna"
         },
         {
           "text": "Altan",
-          "startMs": 46860,
-          "endMs": 47423,
+          "startMs": 46862,
+          "endMs": 47424,
           "speaker": "aleyna"
         },
         {
           "text": "Hadi",
-          "startMs": 49513,
-          "endMs": 49925,
+          "startMs": 49514,
+          "endMs": 49926,
           "speaker": "aleyna"
         },
         {
           "text": "yeniden",
-          "startMs": 49925,
-          "endMs": 50464,
+          "startMs": 49926,
+          "endMs": 50465,
           "speaker": "aleyna"
         },
         {
           "text": "dizelim",
-          "startMs": 50464,
-          "endMs": 50946,
+          "startMs": 50465,
+          "endMs": 50947,
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "altan",
       "text": "Tamam. Ben de yavaş koşarım.",
-      "startMs": 52736,
-      "endMs": 58299,
+      "startMs": 52737,
+      "endMs": 58266,
+      "sentences": [
+        {
+          "text": "Tamam.",
+          "startMs": 52737,
+          "endMs": 54535,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ben de yavaş koşarım.",
+          "startMs": 55355,
+          "endMs": 58266,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Tamam",
-          "startMs": 52840,
-          "endMs": 53394,
+          "startMs": 52839,
+          "endMs": 53384,
           "speaker": "altan"
         },
         {
           "text": "Ben",
-          "startMs": 55486,
-          "endMs": 55808,
+          "startMs": 55457,
+          "endMs": 55779,
           "speaker": "altan"
         },
         {
           "text": "de",
-          "startMs": 55989,
-          "endMs": 56059,
+          "startMs": 55960,
+          "endMs": 56029,
           "speaker": "altan"
         },
         {
           "text": "yavaş",
-          "startMs": 56100,
-          "endMs": 56491,
+          "startMs": 56070,
+          "endMs": 56461,
           "speaker": "altan"
         },
         {
           "text": "koşarım",
-          "startMs": 56491,
-          "endMs": 57064,
+          "startMs": 56461,
+          "endMs": 57032,
           "speaker": "altan"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "İki kardeş taşları yeniden dizmişler. Aleyna'nın boğazında bir düğüm varmış, ama ağzından ikinci bir kırıcı söz havada kalmış.",
-      "startMs": 58849,
-      "endMs": 73721,
+      "startMs": 58816,
+      "endMs": 73688,
+      "sentences": [
+        {
+          "text": "İki kardeş taşları yeniden dizmişler.",
+          "startMs": 58816,
+          "endMs": 63160,
+          "kind": "narration"
+        },
+        {
+          "text": "Aleyna'nın boğazında bir düğüm varmış,",
+          "startMs": 63980,
+          "endMs": 68228,
+          "kind": "narration"
+        },
+        {
+          "text": "ama ağzından ikinci bir kırıcı söz havada kalmış.",
+          "startMs": 68648,
+          "endMs": 73688,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İki",
-          "startMs": 58957,
-          "endMs": 59163,
+          "startMs": 58924,
+          "endMs": 59130,
           "speaker": "narrator"
         },
         {
           "text": "kardeş",
-          "startMs": 59428,
-          "endMs": 59957,
+          "startMs": 59395,
+          "endMs": 59924,
           "speaker": "narrator"
         },
         {
           "text": "taşları",
-          "startMs": 59957,
-          "endMs": 60501,
+          "startMs": 59924,
+          "endMs": 60468,
           "speaker": "narrator"
         },
         {
           "text": "yeniden",
-          "startMs": 60501,
-          "endMs": 61060,
+          "startMs": 60468,
+          "endMs": 61027,
           "speaker": "narrator"
         },
         {
           "text": "dizmişler",
-          "startMs": 61060,
-          "endMs": 61840,
+          "startMs": 61027,
+          "endMs": 61807,
           "speaker": "narrator"
         },
         {
           "text": "Aleyna'nın",
-          "startMs": 64121,
-          "endMs": 65033,
+          "startMs": 64088,
+          "endMs": 65000,
           "speaker": "narrator"
         },
         {
           "text": "boğazında",
-          "startMs": 65033,
-          "endMs": 65680,
+          "startMs": 65000,
+          "endMs": 65647,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 65680,
-          "endMs": 65915,
+          "startMs": 65647,
+          "endMs": 65882,
           "speaker": "narrator"
         },
         {
           "text": "düğüm",
-          "startMs": 65915,
-          "endMs": 66224,
+          "startMs": 65882,
+          "endMs": 66191,
           "speaker": "narrator"
         },
         {
           "text": "varmış",
-          "startMs": 66224,
-          "endMs": 66813,
+          "startMs": 66191,
+          "endMs": 66780,
           "speaker": "narrator"
         },
         {
           "text": "ama",
-          "startMs": 68789,
-          "endMs": 69172,
+          "startMs": 68756,
+          "endMs": 69139,
           "speaker": "narrator"
         },
         {
           "text": "ağzından",
-          "startMs": 69319,
-          "endMs": 69995,
+          "startMs": 69286,
+          "endMs": 69962,
           "speaker": "narrator"
         },
         {
           "text": "ikinci",
-          "startMs": 70069,
-          "endMs": 70495,
+          "startMs": 70036,
+          "endMs": 70462,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 70495,
-          "endMs": 70672,
+          "startMs": 70462,
+          "endMs": 70639,
           "speaker": "narrator"
         },
         {
           "text": "kırıcı",
-          "startMs": 70672,
-          "endMs": 71083,
+          "startMs": 70639,
+          "endMs": 71050,
           "speaker": "narrator"
         },
         {
           "text": "söz",
-          "startMs": 71083,
-          "endMs": 71422,
+          "startMs": 71050,
+          "endMs": 71389,
           "speaker": "narrator"
         },
         {
           "text": "havada",
-          "startMs": 71422,
-          "endMs": 71745,
+          "startMs": 71389,
+          "endMs": 71712,
           "speaker": "narrator"
         },
         {
           "text": "kalmış",
-          "startMs": 71745,
-          "endMs": 72348,
+          "startMs": 71712,
+          "endMs": 72315,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

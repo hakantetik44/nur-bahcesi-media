@@ -1,9 +1,11 @@
 {
   "pageNumber": 12,
-  "durationMs": 59208,
+  "durationMs": 59160,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Ezan yükselmiş, alçalmış, yine yükselmiş. Elif'in kalbi oyunun hızından çıkıp ağır ağır atmaya başlamış.",
       "startMs": 0,
       "endMs": 15508,
+      "sentences": [
+        {
+          "text": "Ezan yükselmiş,",
+          "startMs": 0,
+          "endMs": 2904,
+          "kind": "narration"
+        },
+        {
+          "text": "alçalmış,",
+          "startMs": 3324,
+          "endMs": 5796,
+          "kind": "narration"
+        },
+        {
+          "text": "yine yükselmiş.",
+          "startMs": 6216,
+          "endMs": 8928,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif'in kalbi oyunun hızından çıkıp ağır ağır atmaya başlamış.",
+          "startMs": 9748,
+          "endMs": 15508,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ezan",
@@ -97,6 +125,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -105,6 +140,56 @@
       "text": "Ezanda bir kelime tekrar tekrar geliyormuş. Elif onu saymaya çalışmış: bir, iki, üç, dört… Dedesine bakmış, dedesi gülümseyip başını sallamış.",
       "startMs": 15748,
       "endMs": 43132,
+      "sentences": [
+        {
+          "text": "Ezanda bir kelime tekrar tekrar geliyormuş.",
+          "startMs": 15748,
+          "endMs": 20476,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif onu saymaya çalışmış:",
+          "startMs": 21296,
+          "endMs": 25040,
+          "kind": "narration"
+        },
+        {
+          "text": "bir,",
+          "startMs": 25560,
+          "endMs": 27432,
+          "kind": "narration"
+        },
+        {
+          "text": "iki,",
+          "startMs": 27852,
+          "endMs": 29724,
+          "kind": "narration"
+        },
+        {
+          "text": "üç,",
+          "startMs": 30144,
+          "endMs": 32016,
+          "kind": "narration"
+        },
+        {
+          "text": "dört…",
+          "startMs": 32436,
+          "endMs": 34428,
+          "kind": "narration"
+        },
+        {
+          "text": "Dedesine bakmış,",
+          "startMs": 35728,
+          "endMs": 38560,
+          "kind": "narration"
+        },
+        {
+          "text": "dedesi gülümseyip başını sallamış.",
+          "startMs": 38980,
+          "endMs": 43132,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ezanda",
@@ -227,6 +312,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -234,103 +326,146 @@
       "speaker": "yusuf",
       "text": "Ne güzel…",
       "startMs": 43682,
-      "endMs": 45928,
+      "endMs": 45883,
+      "sentences": [
+        {
+          "text": "Ne güzel…",
+          "startMs": 43682,
+          "endMs": 45683,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ne",
-          "startMs": 43784,
-          "endMs": 44050,
+          "startMs": 43782,
+          "endMs": 44041,
           "speaker": "yusuf"
         },
         {
           "text": "güzel",
-          "startMs": 44077,
-          "endMs": 44592,
+          "startMs": 44068,
+          "endMs": 44572,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Ayşe başını sallamış, Ömer ellerini yanına indirmiş. Saklambaç bir anlığına saygıya dönüşmüş.",
-      "startMs": 46478,
-      "endMs": 59142,
+      "startMs": 46433,
+      "endMs": 59097,
+      "sentences": [
+        {
+          "text": "Ayşe başını sallamış,",
+          "startMs": 46433,
+          "endMs": 49673,
+          "kind": "narration"
+        },
+        {
+          "text": "Ömer ellerini yanına indirmiş.",
+          "startMs": 50093,
+          "endMs": 53837,
+          "kind": "narration"
+        },
+        {
+          "text": "Saklambaç bir anlığına saygıya dönüşmüş.",
+          "startMs": 54657,
+          "endMs": 59097,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ayşe",
-          "startMs": 46586,
-          "endMs": 47116,
+          "startMs": 46541,
+          "endMs": 47071,
           "speaker": "narrator"
         },
         {
           "text": "başını",
-          "startMs": 47116,
-          "endMs": 47542,
+          "startMs": 47071,
+          "endMs": 47497,
           "speaker": "narrator"
         },
         {
           "text": "sallamış",
-          "startMs": 47542,
-          "endMs": 48307,
+          "startMs": 47497,
+          "endMs": 48262,
           "speaker": "narrator"
         },
         {
           "text": "Ömer",
-          "startMs": 50246,
-          "endMs": 50908,
+          "startMs": 50201,
+          "endMs": 50863,
           "speaker": "narrator"
         },
         {
           "text": "ellerini",
-          "startMs": 50938,
-          "endMs": 51452,
+          "startMs": 50893,
+          "endMs": 51407,
           "speaker": "narrator"
         },
         {
           "text": "yanına",
-          "startMs": 51452,
-          "endMs": 51849,
+          "startMs": 51407,
+          "endMs": 51804,
           "speaker": "narrator"
         },
         {
           "text": "indirmiş",
-          "startMs": 51849,
-          "endMs": 52540,
+          "startMs": 51804,
+          "endMs": 52495,
           "speaker": "narrator"
         },
         {
           "text": "Saklambaç",
-          "startMs": 54810,
-          "endMs": 55781,
+          "startMs": 54765,
+          "endMs": 55736,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 55810,
-          "endMs": 56016,
+          "startMs": 55765,
+          "endMs": 55971,
           "speaker": "narrator"
         },
         {
           "text": "anlığına",
-          "startMs": 56016,
-          "endMs": 56501,
+          "startMs": 55971,
+          "endMs": 56456,
           "speaker": "narrator"
         },
         {
           "text": "saygıya",
-          "startMs": 56502,
-          "endMs": 57075,
+          "startMs": 56457,
+          "endMs": 57030,
           "speaker": "narrator"
         },
         {
           "text": "dönüşmüş",
-          "startMs": 57075,
-          "endMs": 57781,
+          "startMs": 57030,
+          "endMs": 57736,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

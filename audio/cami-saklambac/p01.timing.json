@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Bir varmış bir yokmuş… Güneşli bir cuma günü, Elif'in kalbi pıt pıt atıyormuş. Çünkü bugün dedesi onları cami bahçesine götürecekmiş!",
       "startMs": 0,
       "endMs": 18788,
+      "sentences": [
+        {
+          "text": "Bir varmış bir yokmuş…",
+          "startMs": 0,
+          "endMs": 3792,
+          "kind": "narration"
+        },
+        {
+          "text": "Güneşli bir cuma günü,",
+          "startMs": 5092,
+          "endMs": 8308,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif'in kalbi pıt pıt atıyormuş.",
+          "startMs": 8728,
+          "endMs": 12520,
+          "kind": "narration"
+        },
+        {
+          "text": "Çünkü bugün dedesi onları cami bahçesine götürecekmiş!",
+          "startMs": 13340,
+          "endMs": 18788,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -133,6 +161,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -141,6 +176,26 @@
       "text": "Elif krem rengi yemenisini annesine bağlatmış, sarı çiçekli elbisesinin eteğini düzeltmiş. Bahçe kapısından girince taşların sıcaklığı ayakkabısının altından bile hissedilmiş.",
       "startMs": 19028,
       "endMs": 36948,
+      "sentences": [
+        {
+          "text": "Elif krem rengi yemenisini annesine bağlatmış,",
+          "startMs": 19028,
+          "endMs": 23900,
+          "kind": "narration"
+        },
+        {
+          "text": "sarı çiçekli elbisesinin eteğini düzeltmiş.",
+          "startMs": 24320,
+          "endMs": 28856,
+          "kind": "narration"
+        },
+        {
+          "text": "Bahçe kapısından girince taşların sıcaklığı ayakkabısının altından bile hissedilmiş.",
+          "startMs": 29676,
+          "endMs": 36948,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -263,6 +318,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -271,6 +333,14 @@
       "text": "Dedesi ağacın gölgesindeki banka oturup kasketini düzeltmiş.",
       "startMs": 37188,
       "endMs": 43020,
+      "sentences": [
+        {
+          "text": "Dedesi ağacın gölgesindeki banka oturup kasketini düzeltmiş.",
+          "startMs": 37188,
+          "endMs": 43020,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dedesi",
@@ -315,6 +385,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -323,6 +400,32 @@
       "text": "Oynayın, evlâtlarım. Oyun da güzeldir. Kulağınız ezana açık olsun yeter.",
       "startMs": 43570,
       "endMs": 57366,
+      "sentences": [
+        {
+          "text": "Oynayın,",
+          "startMs": 43570,
+          "endMs": 45826,
+          "kind": "dialogue"
+        },
+        {
+          "text": "evlâtlarım.",
+          "startMs": 46246,
+          "endMs": 48718,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Oyun da güzeldir.",
+          "startMs": 49538,
+          "endMs": 52514,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Kulağınız ezana açık olsun yeter.",
+          "startMs": 53334,
+          "endMs": 57366,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Oynayın",
@@ -385,6 +488,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -393,6 +503,20 @@
       "text": "Saklambaç! Ama çiçekleri ezmeden.",
       "startMs": 57916,
       "endMs": 63608,
+      "sentences": [
+        {
+          "text": "Saklambaç!",
+          "startMs": 57916,
+          "endMs": 60042,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ama çiçekleri ezmeden.",
+          "startMs": 60762,
+          "endMs": 63608,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Saklambaç",
@@ -419,6 +543,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

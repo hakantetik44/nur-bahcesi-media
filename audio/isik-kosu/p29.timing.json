@@ -1,9 +1,11 @@
 {
   "pageNumber": 29,
-  "durationMs": 45168,
+  "durationMs": 45144,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Dönem sonunda sınıf, koridordaki vitrine kendi yaptıkları bir kart astı. Kartın üstünde şu yazıyordu: \"Birinci olmak güzel. İnsan kalmak daha güzel.",
       "startMs": 0,
       "endMs": 19620,
+      "sentences": [
+        {
+          "text": "Dönem sonunda sınıf,",
+          "startMs": 0,
+          "endMs": 2808,
+          "kind": "narration"
+        },
+        {
+          "text": "koridordaki vitrine kendi yaptıkları bir kart astı.",
+          "startMs": 3228,
+          "endMs": 7932,
+          "kind": "narration"
+        },
+        {
+          "text": "Kartın üstünde şu yazıyordu:",
+          "startMs": 8752,
+          "endMs": 12304,
+          "kind": "narration"
+        },
+        {
+          "text": "\"Birinci olmak güzel.",
+          "startMs": 12824,
+          "endMs": 15632,
+          "kind": "narration"
+        },
+        {
+          "text": "İnsan kalmak daha güzel.",
+          "startMs": 16452,
+          "endMs": 19620,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dönem",
@@ -139,6 +173,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -146,181 +187,236 @@
       "speaker": "yusuf",
       "text": "Ama bu benim cümlem değil ki.",
       "startMs": 20170,
-      "endMs": 23604,
+      "endMs": 23561,
+      "sentences": [
+        {
+          "text": "Ama bu benim cümlem değil ki.",
+          "startMs": 20170,
+          "endMs": 23561,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ama",
-          "startMs": 20274,
-          "endMs": 20559,
+          "startMs": 20273,
+          "endMs": 20554,
           "speaker": "yusuf"
         },
         {
           "text": "bu",
-          "startMs": 20645,
-          "endMs": 20829,
+          "startMs": 20639,
+          "endMs": 20821,
           "speaker": "yusuf"
         },
         {
           "text": "benim",
-          "startMs": 20829,
-          "endMs": 21184,
+          "startMs": 20821,
+          "endMs": 21171,
           "speaker": "yusuf"
         },
         {
           "text": "cümlem",
-          "startMs": 21185,
-          "endMs": 21697,
+          "startMs": 21172,
+          "endMs": 21677,
           "speaker": "yusuf"
         },
         {
           "text": "değil",
-          "startMs": 21711,
-          "endMs": 22038,
+          "startMs": 21692,
+          "endMs": 22014,
           "speaker": "yusuf"
         },
         {
           "text": "ki",
-          "startMs": 22052,
-          "endMs": 22280,
+          "startMs": 22029,
+          "endMs": 22253,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Selim omzuna vurdu: \"Artık hepimizin cümlesi.\" Yusuf vitrinin camında kendi yansımasını gördü. Aynı Yusuf'tu. Ama yüzü daha sakin, gözleri daha netti.",
-      "startMs": 24154,
-      "endMs": 45118,
+      "startMs": 24111,
+      "endMs": 45075,
+      "sentences": [
+        {
+          "text": "Selim omzuna vurdu:",
+          "startMs": 24111,
+          "endMs": 27015,
+          "kind": "narration"
+        },
+        {
+          "text": "\"Artık hepimizin cümlesi.\" Yusuf vitrinin camında kendi yansımasını gördü.",
+          "startMs": 27535,
+          "endMs": 35071,
+          "kind": "narration"
+        },
+        {
+          "text": "Aynı Yusuf'tu.",
+          "startMs": 35891,
+          "endMs": 38147,
+          "kind": "narration"
+        },
+        {
+          "text": "Ama yüzü daha sakin,",
+          "startMs": 38967,
+          "endMs": 41871,
+          "kind": "narration"
+        },
+        {
+          "text": "gözleri daha netti.",
+          "startMs": 42291,
+          "endMs": 45075,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Selim",
-          "startMs": 24262,
-          "endMs": 24718,
+          "startMs": 24219,
+          "endMs": 24675,
           "speaker": "narrator"
         },
         {
           "text": "omzuna",
-          "startMs": 24748,
-          "endMs": 25262,
+          "startMs": 24705,
+          "endMs": 25219,
           "speaker": "narrator"
         },
         {
           "text": "vurdu",
-          "startMs": 25262,
-          "endMs": 25762,
+          "startMs": 25219,
+          "endMs": 25719,
           "speaker": "narrator"
         },
         {
           "text": "Artık",
-          "startMs": 27686,
-          "endMs": 28142,
+          "startMs": 27643,
+          "endMs": 28099,
           "speaker": "narrator"
         },
         {
           "text": "hepimizin",
-          "startMs": 28157,
-          "endMs": 28863,
+          "startMs": 28114,
+          "endMs": 28820,
           "speaker": "narrator"
         },
         {
           "text": "cümlesi",
-          "startMs": 28863,
-          "endMs": 29525,
+          "startMs": 28820,
+          "endMs": 29482,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf",
-          "startMs": 30754,
-          "endMs": 31136,
+          "startMs": 30711,
+          "endMs": 31093,
           "speaker": "narrator"
         },
         {
           "text": "vitrinin",
-          "startMs": 31136,
-          "endMs": 31666,
+          "startMs": 31093,
+          "endMs": 31623,
           "speaker": "narrator"
         },
         {
           "text": "camında",
-          "startMs": 31666,
-          "endMs": 32195,
+          "startMs": 31623,
+          "endMs": 32152,
           "speaker": "narrator"
         },
         {
           "text": "kendi",
-          "startMs": 32210,
-          "endMs": 32622,
+          "startMs": 32167,
+          "endMs": 32579,
           "speaker": "narrator"
         },
         {
           "text": "yansımasını",
-          "startMs": 32622,
-          "endMs": 33372,
+          "startMs": 32579,
+          "endMs": 33329,
           "speaker": "narrator"
         },
         {
           "text": "gördü",
-          "startMs": 33372,
-          "endMs": 33886,
+          "startMs": 33329,
+          "endMs": 33843,
           "speaker": "narrator"
         },
         {
           "text": "Aynı",
-          "startMs": 36042,
-          "endMs": 36351,
+          "startMs": 35999,
+          "endMs": 36308,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf'tu",
-          "startMs": 36351,
-          "endMs": 36998,
+          "startMs": 36308,
+          "endMs": 36955,
           "speaker": "narrator"
         },
         {
           "text": "Ama",
-          "startMs": 39118,
-          "endMs": 39383,
+          "startMs": 39075,
+          "endMs": 39340,
           "speaker": "narrator"
         },
         {
           "text": "yüzü",
-          "startMs": 39383,
-          "endMs": 39736,
+          "startMs": 39340,
+          "endMs": 39693,
           "speaker": "narrator"
         },
         {
           "text": "daha",
-          "startMs": 39736,
-          "endMs": 40059,
+          "startMs": 39693,
+          "endMs": 40016,
           "speaker": "narrator"
         },
         {
           "text": "sakin",
-          "startMs": 40060,
-          "endMs": 40751,
+          "startMs": 40017,
+          "endMs": 40708,
           "speaker": "narrator"
         },
         {
           "text": "gözleri",
-          "startMs": 42442,
-          "endMs": 43031,
+          "startMs": 42399,
+          "endMs": 42988,
           "speaker": "narrator"
         },
         {
           "text": "daha",
-          "startMs": 43031,
-          "endMs": 43354,
+          "startMs": 42988,
+          "endMs": 43311,
           "speaker": "narrator"
         },
         {
           "text": "netti",
-          "startMs": 43354,
-          "endMs": 43869,
+          "startMs": 43311,
+          "endMs": 43826,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     }

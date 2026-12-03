@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Gel zaman git zaman, ninesinin lambası Elif'in odasında kalmış. Bazı geceler yanıyor, bazı geceler gerek kalmıyormuş.",
       "startMs": 0,
       "endMs": 16732,
+      "sentences": [
+        {
+          "text": "Gel zaman git zaman,",
+          "startMs": 0,
+          "endMs": 3168,
+          "kind": "narration"
+        },
+        {
+          "text": "ninesinin lambası Elif'in odasında kalmış.",
+          "startMs": 3588,
+          "endMs": 8172,
+          "kind": "narration"
+        },
+        {
+          "text": "Bazı geceler yanıyor,",
+          "startMs": 8992,
+          "endMs": 12304,
+          "kind": "narration"
+        },
+        {
+          "text": "bazı geceler gerek kalmıyormuş.",
+          "startMs": 12724,
+          "endMs": 16732,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Gel",
@@ -109,6 +137,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -117,6 +152,38 @@
       "text": "Ama kıssa her zaman hazırmış: mağara, sabır, güven. Elif yatmadan önce yastığına başını koyar koymaz fısıldarmış:",
       "startMs": 16972,
       "endMs": 35316,
+      "sentences": [
+        {
+          "text": "Ama kıssa her zaman hazırmış:",
+          "startMs": 16972,
+          "endMs": 20956,
+          "kind": "narration"
+        },
+        {
+          "text": "mağara,",
+          "startMs": 21476,
+          "endMs": 23564,
+          "kind": "narration"
+        },
+        {
+          "text": "sabır,",
+          "startMs": 23984,
+          "endMs": 26144,
+          "kind": "narration"
+        },
+        {
+          "text": "güven.",
+          "startMs": 26624,
+          "endMs": 28592,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif yatmadan önce yastığına başını koyar koymaz fısıldarmış:",
+          "startMs": 29412,
+          "endMs": 35316,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ama",
@@ -215,6 +282,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -223,6 +297,32 @@
       "text": "Dolap Amca, Musluk Hanım, Sabır Mağaram… hepinize iyi geceler.",
       "startMs": 35866,
       "endMs": 47717,
+      "sentences": [
+        {
+          "text": "Dolap Amca,",
+          "startMs": 35866,
+          "endMs": 38118,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Musluk Hanım,",
+          "startMs": 38538,
+          "endMs": 40744,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sabır Mağaram…",
+          "startMs": 41164,
+          "endMs": 43557,
+          "kind": "dialogue"
+        },
+        {
+          "text": "hepinize iyi geceler.",
+          "startMs": 44917,
+          "endMs": 47717,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Dolap",
@@ -279,6 +379,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -287,6 +395,26 @@
       "text": "Sonra gözleri gülümseyerek kapanırmış. Karanlık büyükmüş belki. Ama Elif'in sabrı ondan daha büyükmüş artık.",
       "startMs": 48267,
       "endMs": 62123,
+      "sentences": [
+        {
+          "text": "Sonra gözleri gülümseyerek kapanırmış.",
+          "startMs": 48267,
+          "endMs": 52515,
+          "kind": "narration"
+        },
+        {
+          "text": "Karanlık büyükmüş belki.",
+          "startMs": 53335,
+          "endMs": 56575,
+          "kind": "narration"
+        },
+        {
+          "text": "Ama Elif'in sabrı ondan daha büyükmüş artık.",
+          "startMs": 57395,
+          "endMs": 62123,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Sonra",
@@ -373,6 +501,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

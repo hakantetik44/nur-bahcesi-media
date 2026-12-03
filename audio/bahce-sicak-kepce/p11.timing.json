@@ -1,90 +1,119 @@
 {
   "pageNumber": 11,
-  "durationMs": 11736,
+  "durationMs": 12384,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
       "speaker": "narrator",
       "text": "Çocuk kaseyi alınca yüzü açıldı. Ada, kepçenin yalnızca kendisinin oyuncağı olmadığını düşündü.",
       "startMs": 0,
-      "endMs": 11680,
+      "endMs": 12328,
+      "sentences": [
+        {
+          "text": "Çocuk kaseyi alınca yüzü açıldı.",
+          "startMs": 0,
+          "endMs": 3696,
+          "kind": "narration"
+        },
+        {
+          "text": "Ada,",
+          "startMs": 4516,
+          "endMs": 6388,
+          "kind": "narration"
+        },
+        {
+          "text": "kepçenin yalnızca kendisinin oyuncağı olmadığını düşündü.",
+          "startMs": 6808,
+          "endMs": 12328,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Çocuk",
           "startMs": 108,
-          "endMs": 447,
+          "endMs": 520,
           "speaker": "narrator"
         },
         {
           "text": "kaseyi",
-          "startMs": 447,
-          "endMs": 917,
+          "startMs": 520,
+          "endMs": 1005,
           "speaker": "narrator"
         },
         {
           "text": "alınca",
-          "startMs": 917,
-          "endMs": 1388,
+          "startMs": 1005,
+          "endMs": 1447,
           "speaker": "narrator"
         },
         {
           "text": "yüzü",
-          "startMs": 1388,
+          "startMs": 1447,
           "endMs": 1726,
           "speaker": "narrator"
         },
         {
           "text": "açıldı",
           "startMs": 1726,
-          "endMs": 2344,
+          "endMs": 2299,
           "speaker": "narrator"
         },
         {
           "text": "Ada",
-          "startMs": 4504,
-          "endMs": 4916,
+          "startMs": 4624,
+          "endMs": 5036,
           "speaker": "narrator"
         },
         {
           "text": "kepçenin",
-          "startMs": 6796,
-          "endMs": 7370,
+          "startMs": 6916,
+          "endMs": 7725,
           "speaker": "narrator"
         },
         {
           "text": "yalnızca",
-          "startMs": 7370,
-          "endMs": 8002,
+          "startMs": 7725,
+          "endMs": 8416,
           "speaker": "narrator"
         },
         {
           "text": "kendisinin",
-          "startMs": 8002,
-          "endMs": 8708,
+          "startMs": 8416,
+          "endMs": 9122,
           "speaker": "narrator"
         },
         {
           "text": "oyuncağı",
-          "startMs": 8723,
-          "endMs": 9282,
+          "startMs": 9122,
+          "endMs": 9681,
           "speaker": "narrator"
         },
         {
           "text": "olmadığını",
-          "startMs": 9282,
-          "endMs": 9840,
+          "startMs": 9681,
+          "endMs": 10372,
           "speaker": "narrator"
         },
         {
           "text": "düşündü",
-          "startMs": 9840,
-          "endMs": 10429,
+          "startMs": 10372,
+          "endMs": 10946,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

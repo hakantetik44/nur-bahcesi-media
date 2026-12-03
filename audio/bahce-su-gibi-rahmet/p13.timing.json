@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Nehir’in ağabeyi lahana yapraklarının altına bakmış. Nehir de taşların arasına eğilmiş, parmakları çamura değmiş.",
       "startMs": 0,
       "endMs": 13864,
+      "sentences": [
+        {
+          "text": "Nehir’in ağabeyi lahana yapraklarının altına bakmış.",
+          "startMs": 0,
+          "endMs": 5184,
+          "kind": "narration"
+        },
+        {
+          "text": "Nehir de taşların arasına eğilmiş,",
+          "startMs": 6004,
+          "endMs": 10036,
+          "kind": "narration"
+        },
+        {
+          "text": "parmakları çamura değmiş.",
+          "startMs": 10456,
+          "endMs": 13864,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nehir’in",
@@ -97,6 +119,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -104,173 +133,244 @@
       "speaker": "nail",
       "text": "Burada yok. Daha aşağıda olabilir.",
       "startMs": 14414,
-      "endMs": 20363,
+      "endMs": 20355,
+      "sentences": [
+        {
+          "text": "Burada yok.",
+          "startMs": 14414,
+          "endMs": 16555,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Daha aşağıda olabilir.",
+          "startMs": 17375,
+          "endMs": 20355,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Burada",
-          "startMs": 14515,
-          "endMs": 15104,
+          "startMs": 14514,
+          "endMs": 15103,
           "speaker": "nail"
         },
         {
           "text": "yok",
-          "startMs": 15104,
-          "endMs": 15350,
+          "startMs": 15103,
+          "endMs": 15348,
           "speaker": "nail"
         },
         {
           "text": "Daha",
-          "startMs": 17482,
-          "endMs": 17929,
+          "startMs": 17477,
+          "endMs": 17924,
           "speaker": "nail"
         },
         {
           "text": "aşağıda",
-          "startMs": 17944,
-          "endMs": 18473,
+          "startMs": 17938,
+          "endMs": 18467,
           "speaker": "nail"
         },
         {
           "text": "olabilir",
-          "startMs": 18473,
-          "endMs": 19074,
+          "startMs": 18467,
+          "endMs": 19067,
           "speaker": "nail"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "nehir",
       "text": "Ya gittiyse?",
-      "startMs": 20913,
-      "endMs": 23177,
+      "startMs": 20905,
+      "endMs": 23169,
+      "sentences": [
+        {
+          "text": "Ya gittiyse?",
+          "startMs": 20905,
+          "endMs": 23089,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ya",
-          "startMs": 21016,
-          "endMs": 21186,
+          "startMs": 21008,
+          "endMs": 21178,
           "speaker": "nehir"
         },
         {
           "text": "gittiyse",
-          "startMs": 21200,
-          "endMs": 21919,
+          "startMs": 21192,
+          "endMs": 21911,
           "speaker": "nehir"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.18
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Nehir içinden, bir daha böyle dere yapmam, diye geçmiş. Sonra bir yaprağın kıvrımında kahverengi bir kabuk görmüş.",
-      "startMs": 23727,
-      "endMs": 39547,
+      "startMs": 23719,
+      "endMs": 39539,
+      "sentences": [
+        {
+          "text": "Nehir içinden,",
+          "startMs": 23719,
+          "endMs": 26311,
+          "kind": "narration"
+        },
+        {
+          "text": "bir daha böyle dere yapmam,",
+          "startMs": 26731,
+          "endMs": 30355,
+          "kind": "narration"
+        },
+        {
+          "text": "diye geçmiş.",
+          "startMs": 30775,
+          "endMs": 33223,
+          "kind": "narration"
+        },
+        {
+          "text": "Sonra bir yaprağın kıvrımında kahverengi bir kabuk görmüş.",
+          "startMs": 34043,
+          "endMs": 39539,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nehir",
-          "startMs": 23835,
-          "endMs": 24424,
+          "startMs": 23827,
+          "endMs": 24416,
           "speaker": "narrator"
         },
         {
           "text": "içinden",
-          "startMs": 24424,
-          "endMs": 25056,
+          "startMs": 24416,
+          "endMs": 25048,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 26847,
-          "endMs": 27230,
+          "startMs": 26839,
+          "endMs": 27222,
           "speaker": "narrator"
         },
         {
           "text": "daha",
-          "startMs": 27450,
-          "endMs": 27774,
+          "startMs": 27442,
+          "endMs": 27766,
           "speaker": "narrator"
         },
         {
           "text": "böyle",
-          "startMs": 27774,
-          "endMs": 28171,
+          "startMs": 27766,
+          "endMs": 28163,
           "speaker": "narrator"
         },
         {
           "text": "dere",
-          "startMs": 28171,
-          "endMs": 28480,
+          "startMs": 28163,
+          "endMs": 28472,
           "speaker": "narrator"
         },
         {
           "text": "yapmam",
-          "startMs": 28480,
-          "endMs": 29009,
+          "startMs": 28472,
+          "endMs": 29001,
           "speaker": "narrator"
         },
         {
           "text": "diye",
-          "startMs": 30891,
-          "endMs": 31318,
+          "startMs": 30883,
+          "endMs": 31310,
           "speaker": "narrator"
         },
         {
           "text": "geçmiş",
-          "startMs": 31318,
-          "endMs": 31994,
+          "startMs": 31310,
+          "endMs": 31986,
           "speaker": "narrator"
         },
         {
           "text": "Sonra",
-          "startMs": 34159,
-          "endMs": 34762,
+          "startMs": 34151,
+          "endMs": 34754,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 34792,
-          "endMs": 35042,
+          "startMs": 34784,
+          "endMs": 35034,
           "speaker": "narrator"
         },
         {
           "text": "yaprağın",
-          "startMs": 35056,
-          "endMs": 35615,
+          "startMs": 35048,
+          "endMs": 35607,
           "speaker": "narrator"
         },
         {
           "text": "kıvrımında",
-          "startMs": 35615,
-          "endMs": 36292,
+          "startMs": 35607,
+          "endMs": 36284,
           "speaker": "narrator"
         },
         {
           "text": "kahverengi",
-          "startMs": 36292,
-          "endMs": 37042,
+          "startMs": 36284,
+          "endMs": 37034,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 37042,
-          "endMs": 37233,
+          "startMs": 37034,
+          "endMs": 37225,
           "speaker": "narrator"
         },
         {
           "text": "kabuk",
-          "startMs": 37233,
-          "endMs": 37600,
+          "startMs": 37225,
+          "endMs": 37592,
           "speaker": "narrator"
         },
         {
           "text": "görmüş",
-          "startMs": 37601,
-          "endMs": 38203,
+          "startMs": 37593,
+          "endMs": 38195,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

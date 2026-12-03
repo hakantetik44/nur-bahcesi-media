@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Nehir’in dedesi sesini alçaltmış, âyeti yumuşak bir sesle söylemiş.",
       "startMs": 0,
       "endMs": 8364,
+      "sentences": [
+        {
+          "text": "Nehir’in dedesi sesini alçaltmış,",
+          "startMs": 0,
+          "endMs": 4056,
+          "kind": "narration"
+        },
+        {
+          "text": "âyeti yumuşak bir sesle söylemiş.",
+          "startMs": 4476,
+          "endMs": 8364,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nehir’in",
@@ -67,6 +83,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -75,6 +98,44 @@
       "text": "Kur’an diyor, evlâdım: yeyin, için, fakat israf etmeyin. Allah israfı razı yerini bulur.",
       "startMs": 8914,
       "endMs": 28230,
+      "sentences": [
+        {
+          "text": "Kur’an diyor,",
+          "startMs": 8914,
+          "endMs": 11386,
+          "kind": "dialogue"
+        },
+        {
+          "text": "evlâdım:",
+          "startMs": 11806,
+          "endMs": 14278,
+          "kind": "dialogue"
+        },
+        {
+          "text": "yeyin,",
+          "startMs": 14798,
+          "endMs": 16934,
+          "kind": "dialogue"
+        },
+        {
+          "text": "için,",
+          "startMs": 17354,
+          "endMs": 19346,
+          "kind": "dialogue"
+        },
+        {
+          "text": "fakat israf etmeyin.",
+          "startMs": 19766,
+          "endMs": 23006,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Allah israfı razı yerini bulur.",
+          "startMs": 23826,
+          "endMs": 28170,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kur’an",
@@ -155,6 +216,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -163,6 +231,14 @@
       "text": "İsraf mı ettim?",
       "startMs": 28780,
       "endMs": 31276,
+      "sentences": [
+        {
+          "text": "İsraf mı ettim?",
+          "startMs": 28780,
+          "endMs": 31196,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İsraf",
@@ -183,6 +259,14 @@
           "speaker": "nehir"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.18
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -191,6 +275,26 @@
       "text": "Suyu boş yere yola akıttın. Su rahmettir; ölçülü açılınca hem bize hem toprağa yeter.",
       "startMs": 31826,
       "endMs": 44474,
+      "sentences": [
+        {
+          "text": "Suyu boş yere yola akıttın.",
+          "startMs": 31826,
+          "endMs": 35378,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Su rahmettir;",
+          "startMs": 36198,
+          "endMs": 38886,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ölçülü açılınca hem bize hem toprağa yeter.",
+          "startMs": 39386,
+          "endMs": 44474,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Suyu",
@@ -277,6 +381,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -285,6 +396,20 @@
       "text": "Nehir âyeti aklının bir köşesinde tutmuş. Yoldaki su birikintilerine bakmış.",
       "startMs": 45024,
       "endMs": 54316,
+      "sentences": [
+        {
+          "text": "Nehir âyeti aklının bir köşesinde tutmuş.",
+          "startMs": 45024,
+          "endMs": 49488,
+          "kind": "narration"
+        },
+        {
+          "text": "Yoldaki su birikintilerine bakmış.",
+          "startMs": 50308,
+          "endMs": 54316,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nehir",
@@ -347,6 +472,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -355,6 +487,32 @@
       "text": "Yeyin, için, fakat israf etmeyin. Çünkü Allah israf edenleri sevmez.",
       "startMs": 55516,
       "endMs": 69428,
+      "sentences": [
+        {
+          "text": "Yeyin,",
+          "startMs": 55516,
+          "endMs": 57700,
+          "kind": "narration"
+        },
+        {
+          "text": "için,",
+          "startMs": 58120,
+          "endMs": 60160,
+          "kind": "narration"
+        },
+        {
+          "text": "fakat israf etmeyin.",
+          "startMs": 60580,
+          "endMs": 63916,
+          "kind": "narration"
+        },
+        {
+          "text": "Çünkü Allah israf edenleri sevmez.",
+          "startMs": 64736,
+          "endMs": 69368,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yeyin",
@@ -417,6 +575,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
@@ -425,6 +590,32 @@
       "text": "Nimetleri yiyin, için, fakat saçıp savurmayın. Allah israf edenleri sevmez.",
       "startMs": 70628,
       "endMs": 85236,
+      "sentences": [
+        {
+          "text": "Nimetleri yiyin,",
+          "startMs": 70628,
+          "endMs": 73628,
+          "kind": "narration"
+        },
+        {
+          "text": "için,",
+          "startMs": 74048,
+          "endMs": 76088,
+          "kind": "narration"
+        },
+        {
+          "text": "fakat saçıp savurmayın.",
+          "startMs": 76508,
+          "endMs": 80012,
+          "kind": "narration"
+        },
+        {
+          "text": "Allah israf edenleri sevmez.",
+          "startMs": 80832,
+          "endMs": 85176,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nimetleri",
@@ -487,6 +678,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

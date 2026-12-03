@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Babası anahtarı bezle sildi. Pirinç yüzü yine parladı.",
       "startMs": 0,
       "endMs": 7516,
+      "sentences": [
+        {
+          "text": "Babası anahtarı bezle sildi.",
+          "startMs": 0,
+          "endMs": 3504,
+          "kind": "narration"
+        },
+        {
+          "text": "Pirinç yüzü yine parladı.",
+          "startMs": 4324,
+          "endMs": 7516,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Babası",
@@ -61,6 +77,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -69,6 +92,20 @@
       "text": "Emanet, sahibine ulaşınca iç rahatlar.",
       "startMs": 8066,
       "endMs": 14702,
+      "sentences": [
+        {
+          "text": "Emanet,",
+          "startMs": 8066,
+          "endMs": 10418,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sahibine ulaşınca iç rahatlar.",
+          "startMs": 10838,
+          "endMs": 14702,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Emanet",
@@ -101,6 +138,13 @@
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     }

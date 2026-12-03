@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Yol boyunca yağmur dinmedi. Rüzgâr, anahtarın sahibini düşündü.",
       "startMs": 0,
       "endMs": 9712,
+      "sentences": [
+        {
+          "text": "Yol boyunca yağmur dinmedi.",
+          "startMs": 0,
+          "endMs": 3288,
+          "kind": "narration"
+        },
+        {
+          "text": "Rüzgâr,",
+          "startMs": 4108,
+          "endMs": 6076,
+          "kind": "narration"
+        },
+        {
+          "text": "anahtarın sahibini düşündü.",
+          "startMs": 6496,
+          "endMs": 9712,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yol",
@@ -61,6 +83,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -68,33 +97,49 @@
       "speaker": "ruzgar",
       "text": "Önce bunu teslim edeceğim.",
       "startMs": 10262,
-      "endMs": 13583,
+      "endMs": 13581,
+      "sentences": [
+        {
+          "text": "Önce bunu teslim edeceğim.",
+          "startMs": 10262,
+          "endMs": 13581,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Önce",
-          "startMs": 10367,
+          "startMs": 10366,
           "endMs": 10822,
           "speaker": "ruzgar"
         },
         {
           "text": "bunu",
           "startMs": 10907,
-          "endMs": 11192,
+          "endMs": 11191,
           "speaker": "ruzgar"
         },
         {
           "text": "teslim",
-          "startMs": 11192,
-          "endMs": 11676,
+          "startMs": 11191,
+          "endMs": 11675,
           "speaker": "ruzgar"
         },
         {
           "text": "edeceğim",
-          "startMs": 11676,
-          "endMs": 12316,
+          "startMs": 11675,
+          "endMs": 12315,
           "speaker": "ruzgar"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 13.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

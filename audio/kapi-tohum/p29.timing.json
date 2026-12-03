@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Dedesi o gün Muâz duasını bir kez daha okudu. Yusuf bu kez kelimeleri ezbere söyleyebildiğini fark edip gururlandı.",
       "startMs": 0,
       "endMs": 11188,
+      "sentences": [
+        {
+          "text": "Dedesi o gün Muâz duasını bir kez daha okudu.",
+          "startMs": 0,
+          "endMs": 4512,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf bu kez kelimeleri ezbere söyleyebildiğini fark edip gururlandı.",
+          "startMs": 5332,
+          "endMs": 11188,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dedesi",
@@ -121,6 +137,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -129,6 +152,38 @@
       "text": "Her kelime ona tohumdan filize uzanan günleri hatırlattı: beklemeyi, sulamayı, fırtınada destek olmayı, yarışmayı bırakıp gölgeyi seçmeyi…",
       "startMs": 11428,
       "endMs": 30416,
+      "sentences": [
+        {
+          "text": "Her kelime ona tohumdan filize uzanan günleri hatırlattı:",
+          "startMs": 11428,
+          "endMs": 16732,
+          "kind": "narration"
+        },
+        {
+          "text": "beklemeyi,",
+          "startMs": 17332,
+          "endMs": 19492,
+          "kind": "narration"
+        },
+        {
+          "text": "sulamayı,",
+          "startMs": 19992,
+          "endMs": 22152,
+          "kind": "narration"
+        },
+        {
+          "text": "fırtınada destek olmayı,",
+          "startMs": 22652,
+          "endMs": 25700,
+          "kind": "narration"
+        },
+        {
+          "text": "yarışmayı bırakıp gölgeyi seçmeyi…",
+          "startMs": 26200,
+          "endMs": 30136,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Her",
@@ -233,6 +288,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "explain",
       "kind": null
     },
@@ -241,6 +303,20 @@
       "text": "Şükür sadece dilde değil, davranışta da.",
       "startMs": 30966,
       "endMs": 37101,
+      "sentences": [
+        {
+          "text": "Şükür sadece dilde değil,",
+          "startMs": 30966,
+          "endMs": 34167,
+          "kind": "dialogue"
+        },
+        {
+          "text": "davranışta da.",
+          "startMs": 34647,
+          "endMs": 37101,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Şükür",
@@ -279,6 +355,14 @@
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -286,267 +370,358 @@
       "speaker": "elif",
       "text": "Âmin.",
       "startMs": 37651,
-      "endMs": 39478,
+      "endMs": 39480,
+      "sentences": [
+        {
+          "text": "Âmin.",
+          "startMs": 37651,
+          "endMs": 39480,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Âmin",
-          "startMs": 37756,
-          "endMs": 38244,
+          "startMs": 37757,
+          "endMs": 38245,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Bahçe sanki duayı yapraklarıyla alkışlıyordu. Yusuf anladı: Bu bahçe sadece bir bitki büyütmüyordu, kendisini de büyütüyordu.",
-      "startMs": 40028,
-      "endMs": 56020,
+      "startMs": 40030,
+      "endMs": 56022,
+      "sentences": [
+        {
+          "text": "Bahçe sanki duayı yapraklarıyla alkışlıyordu.",
+          "startMs": 40030,
+          "endMs": 44686,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf anladı:",
+          "startMs": 45506,
+          "endMs": 47834,
+          "kind": "narration"
+        },
+        {
+          "text": "Bu bahçe sadece bir bitki büyütmüyordu,",
+          "startMs": 48354,
+          "endMs": 52506,
+          "kind": "narration"
+        },
+        {
+          "text": "kendisini de büyütüyordu.",
+          "startMs": 52926,
+          "endMs": 56022,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bahçe",
-          "startMs": 40136,
-          "endMs": 40577,
+          "startMs": 40138,
+          "endMs": 40579,
           "speaker": "narrator"
         },
         {
           "text": "sanki",
-          "startMs": 40592,
-          "endMs": 41063,
+          "startMs": 40594,
+          "endMs": 41065,
           "speaker": "narrator"
         },
         {
           "text": "duayı",
-          "startMs": 41078,
-          "endMs": 41592,
+          "startMs": 41080,
+          "endMs": 41594,
           "speaker": "narrator"
         },
         {
           "text": "yapraklarıyla",
-          "startMs": 41592,
-          "endMs": 42460,
+          "startMs": 41594,
+          "endMs": 42462,
           "speaker": "narrator"
         },
         {
           "text": "alkışlıyordu",
-          "startMs": 42460,
-          "endMs": 43475,
+          "startMs": 42462,
+          "endMs": 43477,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf",
-          "startMs": 45612,
-          "endMs": 46039,
+          "startMs": 45614,
+          "endMs": 46041,
           "speaker": "narrator"
         },
         {
           "text": "anladı",
-          "startMs": 46039,
-          "endMs": 46598,
+          "startMs": 46041,
+          "endMs": 46600,
           "speaker": "narrator"
         },
         {
           "text": "Bu",
-          "startMs": 48460,
-          "endMs": 48651,
+          "startMs": 48462,
+          "endMs": 48653,
           "speaker": "narrator"
         },
         {
           "text": "bahçe",
-          "startMs": 48652,
-          "endMs": 49107,
+          "startMs": 48654,
+          "endMs": 49109,
           "speaker": "narrator"
         },
         {
           "text": "sadece",
-          "startMs": 49107,
-          "endMs": 49681,
+          "startMs": 49109,
+          "endMs": 49683,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 49681,
-          "endMs": 49901,
+          "startMs": 49683,
+          "endMs": 49903,
           "speaker": "narrator"
         },
         {
           "text": "bitki",
-          "startMs": 49902,
-          "endMs": 50225,
+          "startMs": 49904,
+          "endMs": 50227,
           "speaker": "narrator"
         },
         {
           "text": "büyütmüyordu",
-          "startMs": 50225,
-          "endMs": 51181,
+          "startMs": 50227,
+          "endMs": 51183,
           "speaker": "narrator"
         },
         {
           "text": "kendisini",
-          "startMs": 53032,
-          "endMs": 53694,
+          "startMs": 53034,
+          "endMs": 53696,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 53694,
-          "endMs": 53856,
+          "startMs": 53696,
+          "endMs": 53858,
           "speaker": "narrator"
         },
         {
           "text": "büyütüyordu",
-          "startMs": 53856,
-          "endMs": 54782,
+          "startMs": 53858,
+          "endMs": 54784,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Allahümme a‘innî alâ zikrike ve şükrike ve husni ibâdetik",
-      "startMs": 57220,
-      "endMs": 63604,
+      "startMs": 57222,
+      "endMs": 63606,
+      "sentences": [
+        {
+          "text": "Allahümme a‘innî alâ zikrike ve şükrike ve husni ibâdetik",
+          "startMs": 57222,
+          "endMs": 63606,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Allahümme",
-          "startMs": 57332,
-          "endMs": 58020,
+          "startMs": 57334,
+          "endMs": 58022,
           "speaker": "narrator"
         },
         {
           "text": "a‘innî",
-          "startMs": 58020,
-          "endMs": 58551,
+          "startMs": 58022,
+          "endMs": 58553,
           "speaker": "narrator"
         },
         {
           "text": "alâ",
-          "startMs": 58566,
-          "endMs": 59191,
+          "startMs": 58568,
+          "endMs": 59193,
           "speaker": "narrator"
         },
         {
           "text": "zikrike",
-          "startMs": 59223,
-          "endMs": 59816,
+          "startMs": 59225,
+          "endMs": 59818,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 59832,
-          "endMs": 60020,
+          "startMs": 59834,
+          "endMs": 60022,
           "speaker": "narrator"
         },
         {
           "text": "şükrike",
-          "startMs": 60020,
-          "endMs": 60613,
+          "startMs": 60022,
+          "endMs": 60615,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 60613,
-          "endMs": 60801,
+          "startMs": 60615,
+          "endMs": 60803,
           "speaker": "narrator"
         },
         {
           "text": "husni",
-          "startMs": 60801,
-          "endMs": 61254,
+          "startMs": 60803,
+          "endMs": 61256,
           "speaker": "narrator"
         },
         {
           "text": "ibâdetik",
-          "startMs": 61254,
-          "endMs": 62020,
+          "startMs": 61256,
+          "endMs": 62022,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
     {
       "speaker": "narrator",
       "text": "Allah’ım! Seni zikretmeme, Sana şükretmeme ve Sana güzel kulluk etmeme yardım et.",
-      "startMs": 64804,
-      "endMs": 76108,
+      "startMs": 64806,
+      "endMs": 76110,
+      "sentences": [
+        {
+          "text": "Allah’ım!",
+          "startMs": 64806,
+          "endMs": 66966,
+          "kind": "narration"
+        },
+        {
+          "text": "Seni zikretmeme,",
+          "startMs": 67746,
+          "endMs": 70530,
+          "kind": "narration"
+        },
+        {
+          "text": "Sana şükretmeme ve Sana güzel kulluk etmeme yardım et.",
+          "startMs": 70950,
+          "endMs": 76110,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Allah’ım",
-          "startMs": 64919,
-          "endMs": 65561,
+          "startMs": 64921,
+          "endMs": 65563,
           "speaker": "narrator"
         },
         {
           "text": "Seni",
-          "startMs": 67856,
-          "endMs": 68231,
+          "startMs": 67858,
+          "endMs": 68233,
           "speaker": "narrator"
         },
         {
           "text": "zikretmeme",
-          "startMs": 68231,
-          "endMs": 69137,
+          "startMs": 68233,
+          "endMs": 69139,
           "speaker": "narrator"
         },
         {
           "text": "Sana",
-          "startMs": 71060,
-          "endMs": 71388,
+          "startMs": 71062,
+          "endMs": 71390,
           "speaker": "narrator"
         },
         {
           "text": "şükretmeme",
-          "startMs": 71388,
-          "endMs": 72216,
+          "startMs": 71390,
+          "endMs": 72218,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 72248,
-          "endMs": 72435,
+          "startMs": 72250,
+          "endMs": 72437,
           "speaker": "narrator"
         },
         {
           "text": "Sana",
-          "startMs": 72435,
-          "endMs": 72763,
+          "startMs": 72437,
+          "endMs": 72765,
           "speaker": "narrator"
         },
         {
           "text": "güzel",
-          "startMs": 72763,
-          "endMs": 73201,
+          "startMs": 72765,
+          "endMs": 73203,
           "speaker": "narrator"
         },
         {
           "text": "kulluk",
-          "startMs": 73216,
-          "endMs": 73591,
+          "startMs": 73218,
+          "endMs": 73593,
           "speaker": "narrator"
         },
         {
           "text": "etmeme",
-          "startMs": 73591,
-          "endMs": 74044,
+          "startMs": 73593,
+          "endMs": 74046,
           "speaker": "narrator"
         },
         {
           "text": "yardım",
-          "startMs": 74044,
-          "endMs": 74529,
+          "startMs": 74046,
+          "endMs": 74531,
           "speaker": "narrator"
         },
         {
           "text": "et",
-          "startMs": 74529,
-          "endMs": 74748,
+          "startMs": 74531,
+          "endMs": 74750,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

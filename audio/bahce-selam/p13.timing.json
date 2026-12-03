@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,50 @@
       "text": "Masada annesi inciri ikiye bölmüş, bir yarısını Alya'ya, bir yarısını Aras’a uzatmış. İçleri pembe, taneliymiş, kokusu tatlıymış, kesik yerinden ince bir su sızmış.",
       "startMs": 0,
       "endMs": 25960,
+      "sentences": [
+        {
+          "text": "Masada annesi inciri ikiye bölmüş,",
+          "startMs": 0,
+          "endMs": 4128,
+          "kind": "narration"
+        },
+        {
+          "text": "bir yarısını Alya'ya,",
+          "startMs": 4548,
+          "endMs": 7764,
+          "kind": "narration"
+        },
+        {
+          "text": "bir yarısını Aras’a uzatmış.",
+          "startMs": 8184,
+          "endMs": 12000,
+          "kind": "narration"
+        },
+        {
+          "text": "İçleri pembe,",
+          "startMs": 12820,
+          "endMs": 15508,
+          "kind": "narration"
+        },
+        {
+          "text": "taneliymiş,",
+          "startMs": 15928,
+          "endMs": 18352,
+          "kind": "narration"
+        },
+        {
+          "text": "kokusu tatlıymış,",
+          "startMs": 18772,
+          "endMs": 21676,
+          "kind": "narration"
+        },
+        {
+          "text": "kesik yerinden ince bir su sızmış.",
+          "startMs": 22096,
+          "endMs": 25960,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Masada",
@@ -151,6 +197,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -159,6 +212,20 @@
       "text": "Buyurun. Güzel incirmiş.",
       "startMs": 26510,
       "endMs": 31866,
+      "sentences": [
+        {
+          "text": "Buyurun.",
+          "startMs": 26510,
+          "endMs": 28478,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Güzel incirmiş.",
+          "startMs": 29298,
+          "endMs": 31866,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Buyurun",
@@ -179,6 +246,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -187,6 +261,26 @@
       "text": "Önce sen ye, Abiciğim. Ben koşarken seni bırakmıştım.",
       "startMs": 32416,
       "endMs": 41507,
+      "sentences": [
+        {
+          "text": "Önce sen ye,",
+          "startMs": 32416,
+          "endMs": 34761,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Abiciğim.",
+          "startMs": 35181,
+          "endMs": 37119,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ben koşarken seni bırakmıştım.",
+          "startMs": 37939,
+          "endMs": 41507,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Önce",
@@ -237,6 +331,14 @@
           "speaker": "alya"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -244,169 +346,230 @@
       "speaker": "aras",
       "text": "İkimiz de yiyelim.",
       "startMs": 42057,
-      "endMs": 44709,
+      "endMs": 44704,
+      "sentences": [
+        {
+          "text": "İkimiz de yiyelim.",
+          "startMs": 42057,
+          "endMs": 44704,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İkimiz",
           "startMs": 42161,
-          "endMs": 42769,
+          "endMs": 42768,
           "speaker": "aras"
         },
         {
           "text": "de",
-          "startMs": 42769,
-          "endMs": 42924,
+          "startMs": 42768,
+          "endMs": 42922,
           "speaker": "aras"
         },
         {
           "text": "yiyelim",
-          "startMs": 42924,
-          "endMs": 43433,
+          "startMs": 42922,
+          "endMs": 43430,
           "speaker": "aras"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 12.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Alya incirin yarısını almış, ısırmış. Tat ağzında yayılmış, karnı da uyanmış. Aras da yemiş, annesi tezgâhı silip sürahiden iki bardak su koymuş.",
-      "startMs": 45259,
-      "endMs": 68367,
+      "startMs": 45254,
+      "endMs": 68362,
+      "sentences": [
+        {
+          "text": "Alya incirin yarısını almış,",
+          "startMs": 45254,
+          "endMs": 48950,
+          "kind": "narration"
+        },
+        {
+          "text": "ısırmış.",
+          "startMs": 49370,
+          "endMs": 51602,
+          "kind": "narration"
+        },
+        {
+          "text": "Tat ağzında yayılmış,",
+          "startMs": 52422,
+          "endMs": 55518,
+          "kind": "narration"
+        },
+        {
+          "text": "karnı da uyanmış.",
+          "startMs": 55938,
+          "endMs": 58770,
+          "kind": "narration"
+        },
+        {
+          "text": "Aras da yemiş,",
+          "startMs": 59590,
+          "endMs": 62374,
+          "kind": "narration"
+        },
+        {
+          "text": "annesi tezgâhı silip sürahiden iki bardak su koymuş.",
+          "startMs": 62794,
+          "endMs": 68362,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya",
-          "startMs": 45367,
-          "endMs": 45897,
+          "startMs": 45362,
+          "endMs": 45892,
           "speaker": "narrator"
         },
         {
           "text": "incirin",
-          "startMs": 45911,
-          "endMs": 46397,
+          "startMs": 45906,
+          "endMs": 46392,
           "speaker": "narrator"
         },
         {
           "text": "yarısını",
-          "startMs": 46397,
-          "endMs": 46970,
+          "startMs": 46392,
+          "endMs": 46965,
           "speaker": "narrator"
         },
         {
           "text": "almış",
-          "startMs": 46970,
-          "endMs": 47500,
+          "startMs": 46965,
+          "endMs": 47495,
           "speaker": "narrator"
         },
         {
           "text": "ısırmış",
-          "startMs": 49483,
-          "endMs": 50322,
+          "startMs": 49478,
+          "endMs": 50317,
           "speaker": "narrator"
         },
         {
           "text": "Tat",
-          "startMs": 52535,
-          "endMs": 52874,
+          "startMs": 52530,
+          "endMs": 52869,
           "speaker": "narrator"
         },
         {
           "text": "ağzında",
-          "startMs": 52932,
-          "endMs": 53462,
+          "startMs": 52927,
+          "endMs": 53457,
           "speaker": "narrator"
         },
         {
           "text": "yayılmış",
-          "startMs": 53462,
-          "endMs": 54124,
+          "startMs": 53457,
+          "endMs": 54119,
           "speaker": "narrator"
         },
         {
           "text": "karnı",
-          "startMs": 56051,
-          "endMs": 56595,
+          "startMs": 56046,
+          "endMs": 56590,
           "speaker": "narrator"
         },
         {
           "text": "da",
-          "startMs": 56595,
-          "endMs": 56742,
+          "startMs": 56590,
+          "endMs": 56737,
           "speaker": "narrator"
         },
         {
           "text": "uyanmış",
-          "startMs": 56743,
-          "endMs": 57434,
+          "startMs": 56738,
+          "endMs": 57429,
           "speaker": "narrator"
         },
         {
           "text": "Aras",
-          "startMs": 59703,
-          "endMs": 60336,
+          "startMs": 59698,
+          "endMs": 60331,
           "speaker": "narrator"
         },
         {
           "text": "da",
-          "startMs": 60336,
-          "endMs": 60497,
+          "startMs": 60331,
+          "endMs": 60492,
           "speaker": "narrator"
         },
         {
           "text": "yemiş",
-          "startMs": 60497,
-          "endMs": 61012,
+          "startMs": 60492,
+          "endMs": 61007,
           "speaker": "narrator"
         },
         {
           "text": "annesi",
-          "startMs": 62907,
-          "endMs": 63731,
+          "startMs": 62902,
+          "endMs": 63726,
           "speaker": "narrator"
         },
         {
           "text": "tezgâhı",
-          "startMs": 63731,
-          "endMs": 64319,
+          "startMs": 63726,
+          "endMs": 64314,
           "speaker": "narrator"
         },
         {
           "text": "silip",
-          "startMs": 64319,
-          "endMs": 64672,
+          "startMs": 64314,
+          "endMs": 64667,
           "speaker": "narrator"
         },
         {
           "text": "sürahiden",
-          "startMs": 64672,
-          "endMs": 65451,
+          "startMs": 64667,
+          "endMs": 65446,
           "speaker": "narrator"
         },
         {
           "text": "iki",
-          "startMs": 65525,
-          "endMs": 65716,
+          "startMs": 65520,
+          "endMs": 65711,
           "speaker": "narrator"
         },
         {
           "text": "bardak",
-          "startMs": 65716,
-          "endMs": 66187,
+          "startMs": 65711,
+          "endMs": 66182,
           "speaker": "narrator"
         },
         {
           "text": "su",
-          "startMs": 66187,
-          "endMs": 66363,
+          "startMs": 66182,
+          "endMs": 66358,
           "speaker": "narrator"
         },
         {
           "text": "koymuş",
-          "startMs": 66363,
-          "endMs": 66937,
+          "startMs": 66358,
+          "endMs": 66932,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

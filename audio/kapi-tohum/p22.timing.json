@@ -1,9 +1,11 @@
 {
   "pageNumber": 22,
-  "durationMs": 55056,
+  "durationMs": 54912,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Bir öğle vakti dedesiyle birlikte kütüğün yanında oturuyorlardı. Dedesi birden sordu: En zor gün hangisiydi?",
       "startMs": 0,
       "endMs": 13276,
+      "sentences": [
+        {
+          "text": "Bir öğle vakti dedesiyle birlikte kütüğün yanında oturuyorlardı.",
+          "startMs": 0,
+          "endMs": 5568,
+          "kind": "narration"
+        },
+        {
+          "text": "Dedesi birden sordu:",
+          "startMs": 6468,
+          "endMs": 9444,
+          "kind": "narration"
+        },
+        {
+          "text": "En zor gün hangisiydi?",
+          "startMs": 10044,
+          "endMs": 13116,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -103,6 +125,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "question",
       "kind": null
     },
@@ -111,6 +140,26 @@
       "text": "Yusuf düşündü. Fırtına mı? Mırmır'ın izleri mi?",
       "startMs": 13516,
       "endMs": 22360,
+      "sentences": [
+        {
+          "text": "Yusuf düşündü.",
+          "startMs": 13516,
+          "endMs": 15892,
+          "kind": "narration"
+        },
+        {
+          "text": "Fırtına mı?",
+          "startMs": 16712,
+          "endMs": 18824,
+          "kind": "narration"
+        },
+        {
+          "text": "Mırmır'ın izleri mi?",
+          "startMs": 19664,
+          "endMs": 22280,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
@@ -155,6 +204,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -162,203 +218,279 @@
       "speaker": "yusuf",
       "text": "Hiçbir şeyin görünmediği günler, dedeciğim. Çünkü emin olamıyordum.",
       "startMs": 22910,
-      "endMs": 32783,
+      "endMs": 32648,
+      "sentences": [
+        {
+          "text": "Hiçbir şeyin görünmediği günler,",
+          "startMs": 22910,
+          "endMs": 26425,
+          "kind": "dialogue"
+        },
+        {
+          "text": "dedeciğim.",
+          "startMs": 26845,
+          "endMs": 28846,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Çünkü emin olamıyordum.",
+          "startMs": 29666,
+          "endMs": 32648,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Hiçbir",
-          "startMs": 23015,
-          "endMs": 23685,
+          "startMs": 23013,
+          "endMs": 23675,
           "speaker": "yusuf"
         },
         {
           "text": "şeyin",
-          "startMs": 23686,
-          "endMs": 23999,
+          "startMs": 23676,
+          "endMs": 23985,
           "speaker": "yusuf"
         },
         {
           "text": "görünmediği",
-          "startMs": 24013,
-          "endMs": 24626,
+          "startMs": 23999,
+          "endMs": 24604,
           "speaker": "yusuf"
         },
         {
           "text": "günler",
-          "startMs": 24626,
-          "endMs": 25139,
+          "startMs": 24604,
+          "endMs": 25111,
           "speaker": "yusuf"
         },
         {
           "text": "dedeciğim",
-          "startMs": 26992,
-          "endMs": 27842,
+          "startMs": 26945,
+          "endMs": 27776,
           "speaker": "yusuf"
         },
         {
           "text": "Çünkü",
-          "startMs": 29860,
-          "endMs": 30299,
+          "startMs": 29768,
+          "endMs": 30201,
           "speaker": "yusuf"
         },
         {
           "text": "emin",
-          "startMs": 30299,
-          "endMs": 30653,
+          "startMs": 30201,
+          "endMs": 30550,
           "speaker": "yusuf"
         },
         {
           "text": "olamıyordum",
-          "startMs": 30653,
-          "endMs": 31475,
+          "startMs": 30550,
+          "endMs": 31359,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "dede",
       "text": "İman da bazen görünmeyenle yürür. Görünen, görünmeyenin meyvesidir.",
-      "startMs": 33333,
-      "endMs": 44461,
+      "startMs": 33198,
+      "endMs": 44326,
+      "sentences": [
+        {
+          "text": "İman da bazen görünmeyenle yürür.",
+          "startMs": 33198,
+          "endMs": 37422,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Görünen,",
+          "startMs": 38242,
+          "endMs": 40474,
+          "kind": "dialogue"
+        },
+        {
+          "text": "görünmeyenin meyvesidir.",
+          "startMs": 40894,
+          "endMs": 44326,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İman",
-          "startMs": 33443,
-          "endMs": 34221,
+          "startMs": 33308,
+          "endMs": 34086,
           "speaker": "dede"
         },
         {
           "text": "da",
-          "startMs": 34221,
-          "endMs": 34358,
+          "startMs": 34086,
+          "endMs": 34223,
           "speaker": "dede"
         },
         {
           "text": "bazen",
-          "startMs": 34358,
-          "endMs": 34907,
+          "startMs": 34223,
+          "endMs": 34772,
           "speaker": "dede"
         },
         {
           "text": "görünmeyenle",
-          "startMs": 34922,
-          "endMs": 35745,
+          "startMs": 34787,
+          "endMs": 35610,
           "speaker": "dede"
         },
         {
           "text": "yürür",
-          "startMs": 35745,
-          "endMs": 36187,
+          "startMs": 35610,
+          "endMs": 36052,
           "speaker": "dede"
         },
         {
           "text": "Görünen",
-          "startMs": 38487,
-          "endMs": 39356,
+          "startMs": 38352,
+          "endMs": 39221,
           "speaker": "dede"
         },
         {
           "text": "görünmeyenin",
-          "startMs": 41139,
-          "endMs": 42207,
+          "startMs": 41004,
+          "endMs": 42072,
           "speaker": "dede"
         },
         {
           "text": "meyvesidir",
-          "startMs": 42207,
-          "endMs": 43014,
+          "startMs": 42072,
+          "endMs": 42879,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Yusuf bu cümleyi defterinin ilk sayfasına yazdı. Her okuyuşunda omuzları biraz daha gevşiyordu.",
-      "startMs": 45011,
-      "endMs": 54999,
+      "startMs": 44876,
+      "endMs": 54864,
+      "sentences": [
+        {
+          "text": "Yusuf bu cümleyi defterinin ilk sayfasına yazdı.",
+          "startMs": 44876,
+          "endMs": 49460,
+          "kind": "narration"
+        },
+        {
+          "text": "Her okuyuşunda omuzları biraz daha gevşiyordu.",
+          "startMs": 50280,
+          "endMs": 54864,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
-          "startMs": 45119,
-          "endMs": 45487,
+          "startMs": 44984,
+          "endMs": 45352,
           "speaker": "narrator"
         },
         {
           "text": "bu",
-          "startMs": 45487,
-          "endMs": 45634,
+          "startMs": 45352,
+          "endMs": 45499,
           "speaker": "narrator"
         },
         {
           "text": "cümleyi",
-          "startMs": 45649,
-          "endMs": 46090,
+          "startMs": 45514,
+          "endMs": 45955,
           "speaker": "narrator"
         },
         {
           "text": "defterinin",
-          "startMs": 46090,
-          "endMs": 46796,
+          "startMs": 45955,
+          "endMs": 46661,
           "speaker": "narrator"
         },
         {
           "text": "ilk",
-          "startMs": 46811,
-          "endMs": 47061,
+          "startMs": 46676,
+          "endMs": 46926,
           "speaker": "narrator"
         },
         {
           "text": "sayfasına",
-          "startMs": 47061,
-          "endMs": 47737,
+          "startMs": 46926,
+          "endMs": 47602,
           "speaker": "narrator"
         },
         {
           "text": "yazdı",
-          "startMs": 47737,
-          "endMs": 48296,
+          "startMs": 47602,
+          "endMs": 48161,
           "speaker": "narrator"
         },
         {
           "text": "Her",
-          "startMs": 50523,
-          "endMs": 50773,
+          "startMs": 50388,
+          "endMs": 50638,
           "speaker": "narrator"
         },
         {
           "text": "okuyuşunda",
-          "startMs": 50788,
-          "endMs": 51553,
+          "startMs": 50653,
+          "endMs": 51418,
           "speaker": "narrator"
         },
         {
           "text": "omuzları",
-          "startMs": 51597,
-          "endMs": 52185,
+          "startMs": 51462,
+          "endMs": 52050,
           "speaker": "narrator"
         },
         {
           "text": "biraz",
-          "startMs": 52185,
-          "endMs": 52597,
+          "startMs": 52050,
+          "endMs": 52462,
           "speaker": "narrator"
         },
         {
           "text": "daha",
-          "startMs": 52597,
-          "endMs": 52862,
+          "startMs": 52462,
+          "endMs": 52727,
           "speaker": "narrator"
         },
         {
           "text": "gevşiyordu",
-          "startMs": 52862,
-          "endMs": 53773,
+          "startMs": 52727,
+          "endMs": 53638,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

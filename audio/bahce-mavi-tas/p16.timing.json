@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Nisan taşı almak için uzandı; komşu teyzenin kapısı açıktı. İçeriden tabakların sesi geliyordu.",
       "startMs": 0,
       "endMs": 13032,
+      "sentences": [
+        {
+          "text": "Nisan taşı almak için uzandı;",
+          "startMs": 0,
+          "endMs": 3984,
+          "kind": "narration"
+        },
+        {
+          "text": "komşu teyzenin kapısı açıktı.",
+          "startMs": 4484,
+          "endMs": 8156,
+          "kind": "narration"
+        },
+        {
+          "text": "İçeriden tabakların sesi geliyordu.",
+          "startMs": 8976,
+          "endMs": 13032,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nisan",
@@ -91,6 +113,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -99,6 +128,14 @@
       "text": "Önce haber vereyim.",
       "startMs": 13582,
       "endMs": 16265,
+      "sentences": [
+        {
+          "text": "Önce haber vereyim.",
+          "startMs": 13582,
+          "endMs": 16265,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Önce",
@@ -119,6 +156,14 @@
           "speaker": "nisan"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-7%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

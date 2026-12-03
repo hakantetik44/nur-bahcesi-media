@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Fırtına dindiğinde gökyüzü yıkanmış gibi tertemiz olmuş. Elif balkona çıkmış. Islak toprak kokusu burnuna dolmuş. Yıldızlar birer birer çıkıyormuş.",
       "startMs": 0,
       "endMs": 19044,
+      "sentences": [
+        {
+          "text": "Fırtına dindiğinde gökyüzü yıkanmış gibi tertemiz olmuş.",
+          "startMs": 0,
+          "endMs": 5256,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif balkona çıkmış.",
+          "startMs": 6076,
+          "endMs": 9244,
+          "kind": "narration"
+        },
+        {
+          "text": "Islak toprak kokusu burnuna dolmuş.",
+          "startMs": 10064,
+          "endMs": 14264,
+          "kind": "narration"
+        },
+        {
+          "text": "Yıldızlar birer birer çıkıyormuş.",
+          "startMs": 15084,
+          "endMs": 19044,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Fırtına",
@@ -127,6 +155,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -135,6 +170,26 @@
       "text": "Ya Rabbi, sabrı veren Sensin. Beni hep güvenenlerden eyle.",
       "startMs": 19594,
       "endMs": 28990,
+      "sentences": [
+        {
+          "text": "Ya Rabbi,",
+          "startMs": 19594,
+          "endMs": 21720,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sabrı veren Sensin.",
+          "startMs": 22140,
+          "endMs": 24940,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Beni hep güvenenlerden eyle.",
+          "startMs": 25760,
+          "endMs": 28990,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ya",
@@ -191,6 +246,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -199,6 +262,26 @@
       "text": "Rüzgâr Elif'in saçlarını hafifçe havalandırmış. Arkasından tanıdık terlik sesleri gelmiş. Ninesi omzuna bir hırka örtmüş.",
       "startMs": 29540,
       "endMs": 44620,
+      "sentences": [
+        {
+          "text": "Rüzgâr Elif'in saçlarını hafifçe havalandırmış.",
+          "startMs": 29540,
+          "endMs": 34508,
+          "kind": "narration"
+        },
+        {
+          "text": "Arkasından tanıdık terlik sesleri gelmiş.",
+          "startMs": 35328,
+          "endMs": 39936,
+          "kind": "narration"
+        },
+        {
+          "text": "Ninesi omzuna bir hırka örtmüş.",
+          "startMs": 40756,
+          "endMs": 44620,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Rüzgâr",
@@ -291,6 +374,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -299,6 +389,26 @@
       "text": "Bu gece kıssayı ben anlatmadım, sen anlattın kuzum. Dua da kıssanın devamıdır.",
       "startMs": 45170,
       "endMs": 56310,
+      "sentences": [
+        {
+          "text": "Bu gece kıssayı ben anlatmadım,",
+          "startMs": 45170,
+          "endMs": 48674,
+          "kind": "dialogue"
+        },
+        {
+          "text": "sen anlattın kuzum.",
+          "startMs": 49094,
+          "endMs": 51902,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Dua da kıssanın devamıdır.",
+          "startMs": 52722,
+          "endMs": 56250,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
@@ -373,6 +483,13 @@
           "speaker": "nine"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "elder_female",
+      "voiceSettings": {
+        "rate": "-16%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -381,6 +498,26 @@
       "text": "Elif ninesine sarılmış. Ninesinin hırkası adaçayı ve gül suyu kokuyormuş. Elif'e göre dünyanın en güvenli kokusu buymuş.",
       "startMs": 56860,
       "endMs": 71820,
+      "sentences": [
+        {
+          "text": "Elif ninesine sarılmış.",
+          "startMs": 56860,
+          "endMs": 60244,
+          "kind": "narration"
+        },
+        {
+          "text": "Ninesinin hırkası adaçayı ve gül suyu kokuyormuş.",
+          "startMs": 61064,
+          "endMs": 66200,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif'e göre dünyanın en güvenli kokusu buymuş.",
+          "startMs": 67020,
+          "endMs": 71820,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
@@ -485,6 +622,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

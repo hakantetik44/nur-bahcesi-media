@@ -1,9 +1,11 @@
 {
   "pageNumber": 4,
-  "durationMs": 96600,
+  "durationMs": 96576,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,50 @@
       "text": "Evin içi sıcaktan bunalmış, öğle olmuş. Aleyna su içmiş ama karnı yine de guruldamış. Altan bir dilim ekmek yemiş, çünkü bu evde çocuklardan bütün gün oruç tutmaları beklenmezmiş. Aleyna de ekmeğe bakmış, ama hurmayı beklediğini hatırlayınca elini çekmiş.",
       "startMs": 0,
       "endMs": 32880,
+      "sentences": [
+        {
+          "text": "Evin içi sıcaktan bunalmış,",
+          "startMs": 0,
+          "endMs": 3744,
+          "kind": "narration"
+        },
+        {
+          "text": "öğle olmuş.",
+          "startMs": 4164,
+          "endMs": 6564,
+          "kind": "narration"
+        },
+        {
+          "text": "Aleyna su içmiş ama karnı yine de guruldamış.",
+          "startMs": 7384,
+          "endMs": 12256,
+          "kind": "narration"
+        },
+        {
+          "text": "Altan bir dilim ekmek yemiş,",
+          "startMs": 13076,
+          "endMs": 16868,
+          "kind": "narration"
+        },
+        {
+          "text": "çünkü bu evde çocuklardan bütün gün oruç tutmaları beklenmezmiş.",
+          "startMs": 17288,
+          "endMs": 23312,
+          "kind": "narration"
+        },
+        {
+          "text": "Aleyna de ekmeğe bakmış,",
+          "startMs": 24132,
+          "endMs": 27540,
+          "kind": "narration"
+        },
+        {
+          "text": "ama hurmayı beklediğini hatırlayınca elini çekmiş.",
+          "startMs": 27960,
+          "endMs": 32880,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Evin",
@@ -241,6 +287,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -248,403 +301,553 @@
       "speaker": "altan",
       "text": "Ekmek ye, Aleyna. Dede zorlamıyor. Hurmayı beklemek ayrı, karnını ezmek ayrı.",
       "startMs": 33430,
-      "endMs": 48843,
+      "endMs": 48831,
+      "sentences": [
+        {
+          "text": "Ekmek ye,",
+          "startMs": 33430,
+          "endMs": 35621,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Aleyna.",
+          "startMs": 36041,
+          "endMs": 38108,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Dede zorlamıyor.",
+          "startMs": 38928,
+          "endMs": 41596,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Hurmayı beklemek ayrı,",
+          "startMs": 42416,
+          "endMs": 45545,
+          "kind": "dialogue"
+        },
+        {
+          "text": "karnını ezmek ayrı.",
+          "startMs": 45965,
+          "endMs": 48831,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ekmek",
           "startMs": 33531,
-          "endMs": 34175,
+          "endMs": 34174,
           "speaker": "altan"
         },
         {
           "text": "ye",
-          "startMs": 34203,
-          "endMs": 34408,
+          "startMs": 34202,
+          "endMs": 34407,
           "speaker": "altan"
         },
         {
           "text": "Aleyna",
-          "startMs": 36142,
-          "endMs": 36879,
+          "startMs": 36141,
+          "endMs": 36876,
           "speaker": "altan"
         },
         {
           "text": "Dede",
-          "startMs": 39035,
-          "endMs": 39506,
+          "startMs": 39030,
+          "endMs": 39501,
           "speaker": "altan"
         },
         {
           "text": "zorlamıyor",
-          "startMs": 39534,
-          "endMs": 40254,
+          "startMs": 39529,
+          "endMs": 40249,
           "speaker": "altan"
         },
         {
           "text": "Hurmayı",
-          "startMs": 42525,
-          "endMs": 43239,
+          "startMs": 42519,
+          "endMs": 43233,
           "speaker": "altan"
         },
         {
           "text": "beklemek",
-          "startMs": 43239,
-          "endMs": 43814,
+          "startMs": 43233,
+          "endMs": 43806,
           "speaker": "altan"
         },
         {
           "text": "ayrı",
-          "startMs": 43828,
-          "endMs": 44220,
+          "startMs": 43821,
+          "endMs": 44213,
           "speaker": "altan"
         },
         {
           "text": "karnını",
-          "startMs": 46076,
-          "endMs": 46746,
+          "startMs": 46067,
+          "endMs": 46736,
           "speaker": "altan"
         },
         {
           "text": "ezmek",
-          "startMs": 46746,
-          "endMs": 47179,
+          "startMs": 46736,
+          "endMs": 47169,
           "speaker": "altan"
         },
         {
           "text": "ayrı",
-          "startMs": 47179,
-          "endMs": 47541,
+          "startMs": 47169,
+          "endMs": 47531,
           "speaker": "altan"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-1%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "aleyna",
       "text": "Ben hurmayı bekliyorum. Ekmek yersem beklemem bozulacak gibi geliyor.",
-      "startMs": 49393,
-      "endMs": 57305,
+      "startMs": 49381,
+      "endMs": 57293,
+      "sentences": [
+        {
+          "text": "Ben hurmayı bekliyorum.",
+          "startMs": 49381,
+          "endMs": 52182,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ekmek yersem beklemem bozulacak gibi geliyor.",
+          "startMs": 53002,
+          "endMs": 57293,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 49497,
-          "endMs": 49795,
+          "startMs": 49485,
+          "endMs": 49783,
           "speaker": "aleyna"
         },
         {
           "text": "hurmayı",
-          "startMs": 49795,
-          "endMs": 50263,
+          "startMs": 49783,
+          "endMs": 50251,
           "speaker": "aleyna"
         },
         {
           "text": "bekliyorum",
-          "startMs": 50263,
-          "endMs": 50944,
+          "startMs": 50251,
+          "endMs": 50932,
           "speaker": "aleyna"
         },
         {
           "text": "Ekmek",
-          "startMs": 53120,
-          "endMs": 53565,
+          "startMs": 53108,
+          "endMs": 53553,
           "speaker": "aleyna"
         },
         {
           "text": "yersem",
-          "startMs": 53565,
-          "endMs": 54083,
+          "startMs": 53553,
+          "endMs": 54071,
           "speaker": "aleyna"
         },
         {
           "text": "beklemem",
-          "startMs": 54083,
-          "endMs": 54672,
+          "startMs": 54071,
+          "endMs": 54660,
           "speaker": "aleyna"
         },
         {
           "text": "bozulacak",
-          "startMs": 54672,
-          "endMs": 55304,
+          "startMs": 54660,
+          "endMs": 55292,
           "speaker": "aleyna"
         },
         {
           "text": "gibi",
-          "startMs": 55304,
-          "endMs": 55548,
+          "startMs": 55292,
+          "endMs": 55536,
           "speaker": "aleyna"
         },
         {
           "text": "geliyor",
-          "startMs": 55548,
-          "endMs": 56065,
+          "startMs": 55536,
+          "endMs": 56053,
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "anne",
       "text": "Bir iki lokma yiyebilirsin, kuzum. Bu evde kimse aç kalmaz. Hurma iftara kadar tabağında durur.",
-      "startMs": 57855,
-      "endMs": 71939,
+      "startMs": 57843,
+      "endMs": 71927,
+      "sentences": [
+        {
+          "text": "Bir iki lokma yiyebilirsin,",
+          "startMs": 57843,
+          "endMs": 60891,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 61311,
+          "endMs": 63183,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bu evde kimse aç kalmaz.",
+          "startMs": 64003,
+          "endMs": 67531,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Hurma iftara kadar tabağında durur.",
+          "startMs": 68351,
+          "endMs": 71927,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
-          "startMs": 57963,
-          "endMs": 58228,
+          "startMs": 57951,
+          "endMs": 58216,
           "speaker": "anne"
         },
         {
           "text": "iki",
-          "startMs": 58228,
-          "endMs": 58478,
+          "startMs": 58216,
+          "endMs": 58466,
           "speaker": "anne"
         },
         {
           "text": "lokma",
-          "startMs": 58478,
-          "endMs": 58846,
+          "startMs": 58466,
+          "endMs": 58834,
           "speaker": "anne"
         },
         {
           "text": "yiyebilirsin",
-          "startMs": 58846,
-          "endMs": 59743,
+          "startMs": 58834,
+          "endMs": 59731,
           "speaker": "anne"
         },
         {
           "text": "kuzum",
-          "startMs": 61431,
-          "endMs": 61931,
+          "startMs": 61419,
+          "endMs": 61919,
           "speaker": "anne"
         },
         {
           "text": "Bu",
-          "startMs": 64123,
-          "endMs": 64344,
+          "startMs": 64111,
+          "endMs": 64332,
           "speaker": "anne"
         },
         {
           "text": "evde",
-          "startMs": 64359,
-          "endMs": 64785,
+          "startMs": 64347,
+          "endMs": 64773,
           "speaker": "anne"
         },
         {
           "text": "kimse",
-          "startMs": 64815,
-          "endMs": 65300,
+          "startMs": 64803,
+          "endMs": 65288,
           "speaker": "anne"
         },
         {
           "text": "aç",
-          "startMs": 65315,
-          "endMs": 65550,
+          "startMs": 65303,
+          "endMs": 65538,
           "speaker": "anne"
         },
         {
           "text": "kalmaz",
-          "startMs": 65609,
-          "endMs": 66285,
+          "startMs": 65597,
+          "endMs": 66273,
           "speaker": "anne"
         },
         {
           "text": "Hurma",
-          "startMs": 68471,
-          "endMs": 68824,
+          "startMs": 68459,
+          "endMs": 68812,
           "speaker": "anne"
         },
         {
           "text": "iftara",
-          "startMs": 68839,
-          "endMs": 69280,
+          "startMs": 68827,
+          "endMs": 69268,
           "speaker": "anne"
         },
         {
           "text": "kadar",
-          "startMs": 69280,
-          "endMs": 69707,
+          "startMs": 69268,
+          "endMs": 69695,
           "speaker": "anne"
         },
         {
           "text": "tabağında",
-          "startMs": 69707,
-          "endMs": 70280,
+          "startMs": 69695,
+          "endMs": 70268,
           "speaker": "anne"
         },
         {
           "text": "durur",
-          "startMs": 70280,
-          "endMs": 70692,
+          "startMs": 70268,
+          "endMs": 70680,
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "aleyna",
       "text": "Peki, bir lokma. Hurmayı da iftarda yerim.",
-      "startMs": 72489,
-      "endMs": 80565,
+      "startMs": 72477,
+      "endMs": 80553,
+      "sentences": [
+        {
+          "text": "Peki,",
+          "startMs": 72477,
+          "endMs": 74306,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bir lokma.",
+          "startMs": 74726,
+          "endMs": 76759,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Hurmayı da iftarda yerim.",
+          "startMs": 77579,
+          "endMs": 80553,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Peki",
-          "startMs": 72595,
-          "endMs": 73012,
+          "startMs": 72583,
+          "endMs": 73000,
           "speaker": "aleyna"
         },
         {
           "text": "bir",
-          "startMs": 74841,
-          "endMs": 75093,
+          "startMs": 74829,
+          "endMs": 75081,
           "speaker": "aleyna"
         },
         {
           "text": "lokma",
-          "startMs": 75093,
-          "endMs": 75569,
+          "startMs": 75081,
+          "endMs": 75557,
           "speaker": "aleyna"
         },
         {
           "text": "Hurmayı",
-          "startMs": 77696,
-          "endMs": 78137,
+          "startMs": 77684,
+          "endMs": 78125,
           "speaker": "aleyna"
         },
         {
           "text": "da",
-          "startMs": 78137,
-          "endMs": 78308,
+          "startMs": 78125,
+          "endMs": 78296,
           "speaker": "aleyna"
         },
         {
           "text": "iftarda",
-          "startMs": 78308,
-          "endMs": 78906,
+          "startMs": 78296,
+          "endMs": 78894,
           "speaker": "aleyna"
         },
         {
           "text": "yerim",
-          "startMs": 78906,
-          "endMs": 79305,
+          "startMs": 78894,
+          "endMs": 79293,
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Aleyna ekmekten küçücük bir lokma ısırmış. Sonra tabağın yanından geçerken başını öbür yana çevirmiş, hurmalara bakmamaya çalışmış.",
-      "startMs": 81115,
-      "endMs": 96539,
+      "startMs": 81103,
+      "endMs": 96527,
+      "sentences": [
+        {
+          "text": "Aleyna ekmekten küçücük bir lokma ısırmış.",
+          "startMs": 81103,
+          "endMs": 85831,
+          "kind": "narration"
+        },
+        {
+          "text": "Sonra tabağın yanından geçerken başını öbür yana çevirmiş,",
+          "startMs": 86651,
+          "endMs": 92411,
+          "kind": "narration"
+        },
+        {
+          "text": "hurmalara bakmamaya çalışmış.",
+          "startMs": 92831,
+          "endMs": 96527,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Aleyna",
-          "startMs": 81223,
-          "endMs": 81988,
+          "startMs": 81211,
+          "endMs": 81976,
           "speaker": "narrator"
         },
         {
           "text": "ekmekten",
-          "startMs": 81988,
-          "endMs": 82664,
+          "startMs": 81976,
+          "endMs": 82652,
           "speaker": "narrator"
         },
         {
           "text": "küçücük",
-          "startMs": 82665,
-          "endMs": 83223,
+          "startMs": 82653,
+          "endMs": 83211,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 83223,
-          "endMs": 83444,
+          "startMs": 83211,
+          "endMs": 83432,
           "speaker": "narrator"
         },
         {
           "text": "lokma",
-          "startMs": 83444,
-          "endMs": 83812,
+          "startMs": 83432,
+          "endMs": 83800,
           "speaker": "narrator"
         },
         {
           "text": "ısırmış",
-          "startMs": 83812,
-          "endMs": 84459,
+          "startMs": 83800,
+          "endMs": 84447,
           "speaker": "narrator"
         },
         {
           "text": "Sonra",
-          "startMs": 86771,
-          "endMs": 87360,
+          "startMs": 86759,
+          "endMs": 87348,
           "speaker": "narrator"
         },
         {
           "text": "tabağın",
-          "startMs": 87374,
-          "endMs": 87889,
+          "startMs": 87362,
+          "endMs": 87877,
           "speaker": "narrator"
         },
         {
           "text": "yanından",
-          "startMs": 87889,
-          "endMs": 88462,
+          "startMs": 87877,
+          "endMs": 88450,
           "speaker": "narrator"
         },
         {
           "text": "geçerken",
-          "startMs": 88463,
-          "endMs": 89168,
+          "startMs": 88451,
+          "endMs": 89156,
           "speaker": "narrator"
         },
         {
           "text": "başını",
-          "startMs": 89168,
-          "endMs": 89595,
+          "startMs": 89156,
+          "endMs": 89583,
           "speaker": "narrator"
         },
         {
           "text": "öbür",
-          "startMs": 89595,
-          "endMs": 90021,
+          "startMs": 89583,
+          "endMs": 90009,
           "speaker": "narrator"
         },
         {
           "text": "yana",
-          "startMs": 90021,
-          "endMs": 90286,
+          "startMs": 90009,
+          "endMs": 90274,
           "speaker": "narrator"
         },
         {
           "text": "çevirmiş",
-          "startMs": 90286,
-          "endMs": 91021,
+          "startMs": 90274,
+          "endMs": 91009,
           "speaker": "narrator"
         },
         {
           "text": "hurmalara",
-          "startMs": 92951,
-          "endMs": 93790,
+          "startMs": 92939,
+          "endMs": 93778,
           "speaker": "narrator"
         },
         {
           "text": "bakmamaya",
-          "startMs": 93790,
-          "endMs": 94422,
+          "startMs": 93778,
+          "endMs": 94410,
           "speaker": "narrator"
         },
         {
           "text": "çalışmış",
-          "startMs": 94422,
-          "endMs": 95187,
+          "startMs": 94410,
+          "endMs": 95175,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

@@ -1,9 +1,11 @@
 {
   "pageNumber": 36,
-  "durationMs": 57600,
+  "durationMs": 57552,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Bahçe kapısını açtığında menteşeler artık eskisi gibi gıcırdamıyordu. Sanki birbirlerine alışmışlardı. Fidan rüzgârda hafifçe sallanıyordu.",
       "startMs": 0,
       "endMs": 15584,
+      "sentences": [
+        {
+          "text": "Bahçe kapısını açtığında menteşeler artık eskisi gibi gıcırdamıyordu.",
+          "startMs": 0,
+          "endMs": 6192,
+          "kind": "narration"
+        },
+        {
+          "text": "Sanki birbirlerine alışmışlardı.",
+          "startMs": 7012,
+          "endMs": 10756,
+          "kind": "narration"
+        },
+        {
+          "text": "Fidan rüzgârda hafifçe sallanıyordu.",
+          "startMs": 11576,
+          "endMs": 15584,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bahçe",
@@ -103,6 +125,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -111,6 +140,26 @@
       "text": "Kapının dışında Kerem el salladı. Elinde yeni bir saksı vardı, içinde minicik bir toprak tepeciği.",
       "startMs": 15824,
       "endMs": 27816,
+      "sentences": [
+        {
+          "text": "Kapının dışında Kerem el salladı.",
+          "startMs": 15824,
+          "endMs": 19496,
+          "kind": "narration"
+        },
+        {
+          "text": "Elinde yeni bir saksı vardı,",
+          "startMs": 20316,
+          "endMs": 23748,
+          "kind": "narration"
+        },
+        {
+          "text": "içinde minicik bir toprak tepeciği.",
+          "startMs": 24168,
+          "endMs": 27816,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kapının",
@@ -203,6 +252,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -210,211 +266,307 @@
       "speaker": "kerem",
       "text": "Ben de sabır ekiyorum!",
       "startMs": 28366,
-      "endMs": 31461,
+      "endMs": 31453,
+      "sentences": [
+        {
+          "text": "Ben de sabır ekiyorum!",
+          "startMs": 28366,
+          "endMs": 31393,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ben",
           "startMs": 28470,
-          "endMs": 28825,
+          "endMs": 28824,
           "speaker": "kerem"
         },
         {
           "text": "de",
-          "startMs": 28967,
-          "endMs": 29052,
+          "startMs": 28966,
+          "endMs": 29051,
           "speaker": "kerem"
         },
         {
           "text": "sabır",
-          "startMs": 29095,
-          "endMs": 29478,
+          "startMs": 29093,
+          "endMs": 29475,
           "speaker": "kerem"
         },
         {
           "text": "ekiyorum",
-          "startMs": 29478,
-          "endMs": 30117,
+          "startMs": 29475,
+          "endMs": 30112,
           "speaker": "kerem"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 13.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Kerem neşeyle bağırdı.",
-      "startMs": 32011,
-      "endMs": 35011,
+      "startMs": 32003,
+      "endMs": 35003,
+      "sentences": [
+        {
+          "text": "Kerem neşeyle bağırdı.",
+          "startMs": 32003,
+          "endMs": 35003,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kerem",
-          "startMs": 32119,
-          "endMs": 32546,
+          "startMs": 32111,
+          "endMs": 32538,
           "speaker": "narrator"
         },
         {
           "text": "neşeyle",
-          "startMs": 32561,
-          "endMs": 33119,
+          "startMs": 32553,
+          "endMs": 33111,
           "speaker": "narrator"
         },
         {
           "text": "bağırdı",
-          "startMs": 33119,
-          "endMs": 33752,
+          "startMs": 33111,
+          "endMs": 33744,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "excited",
       "kind": null
     },
     {
       "speaker": "kerem",
       "text": "Bu sefer hiç ölçmeyeceğim, söz!",
-      "startMs": 35561,
-      "endMs": 41197,
+      "startMs": 35553,
+      "endMs": 41188,
+      "sentences": [
+        {
+          "text": "Bu sefer hiç ölçmeyeceğim,",
+          "startMs": 35553,
+          "endMs": 38941,
+          "kind": "dialogue"
+        },
+        {
+          "text": "söz!",
+          "startMs": 39361,
+          "endMs": 41188,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
-          "startMs": 35666,
-          "endMs": 35937,
+          "startMs": 35657,
+          "endMs": 35928,
           "speaker": "kerem"
         },
         {
           "text": "sefer",
-          "startMs": 36022,
-          "endMs": 36534,
+          "startMs": 36013,
+          "endMs": 36525,
           "speaker": "kerem"
         },
         {
           "text": "hiç",
-          "startMs": 36534,
-          "endMs": 36776,
+          "startMs": 36525,
+          "endMs": 36766,
           "speaker": "kerem"
         },
         {
           "text": "ölçmeyeceğim",
-          "startMs": 36776,
-          "endMs": 37702,
+          "startMs": 36766,
+          "endMs": 37691,
           "speaker": "kerem"
         },
         {
           "text": "söz",
-          "startMs": 39479,
-          "endMs": 40066,
+          "startMs": 39466,
+          "endMs": 40055,
           "speaker": "kerem"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 13.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "yusuf",
       "text": "Hoş geldin Sabır Bahçesi’ne!",
-      "startMs": 41747,
-      "endMs": 45310,
+      "startMs": 41738,
+      "endMs": 45254,
+      "sentences": [
+        {
+          "text": "Hoş geldin Sabır Bahçesi’ne!",
+          "startMs": 41738,
+          "endMs": 45194,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Hoş",
-          "startMs": 41851,
-          "endMs": 42321,
+          "startMs": 41841,
+          "endMs": 42304,
           "speaker": "yusuf"
         },
         {
           "text": "geldin",
-          "startMs": 42349,
-          "endMs": 42790,
+          "startMs": 42332,
+          "endMs": 42767,
           "speaker": "yusuf"
         },
         {
           "text": "Sabır",
-          "startMs": 42790,
-          "endMs": 43174,
+          "startMs": 42767,
+          "endMs": 43146,
           "speaker": "yusuf"
         },
         {
           "text": "Bahçesi’ne",
-          "startMs": 43174,
-          "endMs": 43956,
+          "startMs": 43146,
+          "endMs": 43917,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "İkisi birlikte güldüler. Yusuf Kerem'in saksısını fidanının yanına, güneşli köşeye yerleştirdi.",
-      "startMs": 45860,
-      "endMs": 57540,
+      "startMs": 45804,
+      "endMs": 57484,
+      "sentences": [
+        {
+          "text": "İkisi birlikte güldüler.",
+          "startMs": 45804,
+          "endMs": 48852,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf Kerem'in saksısını fidanının yanına,",
+          "startMs": 49672,
+          "endMs": 53656,
+          "kind": "narration"
+        },
+        {
+          "text": "güneşli köşeye yerleştirdi.",
+          "startMs": 54076,
+          "endMs": 57484,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İkisi",
-          "startMs": 45968,
-          "endMs": 46424,
+          "startMs": 45912,
+          "endMs": 46368,
           "speaker": "narrator"
         },
         {
           "text": "birlikte",
-          "startMs": 46424,
-          "endMs": 46968,
+          "startMs": 46368,
+          "endMs": 46912,
           "speaker": "narrator"
         },
         {
           "text": "güldüler",
-          "startMs": 46968,
-          "endMs": 47674,
+          "startMs": 46912,
+          "endMs": 47618,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf",
-          "startMs": 49836,
-          "endMs": 50233,
+          "startMs": 49780,
+          "endMs": 50177,
           "speaker": "narrator"
         },
         {
           "text": "Kerem'in",
-          "startMs": 50233,
-          "endMs": 50719,
+          "startMs": 50177,
+          "endMs": 50663,
           "speaker": "narrator"
         },
         {
           "text": "saksısını",
-          "startMs": 50719,
-          "endMs": 51410,
+          "startMs": 50663,
+          "endMs": 51354,
           "speaker": "narrator"
         },
         {
           "text": "fidanının",
-          "startMs": 51410,
-          "endMs": 51983,
+          "startMs": 51354,
+          "endMs": 51927,
           "speaker": "narrator"
         },
         {
           "text": "yanına",
-          "startMs": 51998,
-          "endMs": 52454,
+          "startMs": 51942,
+          "endMs": 52398,
           "speaker": "narrator"
         },
         {
           "text": "güneşli",
-          "startMs": 54240,
-          "endMs": 54770,
+          "startMs": 54184,
+          "endMs": 54714,
           "speaker": "narrator"
         },
         {
           "text": "köşeye",
-          "startMs": 54770,
-          "endMs": 55314,
+          "startMs": 54714,
+          "endMs": 55258,
           "speaker": "narrator"
         },
         {
           "text": "yerleştirdi",
-          "startMs": 55314,
-          "endMs": 56314,
+          "startMs": 55258,
+          "endMs": 56258,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

@@ -1,9 +1,11 @@
 {
   "pageNumber": 23,
-  "durationMs": 82464,
+  "durationMs": 82272,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "O akşam Elif odasında defterini yazarken kapı çalınmış. Abisi Yusuf, elinde kendi masa lambasıyla kapıda duruyormuş. Biraz utanmış görünüyormuş.",
       "startMs": 0,
       "endMs": 18692,
+      "sentences": [
+        {
+          "text": "O akşam Elif odasında defterini yazarken kapı çalınmış.",
+          "startMs": 0,
+          "endMs": 5496,
+          "kind": "narration"
+        },
+        {
+          "text": "Abisi Yusuf,",
+          "startMs": 6316,
+          "endMs": 8932,
+          "kind": "narration"
+        },
+        {
+          "text": "elinde kendi masa lambasıyla kapıda duruyormuş.",
+          "startMs": 9352,
+          "endMs": 14176,
+          "kind": "narration"
+        },
+        {
+          "text": "Biraz utanmış görünüyormuş.",
+          "startMs": 14996,
+          "endMs": 18692,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "O",
@@ -127,6 +155,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -134,379 +169,523 @@
       "speaker": "yusuf",
       "text": "Elif… Benim de korkularım var aslında. Ben de kıssayı dinleyebilir miyim?",
       "startMs": 19242,
-      "endMs": 30810,
+      "endMs": 30673,
+      "sentences": [
+        {
+          "text": "Elif…",
+          "startMs": 19242,
+          "endMs": 21118,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Benim de korkularım var aslında.",
+          "startMs": 22418,
+          "endMs": 26143,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ben de kıssayı dinleyebilir miyim?",
+          "startMs": 26963,
+          "endMs": 30593,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
-          "startMs": 19344,
-          "endMs": 19953,
+          "startMs": 19341,
+          "endMs": 19936,
           "speaker": "yusuf"
         },
         {
           "text": "Benim",
-          "startMs": 22568,
-          "endMs": 23253,
+          "startMs": 22521,
+          "endMs": 23198,
           "speaker": "yusuf"
         },
         {
           "text": "de",
-          "startMs": 23267,
-          "endMs": 23382,
+          "startMs": 23212,
+          "endMs": 23325,
           "speaker": "yusuf"
         },
         {
           "text": "korkularım",
-          "startMs": 23382,
-          "endMs": 24095,
+          "startMs": 23325,
+          "endMs": 24029,
           "speaker": "yusuf"
         },
         {
           "text": "var",
-          "startMs": 24095,
-          "endMs": 24308,
+          "startMs": 24029,
+          "endMs": 24240,
           "speaker": "yusuf"
         },
         {
           "text": "aslında",
-          "startMs": 24308,
-          "endMs": 24880,
+          "startMs": 24240,
+          "endMs": 24805,
           "speaker": "yusuf"
         },
         {
           "text": "Ben",
-          "startMs": 27160,
-          "endMs": 27459,
+          "startMs": 27066,
+          "endMs": 27362,
           "speaker": "yusuf"
         },
         {
           "text": "de",
-          "startMs": 27616,
-          "endMs": 27701,
+          "startMs": 27517,
+          "endMs": 27602,
           "speaker": "yusuf"
         },
         {
           "text": "kıssayı",
-          "startMs": 27773,
-          "endMs": 28328,
+          "startMs": 27672,
+          "endMs": 28221,
           "speaker": "yusuf"
         },
         {
           "text": "dinleyebilir",
-          "startMs": 28328,
-          "endMs": 29027,
+          "startMs": 28221,
+          "endMs": 28911,
           "speaker": "yusuf"
         },
         {
           "text": "miyim",
-          "startMs": 29027,
-          "endMs": 29426,
+          "startMs": 28911,
+          "endMs": 29305,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Elif'in ağzı açık kalmış. Abisi, koca abisi korkuyor muymuş? Tam o sırada dedesi de koridordan geçerken onları duymuş, kapıya yaslanmış.",
-      "startMs": 31360,
-      "endMs": 51524,
+      "startMs": 31223,
+      "endMs": 51387,
+      "sentences": [
+        {
+          "text": "Elif'in ağzı açık kalmış.",
+          "startMs": 31223,
+          "endMs": 34655,
+          "kind": "narration"
+        },
+        {
+          "text": "Abisi,",
+          "startMs": 35475,
+          "endMs": 37587,
+          "kind": "narration"
+        },
+        {
+          "text": "koca abisi korkuyor muymuş?",
+          "startMs": 38007,
+          "endMs": 41583,
+          "kind": "narration"
+        },
+        {
+          "text": "Tam o sırada dedesi de koridordan geçerken onları duymuş,",
+          "startMs": 42423,
+          "endMs": 48159,
+          "kind": "narration"
+        },
+        {
+          "text": "kapıya yaslanmış.",
+          "startMs": 48579,
+          "endMs": 51387,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif'in",
-          "startMs": 31468,
-          "endMs": 32130,
+          "startMs": 31331,
+          "endMs": 31993,
           "speaker": "narrator"
         },
         {
           "text": "ağzı",
-          "startMs": 32130,
-          "endMs": 32483,
+          "startMs": 31993,
+          "endMs": 32346,
           "speaker": "narrator"
         },
         {
           "text": "açık",
-          "startMs": 32483,
-          "endMs": 32836,
+          "startMs": 32346,
+          "endMs": 32699,
           "speaker": "narrator"
         },
         {
           "text": "kalmış",
-          "startMs": 32836,
-          "endMs": 33424,
+          "startMs": 32699,
+          "endMs": 33287,
           "speaker": "narrator"
         },
         {
           "text": "Abisi",
-          "startMs": 35720,
-          "endMs": 36544,
+          "startMs": 35583,
+          "endMs": 36407,
           "speaker": "narrator"
         },
         {
           "text": "koca",
-          "startMs": 38252,
-          "endMs": 38693,
+          "startMs": 38115,
+          "endMs": 38556,
           "speaker": "narrator"
         },
         {
           "text": "abisi",
-          "startMs": 38708,
-          "endMs": 39208,
+          "startMs": 38571,
+          "endMs": 39071,
           "speaker": "narrator"
         },
         {
           "text": "korkuyor",
-          "startMs": 39208,
-          "endMs": 39870,
+          "startMs": 39071,
+          "endMs": 39733,
           "speaker": "narrator"
         },
         {
           "text": "muymuş",
-          "startMs": 39870,
-          "endMs": 40370,
+          "startMs": 39733,
+          "endMs": 40233,
           "speaker": "narrator"
         },
         {
           "text": "Tam",
-          "startMs": 42668,
-          "endMs": 42874,
+          "startMs": 42531,
+          "endMs": 42737,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 43154,
-          "endMs": 43271,
+          "startMs": 43017,
+          "endMs": 43134,
           "speaker": "narrator"
         },
         {
           "text": "sırada",
-          "startMs": 43315,
-          "endMs": 43757,
+          "startMs": 43178,
+          "endMs": 43620,
           "speaker": "narrator"
         },
         {
           "text": "dedesi",
-          "startMs": 43757,
-          "endMs": 44198,
+          "startMs": 43620,
+          "endMs": 44061,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 44198,
-          "endMs": 44345,
+          "startMs": 44061,
+          "endMs": 44208,
           "speaker": "narrator"
         },
         {
           "text": "koridordan",
-          "startMs": 44345,
-          "endMs": 45139,
+          "startMs": 44208,
+          "endMs": 45002,
           "speaker": "narrator"
         },
         {
           "text": "geçerken",
-          "startMs": 45139,
-          "endMs": 45815,
+          "startMs": 45002,
+          "endMs": 45678,
           "speaker": "narrator"
         },
         {
           "text": "onları",
-          "startMs": 45815,
-          "endMs": 46242,
+          "startMs": 45678,
+          "endMs": 46105,
           "speaker": "narrator"
         },
         {
           "text": "duymuş",
-          "startMs": 46242,
-          "endMs": 46771,
+          "startMs": 46105,
+          "endMs": 46634,
           "speaker": "narrator"
         },
         {
           "text": "kapıya",
-          "startMs": 48824,
-          "endMs": 49339,
+          "startMs": 48687,
+          "endMs": 49202,
           "speaker": "narrator"
         },
         {
           "text": "yaslanmış",
-          "startMs": 49339,
-          "endMs": 50177,
+          "startMs": 49202,
+          "endMs": 50040,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "dede",
       "text": "Korku ayıp değil, evlatlarım. Allah'ın rahmetine güvenen için ümit kapıları kapanmaz. Gece biter. Allah merhametlidir.",
-      "startMs": 52074,
-      "endMs": 72162,
+      "startMs": 51937,
+      "endMs": 72025,
+      "sentences": [
+        {
+          "text": "Korku ayıp değil,",
+          "startMs": 51937,
+          "endMs": 54745,
+          "kind": "dialogue"
+        },
+        {
+          "text": "evlatlarım.",
+          "startMs": 55165,
+          "endMs": 57637,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Allah'ın rahmetine güvenen için ümit kapıları kapanmaz.",
+          "startMs": 58457,
+          "endMs": 64385,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Gece biter.",
+          "startMs": 65265,
+          "endMs": 67785,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Allah merhametlidir.",
+          "startMs": 68605,
+          "endMs": 71965,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Korku",
-          "startMs": 52184,
-          "endMs": 52672,
+          "startMs": 52047,
+          "endMs": 52535,
           "speaker": "dede"
         },
         {
           "text": "ayıp",
-          "startMs": 52672,
-          "endMs": 53023,
+          "startMs": 52535,
+          "endMs": 52886,
           "speaker": "dede"
         },
         {
           "text": "değil",
-          "startMs": 53069,
-          "endMs": 53511,
+          "startMs": 52932,
+          "endMs": 53374,
           "speaker": "dede"
         },
         {
           "text": "evlatlarım",
-          "startMs": 55412,
-          "endMs": 56449,
+          "startMs": 55275,
+          "endMs": 56312,
           "speaker": "dede"
         },
         {
           "text": "Allah'ın",
-          "startMs": 58708,
-          "endMs": 59573,
+          "startMs": 58571,
+          "endMs": 59436,
           "speaker": "dede"
         },
         {
           "text": "rahmetine",
-          "startMs": 59573,
-          "endMs": 60294,
+          "startMs": 59436,
+          "endMs": 60157,
           "speaker": "dede"
         },
         {
           "text": "güvenen",
-          "startMs": 60294,
-          "endMs": 60855,
+          "startMs": 60157,
+          "endMs": 60718,
           "speaker": "dede"
         },
         {
           "text": "için",
-          "startMs": 60855,
-          "endMs": 61256,
+          "startMs": 60718,
+          "endMs": 61119,
           "speaker": "dede"
         },
         {
           "text": "ümit",
-          "startMs": 61288,
-          "endMs": 61624,
+          "startMs": 61151,
+          "endMs": 61487,
           "speaker": "dede"
         },
         {
           "text": "kapıları",
-          "startMs": 61640,
-          "endMs": 62169,
+          "startMs": 61503,
+          "endMs": 62032,
           "speaker": "dede"
         },
         {
           "text": "kapanmaz",
-          "startMs": 62169,
-          "endMs": 63067,
+          "startMs": 62032,
+          "endMs": 62930,
           "speaker": "dede"
         },
         {
           "text": "Gece",
-          "startMs": 65512,
-          "endMs": 66031,
+          "startMs": 65375,
+          "endMs": 65894,
           "speaker": "dede"
         },
         {
           "text": "biter",
-          "startMs": 66031,
-          "endMs": 66519,
+          "startMs": 65894,
+          "endMs": 66382,
           "speaker": "dede"
         },
         {
           "text": "Allah",
-          "startMs": 68856,
-          "endMs": 69561,
+          "startMs": 68719,
+          "endMs": 69424,
           "speaker": "dede"
         },
         {
           "text": "merhametlidir",
-          "startMs": 69561,
-          "endMs": 70602,
+          "startMs": 69424,
+          "endMs": 70465,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "elif",
       "text": "Korku misafir, dua ev sahibi!",
-      "startMs": 72712,
-      "endMs": 78339,
+      "startMs": 72575,
+      "endMs": 78202,
+      "sentences": [
+        {
+          "text": "Korku misafir,",
+          "startMs": 72575,
+          "endMs": 75061,
+          "kind": "dialogue"
+        },
+        {
+          "text": "dua ev sahibi!",
+          "startMs": 75481,
+          "endMs": 78142,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Korku",
-          "startMs": 72816,
-          "endMs": 73239,
+          "startMs": 72679,
+          "endMs": 73102,
           "speaker": "elif"
         },
         {
           "text": "misafir",
-          "startMs": 73253,
-          "endMs": 73972,
+          "startMs": 73116,
+          "endMs": 73835,
           "speaker": "elif"
         },
         {
           "text": "dua",
-          "startMs": 75722,
-          "endMs": 76119,
+          "startMs": 75585,
+          "endMs": 75982,
           "speaker": "elif"
         },
         {
           "text": "ev",
-          "startMs": 76204,
-          "endMs": 76403,
+          "startMs": 76067,
+          "endMs": 76266,
           "speaker": "elif"
         },
         {
           "text": "sahibi",
-          "startMs": 76403,
-          "endMs": 77083,
+          "startMs": 76266,
+          "endMs": 76946,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "yusuf",
       "text": "Bunu nereden öğrendin sen?",
-      "startMs": 78889,
-      "endMs": 82403,
+      "startMs": 78752,
+      "endMs": 82223,
+      "sentences": [
+        {
+          "text": "Bunu nereden öğrendin sen?",
+          "startMs": 78752,
+          "endMs": 82143,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bunu",
-          "startMs": 78993,
-          "endMs": 79506,
+          "startMs": 78855,
+          "endMs": 79361,
           "speaker": "yusuf"
         },
         {
           "text": "nereden",
-          "startMs": 79519,
-          "endMs": 80074,
+          "startMs": 79374,
+          "endMs": 79922,
           "speaker": "yusuf"
         },
         {
           "text": "öğrendin",
-          "startMs": 80074,
-          "endMs": 80615,
+          "startMs": 79922,
+          "endMs": 80456,
           "speaker": "yusuf"
         },
         {
           "text": "sen",
-          "startMs": 80615,
-          "endMs": 81027,
+          "startMs": 80456,
+          "endMs": 80863,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

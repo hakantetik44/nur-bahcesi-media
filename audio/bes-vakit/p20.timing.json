@@ -1,9 +1,11 @@
 {
   "pageNumber": 20,
-  "durationMs": 83136,
+  "durationMs": 83112,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Gökyüzü turuncuya boyanırken beşinci durağa, Akşam Kapısı'na vardılar. Bahçenin eski demir kapısı batıya bakıyordu. Güneş son ışığını demir parmaklıklara sürmüş, kapıyı altın gibi parlatmıştı.",
       "startMs": 0,
       "endMs": 21968,
+      "sentences": [
+        {
+          "text": "Gökyüzü turuncuya boyanırken beşinci durağa,",
+          "startMs": 0,
+          "endMs": 4344,
+          "kind": "narration"
+        },
+        {
+          "text": "Akşam Kapısı'na vardılar.",
+          "startMs": 4764,
+          "endMs": 7908,
+          "kind": "narration"
+        },
+        {
+          "text": "Bahçenin eski demir kapısı batıya bakıyordu.",
+          "startMs": 8728,
+          "endMs": 13024,
+          "kind": "narration"
+        },
+        {
+          "text": "Güneş son ışığını demir parmaklıklara sürmüş,",
+          "startMs": 13844,
+          "endMs": 18020,
+          "kind": "narration"
+        },
+        {
+          "text": "kapıyı altın gibi parlatmıştı.",
+          "startMs": 18440,
+          "endMs": 21968,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Gökyüzü",
@@ -157,6 +191,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -165,6 +206,38 @@
       "text": "Yusuf'un kalbi hızlandı. Haritadaki not! \"Beşinci durağın sırrı, kapının dibindeki taşın altında.\" Kapının dibinde gerçekten yassı, gri bir taş vardı.",
       "startMs": 22208,
       "endMs": 42828,
+      "sentences": [
+        {
+          "text": "Yusuf'un kalbi hızlandı.",
+          "startMs": 22208,
+          "endMs": 25304,
+          "kind": "narration"
+        },
+        {
+          "text": "Haritadaki not!",
+          "startMs": 26124,
+          "endMs": 28548,
+          "kind": "narration"
+        },
+        {
+          "text": "\"Beşinci durağın sırrı,",
+          "startMs": 29268,
+          "endMs": 32220,
+          "kind": "narration"
+        },
+        {
+          "text": "kapının dibindeki taşın altında.\" Kapının dibinde gerçekten yassı,",
+          "startMs": 32640,
+          "endMs": 39576,
+          "kind": "narration"
+        },
+        {
+          "text": "gri bir taş vardı.",
+          "startMs": 39996,
+          "endMs": 42828,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf'un",
@@ -287,6 +360,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "tag"
     },
@@ -294,7 +374,21 @@
       "speaker": "elif",
       "text": "Kaldır abi, kaldır!",
       "startMs": 43378,
-      "endMs": 47839,
+      "endMs": 47836,
+      "sentences": [
+        {
+          "text": "Kaldır abi,",
+          "startMs": 43378,
+          "endMs": 45584,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kaldır!",
+          "startMs": 46004,
+          "endMs": 47836,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kaldır",
@@ -311,250 +405,339 @@
         {
           "text": "kaldır",
           "startMs": 46110,
-          "endMs": 46673,
+          "endMs": 46671,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Yusuf iki eliyle taşı kaldırdı. Altında, toprağa gömülmüş, paslı küçük bir teneke kutu duruyordu!",
-      "startMs": 48389,
-      "endMs": 61905,
+      "startMs": 48386,
+      "endMs": 61902,
+      "sentences": [
+        {
+          "text": "Yusuf iki eliyle taşı kaldırdı.",
+          "startMs": 48386,
+          "endMs": 51986,
+          "kind": "narration"
+        },
+        {
+          "text": "Altında,",
+          "startMs": 52806,
+          "endMs": 54846,
+          "kind": "narration"
+        },
+        {
+          "text": "toprağa gömülmüş,",
+          "startMs": 55266,
+          "endMs": 57738,
+          "kind": "narration"
+        },
+        {
+          "text": "paslı küçük bir teneke kutu duruyordu!",
+          "startMs": 58158,
+          "endMs": 61902,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
-          "startMs": 48497,
-          "endMs": 48938,
+          "startMs": 48494,
+          "endMs": 48935,
           "speaker": "narrator"
         },
         {
           "text": "iki",
-          "startMs": 48953,
-          "endMs": 49262,
+          "startMs": 48950,
+          "endMs": 49259,
           "speaker": "narrator"
         },
         {
           "text": "eliyle",
-          "startMs": 49262,
-          "endMs": 49703,
+          "startMs": 49259,
+          "endMs": 49700,
           "speaker": "narrator"
         },
         {
           "text": "taşı",
-          "startMs": 49718,
-          "endMs": 50027,
+          "startMs": 49715,
+          "endMs": 50024,
           "speaker": "narrator"
         },
         {
           "text": "kaldırdı",
-          "startMs": 50027,
-          "endMs": 50762,
+          "startMs": 50024,
+          "endMs": 50759,
           "speaker": "narrator"
         },
         {
           "text": "Altında",
-          "startMs": 52917,
-          "endMs": 53594,
+          "startMs": 52914,
+          "endMs": 53591,
           "speaker": "narrator"
         },
         {
           "text": "toprağa",
-          "startMs": 55377,
-          "endMs": 55833,
+          "startMs": 55374,
+          "endMs": 55830,
           "speaker": "narrator"
         },
         {
           "text": "gömülmüş",
-          "startMs": 55863,
-          "endMs": 56569,
+          "startMs": 55860,
+          "endMs": 56566,
           "speaker": "narrator"
         },
         {
           "text": "paslı",
-          "startMs": 58269,
-          "endMs": 58710,
+          "startMs": 58266,
+          "endMs": 58707,
           "speaker": "narrator"
         },
         {
           "text": "küçük",
-          "startMs": 58711,
-          "endMs": 59108,
+          "startMs": 58708,
+          "endMs": 59105,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 59108,
-          "endMs": 59225,
+          "startMs": 59105,
+          "endMs": 59222,
           "speaker": "narrator"
         },
         {
           "text": "teneke",
-          "startMs": 59225,
-          "endMs": 59666,
+          "startMs": 59222,
+          "endMs": 59663,
           "speaker": "narrator"
         },
         {
           "text": "kutu",
-          "startMs": 59681,
-          "endMs": 59946,
+          "startMs": 59678,
+          "endMs": 59943,
           "speaker": "narrator"
         },
         {
           "text": "duruyordu",
-          "startMs": 59946,
-          "endMs": 60681,
+          "startMs": 59943,
+          "endMs": 60678,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "baba",
       "text": "Önce akşam namazı. Akşamın vakti kısadır, kutu bizi bekler.",
-      "startMs": 62455,
-      "endMs": 72791,
+      "startMs": 62452,
+      "endMs": 72788,
+      "sentences": [
+        {
+          "text": "Önce akşam namazı.",
+          "startMs": 62452,
+          "endMs": 65572,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Akşamın vakti kısadır,",
+          "startMs": 66392,
+          "endMs": 69680,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kutu bizi bekler.",
+          "startMs": 70100,
+          "endMs": 72788,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Önce",
-          "startMs": 62563,
-          "endMs": 63078,
+          "startMs": 62560,
+          "endMs": 63075,
           "speaker": "baba"
         },
         {
           "text": "akşam",
-          "startMs": 63107,
-          "endMs": 63637,
+          "startMs": 63104,
+          "endMs": 63634,
           "speaker": "baba"
         },
         {
           "text": "namazı",
-          "startMs": 63637,
-          "endMs": 64166,
+          "startMs": 63634,
+          "endMs": 64163,
           "speaker": "baba"
         },
         {
           "text": "Akşamın",
-          "startMs": 66503,
-          "endMs": 67312,
+          "startMs": 66500,
+          "endMs": 67309,
           "speaker": "baba"
         },
         {
           "text": "vakti",
-          "startMs": 67312,
-          "endMs": 67724,
+          "startMs": 67309,
+          "endMs": 67721,
           "speaker": "baba"
         },
         {
           "text": "kısadır",
-          "startMs": 67724,
-          "endMs": 68342,
+          "startMs": 67721,
+          "endMs": 68339,
           "speaker": "baba"
         },
         {
           "text": "kutu",
-          "startMs": 70211,
-          "endMs": 70550,
+          "startMs": 70208,
+          "endMs": 70547,
           "speaker": "baba"
         },
         {
           "text": "bizi",
-          "startMs": 70579,
-          "endMs": 70902,
+          "startMs": 70576,
+          "endMs": 70899,
           "speaker": "baba"
         },
         {
           "text": "bekler",
-          "startMs": 70903,
-          "endMs": 71461,
+          "startMs": 70900,
+          "endMs": 71458,
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Yusuf'un parmakları kaşınıyordu ama babasına hak verdi. Kutuyu dikkatle kapının yanına bıraktı.",
-      "startMs": 73341,
-      "endMs": 83065,
+      "startMs": 73338,
+      "endMs": 83062,
+      "sentences": [
+        {
+          "text": "Yusuf'un parmakları kaşınıyordu ama babasına hak verdi.",
+          "startMs": 73338,
+          "endMs": 78498,
+          "kind": "narration"
+        },
+        {
+          "text": "Kutuyu dikkatle kapının yanına bıraktı.",
+          "startMs": 79318,
+          "endMs": 83062,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf'un",
-          "startMs": 73449,
-          "endMs": 73949,
+          "startMs": 73446,
+          "endMs": 73946,
           "speaker": "narrator"
         },
         {
           "text": "parmakları",
-          "startMs": 73949,
-          "endMs": 74640,
+          "startMs": 73946,
+          "endMs": 74637,
           "speaker": "narrator"
         },
         {
           "text": "kaşınıyordu",
-          "startMs": 74641,
-          "endMs": 75523,
+          "startMs": 74638,
+          "endMs": 75520,
           "speaker": "narrator"
         },
         {
           "text": "ama",
-          "startMs": 75685,
-          "endMs": 75935,
+          "startMs": 75682,
+          "endMs": 75932,
           "speaker": "narrator"
         },
         {
           "text": "babasına",
-          "startMs": 75935,
-          "endMs": 76449,
+          "startMs": 75932,
+          "endMs": 76446,
           "speaker": "narrator"
         },
         {
           "text": "hak",
-          "startMs": 76449,
-          "endMs": 76685,
+          "startMs": 76446,
+          "endMs": 76682,
           "speaker": "narrator"
         },
         {
           "text": "verdi",
-          "startMs": 76699,
-          "endMs": 77243,
+          "startMs": 76696,
+          "endMs": 77240,
           "speaker": "narrator"
         },
         {
           "text": "Kutuyu",
-          "startMs": 79429,
-          "endMs": 79797,
+          "startMs": 79426,
+          "endMs": 79794,
           "speaker": "narrator"
         },
         {
           "text": "dikkatle",
-          "startMs": 79797,
-          "endMs": 80370,
+          "startMs": 79794,
+          "endMs": 80367,
           "speaker": "narrator"
         },
         {
           "text": "kapının",
-          "startMs": 80385,
-          "endMs": 80841,
+          "startMs": 80382,
+          "endMs": 80838,
           "speaker": "narrator"
         },
         {
           "text": "yanına",
-          "startMs": 80841,
-          "endMs": 81223,
+          "startMs": 80838,
+          "endMs": 81220,
           "speaker": "narrator"
         },
         {
           "text": "bıraktı",
-          "startMs": 81223,
-          "endMs": 81812,
+          "startMs": 81220,
+          "endMs": 81809,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

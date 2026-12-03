@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "O akşam çay demlenirken Elif okulda yeni ezberlediği sûreyi okumak istedi: Asr sûresi. Okurken bir kelimede takıldı, Yusuf usulca hatırlattı.",
       "startMs": 0,
       "endMs": 17632,
+      "sentences": [
+        {
+          "text": "O akşam çay demlenirken Elif okulda yeni ezberlediği sûreyi okumak istedi:",
+          "startMs": 0,
+          "endMs": 6456,
+          "kind": "narration"
+        },
+        {
+          "text": "Asr sûresi.",
+          "startMs": 7056,
+          "endMs": 9600,
+          "kind": "narration"
+        },
+        {
+          "text": "Okurken bir kelimede takıldı,",
+          "startMs": 10500,
+          "endMs": 13884,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf usulca hatırlattı.",
+          "startMs": 14384,
+          "endMs": 17552,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "O",
@@ -133,6 +161,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "explain",
       "kind": null
     },
@@ -141,6 +176,44 @@
       "text": "Asr sûresi, zamana yemin edip insanın ziyanda olduğunu söyler. Ama iman edip iyi işler yapanlar, birbirlerine hakkı ve sabrı tavsiye edenler hariç. Yusuf dinlerken o gün kaybettiği birinciliği değil, kazandığı zamanı düşündü.",
       "startMs": 17872,
       "endMs": 44364,
+      "sentences": [
+        {
+          "text": "Asr sûresi,",
+          "startMs": 17872,
+          "endMs": 20464,
+          "kind": "narration"
+        },
+        {
+          "text": "zamana yemin edip insanın ziyanda olduğunu söyler.",
+          "startMs": 20884,
+          "endMs": 25540,
+          "kind": "narration"
+        },
+        {
+          "text": "Ama iman edip iyi işler yapanlar,",
+          "startMs": 26360,
+          "endMs": 30104,
+          "kind": "narration"
+        },
+        {
+          "text": "birbirlerine hakkı ve sabrı tavsiye edenler hariç.",
+          "startMs": 30524,
+          "endMs": 35444,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf dinlerken o gün kaybettiği birinciliği değil,",
+          "startMs": 36264,
+          "endMs": 40824,
+          "kind": "narration"
+        },
+        {
+          "text": "kazandığı zamanı düşündü.",
+          "startMs": 41244,
+          "endMs": 44364,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Asr",
@@ -335,6 +408,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -343,6 +423,26 @@
       "text": "Asr sûresi sabrı ve hakkı tavsiye eder. Bu da bir derece, değil mi abi?",
       "startMs": 44914,
       "endMs": 55101,
+      "sentences": [
+        {
+          "text": "Asr sûresi sabrı ve hakkı tavsiye eder.",
+          "startMs": 44914,
+          "endMs": 49182,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bu da bir derece,",
+          "startMs": 50002,
+          "endMs": 52395,
+          "kind": "dialogue"
+        },
+        {
+          "text": "değil mi abi?",
+          "startMs": 52815,
+          "endMs": 55021,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Asr",
@@ -429,6 +529,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -437,6 +545,26 @@
       "text": "Ameller niyetlere göredir. Niyetin güzeldi, oğlum.",
       "startMs": 55651,
       "endMs": 65099,
+      "sentences": [
+        {
+          "text": "Ameller niyetlere göredir.",
+          "startMs": 55651,
+          "endMs": 59203,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Niyetin güzeldi,",
+          "startMs": 60023,
+          "endMs": 62711,
+          "kind": "dialogue"
+        },
+        {
+          "text": "oğlum.",
+          "startMs": 63131,
+          "endMs": 65099,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ameller",
@@ -475,6 +603,13 @@
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     }

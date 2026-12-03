@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,68 @@
       "text": "Dersin ortasında Koray'ın çantası hafifçe titredi. Telefonu dizinin altında bir kez yandı. Ekranda aynı kare vardı, bu kez kendi adı kareye iliştirilmişti. Sıradakilerden biri omzuna bakınca Koray telefonu kapadı, avucunun teri ekrana yayıldı. Öğretmen tahtaya döndü, tebeşir sesi kısa kısa geldi. Koray defterinin kenarını sıktı, kare aklından çıkmadı;",
       "startMs": 0,
       "endMs": 43244,
+      "sentences": [
+        {
+          "text": "Dersin ortasında Koray'ın çantası hafifçe titredi.",
+          "startMs": 0,
+          "endMs": 4776,
+          "kind": "narration"
+        },
+        {
+          "text": "Telefonu dizinin altında bir kez yandı.",
+          "startMs": 5596,
+          "endMs": 9604,
+          "kind": "narration"
+        },
+        {
+          "text": "Ekranda aynı kare vardı,",
+          "startMs": 10424,
+          "endMs": 13664,
+          "kind": "narration"
+        },
+        {
+          "text": "bu kez kendi adı kareye iliştirilmişti.",
+          "startMs": 14084,
+          "endMs": 18044,
+          "kind": "narration"
+        },
+        {
+          "text": "Sıradakilerden biri omzuna bakınca Koray telefonu kapadı,",
+          "startMs": 18864,
+          "endMs": 24000,
+          "kind": "narration"
+        },
+        {
+          "text": "avucunun teri ekrana yayıldı.",
+          "startMs": 24420,
+          "endMs": 27732,
+          "kind": "narration"
+        },
+        {
+          "text": "Öğretmen tahtaya döndü,",
+          "startMs": 28552,
+          "endMs": 31648,
+          "kind": "narration"
+        },
+        {
+          "text": "tebeşir sesi kısa kısa geldi.",
+          "startMs": 32068,
+          "endMs": 35548,
+          "kind": "narration"
+        },
+        {
+          "text": "Koray defterinin kenarını sıktı,",
+          "startMs": 36368,
+          "endMs": 39752,
+          "kind": "narration"
+        },
+        {
+          "text": "kare aklından çıkmadı;",
+          "startMs": 40172,
+          "endMs": 43244,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dersin",
@@ -301,6 +365,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -309,6 +380,14 @@
       "text": "Beni de koymuşlar;",
       "startMs": 43794,
       "endMs": 46678,
+      "sentences": [
+        {
+          "text": "Beni de koymuşlar;",
+          "startMs": 43794,
+          "endMs": 46678,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Beni",
@@ -329,6 +408,14 @@
           "speaker": "koray"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 13.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -337,6 +424,50 @@
       "text": "Zil çalınca koridora çıktı; Telefonu bir kez daha açmadı; Çantasının cebine indirdi, fermuarı çekti. Kerim merdivenin başında duruyordu. Koray kareyi göstermeden yanına yaklaştı, adımını onun adımına uydurdu.",
       "startMs": 47228,
       "endMs": 74348,
+      "sentences": [
+        {
+          "text": "Zil çalınca koridora çıktı;",
+          "startMs": 47228,
+          "endMs": 50444,
+          "kind": "narration"
+        },
+        {
+          "text": "Telefonu bir kez daha açmadı;",
+          "startMs": 50944,
+          "endMs": 54256,
+          "kind": "narration"
+        },
+        {
+          "text": "Çantasının cebine indirdi,",
+          "startMs": 54756,
+          "endMs": 57996,
+          "kind": "narration"
+        },
+        {
+          "text": "fermuarı çekti.",
+          "startMs": 58416,
+          "endMs": 60984,
+          "kind": "narration"
+        },
+        {
+          "text": "Kerim merdivenin başında duruyordu.",
+          "startMs": 61804,
+          "endMs": 65500,
+          "kind": "narration"
+        },
+        {
+          "text": "Koray kareyi göstermeden yanına yaklaştı,",
+          "startMs": 66320,
+          "endMs": 70568,
+          "kind": "narration"
+        },
+        {
+          "text": "adımını onun adımına uydurdu.",
+          "startMs": 70988,
+          "endMs": 74348,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Zil",
@@ -501,6 +632,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

@@ -1,9 +1,11 @@
 {
   "pageNumber": 5,
-  "durationMs": 99960,
+  "durationMs": 99792,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Babası gülün yanına diz çöktü. Sesini alçaltıp sanki gül de dinliyormuş gibi anlatmaya başladı.",
       "startMs": 0,
       "endMs": 10012,
+      "sentences": [
+        {
+          "text": "Babası gülün yanına diz çöktü.",
+          "startMs": 0,
+          "endMs": 3360,
+          "kind": "narration"
+        },
+        {
+          "text": "Sesini alçaltıp sanki gül de dinliyormuş gibi anlatmaya başladı.",
+          "startMs": 4180,
+          "endMs": 10012,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Babası",
@@ -97,6 +113,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -105,6 +128,38 @@
       "text": "Bir zamanlar sabırsız bir bahçıvan varmış. Güneş doğmadan goncaların yapraklarını parmaklarıyla açmaya kalkmış. Gonca yırtılmış, gül de solup gitmiş. Bahçıvan o gün öğrenmiş ki her şeyin bir vakti vardır.",
       "startMs": 10562,
       "endMs": 36050,
+      "sentences": [
+        {
+          "text": "Bir zamanlar sabırsız bir bahçıvan varmış.",
+          "startMs": 10562,
+          "endMs": 15386,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Güneş doğmadan goncaların yapraklarını parmaklarıyla açmaya kalkmış.",
+          "startMs": 16206,
+          "endMs": 22542,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Gonca yırtılmış,",
+          "startMs": 23362,
+          "endMs": 26242,
+          "kind": "dialogue"
+        },
+        {
+          "text": "gül de solup gitmiş.",
+          "startMs": 26662,
+          "endMs": 29734,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bahçıvan o gün öğrenmiş ki her şeyin bir vakti vardır.",
+          "startMs": 30554,
+          "endMs": 36050,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -281,6 +336,13 @@
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -288,419 +350,565 @@
       "speaker": "yusuf",
       "text": "Biz zorlamayacağız. Bekleyeceğiz. Peki bu durağın bir duası var mı?",
       "startMs": 36600,
-      "endMs": 47481,
+      "endMs": 47346,
+      "sentences": [
+        {
+          "text": "Biz zorlamayacağız.",
+          "startMs": 36600,
+          "endMs": 39537,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bekleyeceğiz.",
+          "startMs": 40357,
+          "endMs": 42886,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Peki bu durağın bir duası var mı?",
+          "startMs": 43706,
+          "endMs": 47266,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Biz",
-          "startMs": 36704,
-          "endMs": 37129,
+          "startMs": 36702,
+          "endMs": 37121,
           "speaker": "yusuf"
         },
         {
           "text": "zorlamayacağız",
-          "startMs": 37228,
-          "endMs": 38347,
+          "startMs": 37219,
+          "endMs": 38321,
           "speaker": "yusuf"
         },
         {
           "text": "Bekleyeceğiz",
-          "startMs": 40504,
-          "endMs": 41716,
+          "startMs": 40459,
+          "endMs": 41649,
           "speaker": "yusuf"
         },
         {
           "text": "Peki",
-          "startMs": 43900,
-          "endMs": 44228,
+          "startMs": 43809,
+          "endMs": 44134,
           "speaker": "yusuf"
         },
         {
           "text": "bu",
-          "startMs": 44256,
-          "endMs": 44427,
+          "startMs": 44162,
+          "endMs": 44330,
           "speaker": "yusuf"
         },
         {
           "text": "durağın",
-          "startMs": 44427,
-          "endMs": 44884,
+          "startMs": 44330,
+          "endMs": 44781,
           "speaker": "yusuf"
         },
         {
           "text": "bir",
-          "startMs": 44898,
-          "endMs": 45111,
+          "startMs": 44795,
+          "endMs": 45006,
           "speaker": "yusuf"
         },
         {
           "text": "duası",
-          "startMs": 45111,
-          "endMs": 45596,
+          "startMs": 45006,
+          "endMs": 45484,
           "speaker": "yusuf"
         },
         {
           "text": "var",
-          "startMs": 45596,
-          "endMs": 45896,
+          "startMs": 45484,
+          "endMs": 45780,
           "speaker": "yusuf"
         },
         {
           "text": "mı",
-          "startMs": 45910,
-          "endMs": 46095,
+          "startMs": 45794,
+          "endMs": 45977,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "baba",
       "text": "Var. Sabahları Peygamberimizin okuduğu bir zikir: Asbahnâ ve asbeha'l-mülkü lillâh. \"Sabaha erdik. Mülk de Allah'ındır\" demek.",
-      "startMs": 48031,
-      "endMs": 67679,
+      "startMs": 47896,
+      "endMs": 67544,
+      "sentences": [
+        {
+          "text": "Var.",
+          "startMs": 47896,
+          "endMs": 49768,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sabahları Peygamberimizin okuduğu bir zikir:",
+          "startMs": 50588,
+          "endMs": 55340,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Asbahnâ ve asbeha'l-mülkü lillâh.",
+          "startMs": 55860,
+          "endMs": 59772,
+          "kind": "dialogue"
+        },
+        {
+          "text": "\"Sabaha erdik.",
+          "startMs": 60592,
+          "endMs": 63160,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Mülk de Allah'ındır\" demek.",
+          "startMs": 63980,
+          "endMs": 67484,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Var",
-          "startMs": 48139,
-          "endMs": 48551,
+          "startMs": 48004,
+          "endMs": 48416,
           "speaker": "baba"
         },
         {
           "text": "Sabahları",
-          "startMs": 50831,
-          "endMs": 51714,
+          "startMs": 50696,
+          "endMs": 51579,
           "speaker": "baba"
         },
         {
           "text": "Peygamberimizin",
-          "startMs": 51728,
-          "endMs": 52817,
+          "startMs": 51593,
+          "endMs": 52682,
           "speaker": "baba"
         },
         {
           "text": "okuduğu",
-          "startMs": 52831,
-          "endMs": 53287,
+          "startMs": 52696,
+          "endMs": 53152,
           "speaker": "baba"
         },
         {
           "text": "bir",
-          "startMs": 53287,
-          "endMs": 53508,
+          "startMs": 53152,
+          "endMs": 53373,
           "speaker": "baba"
         },
         {
           "text": "zikir",
-          "startMs": 53508,
-          "endMs": 54008,
+          "startMs": 53373,
+          "endMs": 53873,
           "speaker": "baba"
         },
         {
           "text": "Asbahnâ",
-          "startMs": 56103,
-          "endMs": 56956,
+          "startMs": 55968,
+          "endMs": 56821,
           "speaker": "baba"
         },
         {
           "text": "ve",
-          "startMs": 56956,
-          "endMs": 57103,
+          "startMs": 56821,
+          "endMs": 56968,
           "speaker": "baba"
         },
         {
           "text": "asbeha'l-mülkü",
-          "startMs": 57103,
-          "endMs": 58133,
+          "startMs": 56968,
+          "endMs": 57998,
           "speaker": "baba"
         },
         {
           "text": "lillâh",
-          "startMs": 58133,
-          "endMs": 58633,
+          "startMs": 57998,
+          "endMs": 58498,
           "speaker": "baba"
         },
         {
           "text": "Sabaha",
-          "startMs": 60835,
-          "endMs": 61468,
+          "startMs": 60700,
+          "endMs": 61333,
           "speaker": "baba"
         },
         {
           "text": "erdik",
-          "startMs": 61468,
-          "endMs": 61953,
+          "startMs": 61333,
+          "endMs": 61818,
           "speaker": "baba"
         },
         {
           "text": "Mülk",
-          "startMs": 64225,
-          "endMs": 64668,
+          "startMs": 64090,
+          "endMs": 64533,
           "speaker": "baba"
         },
         {
           "text": "de",
-          "startMs": 64713,
-          "endMs": 64850,
+          "startMs": 64578,
+          "endMs": 64715,
           "speaker": "baba"
         },
         {
           "text": "Allah'ındır",
-          "startMs": 64866,
-          "endMs": 65628,
+          "startMs": 64731,
+          "endMs": 65493,
           "speaker": "baba"
         },
         {
           "text": "demek",
-          "startMs": 65750,
-          "endMs": 66177,
+          "startMs": 65615,
+          "endMs": 66042,
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "yusuf",
       "text": "Asbahnâ ve asbeha'l-mülkü lillâh.",
-      "startMs": 68229,
-      "endMs": 72024,
+      "startMs": 68094,
+      "endMs": 71844,
+      "sentences": [
+        {
+          "text": "Asbahnâ ve asbeha'l-mülkü lillâh.",
+          "startMs": 68094,
+          "endMs": 71844,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Asbahnâ",
-          "startMs": 68334,
-          "endMs": 69161,
+          "startMs": 68198,
+          "endMs": 69015,
           "speaker": "yusuf"
         },
         {
           "text": "ve",
-          "startMs": 69161,
-          "endMs": 69304,
+          "startMs": 69015,
+          "endMs": 69156,
           "speaker": "yusuf"
         },
         {
           "text": "asbeha'l-mülkü",
-          "startMs": 69304,
-          "endMs": 70303,
+          "startMs": 69156,
+          "endMs": 70143,
           "speaker": "yusuf"
         },
         {
           "text": "lillâh",
-          "startMs": 70303,
-          "endMs": 70788,
+          "startMs": 70143,
+          "endMs": 70623,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Gül henüz açmamıştı ama Yusuf'un içinde bir şey açılmıştı sanki. Sabah artık yalnızca saatin söylediği bir şey değildi. Bir selamdı.",
-      "startMs": 72574,
-      "endMs": 87294,
+      "startMs": 72394,
+      "endMs": 87114,
+      "sentences": [
+        {
+          "text": "Gül henüz açmamıştı ama Yusuf'un içinde bir şey açılmıştı sanki.",
+          "startMs": 72394,
+          "endMs": 78202,
+          "kind": "narration"
+        },
+        {
+          "text": "Sabah artık yalnızca saatin söylediği bir şey değildi.",
+          "startMs": 79022,
+          "endMs": 83942,
+          "kind": "narration"
+        },
+        {
+          "text": "Bir selamdı.",
+          "startMs": 84762,
+          "endMs": 87114,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Gül",
-          "startMs": 72682,
-          "endMs": 72976,
+          "startMs": 72502,
+          "endMs": 72796,
           "speaker": "narrator"
         },
         {
           "text": "henüz",
-          "startMs": 72976,
-          "endMs": 73388,
+          "startMs": 72796,
+          "endMs": 73208,
           "speaker": "narrator"
         },
         {
           "text": "açmamıştı",
-          "startMs": 73403,
-          "endMs": 74226,
+          "startMs": 73223,
+          "endMs": 74046,
           "speaker": "narrator"
         },
         {
           "text": "ama",
-          "startMs": 74403,
-          "endMs": 74668,
+          "startMs": 74223,
+          "endMs": 74488,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf'un",
-          "startMs": 74668,
-          "endMs": 75153,
+          "startMs": 74488,
+          "endMs": 74973,
           "speaker": "narrator"
         },
         {
           "text": "içinde",
-          "startMs": 75153,
-          "endMs": 75594,
+          "startMs": 74973,
+          "endMs": 75414,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 75594,
-          "endMs": 75712,
+          "startMs": 75414,
+          "endMs": 75532,
           "speaker": "narrator"
         },
         {
           "text": "şey",
-          "startMs": 75712,
-          "endMs": 75947,
+          "startMs": 75532,
+          "endMs": 75767,
           "speaker": "narrator"
         },
         {
           "text": "açılmıştı",
-          "startMs": 75947,
-          "endMs": 76579,
+          "startMs": 75767,
+          "endMs": 76399,
           "speaker": "narrator"
         },
         {
           "text": "sanki",
-          "startMs": 76579,
-          "endMs": 77138,
+          "startMs": 76399,
+          "endMs": 76958,
           "speaker": "narrator"
         },
         {
           "text": "Sabah",
-          "startMs": 79310,
-          "endMs": 79737,
+          "startMs": 79130,
+          "endMs": 79557,
           "speaker": "narrator"
         },
         {
           "text": "artık",
-          "startMs": 79752,
-          "endMs": 80207,
+          "startMs": 79572,
+          "endMs": 80027,
           "speaker": "narrator"
         },
         {
           "text": "yalnızca",
-          "startMs": 80222,
-          "endMs": 80869,
+          "startMs": 80042,
+          "endMs": 80689,
           "speaker": "narrator"
         },
         {
           "text": "saatin",
-          "startMs": 80869,
-          "endMs": 81384,
+          "startMs": 80689,
+          "endMs": 81204,
           "speaker": "narrator"
         },
         {
           "text": "söylediği",
-          "startMs": 81384,
-          "endMs": 81957,
+          "startMs": 81204,
+          "endMs": 81777,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 81957,
-          "endMs": 82046,
+          "startMs": 81777,
+          "endMs": 81866,
           "speaker": "narrator"
         },
         {
           "text": "şey",
-          "startMs": 82046,
-          "endMs": 82281,
+          "startMs": 81866,
+          "endMs": 82101,
           "speaker": "narrator"
         },
         {
           "text": "değildi",
-          "startMs": 82281,
-          "endMs": 82884,
+          "startMs": 82101,
+          "endMs": 82704,
           "speaker": "narrator"
         },
         {
           "text": "Bir",
-          "startMs": 85050,
-          "endMs": 85315,
+          "startMs": 84870,
+          "endMs": 85135,
           "speaker": "narrator"
         },
         {
           "text": "selamdı",
-          "startMs": 85315,
-          "endMs": 86021,
+          "startMs": 85135,
+          "endMs": 85841,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
     {
       "speaker": "narrator",
       "text": "Asbahnâ ve asbeha’l-mülkü lillâh.",
-      "startMs": 88494,
-      "endMs": 92358,
+      "startMs": 88314,
+      "endMs": 92178,
+      "sentences": [
+        {
+          "text": "Asbahnâ ve asbeha’l-mülkü lillâh.",
+          "startMs": 88314,
+          "endMs": 92178,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Asbahnâ",
-          "startMs": 88606,
-          "endMs": 89231,
+          "startMs": 88426,
+          "endMs": 89051,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 89262,
-          "endMs": 89450,
+          "startMs": 89082,
+          "endMs": 89270,
           "speaker": "narrator"
         },
         {
           "text": "asbeha’l-mülkü",
-          "startMs": 89481,
-          "endMs": 90559,
+          "startMs": 89301,
+          "endMs": 90379,
           "speaker": "narrator"
         },
         {
           "text": "lillâh",
-          "startMs": 90559,
-          "endMs": 91106,
+          "startMs": 90379,
+          "endMs": 90926,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_text"
     },
     {
       "speaker": "narrator",
       "text": "Biz sabaha erdik; mülk de Allah’ındır.",
-      "startMs": 93558,
-      "endMs": 99902,
+      "startMs": 93378,
+      "endMs": 99722,
+      "sentences": [
+        {
+          "text": "Biz sabaha erdik;",
+          "startMs": 93378,
+          "endMs": 96210,
+          "kind": "narration"
+        },
+        {
+          "text": "mülk de Allah’ındır.",
+          "startMs": 96710,
+          "endMs": 99662,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Biz",
-          "startMs": 93670,
-          "endMs": 93983,
+          "startMs": 93490,
+          "endMs": 93803,
           "speaker": "narrator"
         },
         {
           "text": "sabaha",
-          "startMs": 93983,
-          "endMs": 94545,
+          "startMs": 93803,
+          "endMs": 94365,
           "speaker": "narrator"
         },
         {
           "text": "erdik",
-          "startMs": 94545,
-          "endMs": 95045,
+          "startMs": 94365,
+          "endMs": 94865,
           "speaker": "narrator"
         },
         {
           "text": "mülk",
-          "startMs": 97005,
-          "endMs": 97318,
+          "startMs": 96825,
+          "endMs": 97138,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 97334,
-          "endMs": 97515,
+          "startMs": 97154,
+          "endMs": 97335,
           "speaker": "narrator"
         },
         {
           "text": "Allah’ındır",
-          "startMs": 97515,
-          "endMs": 98469,
+          "startMs": 97335,
+          "endMs": 98289,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Komşu teyzenin elinde reçel kavanozu vardı. Kapağı parlak ama inatçı görünüyordu.",
       "startMs": 0,
       "endMs": 9580,
+      "sentences": [
+        {
+          "text": "Komşu teyzenin elinde reçel kavanozu vardı.",
+          "startMs": 0,
+          "endMs": 4536,
+          "kind": "narration"
+        },
+        {
+          "text": "Kapağı parlak ama inatçı görünüyordu.",
+          "startMs": 5356,
+          "endMs": 9580,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Komşu",
@@ -79,6 +95,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -87,6 +110,14 @@
       "text": "İçinde çilek kokusu var mı?",
       "startMs": 10130,
       "endMs": 13323,
+      "sentences": [
+        {
+          "text": "İçinde çilek kokusu var mı?",
+          "startMs": 10130,
+          "endMs": 13243,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İçinde",
@@ -119,6 +150,14 @@
           "speaker": "nisan"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-7%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

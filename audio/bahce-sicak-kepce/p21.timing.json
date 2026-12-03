@@ -1,9 +1,11 @@
 {
   "pageNumber": 21,
-  "durationMs": 14880,
+  "durationMs": 14928,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Ertesi gün mahalle mutfağının kapısı yeniden açıldı. Ada bu kez kepçeyi almadan önce kaselere baktı.",
       "startMs": 0,
       "endMs": 11044,
+      "sentences": [
+        {
+          "text": "Ertesi gün mahalle mutfağının kapısı yeniden açıldı.",
+          "startMs": 0,
+          "endMs": 5184,
+          "kind": "narration"
+        },
+        {
+          "text": "Ada bu kez kepçeyi almadan önce kaselere baktı.",
+          "startMs": 6004,
+          "endMs": 11044,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ertesi",
@@ -103,6 +119,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -110,33 +133,49 @@
       "speaker": "ada",
       "text": "Önce kimin kasesi hazır?",
       "startMs": 11594,
-      "endMs": 14810,
+      "endMs": 14863,
+      "sentences": [
+        {
+          "text": "Önce kimin kasesi hazır?",
+          "startMs": 11594,
+          "endMs": 14783,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Önce",
-          "startMs": 11699,
-          "endMs": 12069,
+          "startMs": 11700,
+          "endMs": 12077,
           "speaker": "ada"
         },
         {
           "text": "kimin",
-          "startMs": 12069,
-          "endMs": 12424,
+          "startMs": 12077,
+          "endMs": 12438,
           "speaker": "ada"
         },
         {
           "text": "kasesi",
-          "startMs": 12424,
-          "endMs": 13051,
+          "startMs": 12438,
+          "endMs": 13075,
           "speaker": "ada"
         },
         {
           "text": "hazır",
-          "startMs": 13051,
-          "endMs": 13521,
+          "startMs": 13075,
+          "endMs": 13554,
           "speaker": "ada"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

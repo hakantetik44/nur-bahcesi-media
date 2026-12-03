@@ -1,9 +1,11 @@
 {
   "pageNumber": 35,
-  "durationMs": 71760,
+  "durationMs": 71568,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "O cumartesi rehberlik sırası Elif'teydi. Elif kendi haritasını boya kalemleriyle çizmişti. Gül pembe, çeşme masmavi, taş yemyeşildi. Kapının yanına da kocaman bir kalp kondurmuştu.",
       "startMs": 0,
       "endMs": 23556,
+      "sentences": [
+        {
+          "text": "O cumartesi rehberlik sırası Elif'teydi.",
+          "startMs": 0,
+          "endMs": 4080,
+          "kind": "narration"
+        },
+        {
+          "text": "Elif kendi haritasını boya kalemleriyle çizmişti.",
+          "startMs": 4900,
+          "endMs": 9412,
+          "kind": "narration"
+        },
+        {
+          "text": "Gül pembe,",
+          "startMs": 10232,
+          "endMs": 12440,
+          "kind": "narration"
+        },
+        {
+          "text": "çeşme masmavi,",
+          "startMs": 12860,
+          "endMs": 15428,
+          "kind": "narration"
+        },
+        {
+          "text": "taş yemyeşildi.",
+          "startMs": 15848,
+          "endMs": 18464,
+          "kind": "narration"
+        },
+        {
+          "text": "Kapının yanına da kocaman bir kalp kondurmuştu.",
+          "startMs": 19284,
+          "endMs": 23556,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "O",
@@ -157,6 +197,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -165,6 +212,26 @@
       "text": "Bugün ben götüreceğim! Herkes arkamdan gelsin. Ama koşmak yasak!",
       "startMs": 24106,
       "endMs": 34149,
+      "sentences": [
+        {
+          "text": "Bugün ben götüreceğim!",
+          "startMs": 24106,
+          "endMs": 26884,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Herkes arkamdan gelsin.",
+          "startMs": 27604,
+          "endMs": 30717,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ama koşmak yasak!",
+          "startMs": 31537,
+          "endMs": 34149,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bugün",
@@ -221,6 +288,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -228,237 +303,336 @@
       "speaker": "yusuf",
       "text": "Emredersiniz, rehber hanım.",
       "startMs": 34699,
-      "endMs": 40123,
+      "endMs": 40036,
+      "sentences": [
+        {
+          "text": "Emredersiniz,",
+          "startMs": 34699,
+          "endMs": 37252,
+          "kind": "dialogue"
+        },
+        {
+          "text": "rehber hanım.",
+          "startMs": 37672,
+          "endMs": 40036,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Emredersiniz",
-          "startMs": 34802,
-          "endMs": 36014,
+          "startMs": 34801,
+          "endMs": 35992,
           "speaker": "yusuf"
         },
         {
           "text": "rehber",
-          "startMs": 37819,
-          "endMs": 38437,
+          "startMs": 37773,
+          "endMs": 38380,
           "speaker": "yusuf"
         },
         {
           "text": "hanım",
-          "startMs": 38437,
-          "endMs": 38845,
+          "startMs": 38380,
+          "endMs": 38781,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Elif her durakta durup zikrini söyledi, bazen kelimeleri karıştırdı, abisi de usulca fısıldayıp yardım etti. Akşam Kapısı'na varınca Elif kollarını iki yana açtı.",
-      "startMs": 40673,
-      "endMs": 61021,
+      "startMs": 40586,
+      "endMs": 60934,
+      "sentences": [
+        {
+          "text": "Elif her durakta durup zikrini söyledi,",
+          "startMs": 40586,
+          "endMs": 44858,
+          "kind": "narration"
+        },
+        {
+          "text": "bazen kelimeleri karıştırdı,",
+          "startMs": 45498,
+          "endMs": 49242,
+          "kind": "narration"
+        },
+        {
+          "text": "abisi de usulca fısıldayıp yardım etti.",
+          "startMs": 49882,
+          "endMs": 54322,
+          "kind": "narration"
+        },
+        {
+          "text": "Akşam Kapısı'na varınca Elif kollarını iki yana açtı.",
+          "startMs": 55362,
+          "endMs": 60714,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Elif",
-          "startMs": 40787,
-          "endMs": 41155,
+          "startMs": 40700,
+          "endMs": 41068,
           "speaker": "narrator"
         },
         {
           "text": "her",
-          "startMs": 41155,
-          "endMs": 41492,
+          "startMs": 41068,
+          "endMs": 41405,
           "speaker": "narrator"
         },
         {
           "text": "durakta",
-          "startMs": 41492,
-          "endMs": 41989,
+          "startMs": 41405,
+          "endMs": 41902,
           "speaker": "narrator"
         },
         {
           "text": "durup",
-          "startMs": 41989,
-          "endMs": 42341,
+          "startMs": 41902,
+          "endMs": 42254,
           "speaker": "narrator"
         },
         {
           "text": "zikrini",
-          "startMs": 42357,
-          "endMs": 42838,
+          "startMs": 42270,
+          "endMs": 42751,
           "speaker": "narrator"
         },
         {
           "text": "söyledi",
-          "startMs": 42838,
-          "endMs": 43511,
+          "startMs": 42751,
+          "endMs": 43424,
           "speaker": "narrator"
         },
         {
           "text": "bazen",
-          "startMs": 45699,
-          "endMs": 46324,
+          "startMs": 45612,
+          "endMs": 46237,
           "speaker": "narrator"
         },
         {
           "text": "kelimeleri",
-          "startMs": 46324,
-          "endMs": 47029,
+          "startMs": 46237,
+          "endMs": 46942,
           "speaker": "narrator"
         },
         {
           "text": "karıştırdı",
-          "startMs": 47029,
-          "endMs": 47926,
+          "startMs": 46942,
+          "endMs": 47839,
           "speaker": "narrator"
         },
         {
           "text": "abisi",
-          "startMs": 50083,
-          "endMs": 50579,
+          "startMs": 49996,
+          "endMs": 50492,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 50579,
-          "endMs": 50804,
+          "startMs": 50492,
+          "endMs": 50717,
           "speaker": "narrator"
         },
         {
           "text": "usulca",
-          "startMs": 50820,
-          "endMs": 51413,
+          "startMs": 50733,
+          "endMs": 51326,
           "speaker": "narrator"
         },
         {
           "text": "fısıldayıp",
-          "startMs": 51413,
-          "endMs": 52102,
+          "startMs": 51326,
+          "endMs": 52015,
           "speaker": "narrator"
         },
         {
           "text": "yardım",
-          "startMs": 52118,
-          "endMs": 52615,
+          "startMs": 52031,
+          "endMs": 52528,
           "speaker": "narrator"
         },
         {
           "text": "etti",
-          "startMs": 52615,
-          "endMs": 53063,
+          "startMs": 52528,
+          "endMs": 52976,
           "speaker": "narrator"
         },
         {
           "text": "Akşam",
-          "startMs": 55563,
-          "endMs": 56075,
+          "startMs": 55476,
+          "endMs": 55988,
           "speaker": "narrator"
         },
         {
           "text": "Kapısı'na",
-          "startMs": 56075,
-          "endMs": 56684,
+          "startMs": 55988,
+          "endMs": 56597,
           "speaker": "narrator"
         },
         {
           "text": "varınca",
-          "startMs": 56684,
-          "endMs": 57245,
+          "startMs": 56597,
+          "endMs": 57158,
           "speaker": "narrator"
         },
         {
           "text": "Elif",
-          "startMs": 57245,
-          "endMs": 57614,
+          "startMs": 57158,
+          "endMs": 57527,
           "speaker": "narrator"
         },
         {
           "text": "kollarını",
-          "startMs": 57630,
-          "endMs": 58271,
+          "startMs": 57543,
+          "endMs": 58184,
           "speaker": "narrator"
         },
         {
           "text": "iki",
-          "startMs": 58271,
-          "endMs": 58607,
+          "startMs": 58184,
+          "endMs": 58520,
           "speaker": "narrator"
         },
         {
           "text": "yana",
-          "startMs": 58607,
-          "endMs": 58880,
+          "startMs": 58520,
+          "endMs": 58793,
           "speaker": "narrator"
         },
         {
           "text": "açtı",
-          "startMs": 58880,
-          "endMs": 59441,
+          "startMs": 58793,
+          "endMs": 59354,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "whisper",
       "kind": null
     },
     {
       "speaker": "elif",
       "text": "Yol bitti!",
-      "startMs": 61571,
-      "endMs": 63534,
+      "startMs": 61484,
+      "endMs": 63447,
+      "sentences": [
+        {
+          "text": "Yol bitti!",
+          "startMs": 61484,
+          "endMs": 63447,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yol",
-          "startMs": 61674,
-          "endMs": 61953,
+          "startMs": 61587,
+          "endMs": 61866,
           "speaker": "elif"
         },
         {
           "text": "bitti",
-          "startMs": 61953,
-          "endMs": 62401,
+          "startMs": 61866,
+          "endMs": 62314,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "yusuf",
       "text": "Tur bitti, Elif. Yol bitmez.",
-      "startMs": 64084,
-      "endMs": 71708,
+      "startMs": 63997,
+      "endMs": 71505,
+      "sentences": [
+        {
+          "text": "Tur bitti,",
+          "startMs": 63997,
+          "endMs": 66067,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Elif.",
+          "startMs": 66487,
+          "endMs": 68321,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yol bitmez.",
+          "startMs": 69141,
+          "endMs": 71505,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Tur",
-          "startMs": 64186,
-          "endMs": 64493,
+          "startMs": 64097,
+          "endMs": 64398,
           "speaker": "yusuf"
         },
         {
           "text": "bitti",
-          "startMs": 64493,
-          "endMs": 64953,
+          "startMs": 64398,
+          "endMs": 64847,
           "speaker": "yusuf"
         },
         {
           "text": "Elif",
-          "startMs": 66721,
-          "endMs": 67292,
+          "startMs": 66588,
+          "endMs": 67150,
           "speaker": "yusuf"
         },
         {
           "text": "Yol",
-          "startMs": 69404,
-          "endMs": 69854,
+          "startMs": 69242,
+          "endMs": 69684,
           "speaker": "yusuf"
         },
         {
           "text": "bitmez",
-          "startMs": 69896,
-          "endMs": 70486,
+          "startMs": 69725,
+          "endMs": 70305,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

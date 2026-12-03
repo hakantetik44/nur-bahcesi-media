@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Nisan taşı geri aldı ama üstünde reçelden minicik bir leke kalmıştı. Parmağıyla lekeye bakıp gülümsedi.",
       "startMs": 0,
       "endMs": 11428,
+      "sentences": [
+        {
+          "text": "Nisan taşı geri aldı ama üstünde reçelden minicik bir leke kalmıştı.",
+          "startMs": 0,
+          "endMs": 6648,
+          "kind": "narration"
+        },
+        {
+          "text": "Parmağıyla lekeye bakıp gülümsedi.",
+          "startMs": 7468,
+          "endMs": 11428,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nisan",
@@ -103,6 +119,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": "happy",
       "kind": null
     },
@@ -111,6 +134,14 @@
       "text": "Taşım da yardım etti.",
       "startMs": 11978,
       "endMs": 14661,
+      "sentences": [
+        {
+          "text": "Taşım da yardım etti.",
+          "startMs": 11978,
+          "endMs": 14661,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Taşım",
@@ -137,6 +168,14 @@
           "speaker": "nisan"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-7%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

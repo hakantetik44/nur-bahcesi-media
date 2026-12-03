@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Eren topu biraz yükseğe atmış, top Selin’in avucunu sıyırmış, havada yükselmış, asmanın yaprağını sıyırıp duvarın öte yanına düşmüş. Selin elleri boş kalmış, bakışı duvarın üstünde duraklamış.",
       "startMs": 0,
       "endMs": 25564,
+      "sentences": [
+        {
+          "text": "Eren topu biraz yükseğe atmış,",
+          "startMs": 0,
+          "endMs": 3984,
+          "kind": "narration"
+        },
+        {
+          "text": "top Selin’in avucunu sıyırmış,",
+          "startMs": 4404,
+          "endMs": 8100,
+          "kind": "narration"
+        },
+        {
+          "text": "havada yükselmış,",
+          "startMs": 8520,
+          "endMs": 11352,
+          "kind": "narration"
+        },
+        {
+          "text": "asmanın yaprağını sıyırıp duvarın öte yanına düşmüş.",
+          "startMs": 11772,
+          "endMs": 16884,
+          "kind": "narration"
+        },
+        {
+          "text": "Selin elleri boş kalmış,",
+          "startMs": 17704,
+          "endMs": 21016,
+          "kind": "narration"
+        },
+        {
+          "text": "bakışı duvarın üstünde duraklamış.",
+          "startMs": 21436,
+          "endMs": 25564,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Eren",
@@ -169,6 +209,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -177,6 +224,14 @@
       "text": "Geçti!",
       "startMs": 26114,
       "endMs": 27971,
+      "sentences": [
+        {
+          "text": "Geçti!",
+          "startMs": 26114,
+          "endMs": 27971,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Geçti",
@@ -185,6 +240,14 @@
           "speaker": "selin"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -193,6 +256,14 @@
       "text": "Öte tarafa düştü.",
       "startMs": 28521,
       "endMs": 31224,
+      "sentences": [
+        {
+          "text": "Öte tarafa düştü.",
+          "startMs": 28521,
+          "endMs": 31224,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Öte",
@@ -213,6 +284,14 @@
           "speaker": "eren"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-3%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 14.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -221,6 +300,44 @@
       "text": "Topun lastik sesi yan bahçenin toprağından gelmiş, sonra susmuş. Selin duvara yaklaşmış, taşların aralığından bakmış. Topu görememiş. Parmakları taşın sıcağına değmiş.",
       "startMs": 31774,
       "endMs": 56266,
+      "sentences": [
+        {
+          "text": "Topun lastik sesi yan bahçenin toprağından gelmiş,",
+          "startMs": 31774,
+          "endMs": 36934,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra susmuş.",
+          "startMs": 37354,
+          "endMs": 40042,
+          "kind": "narration"
+        },
+        {
+          "text": "Selin duvara yaklaşmış,",
+          "startMs": 40862,
+          "endMs": 44174,
+          "kind": "narration"
+        },
+        {
+          "text": "taşların aralığından bakmış.",
+          "startMs": 44594,
+          "endMs": 48122,
+          "kind": "narration"
+        },
+        {
+          "text": "Topu görememiş.",
+          "startMs": 48942,
+          "endMs": 51558,
+          "kind": "narration"
+        },
+        {
+          "text": "Parmakları taşın sıcağına değmiş.",
+          "startMs": 52378,
+          "endMs": 56266,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Topun",
@@ -349,6 +466,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

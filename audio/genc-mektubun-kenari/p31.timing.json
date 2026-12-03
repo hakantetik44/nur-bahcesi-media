@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Pano hâlâ duvardaydı. Banu geçerken iki imzaya baktı, sonra kitaplığa yöneldi.",
       "startMs": 0,
       "endMs": 12280,
+      "sentences": [
+        {
+          "text": "Pano hâlâ duvardaydı.",
+          "startMs": 0,
+          "endMs": 3312,
+          "kind": "narration"
+        },
+        {
+          "text": "Banu geçerken iki imzaya baktı,",
+          "startMs": 4132,
+          "endMs": 8524,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra kitaplığa yöneldi.",
+          "startMs": 8944,
+          "endMs": 12280,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Pano",
@@ -79,6 +101,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -87,6 +116,14 @@
       "text": "Özen burada da var.",
       "startMs": 12830,
       "endMs": 15466,
+      "sentences": [
+        {
+          "text": "Özen burada da var.",
+          "startMs": 12830,
+          "endMs": 15466,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Özen",
@@ -113,6 +150,14 @@
           "speaker": "banu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.62
+      },
       "emotion": null,
       "kind": "dialogue"
     }

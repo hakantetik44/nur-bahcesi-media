@@ -1,9 +1,11 @@
 {
   "pageNumber": 21,
-  "durationMs": 49272,
+  "durationMs": 49200,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,32 @@
       "text": "Dışarı çıkınca Elif doğruca çeşmeye gitmiş. Suyun şırıltısı onu çağırıyormuş sanki. Ellerini suya değdirmiş. Serin damlalar bileklerinden aşağı süzülmüş.",
       "startMs": 0,
       "endMs": 19524,
+      "sentences": [
+        {
+          "text": "Dışarı çıkınca Elif doğruca çeşmeye gitmiş.",
+          "startMs": 0,
+          "endMs": 4800,
+          "kind": "narration"
+        },
+        {
+          "text": "Suyun şırıltısı onu çağırıyormuş sanki.",
+          "startMs": 5620,
+          "endMs": 9892,
+          "kind": "narration"
+        },
+        {
+          "text": "Ellerini suya değdirmiş.",
+          "startMs": 10712,
+          "endMs": 14144,
+          "kind": "narration"
+        },
+        {
+          "text": "Serin damlalar bileklerinden aşağı süzülmüş.",
+          "startMs": 14964,
+          "endMs": 19524,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Dışarı",
@@ -127,6 +155,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -135,6 +170,26 @@
       "text": "Bir sonraki turda Elif ebe değilmiş ama saklanmamış da. Çeşmenin başında durup suyu seyretmiş. Yusuf onu hemen bulmuş.",
       "startMs": 19764,
       "endMs": 34436,
+      "sentences": [
+        {
+          "text": "Bir sonraki turda Elif ebe değilmiş ama saklanmamış da.",
+          "startMs": 19764,
+          "endMs": 25380,
+          "kind": "narration"
+        },
+        {
+          "text": "Çeşmenin başında durup suyu seyretmiş.",
+          "startMs": 26200,
+          "endMs": 30280,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf onu hemen bulmuş.",
+          "startMs": 31100,
+          "endMs": 34436,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -245,6 +300,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -253,6 +315,20 @@
       "text": "Saklanmadım. Ellerimi yıkadım ve ezanı düşündüm.",
       "startMs": 34986,
       "endMs": 41673,
+      "sentences": [
+        {
+          "text": "Saklanmadım.",
+          "startMs": 34986,
+          "endMs": 37192,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ellerimi yıkadım ve ezanı düşündüm.",
+          "startMs": 38012,
+          "endMs": 41673,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Saklanmadım",
@@ -291,6 +367,14 @@
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -298,57 +382,79 @@
       "speaker": "yusuf",
       "text": "Bu da bir oyun hamlesi sayılır. Güzel olanından.",
       "startMs": 42223,
-      "endMs": 49223,
+      "endMs": 49132,
+      "sentences": [
+        {
+          "text": "Bu da bir oyun hamlesi sayılır.",
+          "startMs": 42223,
+          "endMs": 45783,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Güzel olanından.",
+          "startMs": 46603,
+          "endMs": 49132,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
-          "startMs": 42328,
-          "endMs": 42599,
+          "startMs": 42326,
+          "endMs": 42594,
           "speaker": "yusuf"
         },
         {
           "text": "da",
-          "startMs": 42642,
-          "endMs": 42784,
+          "startMs": 42636,
+          "endMs": 42777,
           "speaker": "yusuf"
         },
         {
           "text": "bir",
-          "startMs": 42941,
-          "endMs": 43126,
+          "startMs": 42932,
+          "endMs": 43115,
           "speaker": "yusuf"
         },
         {
           "text": "oyun",
-          "startMs": 43126,
-          "endMs": 43397,
+          "startMs": 43115,
+          "endMs": 43382,
           "speaker": "yusuf"
         },
         {
           "text": "hamlesi",
-          "startMs": 43397,
-          "endMs": 43911,
+          "startMs": 43382,
+          "endMs": 43889,
           "speaker": "yusuf"
         },
         {
           "text": "sayılır",
-          "startMs": 43911,
-          "endMs": 44495,
+          "startMs": 43889,
+          "endMs": 44466,
           "speaker": "yusuf"
         },
         {
           "text": "Güzel",
-          "startMs": 46752,
-          "endMs": 47302,
+          "startMs": 46705,
+          "endMs": 47245,
           "speaker": "yusuf"
         },
         {
           "text": "olanından",
-          "startMs": 47302,
-          "endMs": 47978,
+          "startMs": 47245,
+          "endMs": 47909,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     }

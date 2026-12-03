@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Kapıyı nazikçe çaldı. Komşu teyze gülümseyerek kapıya geldi.",
       "startMs": 0,
       "endMs": 8188,
+      "sentences": [
+        {
+          "text": "Kapıyı nazikçe çaldı.",
+          "startMs": 0,
+          "endMs": 3144,
+          "kind": "narration"
+        },
+        {
+          "text": "Komşu teyze gülümseyerek kapıya geldi.",
+          "startMs": 3964,
+          "endMs": 8188,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kapıyı",
@@ -61,6 +77,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -69,6 +92,20 @@
       "text": "Taşım burada kalmış. Alabilir miyim?",
       "startMs": 8738,
       "endMs": 14502,
+      "sentences": [
+        {
+          "text": "Taşım burada kalmış.",
+          "startMs": 8738,
+          "endMs": 11350,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Alabilir miyim?",
+          "startMs": 12170,
+          "endMs": 14422,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Taşım",
@@ -101,6 +138,14 @@
           "speaker": "nisan"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-7%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

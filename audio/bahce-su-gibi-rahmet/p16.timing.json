@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,20 @@
       "text": "Musluk ince bir çizgi su bırakmış. Leğen yavaş yavaş dolmuş.",
       "startMs": 0,
       "endMs": 8356,
+      "sentences": [
+        {
+          "text": "Musluk ince bir çizgi su bırakmış.",
+          "startMs": 0,
+          "endMs": 4032,
+          "kind": "narration"
+        },
+        {
+          "text": "Leğen yavaş yavaş dolmuş.",
+          "startMs": 4852,
+          "endMs": 8356,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Musluk",
@@ -73,6 +89,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -81,6 +104,14 @@
       "text": "Çok oldu galiba…",
       "startMs": 8906,
       "endMs": 11673,
+      "sentences": [
+        {
+          "text": "Çok oldu galiba…",
+          "startMs": 8906,
+          "endMs": 11473,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Çok",
@@ -101,6 +132,14 @@
           "speaker": "nehir"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.18
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -109,6 +148,26 @@
       "text": "Su leğenin kenarına yaklaşmış. Nehir hemen musluğu biraz kısmış, su taşmamış.",
       "startMs": 12223,
       "endMs": 23879,
+      "sentences": [
+        {
+          "text": "Su leğenin kenarına yaklaşmış.",
+          "startMs": 12223,
+          "endMs": 15991,
+          "kind": "narration"
+        },
+        {
+          "text": "Nehir hemen musluğu biraz kısmış,",
+          "startMs": 16811,
+          "endMs": 20891,
+          "kind": "narration"
+        },
+        {
+          "text": "su taşmamış.",
+          "startMs": 21311,
+          "endMs": 23879,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Su",
@@ -177,6 +236,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -184,97 +250,140 @@
       "speaker": "nail",
       "text": "İyi kestin.",
       "startMs": 24429,
-      "endMs": 26621,
+      "endMs": 26620,
+      "sentences": [
+        {
+          "text": "İyi kestin.",
+          "startMs": 24429,
+          "endMs": 26620,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İyi",
           "startMs": 24530,
-          "endMs": 24791,
+          "endMs": 24790,
           "speaker": "nail"
         },
         {
           "text": "kestin",
-          "startMs": 24804,
-          "endMs": 25394,
+          "startMs": 24803,
+          "endMs": 25393,
           "speaker": "nail"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.5
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Nehir’in omuzları gevşemiş. Bu kez korkusu geçince gülmüş, leğendeki suya bakmış.",
-      "startMs": 27171,
-      "endMs": 39043,
+      "startMs": 27170,
+      "endMs": 39042,
+      "sentences": [
+        {
+          "text": "Nehir’in omuzları gevşemiş.",
+          "startMs": 27170,
+          "endMs": 30722,
+          "kind": "narration"
+        },
+        {
+          "text": "Bu kez korkusu geçince gülmüş,",
+          "startMs": 31542,
+          "endMs": 35430,
+          "kind": "narration"
+        },
+        {
+          "text": "leğendeki suya bakmış.",
+          "startMs": 35850,
+          "endMs": 39042,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Nehir’in",
-          "startMs": 27279,
-          "endMs": 28044,
+          "startMs": 27278,
+          "endMs": 28043,
           "speaker": "narrator"
         },
         {
           "text": "omuzları",
-          "startMs": 28044,
-          "endMs": 28632,
+          "startMs": 28043,
+          "endMs": 28631,
           "speaker": "narrator"
         },
         {
           "text": "gevşemiş",
-          "startMs": 28632,
-          "endMs": 29382,
+          "startMs": 28631,
+          "endMs": 29381,
           "speaker": "narrator"
         },
         {
           "text": "Bu",
-          "startMs": 31651,
-          "endMs": 31828,
+          "startMs": 31650,
+          "endMs": 31827,
           "speaker": "narrator"
         },
         {
           "text": "kez",
-          "startMs": 32078,
-          "endMs": 32387,
+          "startMs": 32077,
+          "endMs": 32386,
           "speaker": "narrator"
         },
         {
           "text": "korkusu",
-          "startMs": 32401,
-          "endMs": 32960,
+          "startMs": 32400,
+          "endMs": 32959,
           "speaker": "narrator"
         },
         {
           "text": "geçince",
-          "startMs": 32960,
-          "endMs": 33490,
+          "startMs": 32959,
+          "endMs": 33489,
           "speaker": "narrator"
         },
         {
           "text": "gülmüş",
-          "startMs": 33490,
-          "endMs": 34034,
+          "startMs": 33489,
+          "endMs": 34033,
           "speaker": "narrator"
         },
         {
           "text": "leğendeki",
-          "startMs": 35959,
-          "endMs": 36753,
+          "startMs": 35958,
+          "endMs": 36752,
           "speaker": "narrator"
         },
         {
           "text": "suya",
-          "startMs": 36753,
-          "endMs": 37092,
+          "startMs": 36752,
+          "endMs": 37091,
           "speaker": "narrator"
         },
         {
           "text": "bakmış",
-          "startMs": 37092,
-          "endMs": 37695,
+          "startMs": 37091,
+          "endMs": 37694,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

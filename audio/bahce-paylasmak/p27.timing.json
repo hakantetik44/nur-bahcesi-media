@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Üç çocuk eşiğin taşında, birer leblebi ellerinde. Ahu'nun dedesi kapıdan bakmış, kasketini başına oturtmuş. Yanlarına inmiş, taşın üstündeki boş külahı da görmüş.",
       "startMs": 0,
       "endMs": 23540,
+      "sentences": [
+        {
+          "text": "Üç çocuk eşiğin taşında,",
+          "startMs": 0,
+          "endMs": 3216,
+          "kind": "narration"
+        },
+        {
+          "text": "birer leblebi ellerinde.",
+          "startMs": 3636,
+          "endMs": 6900,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu'nun dedesi kapıdan bakmış,",
+          "startMs": 7720,
+          "endMs": 11440,
+          "kind": "narration"
+        },
+        {
+          "text": "kasketini başına oturtmuş.",
+          "startMs": 11860,
+          "endMs": 15292,
+          "kind": "narration"
+        },
+        {
+          "text": "Yanlarına inmiş,",
+          "startMs": 16112,
+          "endMs": 18944,
+          "kind": "narration"
+        },
+        {
+          "text": "taşın üstündeki boş külahı da görmüş.",
+          "startMs": 19364,
+          "endMs": 23540,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Üç",
@@ -145,6 +185,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -153,6 +200,32 @@
       "text": "İkisinin yiyeceği üçe yeter, kuzum. Üçünün yiyeceği dörde yeter. Peygamberimiz böyle buyurmuş.",
       "startMs": 24090,
       "endMs": 39398,
+      "sentences": [
+        {
+          "text": "İkisinin yiyeceği üçe yeter,",
+          "startMs": 24090,
+          "endMs": 27834,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 28254,
+          "endMs": 30222,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Üçünün yiyeceği dörde yeter.",
+          "startMs": 31042,
+          "endMs": 34738,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Peygamberimiz böyle buyurmuş.",
+          "startMs": 35558,
+          "endMs": 39398,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "İkisinin",
@@ -227,6 +300,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -235,6 +315,20 @@
       "text": "Üç tane vardı. Yetti mi şimdi?",
       "startMs": 39948,
       "endMs": 45702,
+      "sentences": [
+        {
+          "text": "Üç tane vardı.",
+          "startMs": 39948,
+          "endMs": 42458,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yetti mi şimdi?",
+          "startMs": 43278,
+          "endMs": 45622,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Üç",
@@ -273,6 +367,14 @@
           "speaker": "ahu"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.3
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -281,6 +383,14 @@
       "text": "Yetti işte.",
       "startMs": 46252,
       "endMs": 48724,
+      "sentences": [
+        {
+          "text": "Yetti işte.",
+          "startMs": 46252,
+          "endMs": 48724,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yetti",
@@ -295,6 +405,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -303,6 +420,50 @@
       "text": "Akif leblebisini yemiş, elini dizine silmiş. Akın da yemiş, kabuğun kırıntısı taşın üstüne düşmüş. Ahu kendi tanesini sona bırakmış, sonra o da yemiş, tuzu dilinde bir an kalmış.",
       "startMs": 49274,
       "endMs": 76018,
+      "sentences": [
+        {
+          "text": "Akif leblebisini yemiş,",
+          "startMs": 49274,
+          "endMs": 52658,
+          "kind": "narration"
+        },
+        {
+          "text": "elini dizine silmiş.",
+          "startMs": 53078,
+          "endMs": 56198,
+          "kind": "narration"
+        },
+        {
+          "text": "Akın da yemiş,",
+          "startMs": 57018,
+          "endMs": 59658,
+          "kind": "narration"
+        },
+        {
+          "text": "kabuğun kırıntısı taşın üstüne düşmüş.",
+          "startMs": 60078,
+          "endMs": 64110,
+          "kind": "narration"
+        },
+        {
+          "text": "Ahu kendi tanesini sona bırakmış,",
+          "startMs": 64930,
+          "endMs": 68938,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra o da yemiş,",
+          "startMs": 69358,
+          "endMs": 72262,
+          "kind": "narration"
+        },
+        {
+          "text": "tuzu dilinde bir an kalmış.",
+          "startMs": 72682,
+          "endMs": 76018,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Akif",
@@ -473,6 +634,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -481,6 +649,20 @@
       "text": "İkisinin yiyeceği üçe yeter, üçünün yiyeceği dörde yeter.",
       "startMs": 77218,
       "endMs": 85246,
+      "sentences": [
+        {
+          "text": "İkisinin yiyeceği üçe yeter,",
+          "startMs": 77218,
+          "endMs": 81034,
+          "kind": "narration"
+        },
+        {
+          "text": "üçünün yiyeceği dörde yeter.",
+          "startMs": 81454,
+          "endMs": 85246,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İkisinin",
@@ -531,6 +713,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-20%",
+        "pitch": "-6Hz",
+        "volume": "-6%"
+      },
       "emotion": null,
       "kind": "dua_meaning"
     }

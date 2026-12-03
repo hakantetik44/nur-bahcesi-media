@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "İkindi ezanı okunmaya başlayınca Aleyna yerinden fırlamış. Biraz sendeleyip annesinin koluna tutunmuş. Aleyna'nın yüzü solgunmuş ama dudaklarında küçük bir gülümseme belirmiş.",
       "startMs": 0,
       "endMs": 18536,
+      "sentences": [
+        {
+          "text": "İkindi ezanı okunmaya başlayınca Aleyna yerinden fırlamış.",
+          "startMs": 0,
+          "endMs": 5592,
+          "kind": "narration"
+        },
+        {
+          "text": "Biraz sendeleyip annesinin koluna tutunmuş.",
+          "startMs": 6412,
+          "endMs": 11188,
+          "kind": "narration"
+        },
+        {
+          "text": "Aleyna'nın yüzü solgunmuş ama dudaklarında küçük bir gülümseme belirmiş.",
+          "startMs": 12008,
+          "endMs": 18536,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İkindi",
@@ -139,6 +161,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -146,7 +175,33 @@
       "speaker": "aleyna",
       "text": "Tuttum, Anne. İkindiye kadar. Şimdi yerim.",
       "startMs": 19086,
-      "endMs": 29428,
+      "endMs": 29427,
+      "sentences": [
+        {
+          "text": "Tuttum,",
+          "startMs": 19086,
+          "endMs": 20915,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Anne.",
+          "startMs": 21335,
+          "endMs": 23163,
+          "kind": "dialogue"
+        },
+        {
+          "text": "İkindiye kadar.",
+          "startMs": 23983,
+          "endMs": 26330,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Şimdi yerim.",
+          "startMs": 27150,
+          "endMs": 29427,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Tuttum",
@@ -156,305 +211,412 @@
         },
         {
           "text": "Anne",
-          "startMs": 21441,
-          "endMs": 21887,
+          "startMs": 21440,
+          "endMs": 21886,
           "speaker": "aleyna"
         },
         {
           "text": "İkindiye",
-          "startMs": 24088,
-          "endMs": 24666,
+          "startMs": 24087,
+          "endMs": 24665,
           "speaker": "aleyna"
         },
         {
           "text": "kadar",
-          "startMs": 24680,
-          "endMs": 25132,
+          "startMs": 24679,
+          "endMs": 25131,
           "speaker": "aleyna"
         },
         {
           "text": "Şimdi",
-          "startMs": 27255,
-          "endMs": 27762,
+          "startMs": 27254,
+          "endMs": 27761,
           "speaker": "aleyna"
         },
         {
           "text": "yerim",
-          "startMs": 27762,
-          "endMs": 28199,
+          "startMs": 27761,
+          "endMs": 28198,
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "anne",
       "text": "Ye, kuzum. Hurma da var, ekmek de. Yavaşça.",
-      "startMs": 29978,
-      "endMs": 44262,
+      "startMs": 29977,
+      "endMs": 44261,
+      "sentences": [
+        {
+          "text": "Ye,",
+          "startMs": 29977,
+          "endMs": 31849,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 32489,
+          "endMs": 34481,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Hurma da var,",
+          "startMs": 35521,
+          "endMs": 37969,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ekmek de.",
+          "startMs": 38609,
+          "endMs": 40793,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yavaşça.",
+          "startMs": 41833,
+          "endMs": 44041,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Ye",
-          "startMs": 30090,
-          "endMs": 30371,
+          "startMs": 30089,
+          "endMs": 30370,
           "speaker": "anne"
         },
         {
           "text": "kuzum",
-          "startMs": 32602,
-          "endMs": 33133,
+          "startMs": 32601,
+          "endMs": 33132,
           "speaker": "anne"
         },
         {
           "text": "Hurma",
-          "startMs": 35634,
-          "endMs": 36087,
+          "startMs": 35633,
+          "endMs": 36086,
           "speaker": "anne"
         },
         {
           "text": "da",
-          "startMs": 36087,
-          "endMs": 36259,
+          "startMs": 36086,
+          "endMs": 36258,
           "speaker": "anne"
         },
         {
           "text": "var",
-          "startMs": 36259,
-          "endMs": 36665,
+          "startMs": 36258,
+          "endMs": 36664,
           "speaker": "anne"
         },
         {
           "text": "ekmek",
-          "startMs": 38722,
-          "endMs": 39206,
+          "startMs": 38721,
+          "endMs": 39205,
           "speaker": "anne"
         },
         {
           "text": "de",
-          "startMs": 39222,
-          "endMs": 39472,
+          "startMs": 39221,
+          "endMs": 39471,
           "speaker": "anne"
         },
         {
           "text": "Yavaşça",
-          "startMs": 41946,
-          "endMs": 42743,
+          "startMs": 41945,
+          "endMs": 42742,
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": "whisper",
       "kind": "dialogue"
     },
     {
       "speaker": "dede",
       "text": "Kendi isteğinle tuttun, kendi isteğinle açıyorsun. Hayırlı olsun, evlâdım.",
-      "startMs": 44812,
-      "endMs": 58280,
+      "startMs": 44811,
+      "endMs": 58279,
+      "sentences": [
+        {
+          "text": "Kendi isteğinle tuttun,",
+          "startMs": 44811,
+          "endMs": 48051,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kendi isteğinle açıyorsun.",
+          "startMs": 48471,
+          "endMs": 51927,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Hayırlı olsun,",
+          "startMs": 52747,
+          "endMs": 55483,
+          "kind": "dialogue"
+        },
+        {
+          "text": "evlâdım.",
+          "startMs": 55903,
+          "endMs": 58279,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Kendi",
-          "startMs": 44922,
-          "endMs": 45380,
+          "startMs": 44921,
+          "endMs": 45379,
           "speaker": "dede"
         },
         {
           "text": "isteğinle",
-          "startMs": 45395,
-          "endMs": 46066,
+          "startMs": 45394,
+          "endMs": 46065,
           "speaker": "dede"
         },
         {
           "text": "tuttun",
-          "startMs": 46066,
-          "endMs": 46691,
+          "startMs": 46065,
+          "endMs": 46690,
           "speaker": "dede"
         },
         {
           "text": "kendi",
-          "startMs": 48582,
-          "endMs": 49009,
+          "startMs": 48581,
+          "endMs": 49008,
           "speaker": "dede"
         },
         {
           "text": "isteğinle",
-          "startMs": 49009,
-          "endMs": 49634,
+          "startMs": 49008,
+          "endMs": 49633,
           "speaker": "dede"
         },
         {
           "text": "açıyorsun",
-          "startMs": 49634,
-          "endMs": 50534,
+          "startMs": 49633,
+          "endMs": 50533,
           "speaker": "dede"
         },
         {
           "text": "Hayırlı",
-          "startMs": 52858,
-          "endMs": 53544,
+          "startMs": 52857,
+          "endMs": 53543,
           "speaker": "dede"
         },
         {
           "text": "olsun",
-          "startMs": 53544,
-          "endMs": 54139,
+          "startMs": 53543,
+          "endMs": 54138,
           "speaker": "dede"
         },
         {
           "text": "evlâdım",
-          "startMs": 56014,
-          "endMs": 56944,
+          "startMs": 56013,
+          "endMs": 56943,
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Annesi tabağı Aleyna'nın önüne çekmiş. Aleyna bir hurma alıp ısırmış ve tadı bütün ağzına yayılmış. O güne kadar yediği en tatlı hurma buymuş.",
-      "startMs": 58830,
-      "endMs": 75182,
+      "startMs": 58829,
+      "endMs": 75181,
+      "sentences": [
+        {
+          "text": "Annesi tabağı Aleyna'nın önüne çekmiş.",
+          "startMs": 58829,
+          "endMs": 63149,
+          "kind": "narration"
+        },
+        {
+          "text": "Aleyna bir hurma alıp ısırmış ve tadı bütün ağzına yayılmış.",
+          "startMs": 63969,
+          "endMs": 69753,
+          "kind": "narration"
+        },
+        {
+          "text": "O güne kadar yediği en tatlı hurma buymuş.",
+          "startMs": 70573,
+          "endMs": 75181,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Annesi",
-          "startMs": 58938,
-          "endMs": 59703,
+          "startMs": 58937,
+          "endMs": 59702,
           "speaker": "narrator"
         },
         {
           "text": "tabağı",
-          "startMs": 59703,
-          "endMs": 60144,
+          "startMs": 59702,
+          "endMs": 60143,
           "speaker": "narrator"
         },
         {
           "text": "Aleyna'nın",
-          "startMs": 60144,
-          "endMs": 60835,
+          "startMs": 60143,
+          "endMs": 60834,
           "speaker": "narrator"
         },
         {
           "text": "önüne",
-          "startMs": 60835,
-          "endMs": 61188,
+          "startMs": 60834,
+          "endMs": 61187,
           "speaker": "narrator"
         },
         {
           "text": "çekmiş",
-          "startMs": 61188,
-          "endMs": 61806,
+          "startMs": 61187,
+          "endMs": 61805,
           "speaker": "narrator"
         },
         {
           "text": "Aleyna",
-          "startMs": 64078,
-          "endMs": 64858,
+          "startMs": 64077,
+          "endMs": 64857,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 64872,
-          "endMs": 65093,
+          "startMs": 64871,
+          "endMs": 65092,
           "speaker": "narrator"
         },
         {
           "text": "hurma",
-          "startMs": 65093,
-          "endMs": 65461,
+          "startMs": 65092,
+          "endMs": 65460,
           "speaker": "narrator"
         },
         {
           "text": "alıp",
-          "startMs": 65461,
-          "endMs": 65755,
+          "startMs": 65460,
+          "endMs": 65754,
           "speaker": "narrator"
         },
         {
           "text": "ısırmış",
-          "startMs": 65770,
-          "endMs": 66402,
+          "startMs": 65769,
+          "endMs": 66401,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 66490,
-          "endMs": 66622,
+          "startMs": 66489,
+          "endMs": 66621,
           "speaker": "narrator"
         },
         {
           "text": "tadı",
-          "startMs": 66637,
-          "endMs": 66961,
+          "startMs": 66636,
+          "endMs": 66960,
           "speaker": "narrator"
         },
         {
           "text": "bütün",
-          "startMs": 66961,
-          "endMs": 67314,
+          "startMs": 66960,
+          "endMs": 67313,
           "speaker": "narrator"
         },
         {
           "text": "ağzına",
-          "startMs": 67314,
-          "endMs": 67755,
+          "startMs": 67313,
+          "endMs": 67754,
           "speaker": "narrator"
         },
         {
           "text": "yayılmış",
-          "startMs": 67755,
-          "endMs": 68387,
+          "startMs": 67754,
+          "endMs": 68386,
           "speaker": "narrator"
         },
         {
           "text": "O",
-          "startMs": 70682,
-          "endMs": 70771,
+          "startMs": 70681,
+          "endMs": 70770,
           "speaker": "narrator"
         },
         {
           "text": "güne",
-          "startMs": 71065,
-          "endMs": 71344,
+          "startMs": 71064,
+          "endMs": 71343,
           "speaker": "narrator"
         },
         {
           "text": "kadar",
-          "startMs": 71344,
-          "endMs": 71785,
+          "startMs": 71343,
+          "endMs": 71784,
           "speaker": "narrator"
         },
         {
           "text": "yediği",
-          "startMs": 71785,
-          "endMs": 72197,
+          "startMs": 71784,
+          "endMs": 72196,
           "speaker": "narrator"
         },
         {
           "text": "en",
-          "startMs": 72197,
-          "endMs": 72491,
+          "startMs": 72196,
+          "endMs": 72490,
           "speaker": "narrator"
         },
         {
           "text": "tatlı",
-          "startMs": 72506,
-          "endMs": 72918,
+          "startMs": 72505,
+          "endMs": 72917,
           "speaker": "narrator"
         },
         {
           "text": "hurma",
-          "startMs": 72918,
-          "endMs": 73256,
+          "startMs": 72917,
+          "endMs": 73255,
           "speaker": "narrator"
         },
         {
           "text": "buymuş",
-          "startMs": 73256,
-          "endMs": 73800,
+          "startMs": 73255,
+          "endMs": 73799,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

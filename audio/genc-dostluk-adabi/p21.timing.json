@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,110 @@
       "text": "Merdiven sahanlığında karşılaştılar. Koray başını salladı, Kerim de salladı, duraklamadan indiler. Konuşma yoktu. Merdiven boşluğu sesten yoksundu, yalnızca ayakkabıları işitildi, Koray özrün cümlesini dilinin kenarında taşıdı. Özür dilinin ucundaydı, merdiven boşluğunda söylemek ona doğru geldi, sonra kelime takıldı. Kerim’in kayan omzu bir çekilme gibi göründü. Koray onu zorlamadı. Yanında sessiz yürüdü. Okulda Kerim’in sırasının kenarına oturdu. Kerim bir karış kaydı, ödev kâğıdını kendi önünde tuttu.",
       "startMs": 0,
       "endMs": 68040,
+      "sentences": [
+        {
+          "text": "Merdiven sahanlığında karşılaştılar.",
+          "startMs": 0,
+          "endMs": 3936,
+          "kind": "narration"
+        },
+        {
+          "text": "Koray başını salladı,",
+          "startMs": 4756,
+          "endMs": 7636,
+          "kind": "narration"
+        },
+        {
+          "text": "Kerim de salladı,",
+          "startMs": 8056,
+          "endMs": 10648,
+          "kind": "narration"
+        },
+        {
+          "text": "duraklamadan indiler.",
+          "startMs": 11068,
+          "endMs": 13900,
+          "kind": "narration"
+        },
+        {
+          "text": "Konuşma yoktu.",
+          "startMs": 14720,
+          "endMs": 17096,
+          "kind": "narration"
+        },
+        {
+          "text": "Merdiven boşluğu sesten yoksundu,",
+          "startMs": 17916,
+          "endMs": 21708,
+          "kind": "narration"
+        },
+        {
+          "text": "yalnızca ayakkabıları işitildi,",
+          "startMs": 22128,
+          "endMs": 25728,
+          "kind": "narration"
+        },
+        {
+          "text": "Koray özrün cümlesini dilinin kenarında taşıdı.",
+          "startMs": 26148,
+          "endMs": 30756,
+          "kind": "narration"
+        },
+        {
+          "text": "Özür dilinin ucundaydı,",
+          "startMs": 31576,
+          "endMs": 34672,
+          "kind": "narration"
+        },
+        {
+          "text": "merdiven boşluğunda söylemek ona doğru geldi,",
+          "startMs": 35092,
+          "endMs": 39556,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra kelime takıldı.",
+          "startMs": 39976,
+          "endMs": 42904,
+          "kind": "narration"
+        },
+        {
+          "text": "Kerim’in kayan omzu bir çekilme gibi göründü.",
+          "startMs": 43724,
+          "endMs": 47852,
+          "kind": "narration"
+        },
+        {
+          "text": "Koray onu zorlamadı.",
+          "startMs": 48672,
+          "endMs": 51504,
+          "kind": "narration"
+        },
+        {
+          "text": "Yanında sessiz yürüdü.",
+          "startMs": 52324,
+          "endMs": 55276,
+          "kind": "narration"
+        },
+        {
+          "text": "Okulda Kerim’in sırasının kenarına oturdu.",
+          "startMs": 56096,
+          "endMs": 60248,
+          "kind": "narration"
+        },
+        {
+          "text": "Kerim bir karış kaydı,",
+          "startMs": 61068,
+          "endMs": 63948,
+          "kind": "narration"
+        },
+        {
+          "text": "ödev kâğıdını kendi önünde tuttu.",
+          "startMs": 64368,
+          "endMs": 68040,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Merdiven",
@@ -403,6 +509,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -410,247 +523,338 @@
       "speaker": "koray",
       "text": "Sözüm dün bozuldu. Bugün de duruyor.",
       "startMs": 68590,
-      "endMs": 74960,
+      "endMs": 74970,
+      "sentences": [
+        {
+          "text": "Sözüm dün bozuldu.",
+          "startMs": 68590,
+          "endMs": 71358,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bugün de duruyor.",
+          "startMs": 72178,
+          "endMs": 74970,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Sözüm",
           "startMs": 68694,
-          "endMs": 69272,
+          "endMs": 69273,
           "speaker": "koray"
         },
         {
           "text": "dün",
-          "startMs": 69272,
-          "endMs": 69470,
+          "startMs": 69273,
+          "endMs": 69471,
           "speaker": "koray"
         },
         {
           "text": "bozuldu",
-          "startMs": 69470,
-          "endMs": 70063,
+          "startMs": 69471,
+          "endMs": 70065,
           "speaker": "koray"
         },
         {
           "text": "Bugün",
-          "startMs": 72277,
-          "endMs": 72983,
+          "startMs": 72282,
+          "endMs": 72989,
           "speaker": "koray"
         },
         {
           "text": "de",
-          "startMs": 73025,
-          "endMs": 73124,
+          "startMs": 73032,
+          "endMs": 73131,
           "speaker": "koray"
         },
         {
           "text": "duruyor",
-          "startMs": 73124,
-          "endMs": 73604,
+          "startMs": 73131,
+          "endMs": 73611,
           "speaker": "koray"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-4%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 13.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Öğle arasında yan yana oturdular. Tepsi masadaydı, çorba duruyordu, kaşıklar hareket etti. Koray Kerim’in yüzüne kısa baktı, sonra kendi kaşığına döndü. Kerim çorbayı üfledi, başı eğikti, masa sessizdi. Zil çalınca sınıfa döndüler.",
-      "startMs": 75510,
-      "endMs": 110842,
+      "startMs": 75520,
+      "endMs": 110852,
+      "sentences": [
+        {
+          "text": "Öğle arasında yan yana oturdular.",
+          "startMs": 75520,
+          "endMs": 79312,
+          "kind": "narration"
+        },
+        {
+          "text": "Tepsi masadaydı,",
+          "startMs": 80132,
+          "endMs": 82820,
+          "kind": "narration"
+        },
+        {
+          "text": "çorba duruyordu,",
+          "startMs": 83240,
+          "endMs": 85832,
+          "kind": "narration"
+        },
+        {
+          "text": "kaşıklar hareket etti.",
+          "startMs": 86252,
+          "endMs": 89084,
+          "kind": "narration"
+        },
+        {
+          "text": "Koray Kerim’in yüzüne kısa baktı,",
+          "startMs": 89904,
+          "endMs": 93528,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra kendi kaşığına döndü.",
+          "startMs": 93948,
+          "endMs": 97236,
+          "kind": "narration"
+        },
+        {
+          "text": "Kerim çorbayı üfledi,",
+          "startMs": 98056,
+          "endMs": 100936,
+          "kind": "narration"
+        },
+        {
+          "text": "başı eğikti,",
+          "startMs": 101356,
+          "endMs": 103660,
+          "kind": "narration"
+        },
+        {
+          "text": "masa sessizdi.",
+          "startMs": 104080,
+          "endMs": 106624,
+          "kind": "narration"
+        },
+        {
+          "text": "Zil çalınca sınıfa döndüler.",
+          "startMs": 107444,
+          "endMs": 110852,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Öğle",
-          "startMs": 75618,
-          "endMs": 75927,
+          "startMs": 75628,
+          "endMs": 75937,
           "speaker": "narrator"
         },
         {
           "text": "arasında",
-          "startMs": 75927,
-          "endMs": 76618,
+          "startMs": 75937,
+          "endMs": 76628,
           "speaker": "narrator"
         },
         {
           "text": "yan",
-          "startMs": 76618,
-          "endMs": 76957,
+          "startMs": 76628,
+          "endMs": 76967,
           "speaker": "narrator"
         },
         {
           "text": "yana",
-          "startMs": 76957,
-          "endMs": 77251,
+          "startMs": 76967,
+          "endMs": 77261,
           "speaker": "narrator"
         },
         {
           "text": "oturdular",
-          "startMs": 77251,
-          "endMs": 78001,
+          "startMs": 77261,
+          "endMs": 78011,
           "speaker": "narrator"
         },
         {
           "text": "Tepsi",
-          "startMs": 80230,
-          "endMs": 80686,
+          "startMs": 80240,
+          "endMs": 80696,
           "speaker": "narrator"
         },
         {
           "text": "masadaydı",
-          "startMs": 80686,
-          "endMs": 81480,
+          "startMs": 80696,
+          "endMs": 81490,
           "speaker": "narrator"
         },
         {
           "text": "çorba",
-          "startMs": 83338,
-          "endMs": 83765,
+          "startMs": 83348,
+          "endMs": 83775,
           "speaker": "narrator"
         },
         {
           "text": "duruyordu",
-          "startMs": 83765,
-          "endMs": 84559,
+          "startMs": 83775,
+          "endMs": 84569,
           "speaker": "narrator"
         },
         {
           "text": "kaşıklar",
-          "startMs": 86350,
-          "endMs": 86968,
+          "startMs": 86360,
+          "endMs": 86978,
           "speaker": "narrator"
         },
         {
           "text": "hareket",
-          "startMs": 86968,
-          "endMs": 87453,
+          "startMs": 86978,
+          "endMs": 87463,
           "speaker": "narrator"
         },
         {
           "text": "etti",
-          "startMs": 87453,
-          "endMs": 87865,
+          "startMs": 87463,
+          "endMs": 87875,
           "speaker": "narrator"
         },
         {
           "text": "Koray",
-          "startMs": 90002,
-          "endMs": 90414,
+          "startMs": 90012,
+          "endMs": 90424,
           "speaker": "narrator"
         },
         {
           "text": "Kerim’in",
-          "startMs": 90414,
-          "endMs": 90899,
+          "startMs": 90424,
+          "endMs": 90909,
           "speaker": "narrator"
         },
         {
           "text": "yüzüne",
-          "startMs": 90899,
-          "endMs": 91355,
+          "startMs": 90909,
+          "endMs": 91365,
           "speaker": "narrator"
         },
         {
           "text": "kısa",
-          "startMs": 91370,
-          "endMs": 91679,
+          "startMs": 91380,
+          "endMs": 91689,
           "speaker": "narrator"
         },
         {
           "text": "baktı",
-          "startMs": 91679,
-          "endMs": 92179,
+          "startMs": 91689,
+          "endMs": 92189,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 94046,
-          "endMs": 94532,
+          "startMs": 94056,
+          "endMs": 94542,
           "speaker": "narrator"
         },
         {
           "text": "kendi",
-          "startMs": 94532,
-          "endMs": 94943,
+          "startMs": 94542,
+          "endMs": 94953,
           "speaker": "narrator"
         },
         {
           "text": "kaşığına",
-          "startMs": 94943,
-          "endMs": 95473,
+          "startMs": 94953,
+          "endMs": 95483,
           "speaker": "narrator"
         },
         {
           "text": "döndü",
-          "startMs": 95473,
-          "endMs": 95943,
+          "startMs": 95483,
+          "endMs": 95953,
           "speaker": "narrator"
         },
         {
           "text": "Kerim",
-          "startMs": 98154,
-          "endMs": 98522,
+          "startMs": 98164,
+          "endMs": 98532,
           "speaker": "narrator"
         },
         {
           "text": "çorbayı",
-          "startMs": 98522,
-          "endMs": 99037,
+          "startMs": 98532,
+          "endMs": 99047,
           "speaker": "narrator"
         },
         {
           "text": "üfledi",
-          "startMs": 99037,
-          "endMs": 99625,
+          "startMs": 99047,
+          "endMs": 99635,
           "speaker": "narrator"
         },
         {
           "text": "başı",
-          "startMs": 101454,
-          "endMs": 101837,
+          "startMs": 101464,
+          "endMs": 101847,
           "speaker": "narrator"
         },
         {
           "text": "eğikti",
-          "startMs": 101837,
-          "endMs": 102410,
+          "startMs": 101847,
+          "endMs": 102420,
           "speaker": "narrator"
         },
         {
           "text": "masa",
-          "startMs": 104178,
-          "endMs": 104590,
+          "startMs": 104188,
+          "endMs": 104600,
           "speaker": "narrator"
         },
         {
           "text": "sessizdi",
-          "startMs": 104590,
-          "endMs": 105384,
+          "startMs": 104600,
+          "endMs": 105394,
           "speaker": "narrator"
         },
         {
           "text": "Zil",
-          "startMs": 107542,
-          "endMs": 107866,
+          "startMs": 107552,
+          "endMs": 107876,
           "speaker": "narrator"
         },
         {
           "text": "çalınca",
-          "startMs": 107866,
-          "endMs": 108425,
+          "startMs": 107876,
+          "endMs": 108435,
           "speaker": "narrator"
         },
         {
           "text": "sınıfa",
-          "startMs": 108425,
-          "endMs": 108895,
+          "startMs": 108435,
+          "endMs": 108905,
           "speaker": "narrator"
         },
         {
           "text": "döndüler",
-          "startMs": 108895,
-          "endMs": 109586,
+          "startMs": 108905,
+          "endMs": 109596,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

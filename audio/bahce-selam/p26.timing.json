@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Alya'nın annesi ona geceliğini uzatmış, kumaş serin, pembe çiçekleri küçükmüş. Alya kollarını geçirmiş, geceliğin yenleri bileğine kadar inmiş. Avucundaki iz loş ışıkta zor görünüyormuş.",
       "startMs": 0,
       "endMs": 25364,
+      "sentences": [
+        {
+          "text": "Alya'nın annesi ona geceliğini uzatmış,",
+          "startMs": 0,
+          "endMs": 4440,
+          "kind": "narration"
+        },
+        {
+          "text": "kumaş serin,",
+          "startMs": 4860,
+          "endMs": 7284,
+          "kind": "narration"
+        },
+        {
+          "text": "pembe çiçekleri küçükmüş.",
+          "startMs": 7704,
+          "endMs": 11112,
+          "kind": "narration"
+        },
+        {
+          "text": "Alya kollarını geçirmiş,",
+          "startMs": 11932,
+          "endMs": 15364,
+          "kind": "narration"
+        },
+        {
+          "text": "geceliğin yenleri bileğine kadar inmiş.",
+          "startMs": 15784,
+          "endMs": 19936,
+          "kind": "narration"
+        },
+        {
+          "text": "Avucundaki iz loş ışıkta zor görünüyormuş.",
+          "startMs": 20756,
+          "endMs": 25364,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya'nın",
@@ -157,6 +197,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -165,6 +212,26 @@
       "text": "Yatağına geç, kuzum. Aras da geliyor.",
       "startMs": 25914,
       "endMs": 33850,
+      "sentences": [
+        {
+          "text": "Yatağına geç,",
+          "startMs": 25914,
+          "endMs": 28242,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 28662,
+          "endMs": 30534,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Aras da geliyor.",
+          "startMs": 31354,
+          "endMs": 33850,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Yatağına",
@@ -203,6 +270,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -211,6 +285,14 @@
       "text": "Geliyorum.",
       "startMs": 34400,
       "endMs": 36431,
+      "sentences": [
+        {
+          "text": "Geliyorum.",
+          "startMs": 34400,
+          "endMs": 36431,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Geliyorum",
@@ -219,6 +301,14 @@
           "speaker": "alya"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -227,6 +317,50 @@
       "text": "Alya odanın eşiğine kadar gelmiş, tahta ayaklarının altında ses vermiş. İçerisi loşmuş, perde aralık, yorganlar hazır. Alya bir adım içeri atacakken duraklamış, eşiğin taşını hatırlamış.",
       "startMs": 36981,
       "endMs": 64613,
+      "sentences": [
+        {
+          "text": "Alya odanın eşiğine kadar gelmiş,",
+          "startMs": 36981,
+          "endMs": 41013,
+          "kind": "narration"
+        },
+        {
+          "text": "tahta ayaklarının altında ses vermiş.",
+          "startMs": 41433,
+          "endMs": 45585,
+          "kind": "narration"
+        },
+        {
+          "text": "İçerisi loşmuş,",
+          "startMs": 46405,
+          "endMs": 49381,
+          "kind": "narration"
+        },
+        {
+          "text": "perde aralık,",
+          "startMs": 49801,
+          "endMs": 52249,
+          "kind": "narration"
+        },
+        {
+          "text": "yorganlar hazır.",
+          "startMs": 52669,
+          "endMs": 55501,
+          "kind": "narration"
+        },
+        {
+          "text": "Alya bir adım içeri atacakken duraklamış,",
+          "startMs": 56321,
+          "endMs": 60857,
+          "kind": "narration"
+        },
+        {
+          "text": "eşiğin taşını hatırlamış.",
+          "startMs": 61277,
+          "endMs": 64613,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya",
@@ -379,6 +513,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

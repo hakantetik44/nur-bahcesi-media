@@ -1,9 +1,11 @@
 {
   "pageNumber": 26,
-  "durationMs": 46992,
+  "durationMs": 46920,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Bu turda ebe Elif'miş. Gözlerini kapatıp fısıltıyla saymış, sonra parmak uçlarında aramaya koyulmuş.",
       "startMs": 0,
       "endMs": 13480,
+      "sentences": [
+        {
+          "text": "Bu turda ebe Elif'miş.",
+          "startMs": 0,
+          "endMs": 3336,
+          "kind": "narration"
+        },
+        {
+          "text": "Gözlerini kapatıp fısıltıyla saymış,",
+          "startMs": 4156,
+          "endMs": 8572,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra parmak uçlarında aramaya koyulmuş.",
+          "startMs": 8992,
+          "endMs": 13480,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
@@ -91,6 +113,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -99,6 +128,32 @@
       "text": "Gül fidanlarının yanından geçerken bir şey görmüş: Yusuf saklanmak için çiçek tarhına basacakmış, son anda durup ayağını geri çekmiş. Başka bir köşe arıyormuş.",
       "startMs": 13720,
       "endMs": 33120,
+      "sentences": [
+        {
+          "text": "Gül fidanlarının yanından geçerken bir şey görmüş:",
+          "startMs": 13720,
+          "endMs": 18952,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf saklanmak için çiçek tarhına basacakmış,",
+          "startMs": 19472,
+          "endMs": 24344,
+          "kind": "narration"
+        },
+        {
+          "text": "son anda durup ayağını geri çekmiş.",
+          "startMs": 24764,
+          "endMs": 28820,
+          "kind": "narration"
+        },
+        {
+          "text": "Başka bir köşe arıyormuş.",
+          "startMs": 29640,
+          "endMs": 33120,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Gül",
@@ -239,6 +294,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -246,97 +308,141 @@
       "speaker": "yusuf",
       "text": "Çiçek de emanet. Ezmem.",
       "startMs": 33670,
-      "endMs": 39064,
+      "endMs": 38974,
+      "sentences": [
+        {
+          "text": "Çiçek de emanet.",
+          "startMs": 33670,
+          "endMs": 36199,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ezmem.",
+          "startMs": 37019,
+          "endMs": 38974,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Çiçek",
-          "startMs": 33773,
-          "endMs": 34210,
+          "startMs": 33772,
+          "endMs": 34201,
           "speaker": "yusuf"
         },
         {
           "text": "de",
-          "startMs": 34224,
-          "endMs": 34380,
+          "startMs": 34215,
+          "endMs": 34367,
           "speaker": "yusuf"
         },
         {
           "text": "emanet",
-          "startMs": 34380,
-          "endMs": 34957,
+          "startMs": 34367,
+          "endMs": 34934,
           "speaker": "yusuf"
         },
         {
           "text": "Ezmem",
-          "startMs": 37166,
-          "endMs": 37891,
+          "startMs": 37119,
+          "endMs": 37827,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "elif",
       "text": "Seni çiçeği korurken buldum. Bu daha güzel bir saklambaç.",
-      "startMs": 39614,
-      "endMs": 46944,
+      "startMs": 39524,
+      "endMs": 46854,
+      "sentences": [
+        {
+          "text": "Seni çiçeği korurken buldum.",
+          "startMs": 39524,
+          "endMs": 42779,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bu daha güzel bir saklambaç.",
+          "startMs": 43599,
+          "endMs": 46854,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Seni",
-          "startMs": 39719,
-          "endMs": 40047,
+          "startMs": 39629,
+          "endMs": 39957,
           "speaker": "elif"
         },
         {
           "text": "çiçeği",
-          "startMs": 40047,
-          "endMs": 40488,
+          "startMs": 39957,
+          "endMs": 40398,
           "speaker": "elif"
         },
         {
           "text": "korurken",
-          "startMs": 40488,
-          "endMs": 41086,
+          "startMs": 40398,
+          "endMs": 40996,
           "speaker": "elif"
         },
         {
           "text": "buldum",
-          "startMs": 41086,
-          "endMs": 41556,
+          "startMs": 40996,
+          "endMs": 41466,
           "speaker": "elif"
         },
         {
           "text": "Bu",
-          "startMs": 43794,
-          "endMs": 43979,
+          "startMs": 43704,
+          "endMs": 43889,
           "speaker": "elif"
         },
         {
           "text": "daha",
-          "startMs": 43980,
-          "endMs": 44293,
+          "startMs": 43890,
+          "endMs": 44203,
           "speaker": "elif"
         },
         {
           "text": "güzel",
-          "startMs": 44293,
-          "endMs": 44720,
+          "startMs": 44203,
+          "endMs": 44630,
           "speaker": "elif"
         },
         {
           "text": "bir",
-          "startMs": 44720,
-          "endMs": 44849,
+          "startMs": 44630,
+          "endMs": 44759,
           "speaker": "elif"
         },
         {
           "text": "saklambaç",
-          "startMs": 44849,
-          "endMs": 45660,
+          "startMs": 44759,
+          "endMs": 45570,
           "speaker": "elif"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-8%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 9.02
+      },
       "emotion": null,
       "kind": "dialogue"
     }

@@ -1,9 +1,11 @@
 {
   "pageNumber": 2,
-  "durationMs": 114384,
+  "durationMs": 114288,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,50 @@
       "text": "Babası kâğıdı mutfak masasına serip kenarlarına birer bardak koydu ki kendi kendine kıvrılmasın. Kâğıtta bahçeleri çizilmişti: gül fidanı, çeşme, koca ceviz ağacı, yosunlu bir taş ve eski demir kapı. Hepsinin yanında küçük bir yıldız vardı.",
       "startMs": 0,
       "endMs": 28788,
+      "sentences": [
+        {
+          "text": "Babası kâğıdı mutfak masasına serip kenarlarına birer bardak koydu ki kendi kendine kıvrılmasın.",
+          "startMs": 0,
+          "endMs": 7416,
+          "kind": "narration"
+        },
+        {
+          "text": "Kâğıtta bahçeleri çizilmişti:",
+          "startMs": 8236,
+          "endMs": 11548,
+          "kind": "narration"
+        },
+        {
+          "text": "gül fidanı,",
+          "startMs": 12068,
+          "endMs": 14204,
+          "kind": "narration"
+        },
+        {
+          "text": "çeşme,",
+          "startMs": 14624,
+          "endMs": 16520,
+          "kind": "narration"
+        },
+        {
+          "text": "koca ceviz ağacı,",
+          "startMs": 16940,
+          "endMs": 19700,
+          "kind": "narration"
+        },
+        {
+          "text": "yosunlu bir taş ve eski demir kapı.",
+          "startMs": 20120,
+          "endMs": 23936,
+          "kind": "narration"
+        },
+        {
+          "text": "Hepsinin yanında küçük bir yıldız vardı.",
+          "startMs": 24756,
+          "endMs": 28788,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Babası",
@@ -223,6 +269,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -231,6 +284,26 @@
       "text": "Bu haritayı Deden, ben senin yaşındayken çizmişti. Adını da Beş Vakit Bahçesi koymuştu.",
       "startMs": 29338,
       "endMs": 41762,
+      "sentences": [
+        {
+          "text": "Bu haritayı Deden,",
+          "startMs": 29338,
+          "endMs": 32290,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ben senin yaşındayken çizmişti.",
+          "startMs": 32710,
+          "endMs": 36718,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Adını da Beş Vakit Bahçesi koymuştu.",
+          "startMs": 37538,
+          "endMs": 41762,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bu",
@@ -311,6 +384,13 @@
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -318,503 +398,627 @@
       "speaker": "yusuf",
       "text": "Beş vakit… namaz vakitleri mi?",
       "startMs": 42312,
-      "endMs": 48789,
+      "endMs": 48700,
+      "sentences": [
+        {
+          "text": "Beş vakit…",
+          "startMs": 42312,
+          "endMs": 44527,
+          "kind": "dialogue"
+        },
+        {
+          "text": "namaz vakitleri mi?",
+          "startMs": 45827,
+          "endMs": 48620,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Beş",
-          "startMs": 42415,
-          "endMs": 42890,
+          "startMs": 42413,
+          "endMs": 42879,
           "speaker": "yusuf"
         },
         {
           "text": "vakit",
-          "startMs": 42975,
-          "endMs": 43380,
+          "startMs": 42962,
+          "endMs": 43359,
           "speaker": "yusuf"
         },
         {
           "text": "namaz",
-          "startMs": 45975,
-          "endMs": 46668,
+          "startMs": 45929,
+          "endMs": 46611,
           "speaker": "yusuf"
         },
         {
           "text": "vakitleri",
-          "startMs": 46668,
-          "endMs": 47233,
+          "startMs": 46611,
+          "endMs": 47168,
           "speaker": "yusuf"
         },
         {
           "text": "mi",
-          "startMs": 47233,
-          "endMs": 47431,
+          "startMs": 47168,
+          "endMs": 47363,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "baba",
       "text": "Aferin. Sabah, öğle, ikindi, akşam ve yatsı. Bugün bahçede durak durak dolaşacağız. Haritada bir de çeşme var ama o bir namaz vakti değil. Kuşluk vaktinde abdest tazeleyip tesbih çektiğimiz bir mola yeri. Yatsıyı da akşam eve girince, yıldızların altında kılacağız.",
-      "startMs": 49339,
-      "endMs": 89583,
+      "startMs": 49250,
+      "endMs": 89494,
+      "sentences": [
+        {
+          "text": "Aferin.",
+          "startMs": 49250,
+          "endMs": 51458,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Sabah,",
+          "startMs": 52278,
+          "endMs": 54270,
+          "kind": "dialogue"
+        },
+        {
+          "text": "öğle,",
+          "startMs": 54690,
+          "endMs": 56562,
+          "kind": "dialogue"
+        },
+        {
+          "text": "ikindi,",
+          "startMs": 56982,
+          "endMs": 58950,
+          "kind": "dialogue"
+        },
+        {
+          "text": "akşam ve yatsı.",
+          "startMs": 59370,
+          "endMs": 62322,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bugün bahçede durak durak dolaşacağız.",
+          "startMs": 63142,
+          "endMs": 67606,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Haritada bir de çeşme var ama o bir namaz vakti değil.",
+          "startMs": 68426,
+          "endMs": 73922,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Kuşluk vaktinde abdest tazeleyip tesbih çektiğimiz bir mola yeri.",
+          "startMs": 74742,
+          "endMs": 80742,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yatsıyı da akşam eve girince,",
+          "startMs": 81562,
+          "endMs": 85378,
+          "kind": "dialogue"
+        },
+        {
+          "text": "yıldızların altında kılacağız.",
+          "startMs": 85798,
+          "endMs": 89494,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Aferin",
-          "startMs": 49447,
-          "endMs": 50286,
+          "startMs": 49358,
+          "endMs": 50197,
           "speaker": "baba"
         },
         {
           "text": "Sabah",
-          "startMs": 52475,
-          "endMs": 53166,
+          "startMs": 52386,
+          "endMs": 53077,
           "speaker": "baba"
         },
         {
           "text": "öğle",
-          "startMs": 54887,
-          "endMs": 55328,
+          "startMs": 54798,
+          "endMs": 55239,
           "speaker": "baba"
         },
         {
           "text": "ikindi",
-          "startMs": 57179,
-          "endMs": 57900,
+          "startMs": 57090,
+          "endMs": 57811,
           "speaker": "baba"
         },
         {
           "text": "akşam",
-          "startMs": 59567,
-          "endMs": 60303,
+          "startMs": 59478,
+          "endMs": 60214,
           "speaker": "baba"
         },
         {
           "text": "ve",
-          "startMs": 60303,
-          "endMs": 60464,
+          "startMs": 60214,
+          "endMs": 60375,
           "speaker": "baba"
         },
         {
           "text": "yatsı",
-          "startMs": 60464,
-          "endMs": 61023,
+          "startMs": 60375,
+          "endMs": 60934,
           "speaker": "baba"
         },
         {
           "text": "Bugün",
-          "startMs": 63339,
-          "endMs": 64075,
+          "startMs": 63250,
+          "endMs": 63986,
           "speaker": "baba"
         },
         {
           "text": "bahçede",
-          "startMs": 64089,
-          "endMs": 64678,
+          "startMs": 64000,
+          "endMs": 64589,
           "speaker": "baba"
         },
         {
           "text": "durak",
-          "startMs": 64678,
-          "endMs": 65045,
+          "startMs": 64589,
+          "endMs": 64956,
           "speaker": "baba"
         },
         {
           "text": "durak",
-          "startMs": 65060,
-          "endMs": 65428,
+          "startMs": 64971,
+          "endMs": 65339,
           "speaker": "baba"
         },
         {
           "text": "dolaşacağız",
-          "startMs": 65428,
-          "endMs": 66354,
+          "startMs": 65339,
+          "endMs": 66265,
           "speaker": "baba"
         },
         {
           "text": "Haritada",
-          "startMs": 68623,
-          "endMs": 69447,
+          "startMs": 68534,
+          "endMs": 69358,
           "speaker": "baba"
         },
         {
           "text": "bir",
-          "startMs": 69462,
-          "endMs": 69682,
+          "startMs": 69373,
+          "endMs": 69593,
           "speaker": "baba"
         },
         {
           "text": "de",
-          "startMs": 69682,
-          "endMs": 69844,
+          "startMs": 69593,
+          "endMs": 69755,
           "speaker": "baba"
         },
         {
           "text": "çeşme",
-          "startMs": 69844,
-          "endMs": 70329,
+          "startMs": 69755,
+          "endMs": 70240,
           "speaker": "baba"
         },
         {
           "text": "var",
-          "startMs": 70329,
-          "endMs": 70609,
+          "startMs": 70240,
+          "endMs": 70520,
           "speaker": "baba"
         },
         {
           "text": "ama",
-          "startMs": 70815,
-          "endMs": 71035,
+          "startMs": 70726,
+          "endMs": 70946,
           "speaker": "baba"
         },
         {
           "text": "o",
-          "startMs": 71035,
-          "endMs": 71226,
+          "startMs": 70946,
+          "endMs": 71137,
           "speaker": "baba"
         },
         {
           "text": "bir",
-          "startMs": 71241,
-          "endMs": 71462,
+          "startMs": 71152,
+          "endMs": 71373,
           "speaker": "baba"
         },
         {
           "text": "namaz",
-          "startMs": 71462,
-          "endMs": 71917,
+          "startMs": 71373,
+          "endMs": 71828,
           "speaker": "baba"
         },
         {
           "text": "vakti",
-          "startMs": 71917,
-          "endMs": 72270,
+          "startMs": 71828,
+          "endMs": 72181,
           "speaker": "baba"
         },
         {
           "text": "değil",
-          "startMs": 72270,
-          "endMs": 72697,
+          "startMs": 72181,
+          "endMs": 72608,
           "speaker": "baba"
         },
         {
           "text": "Kuşluk",
-          "startMs": 74939,
-          "endMs": 75601,
+          "startMs": 74850,
+          "endMs": 75512,
           "speaker": "baba"
         },
         {
           "text": "vaktinde",
-          "startMs": 75601,
-          "endMs": 76219,
+          "startMs": 75512,
+          "endMs": 76130,
           "speaker": "baba"
         },
         {
           "text": "abdest",
-          "startMs": 76263,
-          "endMs": 76792,
+          "startMs": 76174,
+          "endMs": 76703,
           "speaker": "baba"
         },
         {
           "text": "tazeleyip",
-          "startMs": 76792,
-          "endMs": 77454,
+          "startMs": 76703,
+          "endMs": 77365,
           "speaker": "baba"
         },
         {
           "text": "tesbih",
-          "startMs": 77528,
-          "endMs": 77969,
+          "startMs": 77439,
+          "endMs": 77880,
           "speaker": "baba"
         },
         {
           "text": "çektiğimiz",
-          "startMs": 77969,
-          "endMs": 78616,
+          "startMs": 77880,
+          "endMs": 78527,
           "speaker": "baba"
         },
         {
           "text": "bir",
-          "startMs": 78631,
-          "endMs": 78822,
+          "startMs": 78542,
+          "endMs": 78733,
           "speaker": "baba"
         },
         {
           "text": "mola",
-          "startMs": 78822,
-          "endMs": 79145,
+          "startMs": 78733,
+          "endMs": 79056,
           "speaker": "baba"
         },
         {
           "text": "yeri",
-          "startMs": 79145,
-          "endMs": 79498,
+          "startMs": 79056,
+          "endMs": 79409,
           "speaker": "baba"
         },
         {
           "text": "Yatsıyı",
-          "startMs": 81759,
-          "endMs": 82509,
+          "startMs": 81670,
+          "endMs": 82420,
           "speaker": "baba"
         },
         {
           "text": "da",
-          "startMs": 82509,
-          "endMs": 82671,
+          "startMs": 82420,
+          "endMs": 82582,
           "speaker": "baba"
         },
         {
           "text": "akşam",
-          "startMs": 82686,
-          "endMs": 83259,
+          "startMs": 82597,
+          "endMs": 83170,
           "speaker": "baba"
         },
         {
           "text": "eve",
-          "startMs": 83259,
-          "endMs": 83480,
+          "startMs": 83170,
+          "endMs": 83391,
           "speaker": "baba"
         },
         {
           "text": "girince",
-          "startMs": 83480,
-          "endMs": 84083,
+          "startMs": 83391,
+          "endMs": 83994,
           "speaker": "baba"
         },
         {
           "text": "yıldızların",
-          "startMs": 85995,
-          "endMs": 86995,
+          "startMs": 85906,
+          "endMs": 86906,
           "speaker": "baba"
         },
         {
           "text": "altında",
-          "startMs": 86995,
-          "endMs": 87451,
+          "startMs": 86906,
+          "endMs": 87362,
           "speaker": "baba"
         },
         {
           "text": "kılacağız",
-          "startMs": 87451,
-          "endMs": 88245,
+          "startMs": 87362,
+          "endMs": 88156,
           "speaker": "baba"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "adult_male",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-8Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Yusuf parmağını haritanın üstünde gezdirdi. Kâğıdın mürekkebi solmuştu ama çizgiler hâlâ yolunu biliyordu. Dedesinin de bir zamanlar kendi yaşında olduğunu, bu kâğıda eğilip dilini dişlerinin arasına alarak çizdiğini düşününce içi tuhaf bir sevinçle kıpırdadı.",
-      "startMs": 90133,
-      "endMs": 114321,
+      "startMs": 90044,
+      "endMs": 114232,
+      "sentences": [
+        {
+          "text": "Yusuf parmağını haritanın üstünde gezdirdi.",
+          "startMs": 90044,
+          "endMs": 94244,
+          "kind": "narration"
+        },
+        {
+          "text": "Kâğıdın mürekkebi solmuştu ama çizgiler hâlâ yolunu biliyordu.",
+          "startMs": 95064,
+          "endMs": 100848,
+          "kind": "narration"
+        },
+        {
+          "text": "Dedesinin de bir zamanlar kendi yaşında olduğunu,",
+          "startMs": 101668,
+          "endMs": 106084,
+          "kind": "narration"
+        },
+        {
+          "text": "bu kâğıda eğilip dilini dişlerinin arasına alarak çizdiğini düşününce içi tuhaf bir sevinçle kıpırdadı.",
+          "startMs": 106504,
+          "endMs": 114232,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
-          "startMs": 90241,
-          "endMs": 90594,
+          "startMs": 90152,
+          "endMs": 90505,
           "speaker": "narrator"
         },
         {
           "text": "parmağını",
-          "startMs": 90594,
-          "endMs": 91227,
+          "startMs": 90505,
+          "endMs": 91138,
           "speaker": "narrator"
         },
         {
           "text": "haritanın",
-          "startMs": 91227,
-          "endMs": 91771,
+          "startMs": 91138,
+          "endMs": 91682,
           "speaker": "narrator"
         },
         {
           "text": "üstünde",
-          "startMs": 91800,
-          "endMs": 92330,
+          "startMs": 91711,
+          "endMs": 92241,
           "speaker": "narrator"
         },
         {
           "text": "gezdirdi",
-          "startMs": 92330,
-          "endMs": 93124,
+          "startMs": 92241,
+          "endMs": 93035,
           "speaker": "narrator"
         },
         {
           "text": "Kâğıdın",
-          "startMs": 95261,
-          "endMs": 95717,
+          "startMs": 95172,
+          "endMs": 95628,
           "speaker": "narrator"
         },
         {
           "text": "mürekkebi",
-          "startMs": 95717,
-          "endMs": 96276,
+          "startMs": 95628,
+          "endMs": 96187,
           "speaker": "narrator"
         },
         {
           "text": "solmuştu",
-          "startMs": 96276,
-          "endMs": 97055,
+          "startMs": 96187,
+          "endMs": 96966,
           "speaker": "narrator"
         },
         {
           "text": "ama",
-          "startMs": 97217,
-          "endMs": 97482,
+          "startMs": 97128,
+          "endMs": 97393,
           "speaker": "narrator"
         },
         {
           "text": "çizgiler",
-          "startMs": 97482,
-          "endMs": 98070,
+          "startMs": 97393,
+          "endMs": 97981,
           "speaker": "narrator"
         },
         {
           "text": "hâlâ",
-          "startMs": 98070,
-          "endMs": 98541,
+          "startMs": 97981,
+          "endMs": 98452,
           "speaker": "narrator"
         },
         {
           "text": "yolunu",
-          "startMs": 98585,
-          "endMs": 98938,
+          "startMs": 98496,
+          "endMs": 98849,
           "speaker": "narrator"
         },
         {
           "text": "biliyordu",
-          "startMs": 98938,
-          "endMs": 99673,
+          "startMs": 98849,
+          "endMs": 99584,
           "speaker": "narrator"
         },
         {
           "text": "Dedesinin",
-          "startMs": 101865,
-          "endMs": 102483,
+          "startMs": 101776,
+          "endMs": 102394,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 102483,
-          "endMs": 102645,
+          "startMs": 102394,
+          "endMs": 102556,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 102645,
-          "endMs": 102792,
+          "startMs": 102556,
+          "endMs": 102703,
           "speaker": "narrator"
         },
         {
           "text": "zamanlar",
-          "startMs": 102792,
-          "endMs": 103439,
+          "startMs": 102703,
+          "endMs": 103350,
           "speaker": "narrator"
         },
         {
           "text": "kendi",
-          "startMs": 103439,
-          "endMs": 103821,
+          "startMs": 103350,
+          "endMs": 103732,
           "speaker": "narrator"
         },
         {
           "text": "yaşında",
-          "startMs": 103821,
-          "endMs": 104306,
+          "startMs": 103732,
+          "endMs": 104217,
           "speaker": "narrator"
         },
         {
           "text": "olduğunu",
-          "startMs": 104307,
-          "endMs": 104939,
+          "startMs": 104218,
+          "endMs": 104850,
           "speaker": "narrator"
         },
         {
           "text": "bu",
-          "startMs": 106701,
-          "endMs": 106848,
+          "startMs": 106612,
+          "endMs": 106759,
           "speaker": "narrator"
         },
         {
           "text": "kâğıda",
-          "startMs": 106848,
-          "endMs": 107304,
+          "startMs": 106759,
+          "endMs": 107215,
           "speaker": "narrator"
         },
         {
           "text": "eğilip",
-          "startMs": 107304,
-          "endMs": 107760,
+          "startMs": 107215,
+          "endMs": 107671,
           "speaker": "narrator"
         },
         {
           "text": "dilini",
-          "startMs": 107775,
-          "endMs": 108157,
+          "startMs": 107686,
+          "endMs": 108068,
           "speaker": "narrator"
         },
         {
           "text": "dişlerinin",
-          "startMs": 108157,
-          "endMs": 108834,
+          "startMs": 108068,
+          "endMs": 108745,
           "speaker": "narrator"
         },
         {
           "text": "arasına",
-          "startMs": 108834,
-          "endMs": 109319,
+          "startMs": 108745,
+          "endMs": 109230,
           "speaker": "narrator"
         },
         {
           "text": "alarak",
-          "startMs": 109319,
-          "endMs": 109716,
+          "startMs": 109230,
+          "endMs": 109627,
           "speaker": "narrator"
         },
         {
           "text": "çizdiğini",
-          "startMs": 109745,
-          "endMs": 110245,
+          "startMs": 109656,
+          "endMs": 110156,
           "speaker": "narrator"
         },
         {
           "text": "düşününce",
-          "startMs": 110245,
-          "endMs": 110834,
+          "startMs": 110156,
+          "endMs": 110745,
           "speaker": "narrator"
         },
         {
           "text": "içi",
-          "startMs": 110834,
-          "endMs": 111084,
+          "startMs": 110745,
+          "endMs": 110995,
           "speaker": "narrator"
         },
         {
           "text": "tuhaf",
-          "startMs": 111084,
-          "endMs": 111466,
+          "startMs": 110995,
+          "endMs": 111377,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 111466,
-          "endMs": 111598,
+          "startMs": 111377,
+          "endMs": 111509,
           "speaker": "narrator"
         },
         {
           "text": "sevinçle",
-          "startMs": 111598,
-          "endMs": 112157,
+          "startMs": 111509,
+          "endMs": 112068,
           "speaker": "narrator"
         },
         {
           "text": "kıpırdadı",
-          "startMs": 112157,
-          "endMs": 112804,
+          "startMs": 112068,
+          "endMs": 112715,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

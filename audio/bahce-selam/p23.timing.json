@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "Alya musluğun başına gitmiş, suyu açmış, avucundaki mandal izine soğuk su değmiş. İncir yapışkanı da biraz çözülmüş, suyun içinde pembe bir çizgi akmış, sonra kaybolmuş.",
       "startMs": 0,
       "endMs": 24076,
+      "sentences": [
+        {
+          "text": "Alya musluğun başına gitmiş,",
+          "startMs": 0,
+          "endMs": 3504,
+          "kind": "narration"
+        },
+        {
+          "text": "suyu açmış,",
+          "startMs": 3924,
+          "endMs": 6444,
+          "kind": "narration"
+        },
+        {
+          "text": "avucundaki mandal izine soğuk su değmiş.",
+          "startMs": 6864,
+          "endMs": 11280,
+          "kind": "narration"
+        },
+        {
+          "text": "İncir yapışkanı da biraz çözülmüş,",
+          "startMs": 12100,
+          "endMs": 16228,
+          "kind": "narration"
+        },
+        {
+          "text": "suyun içinde pembe bir çizgi akmış,",
+          "startMs": 16648,
+          "endMs": 20776,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra kaybolmuş.",
+          "startMs": 21196,
+          "endMs": 24076,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Alya",
@@ -163,6 +203,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -171,6 +218,26 @@
       "text": "Avucun kızarmış, kuzum. Tahta sertti.",
       "startMs": 24626,
       "endMs": 32730,
+      "sentences": [
+        {
+          "text": "Avucun kızarmış,",
+          "startMs": 24626,
+          "endMs": 27170,
+          "kind": "dialogue"
+        },
+        {
+          "text": "kuzum.",
+          "startMs": 27590,
+          "endMs": 29462,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Tahta sertti.",
+          "startMs": 30282,
+          "endMs": 32730,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Avucun",
@@ -203,6 +270,13 @@
           "speaker": "anne"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "adult_female",
+      "voiceSettings": {
+        "rate": "-12%",
+        "pitch": "+6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -211,6 +285,26 @@
       "text": "Tuttum ya, Anne. Mandal kaymasın diye.",
       "startMs": 33280,
       "endMs": 41262,
+      "sentences": [
+        {
+          "text": "Tuttum ya,",
+          "startMs": 33280,
+          "endMs": 35381,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Anne.",
+          "startMs": 35801,
+          "endMs": 37642,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Mandal kaymasın diye.",
+          "startMs": 38462,
+          "endMs": 41262,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Tuttum",
@@ -249,6 +343,14 @@
           "speaker": "alya"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -257,6 +359,50 @@
       "text": "Annesi bir bez uzatmış, Alya avucunu silmiş, bezin kumaşı ıslak kalmış. Musluğu kapatmış, son damla tezgâha düşmüş. Avucu biraz serinmiş, pembe iz duruyormuş.",
       "startMs": 41812,
       "endMs": 68316,
+      "sentences": [
+        {
+          "text": "Annesi bir bez uzatmış,",
+          "startMs": 41812,
+          "endMs": 45292,
+          "kind": "narration"
+        },
+        {
+          "text": "Alya avucunu silmiş,",
+          "startMs": 45712,
+          "endMs": 48952,
+          "kind": "narration"
+        },
+        {
+          "text": "bezin kumaşı ıslak kalmış.",
+          "startMs": 49372,
+          "endMs": 52948,
+          "kind": "narration"
+        },
+        {
+          "text": "Musluğu kapatmış,",
+          "startMs": 53768,
+          "endMs": 56600,
+          "kind": "narration"
+        },
+        {
+          "text": "son damla tezgâha düşmüş.",
+          "startMs": 57020,
+          "endMs": 60692,
+          "kind": "narration"
+        },
+        {
+          "text": "Avucu biraz serinmiş,",
+          "startMs": 61512,
+          "endMs": 64848,
+          "kind": "narration"
+        },
+        {
+          "text": "pembe iz duruyormuş.",
+          "startMs": 65268,
+          "endMs": 68316,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Annesi",
@@ -397,6 +543,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

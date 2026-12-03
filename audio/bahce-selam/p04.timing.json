@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,38 @@
       "text": "Tokmağa dokunmamış. Omuzu kapıya değmiş, itmeye hazırlanmış. Kapının ardından serin bir hava sızmış, evin içinden tahta ve soğuk su kokusu gelmiş.",
       "startMs": 0,
       "endMs": 20504,
+      "sentences": [
+        {
+          "text": "Tokmağa dokunmamış.",
+          "startMs": 0,
+          "endMs": 2784,
+          "kind": "narration"
+        },
+        {
+          "text": "Omuzu kapıya değmiş,",
+          "startMs": 3604,
+          "endMs": 6772,
+          "kind": "narration"
+        },
+        {
+          "text": "itmeye hazırlanmış.",
+          "startMs": 7192,
+          "endMs": 10264,
+          "kind": "narration"
+        },
+        {
+          "text": "Kapının ardından serin bir hava sızmış,",
+          "startMs": 11084,
+          "endMs": 15332,
+          "kind": "narration"
+        },
+        {
+          "text": "evin içinden tahta ve soğuk su kokusu gelmiş.",
+          "startMs": 15752,
+          "endMs": 20504,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Tokmağa",
@@ -139,6 +173,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -147,6 +188,20 @@
       "text": "Anne, bak!",
       "startMs": 21054,
       "endMs": 25149,
+      "sentences": [
+        {
+          "text": "Anne,",
+          "startMs": 21054,
+          "endMs": 22881,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bak!",
+          "startMs": 23301,
+          "endMs": 25149,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Anne",
@@ -161,6 +216,14 @@
           "speaker": "alya"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -169,6 +232,44 @@
       "text": "Sözü henüz eşiğin dışında kalmış. Alya omuzuyla kapıyı itmiş, selâm aklına aklında tutmuş. İnciri avucunda ezmeden tutmaya bakmış, eşiğe doğru eğilmiş, kapı kanadı birden açılmış.",
       "startMs": 25699,
       "endMs": 50799,
+      "sentences": [
+        {
+          "text": "Sözü henüz eşiğin dışında kalmış.",
+          "startMs": 25699,
+          "endMs": 29515,
+          "kind": "narration"
+        },
+        {
+          "text": "Alya omuzuyla kapıyı itmiş,",
+          "startMs": 30335,
+          "endMs": 34031,
+          "kind": "narration"
+        },
+        {
+          "text": "selâm aklına aklında tutmuş.",
+          "startMs": 34451,
+          "endMs": 38003,
+          "kind": "narration"
+        },
+        {
+          "text": "İnciri avucunda ezmeden tutmaya bakmış,",
+          "startMs": 38823,
+          "endMs": 43383,
+          "kind": "narration"
+        },
+        {
+          "text": "eşiğe doğru eğilmiş,",
+          "startMs": 43803,
+          "endMs": 46947,
+          "kind": "narration"
+        },
+        {
+          "text": "kapı kanadı birden açılmış.",
+          "startMs": 47367,
+          "endMs": 50799,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Sözü",
@@ -321,6 +422,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

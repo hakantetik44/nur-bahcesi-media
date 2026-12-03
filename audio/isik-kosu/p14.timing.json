@@ -1,9 +1,11 @@
 {
   "pageNumber": 14,
-  "durationMs": 61272,
+  "durationMs": 61200,
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Son tura girdiklerinde bacakları ateş gibi yanıyordu. Ciğerleri sanki iki küçük balon gibi şişip inmekten yorulmuştu. Önünde üç kişi vardı.",
       "startMs": 0,
       "endMs": 15008,
+      "sentences": [
+        {
+          "text": "Son tura girdiklerinde bacakları ateş gibi yanıyordu.",
+          "startMs": 0,
+          "endMs": 4824,
+          "kind": "narration"
+        },
+        {
+          "text": "Ciğerleri sanki iki küçük balon gibi şişip inmekten yorulmuştu.",
+          "startMs": 5644,
+          "endMs": 11236,
+          "kind": "narration"
+        },
+        {
+          "text": "Önünde üç kişi vardı.",
+          "startMs": 12056,
+          "endMs": 15008,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Son",
@@ -133,6 +155,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -141,6 +170,50 @@
       "text": "Yusuf adımlarını saydı: bir, iki, üç, dört… Gözünün önüne dedesinin gülümseyen yüzü geldi. Bacakları ağırdı ama niyeti tüy gibi hafifti.",
       "startMs": 15248,
       "endMs": 38732,
+      "sentences": [
+        {
+          "text": "Yusuf adımlarını saydı:",
+          "startMs": 15248,
+          "endMs": 18152,
+          "kind": "narration"
+        },
+        {
+          "text": "bir,",
+          "startMs": 18672,
+          "endMs": 20544,
+          "kind": "narration"
+        },
+        {
+          "text": "iki,",
+          "startMs": 20964,
+          "endMs": 22836,
+          "kind": "narration"
+        },
+        {
+          "text": "üç,",
+          "startMs": 23256,
+          "endMs": 25128,
+          "kind": "narration"
+        },
+        {
+          "text": "dört…",
+          "startMs": 25548,
+          "endMs": 27492,
+          "kind": "narration"
+        },
+        {
+          "text": "Gözünün önüne dedesinin gülümseyen yüzü geldi.",
+          "startMs": 28792,
+          "endMs": 33328,
+          "kind": "narration"
+        },
+        {
+          "text": "Bacakları ağırdı ama niyeti tüy gibi hafifti.",
+          "startMs": 34148,
+          "endMs": 38732,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Yusuf",
@@ -263,6 +336,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -270,157 +350,212 @@
       "speaker": "yusuf",
       "text": "Birinci olmasam da… gücümü veriyorum.",
       "startMs": 39282,
-      "endMs": 46137,
+      "endMs": 46044,
+      "sentences": [
+        {
+          "text": "Birinci olmasam da…",
+          "startMs": 39282,
+          "endMs": 42170,
+          "kind": "dialogue"
+        },
+        {
+          "text": "gücümü veriyorum.",
+          "startMs": 43470,
+          "endMs": 46044,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Birinci",
-          "startMs": 39386,
-          "endMs": 40051,
+          "startMs": 39384,
+          "endMs": 40039,
           "speaker": "yusuf"
         },
         {
           "text": "olmasam",
-          "startMs": 40052,
-          "endMs": 40675,
+          "startMs": 40040,
+          "endMs": 40653,
           "speaker": "yusuf"
         },
         {
           "text": "da",
-          "startMs": 40675,
-          "endMs": 40859,
+          "startMs": 40653,
+          "endMs": 40834,
           "speaker": "yusuf"
         },
         {
           "text": "gücümü",
-          "startMs": 43620,
-          "endMs": 44269,
+          "startMs": 43572,
+          "endMs": 44209,
           "speaker": "yusuf"
         },
         {
           "text": "veriyorum",
-          "startMs": 44269,
-          "endMs": 44903,
+          "startMs": 44209,
+          "endMs": 44831,
           "speaker": "yusuf"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "boy_child",
+      "voiceSettings": {
+        "rate": "-2%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 15.0
+      },
       "emotion": null,
       "kind": "dialogue"
     },
     {
       "speaker": "narrator",
       "text": "Ve tam o sırada, önündeki üç kişiden biri hızını kesti. Can'dı bu! Yusuf'un kalbi bir an durdu sanki.",
-      "startMs": 46687,
-      "endMs": 61223,
+      "startMs": 46594,
+      "endMs": 61130,
+      "sentences": [
+        {
+          "text": "Ve tam o sırada,",
+          "startMs": 46594,
+          "endMs": 49306,
+          "kind": "narration"
+        },
+        {
+          "text": "önündeki üç kişiden biri hızını kesti.",
+          "startMs": 49726,
+          "endMs": 53734,
+          "kind": "narration"
+        },
+        {
+          "text": "Can'dı bu!",
+          "startMs": 54554,
+          "endMs": 56618,
+          "kind": "narration"
+        },
+        {
+          "text": "Yusuf'un kalbi bir an durdu sanki.",
+          "startMs": 57338,
+          "endMs": 61130,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ve",
-          "startMs": 46795,
-          "endMs": 47001,
+          "startMs": 46702,
+          "endMs": 46908,
           "speaker": "narrator"
         },
         {
           "text": "tam",
-          "startMs": 47016,
-          "endMs": 47339,
+          "startMs": 46923,
+          "endMs": 47246,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 47384,
-          "endMs": 47516,
+          "startMs": 47291,
+          "endMs": 47423,
           "speaker": "narrator"
         },
         {
           "text": "sırada",
-          "startMs": 47531,
-          "endMs": 48089,
+          "startMs": 47438,
+          "endMs": 47996,
           "speaker": "narrator"
         },
         {
           "text": "önündeki",
-          "startMs": 49927,
-          "endMs": 50501,
+          "startMs": 49834,
+          "endMs": 50408,
           "speaker": "narrator"
         },
         {
           "text": "üç",
-          "startMs": 50501,
-          "endMs": 50721,
+          "startMs": 50408,
+          "endMs": 50628,
           "speaker": "narrator"
         },
         {
           "text": "kişiden",
-          "startMs": 50780,
-          "endMs": 51339,
+          "startMs": 50687,
+          "endMs": 51246,
           "speaker": "narrator"
         },
         {
           "text": "biri",
-          "startMs": 51339,
-          "endMs": 51604,
+          "startMs": 51246,
+          "endMs": 51511,
           "speaker": "narrator"
         },
         {
           "text": "hızını",
-          "startMs": 51604,
-          "endMs": 52001,
+          "startMs": 51511,
+          "endMs": 51908,
           "speaker": "narrator"
         },
         {
           "text": "kesti",
-          "startMs": 52001,
-          "endMs": 52604,
+          "startMs": 51908,
+          "endMs": 52511,
           "speaker": "narrator"
         },
         {
           "text": "Can'dı",
-          "startMs": 54755,
-          "endMs": 55241,
+          "startMs": 54662,
+          "endMs": 55148,
           "speaker": "narrator"
         },
         {
           "text": "bu",
-          "startMs": 55241,
-          "endMs": 55476,
+          "startMs": 55148,
+          "endMs": 55383,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf'un",
-          "startMs": 57539,
-          "endMs": 58054,
+          "startMs": 57446,
+          "endMs": 57961,
           "speaker": "narrator"
         },
         {
           "text": "kalbi",
-          "startMs": 58069,
-          "endMs": 58598,
+          "startMs": 57976,
+          "endMs": 58505,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 58613,
-          "endMs": 58804,
+          "startMs": 58520,
+          "endMs": 58711,
           "speaker": "narrator"
         },
         {
           "text": "an",
-          "startMs": 58804,
-          "endMs": 59025,
+          "startMs": 58711,
+          "endMs": 58932,
           "speaker": "narrator"
         },
         {
           "text": "durdu",
-          "startMs": 59025,
-          "endMs": 59392,
+          "startMs": 58932,
+          "endMs": 59299,
           "speaker": "narrator"
         },
         {
           "text": "sanki",
-          "startMs": 59392,
-          "endMs": 59981,
+          "startMs": 59299,
+          "endMs": 59888,
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

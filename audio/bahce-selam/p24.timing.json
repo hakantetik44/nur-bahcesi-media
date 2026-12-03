@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,44 @@
       "text": "İkindiden sonra evin içi loşalmış, Alya pencerenin önüne gelmiş, bahçe kapısına bakmış. Mandal takılı kalmış, kanat kımıldamıyormuş, incir ağacının yaprakları da dinmiş.",
       "startMs": 0,
       "endMs": 24244,
+      "sentences": [
+        {
+          "text": "İkindiden sonra evin içi loşalmış,",
+          "startMs": 0,
+          "endMs": 4248,
+          "kind": "narration"
+        },
+        {
+          "text": "Alya pencerenin önüne gelmiş,",
+          "startMs": 4668,
+          "endMs": 8460,
+          "kind": "narration"
+        },
+        {
+          "text": "bahçe kapısına bakmış.",
+          "startMs": 8880,
+          "endMs": 12192,
+          "kind": "narration"
+        },
+        {
+          "text": "Mandal takılı kalmış,",
+          "startMs": 13012,
+          "endMs": 16228,
+          "kind": "narration"
+        },
+        {
+          "text": "kanat kımıldamıyormuş,",
+          "startMs": 16648,
+          "endMs": 19840,
+          "kind": "narration"
+        },
+        {
+          "text": "incir ağacının yaprakları da dinmiş.",
+          "startMs": 20260,
+          "endMs": 24244,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "İkindiden",
@@ -145,6 +185,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -153,6 +200,14 @@
       "text": "Takılı duruyor.",
       "startMs": 24794,
       "endMs": 27022,
+      "sentences": [
+        {
+          "text": "Takılı duruyor.",
+          "startMs": 24794,
+          "endMs": 27022,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Takılı",
@@ -167,6 +222,14 @@
           "speaker": "alya"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-5%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 7.9
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -175,6 +238,44 @@
       "text": "Pencerenin camı serinmiş, Alya burnunu cama yaklaştırmış. Cam buğulanmış, kapının tahtası buğunun ardından koyu kalmış. Alya buğuyu parmağıyla silmiş, bahçe yolunun taşları görünmüş.",
       "startMs": 27572,
       "endMs": 52384,
+      "sentences": [
+        {
+          "text": "Pencerenin camı serinmiş,",
+          "startMs": 27572,
+          "endMs": 31004,
+          "kind": "narration"
+        },
+        {
+          "text": "Alya burnunu cama yaklaştırmış.",
+          "startMs": 31424,
+          "endMs": 35288,
+          "kind": "narration"
+        },
+        {
+          "text": "Cam buğulanmış,",
+          "startMs": 36108,
+          "endMs": 38724,
+          "kind": "narration"
+        },
+        {
+          "text": "kapının tahtası buğunun ardından koyu kalmış.",
+          "startMs": 39144,
+          "endMs": 43680,
+          "kind": "narration"
+        },
+        {
+          "text": "Alya buğuyu parmağıyla silmiş,",
+          "startMs": 44500,
+          "endMs": 48220,
+          "kind": "narration"
+        },
+        {
+          "text": "bahçe yolunun taşları görünmüş.",
+          "startMs": 48640,
+          "endMs": 52384,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Pencerenin",
@@ -315,6 +416,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }

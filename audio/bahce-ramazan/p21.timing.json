@@ -4,6 +4,8 @@
   "bed": null,
   "sfx": null,
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": true,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -11,6 +13,26 @@
       "text": "Ramazan bitmeye yaklaştığında Aleyna bir akşam kendi kendine düşünmüş. Bugün ağzından tek bir kırıcı söz bile çıkmamış. Bunu fark edince içi kıpır kıpır olmuş.",
       "startMs": 0,
       "endMs": 17792,
+      "sentences": [
+        {
+          "text": "Ramazan bitmeye yaklaştığında Aleyna bir akşam kendi kendine düşünmüş.",
+          "startMs": 0,
+          "endMs": 6552,
+          "kind": "narration"
+        },
+        {
+          "text": "Bugün ağzından tek bir kırıcı söz bile çıkmamış.",
+          "startMs": 7372,
+          "endMs": 12508,
+          "kind": "narration"
+        },
+        {
+          "text": "Bunu fark edince içi kıpır kıpır olmuş.",
+          "startMs": 13328,
+          "endMs": 17792,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ramazan",
@@ -157,6 +179,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     },
@@ -165,6 +194,26 @@
       "text": "Dede, bugün iftara kadar dilimi tuttum. İçim öyle hafif ki.",
       "startMs": 18342,
       "endMs": 27523,
+      "sentences": [
+        {
+          "text": "Dede,",
+          "startMs": 18342,
+          "endMs": 20169,
+          "kind": "dialogue"
+        },
+        {
+          "text": "bugün iftara kadar dilimi tuttum.",
+          "startMs": 20589,
+          "endMs": 23995,
+          "kind": "dialogue"
+        },
+        {
+          "text": "İçim öyle hafif ki.",
+          "startMs": 24815,
+          "endMs": 27523,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Dede",
@@ -227,6 +276,14 @@
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -235,6 +292,38 @@
       "text": "Hafif kalsın, evlâdım. Bu ay yemekten daha büyük bir ay, demiştik. Söz de o büyüklüğe girer.",
       "startMs": 28073,
       "endMs": 45289,
+      "sentences": [
+        {
+          "text": "Hafif kalsın,",
+          "startMs": 28073,
+          "endMs": 30761,
+          "kind": "dialogue"
+        },
+        {
+          "text": "evlâdım.",
+          "startMs": 31181,
+          "endMs": 33557,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Bu ay yemekten daha büyük bir ay,",
+          "startMs": 34377,
+          "endMs": 38289,
+          "kind": "dialogue"
+        },
+        {
+          "text": "demiştik.",
+          "startMs": 38709,
+          "endMs": 41037,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Söz de o büyüklüğe girer.",
+          "startMs": 41857,
+          "endMs": 45289,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Hafif",
@@ -333,6 +422,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -341,6 +437,20 @@
       "text": "Bir kez daha öğlene kadar denemek istiyorum. Ay bitmeden.",
       "startMs": 45839,
       "endMs": 53039,
+      "sentences": [
+        {
+          "text": "Bir kez daha öğlene kadar denemek istiyorum.",
+          "startMs": 45839,
+          "endMs": 50059,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Ay bitmeden.",
+          "startMs": 50879,
+          "endMs": 53039,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Bir",
@@ -397,6 +507,14 @@
           "speaker": "aleyna"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
+      "voiceSettings": {
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 8.46
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -405,6 +523,26 @@
       "text": "Gücün yettiği kadar dene. Yetmezse yine yersin. Utanmak yok.",
       "startMs": 53589,
       "endMs": 64733,
+      "sentences": [
+        {
+          "text": "Gücün yettiği kadar dene.",
+          "startMs": 53589,
+          "endMs": 57021,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Yetmezse yine yersin.",
+          "startMs": 57841,
+          "endMs": 61225,
+          "kind": "dialogue"
+        },
+        {
+          "text": "Utanmak yok.",
+          "startMs": 62045,
+          "endMs": 64733,
+          "kind": "dialogue"
+        }
+      ],
       "words": [
         {
           "text": "Gücün",
@@ -461,6 +599,13 @@
           "speaker": "dede"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "elder_male",
+      "voiceSettings": {
+        "rate": "-18%",
+        "pitch": "-14Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": "dialogue"
     },
@@ -469,6 +614,26 @@
       "text": "Aleyna başını dedesinin omzuna yaslamış. Masadaki lâmbanın küçük alevi titreyip durmuş, sanki o da Aleyna'ya göz kırpıyormuş.",
       "startMs": 65283,
       "endMs": 79939,
+      "sentences": [
+        {
+          "text": "Aleyna başını dedesinin omzuna yaslamış.",
+          "startMs": 65283,
+          "endMs": 69723,
+          "kind": "narration"
+        },
+        {
+          "text": "Masadaki lâmbanın küçük alevi titreyip durmuş,",
+          "startMs": 70543,
+          "endMs": 75367,
+          "kind": "narration"
+        },
+        {
+          "text": "sanki o da Aleyna'ya göz kırpıyormuş.",
+          "startMs": 75787,
+          "endMs": 79939,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Aleyna",
@@ -573,6 +738,13 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-AhmetNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }
