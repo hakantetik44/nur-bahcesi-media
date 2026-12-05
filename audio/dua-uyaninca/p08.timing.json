@@ -1,11 +1,30 @@
 {
   "pageNumber": 8,
-  "durationMs": 118704,
+  "durationMs": 118392,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "footsteps",
+        "atMs": 9894
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 40102
+      },
+      {
+        "id": "water_pour",
+        "atMs": 51849
+      },
+      {
+        "id": "bird_song",
+        "atMs": 54187
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -622,77 +641,78 @@
       "speaker": "nuray",
       "text": "Hepsi bitti mi? Dört boncuk, bir dua!",
       "startMs": 73266,
-      "endMs": 81498,
+      "endMs": 81184,
       "sentences": [
         {
           "text": "Hepsi bitti mi?",
           "startMs": 73266,
-          "endMs": 75738,
+          "endMs": 75667,
           "kind": "dialogue"
         },
         {
           "text": "Dört boncuk,",
-          "startMs": 76578,
-          "endMs": 78834,
+          "startMs": 76507,
+          "endMs": 78692,
           "kind": "dialogue"
         },
         {
           "text": "bir dua!",
-          "startMs": 79254,
-          "endMs": 81438,
+          "startMs": 79112,
+          "endMs": 81124,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Hepsi",
-          "startMs": 73375,
-          "endMs": 73836,
+          "startMs": 73372,
+          "endMs": 73819,
           "speaker": "nuray"
         },
         {
           "text": "bitti",
-          "startMs": 73836,
-          "endMs": 74283,
+          "startMs": 73819,
+          "endMs": 74252,
           "speaker": "nuray"
         },
         {
           "text": "mi",
-          "startMs": 74283,
-          "endMs": 74506,
+          "startMs": 74252,
+          "endMs": 74468,
           "speaker": "nuray"
         },
         {
           "text": "Dört",
-          "startMs": 76687,
-          "endMs": 77044,
+          "startMs": 76613,
+          "endMs": 76958,
           "speaker": "nuray"
         },
         {
           "text": "boncuk",
-          "startMs": 77044,
-          "endMs": 77610,
+          "startMs": 76958,
+          "endMs": 77506,
           "speaker": "nuray"
         },
         {
           "text": "bir",
-          "startMs": 79366,
-          "endMs": 79663,
+          "startMs": 79217,
+          "endMs": 79490,
           "speaker": "nuray"
         },
         {
           "text": "dua",
-          "startMs": 79663,
-          "endMs": 80116,
+          "startMs": 79490,
+          "endMs": 79905,
           "speaker": "nuray"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
-      "role": "elder_female",
+      "role": "girl_child",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-5Hz",
-        "volume": "+0%"
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -700,81 +720,81 @@
     {
       "speaker": "dede",
       "text": "Bitti. Yarın sabah ilk sözün bu olsun, olur mu?",
-      "startMs": 82048,
-      "endMs": 91432,
+      "startMs": 81734,
+      "endMs": 91118,
       "sentences": [
         {
           "text": "Bitti.",
-          "startMs": 82048,
-          "endMs": 83944,
+          "startMs": 81734,
+          "endMs": 83630,
           "kind": "dialogue"
         },
         {
           "text": "Yarın sabah ilk sözün bu olsun,",
-          "startMs": 84764,
-          "endMs": 88724,
+          "startMs": 84450,
+          "endMs": 88410,
           "kind": "dialogue"
         },
         {
           "text": "olur mu?",
-          "startMs": 89144,
-          "endMs": 91352,
+          "startMs": 88830,
+          "endMs": 91038,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Bitti",
-          "startMs": 82158,
-          "endMs": 82768,
+          "startMs": 81844,
+          "endMs": 82454,
           "speaker": "dede"
         },
         {
           "text": "Yarın",
-          "startMs": 84874,
-          "endMs": 85454,
+          "startMs": 84560,
+          "endMs": 85140,
           "speaker": "dede"
         },
         {
           "text": "sabah",
-          "startMs": 85454,
-          "endMs": 85957,
+          "startMs": 85140,
+          "endMs": 85643,
           "speaker": "dede"
         },
         {
           "text": "ilk",
-          "startMs": 86003,
-          "endMs": 86216,
+          "startMs": 85689,
+          "endMs": 85902,
           "speaker": "dede"
         },
         {
           "text": "sözün",
-          "startMs": 86231,
-          "endMs": 86643,
+          "startMs": 85917,
+          "endMs": 86329,
           "speaker": "dede"
         },
         {
           "text": "bu",
-          "startMs": 86643,
-          "endMs": 86795,
+          "startMs": 86329,
+          "endMs": 86481,
           "speaker": "dede"
         },
         {
           "text": "olsun",
-          "startMs": 86795,
-          "endMs": 87359,
+          "startMs": 86481,
+          "endMs": 87045,
           "speaker": "dede"
         },
         {
           "text": "olur",
-          "startMs": 89254,
-          "endMs": 89773,
+          "startMs": 88940,
+          "endMs": 89459,
           "speaker": "dede"
         },
         {
           "text": "mu",
-          "startMs": 89773,
-          "endMs": 90017,
+          "startMs": 89459,
+          "endMs": 89703,
           "speaker": "dede"
         }
       ],
@@ -791,57 +811,57 @@
     {
       "speaker": "narrator",
       "text": "Elhamdülillahillezî ahyânâ ba’de mâ emâtenâ ve ileyhi’n-nüşûr.",
-      "startMs": 92632,
-      "endMs": 98848,
+      "startMs": 92318,
+      "endMs": 98534,
       "sentences": [
         {
           "text": "Elhamdülillahillezî ahyânâ ba’de mâ emâtenâ ve ileyhi’n-nüşûr.",
-          "startMs": 92632,
-          "endMs": 98848,
+          "startMs": 92318,
+          "endMs": 98534,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Elhamdülillahillezî",
-          "startMs": 92744,
-          "endMs": 94182,
+          "startMs": 92430,
+          "endMs": 93868,
           "speaker": "narrator"
         },
         {
           "text": "ahyânâ",
-          "startMs": 94197,
-          "endMs": 94869,
+          "startMs": 93883,
+          "endMs": 94555,
           "speaker": "narrator"
         },
         {
           "text": "ba’de",
-          "startMs": 94869,
-          "endMs": 95291,
+          "startMs": 94555,
+          "endMs": 94977,
           "speaker": "narrator"
         },
         {
           "text": "mâ",
-          "startMs": 95291,
-          "endMs": 95510,
+          "startMs": 94977,
+          "endMs": 95196,
           "speaker": "narrator"
         },
         {
           "text": "emâtenâ",
-          "startMs": 95525,
-          "endMs": 96103,
+          "startMs": 95211,
+          "endMs": 95789,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 96119,
-          "endMs": 96307,
+          "startMs": 95805,
+          "endMs": 95993,
           "speaker": "narrator"
         },
         {
           "text": "ileyhi’n-nüşûr",
-          "startMs": 96307,
-          "endMs": 97244,
+          "startMs": 95993,
+          "endMs": 96930,
           "speaker": "narrator"
         }
       ],
@@ -858,69 +878,69 @@
     {
       "speaker": "narrator",
       "text": "Bizi uyuttuktan sonra uyandıran Allah’a hamdolsun. Dönüş O’nadır.",
-      "startMs": 100048,
-      "endMs": 108752,
+      "startMs": 99734,
+      "endMs": 108438,
       "sentences": [
         {
           "text": "Bizi uyuttuktan sonra uyandıran Allah’a hamdolsun.",
-          "startMs": 100048,
-          "endMs": 105448,
+          "startMs": 99734,
+          "endMs": 105134,
           "kind": "narration"
         },
         {
           "text": "Dönüş O’nadır.",
-          "startMs": 106328,
-          "endMs": 108752,
+          "startMs": 106014,
+          "endMs": 108438,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Bizi",
-          "startMs": 100163,
-          "endMs": 100591,
+          "startMs": 99849,
+          "endMs": 100277,
           "speaker": "narrator"
         },
         {
           "text": "uyuttuktan",
-          "startMs": 100607,
-          "endMs": 101479,
+          "startMs": 100293,
+          "endMs": 101165,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 101479,
-          "endMs": 101923,
+          "startMs": 101165,
+          "endMs": 101609,
           "speaker": "narrator"
         },
         {
           "text": "uyandıran",
-          "startMs": 101940,
-          "endMs": 102680,
+          "startMs": 101626,
+          "endMs": 102366,
           "speaker": "narrator"
         },
         {
           "text": "Allah’a",
-          "startMs": 102680,
-          "endMs": 103157,
+          "startMs": 102366,
+          "endMs": 102843,
           "speaker": "narrator"
         },
         {
           "text": "hamdolsun",
-          "startMs": 103157,
-          "endMs": 104012,
+          "startMs": 102843,
+          "endMs": 103698,
           "speaker": "narrator"
         },
         {
           "text": "Dönüş",
-          "startMs": 106440,
-          "endMs": 106924,
+          "startMs": 106126,
+          "endMs": 106610,
           "speaker": "narrator"
         },
         {
           "text": "O’nadır",
-          "startMs": 106940,
-          "endMs": 107503,
+          "startMs": 106626,
+          "endMs": 107189,
           "speaker": "narrator"
         }
       ],
@@ -937,69 +957,69 @@
     {
       "speaker": "narrator",
       "text": "Bizi uyuttuktan sonra uyandıran Allah’a hamdolsun. Dönüş O’nadır.",
-      "startMs": 109952,
-      "endMs": 118656,
+      "startMs": 109638,
+      "endMs": 118342,
       "sentences": [
         {
           "text": "Bizi uyuttuktan sonra uyandıran Allah’a hamdolsun.",
-          "startMs": 109952,
-          "endMs": 115352,
+          "startMs": 109638,
+          "endMs": 115038,
           "kind": "narration"
         },
         {
           "text": "Dönüş O’nadır.",
-          "startMs": 116232,
-          "endMs": 118656,
+          "startMs": 115918,
+          "endMs": 118342,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Bizi",
-          "startMs": 110067,
-          "endMs": 110495,
+          "startMs": 109753,
+          "endMs": 110181,
           "speaker": "narrator"
         },
         {
           "text": "uyuttuktan",
-          "startMs": 110511,
-          "endMs": 111383,
+          "startMs": 110197,
+          "endMs": 111069,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 111383,
-          "endMs": 111827,
+          "startMs": 111069,
+          "endMs": 111513,
           "speaker": "narrator"
         },
         {
           "text": "uyandıran",
-          "startMs": 111844,
-          "endMs": 112584,
+          "startMs": 111530,
+          "endMs": 112270,
           "speaker": "narrator"
         },
         {
           "text": "Allah’a",
-          "startMs": 112584,
-          "endMs": 113061,
+          "startMs": 112270,
+          "endMs": 112747,
           "speaker": "narrator"
         },
         {
           "text": "hamdolsun",
-          "startMs": 113061,
-          "endMs": 113916,
+          "startMs": 112747,
+          "endMs": 113602,
           "speaker": "narrator"
         },
         {
           "text": "Dönüş",
-          "startMs": 116344,
-          "endMs": 116828,
+          "startMs": 116030,
+          "endMs": 116514,
           "speaker": "narrator"
         },
         {
           "text": "O’nadır",
-          "startMs": 116844,
-          "endMs": 117407,
+          "startMs": 116530,
+          "endMs": 117093,
           "speaker": "narrator"
         }
       ],
@@ -1013,5 +1033,6 @@
       "emotion": null,
       "kind": "memorize_meaning"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

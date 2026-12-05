@@ -1,76 +1,92 @@
 {
   "pageNumber": 17,
-  "durationMs": 63360,
+  "durationMs": 63192,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "kitchen_clink",
+        "atMs": 10106
+      },
+      {
+        "id": "door_knock",
+        "atMs": 16016
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 49616
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
       "speaker": "nuray",
       "text": "Buradaymış! Gece cebime koymuşum da unutmuşum!",
       "startMs": 0,
-      "endMs": 6624,
+      "endMs": 6449,
       "sentences": [
         {
           "text": "Buradaymış!",
           "startMs": 0,
-          "endMs": 2184,
+          "endMs": 2107,
           "kind": "dialogue"
         },
         {
           "text": "Gece cebime koymuşum da unutmuşum!",
-          "startMs": 2904,
-          "endMs": 6624,
+          "startMs": 2827,
+          "endMs": 6449,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Buradaymış",
-          "startMs": 109,
-          "endMs": 987,
+          "startMs": 105,
+          "endMs": 952,
           "speaker": "nuray"
         },
         {
           "text": "Gece",
-          "startMs": 3013,
-          "endMs": 3370,
+          "startMs": 2934,
+          "endMs": 3282,
           "speaker": "nuray"
         },
         {
           "text": "cebime",
-          "startMs": 3370,
-          "endMs": 3817,
+          "startMs": 3282,
+          "endMs": 3717,
           "speaker": "nuray"
         },
         {
           "text": "koymuşum",
-          "startMs": 3831,
-          "endMs": 4427,
+          "startMs": 3732,
+          "endMs": 4312,
           "speaker": "nuray"
         },
         {
           "text": "da",
-          "startMs": 4427,
-          "endMs": 4575,
+          "startMs": 4312,
+          "endMs": 4457,
           "speaker": "nuray"
         },
         {
           "text": "unutmuşum",
-          "startMs": 4576,
-          "endMs": 5334,
+          "startMs": 4457,
+          "endMs": 5196,
           "speaker": "nuray"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
-      "role": "elder_female",
+      "role": "girl_child",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-5Hz",
-        "volume": "+0%"
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -78,171 +94,171 @@
     {
       "speaker": "narrator",
       "text": "Nuray bilekliği bileğine geçirip odanın ortasında fırıl fırıl dönmüş. Bu sevinç gürültüsünü duyan dedesi de kapıya gelmiş, ne olup bittiğini merak edip içeri bakmış.",
-      "startMs": 7174,
-      "endMs": 22670,
+      "startMs": 6999,
+      "endMs": 22495,
       "sentences": [
         {
           "text": "Nuray bilekliği bileğine geçirip odanın ortasında fırıl fırıl dönmüş.",
-          "startMs": 7174,
-          "endMs": 12838,
+          "startMs": 6999,
+          "endMs": 12663,
           "kind": "narration"
         },
         {
           "text": "Bu sevinç gürültüsünü duyan dedesi de kapıya gelmiş,",
-          "startMs": 13658,
-          "endMs": 18314,
+          "startMs": 13483,
+          "endMs": 18139,
           "kind": "narration"
         },
         {
           "text": "ne olup bittiğini merak edip içeri bakmış.",
-          "startMs": 18734,
-          "endMs": 22670,
+          "startMs": 18559,
+          "endMs": 22495,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Nuray",
-          "startMs": 7282,
-          "endMs": 7621,
+          "startMs": 7107,
+          "endMs": 7446,
           "speaker": "narrator"
         },
         {
           "text": "bilekliği",
-          "startMs": 7621,
-          "endMs": 8076,
+          "startMs": 7446,
+          "endMs": 7901,
           "speaker": "narrator"
         },
         {
           "text": "bileğine",
-          "startMs": 8076,
-          "endMs": 8459,
+          "startMs": 7901,
+          "endMs": 8284,
           "speaker": "narrator"
         },
         {
           "text": "geçirip",
-          "startMs": 8459,
-          "endMs": 8929,
+          "startMs": 8284,
+          "endMs": 8754,
           "speaker": "narrator"
         },
         {
           "text": "odanın",
-          "startMs": 8974,
-          "endMs": 9385,
+          "startMs": 8799,
+          "endMs": 9210,
           "speaker": "narrator"
         },
         {
           "text": "ortasında",
-          "startMs": 9415,
-          "endMs": 10106,
+          "startMs": 9240,
+          "endMs": 9931,
           "speaker": "narrator"
         },
         {
           "text": "fırıl",
-          "startMs": 10106,
-          "endMs": 10473,
+          "startMs": 9931,
+          "endMs": 10298,
           "speaker": "narrator"
         },
         {
           "text": "fırıl",
-          "startMs": 10474,
-          "endMs": 10797,
+          "startMs": 10299,
+          "endMs": 10622,
           "speaker": "narrator"
         },
         {
           "text": "dönmüş",
-          "startMs": 10797,
-          "endMs": 11415,
+          "startMs": 10622,
+          "endMs": 11240,
           "speaker": "narrator"
         },
         {
           "text": "Bu",
-          "startMs": 13766,
-          "endMs": 13928,
+          "startMs": 13591,
+          "endMs": 13753,
           "speaker": "narrator"
         },
         {
           "text": "sevinç",
-          "startMs": 13928,
-          "endMs": 14355,
+          "startMs": 13753,
+          "endMs": 14180,
           "speaker": "narrator"
         },
         {
           "text": "gürültüsünü",
-          "startMs": 14369,
-          "endMs": 15090,
+          "startMs": 14194,
+          "endMs": 14915,
           "speaker": "narrator"
         },
         {
           "text": "duyan",
-          "startMs": 15090,
-          "endMs": 15487,
+          "startMs": 14915,
+          "endMs": 15312,
           "speaker": "narrator"
         },
         {
           "text": "dedesi",
-          "startMs": 15487,
-          "endMs": 15869,
+          "startMs": 15312,
+          "endMs": 15694,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 15869,
-          "endMs": 16016,
+          "startMs": 15694,
+          "endMs": 15841,
           "speaker": "narrator"
         },
         {
           "text": "kapıya",
-          "startMs": 16016,
-          "endMs": 16428,
+          "startMs": 15841,
+          "endMs": 16253,
           "speaker": "narrator"
         },
         {
           "text": "gelmiş",
-          "startMs": 16428,
-          "endMs": 17046,
+          "startMs": 16253,
+          "endMs": 16871,
           "speaker": "narrator"
         },
         {
           "text": "ne",
-          "startMs": 18842,
-          "endMs": 19033,
+          "startMs": 18667,
+          "endMs": 18858,
           "speaker": "narrator"
         },
         {
           "text": "olup",
-          "startMs": 19048,
-          "endMs": 19313,
+          "startMs": 18873,
+          "endMs": 19138,
           "speaker": "narrator"
         },
         {
           "text": "bittiğini",
-          "startMs": 19328,
-          "endMs": 19857,
+          "startMs": 19153,
+          "endMs": 19682,
           "speaker": "narrator"
         },
         {
           "text": "merak",
-          "startMs": 19857,
-          "endMs": 20210,
+          "startMs": 19682,
+          "endMs": 20035,
           "speaker": "narrator"
         },
         {
           "text": "edip",
-          "startMs": 20225,
-          "endMs": 20489,
+          "startMs": 20050,
+          "endMs": 20314,
           "speaker": "narrator"
         },
         {
           "text": "içeri",
-          "startMs": 20504,
-          "endMs": 20828,
+          "startMs": 20329,
+          "endMs": 20653,
           "speaker": "narrator"
         },
         {
           "text": "bakmış",
-          "startMs": 20828,
-          "endMs": 21445,
+          "startMs": 20653,
+          "endMs": 21270,
           "speaker": "narrator"
         }
       ],
@@ -259,69 +275,69 @@
     {
       "speaker": "anne",
       "text": "Nuray bu sabah duayı boncuksuz okudu, biliyor musunuz?",
-      "startMs": 23220,
-      "endMs": 30152,
+      "startMs": 23045,
+      "endMs": 29977,
       "sentences": [
         {
           "text": "Nuray bu sabah duayı boncuksuz okudu,",
-          "startMs": 23220,
-          "endMs": 27204,
+          "startMs": 23045,
+          "endMs": 27029,
           "kind": "dialogue"
         },
         {
           "text": "biliyor musunuz?",
-          "startMs": 27624,
-          "endMs": 30072,
+          "startMs": 27449,
+          "endMs": 29897,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Nuray",
-          "startMs": 23328,
-          "endMs": 23696,
+          "startMs": 23153,
+          "endMs": 23521,
           "speaker": "anne"
         },
         {
           "text": "bu",
-          "startMs": 23696,
-          "endMs": 23843,
+          "startMs": 23521,
+          "endMs": 23668,
           "speaker": "anne"
         },
         {
           "text": "sabah",
-          "startMs": 23843,
-          "endMs": 24240,
+          "startMs": 23668,
+          "endMs": 24065,
           "speaker": "anne"
         },
         {
           "text": "duayı",
-          "startMs": 24255,
-          "endMs": 24755,
+          "startMs": 24080,
+          "endMs": 24580,
           "speaker": "anne"
         },
         {
           "text": "boncuksuz",
-          "startMs": 24755,
-          "endMs": 25446,
+          "startMs": 24580,
+          "endMs": 25271,
           "speaker": "anne"
         },
         {
           "text": "okudu",
-          "startMs": 25446,
-          "endMs": 25887,
+          "startMs": 25271,
+          "endMs": 25712,
           "speaker": "anne"
         },
         {
           "text": "biliyor",
-          "startMs": 27732,
-          "endMs": 28262,
+          "startMs": 27557,
+          "endMs": 28087,
           "speaker": "anne"
         },
         {
           "text": "musunuz",
-          "startMs": 28262,
-          "endMs": 28879,
+          "startMs": 28087,
+          "endMs": 28704,
           "speaker": "anne"
         }
       ],
@@ -338,117 +354,117 @@
     {
       "speaker": "dede",
       "text": "MaşAllah! Demek boncuklar artık senin içine yerleşmiş. Bileklik bileğinde dursun, ama dua artık kalbinde.",
-      "startMs": 30702,
-      "endMs": 47590,
+      "startMs": 30527,
+      "endMs": 47415,
       "sentences": [
         {
           "text": "MaşAllah!",
-          "startMs": 30702,
-          "endMs": 33366,
+          "startMs": 30527,
+          "endMs": 33191,
           "kind": "dialogue"
         },
         {
           "text": "Demek boncuklar artık senin içine yerleşmiş.",
-          "startMs": 34146,
-          "endMs": 39234,
+          "startMs": 33971,
+          "endMs": 39059,
           "kind": "dialogue"
         },
         {
           "text": "Bileklik bileğinde dursun,",
-          "startMs": 40054,
-          "endMs": 43534,
+          "startMs": 39879,
+          "endMs": 43359,
           "kind": "dialogue"
         },
         {
           "text": "ama dua artık kalbinde.",
-          "startMs": 43954,
-          "endMs": 47530,
+          "startMs": 43779,
+          "endMs": 47355,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "MaşAllah",
-          "startMs": 30816,
-          "endMs": 32082,
+          "startMs": 30641,
+          "endMs": 31907,
           "speaker": "dede"
         },
         {
           "text": "Demek",
-          "startMs": 34256,
-          "endMs": 35019,
+          "startMs": 34081,
+          "endMs": 34844,
           "speaker": "dede"
         },
         {
           "text": "boncuklar",
-          "startMs": 35034,
-          "endMs": 35781,
+          "startMs": 34859,
+          "endMs": 35606,
           "speaker": "dede"
         },
         {
           "text": "artık",
-          "startMs": 35827,
-          "endMs": 36269,
+          "startMs": 35652,
+          "endMs": 36094,
           "speaker": "dede"
         },
         {
           "text": "senin",
-          "startMs": 36269,
-          "endMs": 36680,
+          "startMs": 36094,
+          "endMs": 36505,
           "speaker": "dede"
         },
         {
           "text": "içine",
-          "startMs": 36680,
-          "endMs": 37046,
+          "startMs": 36505,
+          "endMs": 36871,
           "speaker": "dede"
         },
         {
           "text": "yerleşmiş",
-          "startMs": 37046,
-          "endMs": 37854,
+          "startMs": 36871,
+          "endMs": 37679,
           "speaker": "dede"
         },
         {
           "text": "Bileklik",
-          "startMs": 40164,
-          "endMs": 40942,
+          "startMs": 39989,
+          "endMs": 40767,
           "speaker": "dede"
         },
         {
           "text": "bileğinde",
-          "startMs": 40942,
-          "endMs": 41552,
+          "startMs": 40767,
+          "endMs": 41377,
           "speaker": "dede"
         },
         {
           "text": "dursun",
-          "startMs": 41552,
-          "endMs": 42192,
+          "startMs": 41377,
+          "endMs": 42017,
           "speaker": "dede"
         },
         {
           "text": "ama",
-          "startMs": 44068,
-          "endMs": 44404,
+          "startMs": 43893,
+          "endMs": 44229,
           "speaker": "dede"
         },
         {
           "text": "dua",
-          "startMs": 44500,
-          "endMs": 44853,
+          "startMs": 44325,
+          "endMs": 44678,
           "speaker": "dede"
         },
         {
           "text": "artık",
-          "startMs": 44885,
-          "endMs": 45302,
+          "startMs": 44710,
+          "endMs": 45127,
           "speaker": "dede"
         },
         {
           "text": "kalbinde",
-          "startMs": 45334,
-          "endMs": 46055,
+          "startMs": 45159,
+          "endMs": 45880,
           "speaker": "dede"
         }
       ],
@@ -465,141 +481,141 @@
     {
       "speaker": "narrator",
       "text": "Nuray elini kalbinin üstüne koymuş. Orada, göğsünün tam ortasında, dört renkli küçük bir sıcaklık varmış gibi gelmiş ona.",
-      "startMs": 48140,
-      "endMs": 63312,
+      "startMs": 47965,
+      "endMs": 63137,
       "sentences": [
         {
           "text": "Nuray elini kalbinin üstüne koymuş.",
-          "startMs": 48140,
-          "endMs": 51908,
+          "startMs": 47965,
+          "endMs": 51733,
           "kind": "narration"
         },
         {
           "text": "Orada,",
-          "startMs": 52728,
-          "endMs": 54600,
+          "startMs": 52553,
+          "endMs": 54425,
           "kind": "narration"
         },
         {
           "text": "göğsünün tam ortasında,",
-          "startMs": 55020,
-          "endMs": 58164,
+          "startMs": 54845,
+          "endMs": 57989,
           "kind": "narration"
         },
         {
           "text": "dört renkli küçük bir sıcaklık varmış gibi gelmiş ona.",
-          "startMs": 58584,
-          "endMs": 63312,
+          "startMs": 58409,
+          "endMs": 63137,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Nuray",
-          "startMs": 48248,
-          "endMs": 48616,
+          "startMs": 48073,
+          "endMs": 48441,
           "speaker": "narrator"
         },
         {
           "text": "elini",
-          "startMs": 48616,
-          "endMs": 48969,
+          "startMs": 48441,
+          "endMs": 48794,
           "speaker": "narrator"
         },
         {
           "text": "kalbinin",
-          "startMs": 48969,
-          "endMs": 49587,
+          "startMs": 48794,
+          "endMs": 49412,
           "speaker": "narrator"
         },
         {
           "text": "üstüne",
-          "startMs": 49616,
-          "endMs": 50057,
+          "startMs": 49441,
+          "endMs": 49882,
           "speaker": "narrator"
         },
         {
           "text": "koymuş",
-          "startMs": 50072,
-          "endMs": 50675,
+          "startMs": 49897,
+          "endMs": 50500,
           "speaker": "narrator"
         },
         {
           "text": "Orada",
-          "startMs": 52836,
-          "endMs": 53322,
+          "startMs": 52661,
+          "endMs": 53147,
           "speaker": "narrator"
         },
         {
           "text": "göğsünün",
-          "startMs": 55128,
-          "endMs": 55746,
+          "startMs": 54953,
+          "endMs": 55571,
           "speaker": "narrator"
         },
         {
           "text": "tam",
-          "startMs": 55761,
-          "endMs": 56084,
+          "startMs": 55586,
+          "endMs": 55909,
           "speaker": "narrator"
         },
         {
           "text": "ortasında",
-          "startMs": 56099,
-          "endMs": 56893,
+          "startMs": 55924,
+          "endMs": 56718,
           "speaker": "narrator"
         },
         {
           "text": "dört",
-          "startMs": 58692,
-          "endMs": 59001,
+          "startMs": 58517,
+          "endMs": 58826,
           "speaker": "narrator"
         },
         {
           "text": "renkli",
-          "startMs": 59016,
-          "endMs": 59457,
+          "startMs": 58841,
+          "endMs": 59282,
           "speaker": "narrator"
         },
         {
           "text": "küçük",
-          "startMs": 59472,
-          "endMs": 59839,
+          "startMs": 59297,
+          "endMs": 59664,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 59839,
-          "endMs": 60031,
+          "startMs": 59664,
+          "endMs": 59856,
           "speaker": "narrator"
         },
         {
           "text": "sıcaklık",
-          "startMs": 60031,
-          "endMs": 60589,
+          "startMs": 59856,
+          "endMs": 60414,
           "speaker": "narrator"
         },
         {
           "text": "varmış",
-          "startMs": 60589,
-          "endMs": 61089,
+          "startMs": 60414,
+          "endMs": 60914,
           "speaker": "narrator"
         },
         {
           "text": "gibi",
-          "startMs": 61089,
-          "endMs": 61325,
+          "startMs": 60914,
+          "endMs": 61150,
           "speaker": "narrator"
         },
         {
           "text": "gelmiş",
-          "startMs": 61325,
-          "endMs": 61825,
+          "startMs": 61150,
+          "endMs": 61650,
           "speaker": "narrator"
         },
         {
           "text": "ona",
-          "startMs": 61825,
-          "endMs": 62089,
+          "startMs": 61650,
+          "endMs": 61914,
           "speaker": "narrator"
         }
       ],
@@ -613,5 +629,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

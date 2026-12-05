@@ -1,11 +1,26 @@
 {
   "pageNumber": 24,
-  "durationMs": 74976,
+  "durationMs": 74664,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "page_turn",
+        "atMs": 5517
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 15080
+      },
+      {
+        "id": "bird_song",
+        "atMs": 36206
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -308,71 +323,72 @@
       "speaker": "nuray",
       "text": "Ama Dede… sen gidersen sabahları kiminle söyleyeceğim?",
       "startMs": 30526,
-      "endMs": 38410,
+      "endMs": 38094,
       "sentences": [
         {
           "text": "Ama Dede…",
           "startMs": 30526,
-          "endMs": 32758,
+          "endMs": 32538,
           "kind": "dialogue"
         },
         {
           "text": "sen gidersen sabahları kiminle söyleyeceğim?",
-          "startMs": 34058,
-          "endMs": 38330,
+          "startMs": 33838,
+          "endMs": 38014,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Ama",
-          "startMs": 30640,
-          "endMs": 30944,
+          "startMs": 30631,
+          "endMs": 30904,
           "speaker": "nuray"
         },
         {
           "text": "Dede",
-          "startMs": 30944,
-          "endMs": 31377,
+          "startMs": 30904,
+          "endMs": 31291,
           "speaker": "nuray"
         },
         {
           "text": "sen",
-          "startMs": 34167,
-          "endMs": 34480,
+          "startMs": 33945,
+          "endMs": 34250,
           "speaker": "nuray"
         },
         {
           "text": "gidersen",
-          "startMs": 34494,
-          "endMs": 35119,
+          "startMs": 34265,
+          "endMs": 34875,
           "speaker": "nuray"
         },
         {
           "text": "sabahları",
-          "startMs": 35119,
-          "endMs": 35744,
+          "startMs": 34876,
+          "endMs": 35486,
           "speaker": "nuray"
         },
         {
           "text": "kiminle",
-          "startMs": 35759,
-          "endMs": 36206,
+          "startMs": 35501,
+          "endMs": 35937,
           "speaker": "nuray"
         },
         {
           "text": "söyleyeceğim",
-          "startMs": 36206,
-          "endMs": 37084,
+          "startMs": 35937,
+          "endMs": 36795,
           "speaker": "nuray"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
-      "role": "elder_female",
+      "role": "girl_child",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-5Hz",
-        "volume": "+0%"
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -380,147 +396,147 @@
     {
       "speaker": "dede",
       "text": "Yine benimle söylersin, kuzum. Ben köyde, sen burada. Aynı sabah, aynı söz. Allah ikimizi de duyar.",
-      "startMs": 38960,
-      "endMs": 61628,
+      "startMs": 38644,
+      "endMs": 61312,
       "sentences": [
         {
           "text": "Yine benimle söylersin,",
-          "startMs": 38960,
-          "endMs": 42272,
+          "startMs": 38644,
+          "endMs": 41956,
           "kind": "dialogue"
         },
         {
           "text": "kuzum.",
-          "startMs": 42692,
-          "endMs": 44660,
+          "startMs": 42376,
+          "endMs": 44344,
           "kind": "dialogue"
         },
         {
           "text": "Ben köyde,",
-          "startMs": 45480,
-          "endMs": 47952,
+          "startMs": 45164,
+          "endMs": 47636,
           "kind": "dialogue"
         },
         {
           "text": "sen burada.",
-          "startMs": 48372,
-          "endMs": 50892,
+          "startMs": 48056,
+          "endMs": 50576,
           "kind": "dialogue"
         },
         {
           "text": "Aynı sabah,",
-          "startMs": 51712,
-          "endMs": 54232,
+          "startMs": 51396,
+          "endMs": 53916,
           "kind": "dialogue"
         },
         {
           "text": "aynı söz.",
-          "startMs": 54652,
-          "endMs": 57100,
+          "startMs": 54336,
+          "endMs": 56784,
           "kind": "dialogue"
         },
         {
           "text": "Allah ikimizi de duyar.",
-          "startMs": 57920,
-          "endMs": 61568,
+          "startMs": 57604,
+          "endMs": 61252,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Yine",
-          "startMs": 39070,
-          "endMs": 39573,
+          "startMs": 38754,
+          "endMs": 39257,
           "speaker": "dede"
         },
         {
           "text": "benimle",
-          "startMs": 39574,
-          "endMs": 40046,
+          "startMs": 39258,
+          "endMs": 39730,
           "speaker": "dede"
         },
         {
           "text": "söylersin",
-          "startMs": 40046,
-          "endMs": 40945,
+          "startMs": 39730,
+          "endMs": 40629,
           "speaker": "dede"
         },
         {
           "text": "kuzum",
-          "startMs": 42802,
-          "endMs": 43473,
+          "startMs": 42486,
+          "endMs": 43157,
           "speaker": "dede"
         },
         {
           "text": "Ben",
-          "startMs": 45590,
-          "endMs": 46017,
+          "startMs": 45274,
+          "endMs": 45701,
           "speaker": "dede"
         },
         {
           "text": "köyde",
-          "startMs": 46124,
-          "endMs": 46658,
+          "startMs": 45808,
+          "endMs": 46342,
           "speaker": "dede"
         },
         {
           "text": "sen",
-          "startMs": 48482,
-          "endMs": 48879,
+          "startMs": 48166,
+          "endMs": 48563,
           "speaker": "dede"
         },
         {
           "text": "burada",
-          "startMs": 48970,
-          "endMs": 49489,
+          "startMs": 48654,
+          "endMs": 49173,
           "speaker": "dede"
         },
         {
           "text": "Aynı",
-          "startMs": 51822,
-          "endMs": 52341,
+          "startMs": 51506,
+          "endMs": 52025,
           "speaker": "dede"
         },
         {
           "text": "sabah",
-          "startMs": 52341,
-          "endMs": 52951,
+          "startMs": 52025,
+          "endMs": 52635,
           "speaker": "dede"
         },
         {
           "text": "aynı",
-          "startMs": 54762,
-          "endMs": 55281,
+          "startMs": 54446,
+          "endMs": 54965,
           "speaker": "dede"
         },
         {
           "text": "söz",
-          "startMs": 55281,
-          "endMs": 55784,
+          "startMs": 54965,
+          "endMs": 55468,
           "speaker": "dede"
         },
         {
           "text": "Allah",
-          "startMs": 58034,
-          "endMs": 58803,
+          "startMs": 57718,
+          "endMs": 58487,
           "speaker": "dede"
         },
         {
           "text": "ikimizi",
-          "startMs": 58835,
-          "endMs": 59412,
+          "startMs": 58519,
+          "endMs": 59096,
           "speaker": "dede"
         },
         {
           "text": "de",
-          "startMs": 59412,
-          "endMs": 59572,
+          "startMs": 59096,
+          "endMs": 59256,
           "speaker": "dede"
         },
         {
           "text": "duyar",
-          "startMs": 59572,
-          "endMs": 60037,
+          "startMs": 59256,
+          "endMs": 59721,
           "speaker": "dede"
         }
       ],
@@ -537,147 +553,147 @@
     {
       "speaker": "narrator",
       "text": "Nuray o gece yatağa girerken kendi kendine bir söz vermiş: Cuma sabahı evde herkesten önce uyanacak ve dedesine bir sürpriz yapacakmış.",
-      "startMs": 62178,
-      "endMs": 74914,
+      "startMs": 61862,
+      "endMs": 74598,
       "sentences": [
         {
           "text": "Nuray o gece yatağa girerken kendi kendine bir söz vermiş:",
-          "startMs": 62178,
-          "endMs": 67554,
+          "startMs": 61862,
+          "endMs": 67238,
           "kind": "narration"
         },
         {
           "text": "Cuma sabahı evde herkesten önce uyanacak ve dedesine bir sürpriz yapacakmış.",
-          "startMs": 68074,
-          "endMs": 74914,
+          "startMs": 67758,
+          "endMs": 74598,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Nuray",
-          "startMs": 62286,
-          "endMs": 62654,
+          "startMs": 61970,
+          "endMs": 62338,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 62683,
-          "endMs": 62816,
+          "startMs": 62367,
+          "endMs": 62500,
           "speaker": "narrator"
         },
         {
           "text": "gece",
-          "startMs": 62830,
-          "endMs": 63169,
+          "startMs": 62514,
+          "endMs": 62853,
           "speaker": "narrator"
         },
         {
           "text": "yatağa",
-          "startMs": 63169,
-          "endMs": 63536,
+          "startMs": 62853,
+          "endMs": 63220,
           "speaker": "narrator"
         },
         {
           "text": "girerken",
-          "startMs": 63551,
-          "endMs": 64257,
+          "startMs": 63235,
+          "endMs": 63941,
           "speaker": "narrator"
         },
         {
           "text": "kendi",
-          "startMs": 64301,
-          "endMs": 64654,
+          "startMs": 63985,
+          "endMs": 64338,
           "speaker": "narrator"
         },
         {
           "text": "kendine",
-          "startMs": 64669,
-          "endMs": 65139,
+          "startMs": 64353,
+          "endMs": 64823,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 65139,
-          "endMs": 65257,
+          "startMs": 64823,
+          "endMs": 64941,
           "speaker": "narrator"
         },
         {
           "text": "söz",
-          "startMs": 65257,
-          "endMs": 65580,
+          "startMs": 64941,
+          "endMs": 65264,
           "speaker": "narrator"
         },
         {
           "text": "vermiş",
-          "startMs": 65580,
-          "endMs": 66169,
+          "startMs": 65264,
+          "endMs": 65853,
           "speaker": "narrator"
         },
         {
           "text": "Cuma",
-          "startMs": 68182,
-          "endMs": 68506,
+          "startMs": 67866,
+          "endMs": 68190,
           "speaker": "narrator"
         },
         {
           "text": "sabahı",
-          "startMs": 68535,
-          "endMs": 68991,
+          "startMs": 68219,
+          "endMs": 68675,
           "speaker": "narrator"
         },
         {
           "text": "evde",
-          "startMs": 68991,
-          "endMs": 69388,
+          "startMs": 68675,
+          "endMs": 69072,
           "speaker": "narrator"
         },
         {
           "text": "herkesten",
-          "startMs": 69388,
-          "endMs": 70109,
+          "startMs": 69072,
+          "endMs": 69793,
           "speaker": "narrator"
         },
         {
           "text": "önce",
-          "startMs": 70109,
-          "endMs": 70418,
+          "startMs": 69793,
+          "endMs": 70102,
           "speaker": "narrator"
         },
         {
           "text": "uyanacak",
-          "startMs": 70418,
-          "endMs": 71079,
+          "startMs": 70102,
+          "endMs": 70763,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 71182,
-          "endMs": 71344,
+          "startMs": 70866,
+          "endMs": 71028,
           "speaker": "narrator"
         },
         {
           "text": "dedesine",
-          "startMs": 71344,
-          "endMs": 71932,
+          "startMs": 71028,
+          "endMs": 71616,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 71932,
-          "endMs": 72123,
+          "startMs": 71616,
+          "endMs": 71807,
           "speaker": "narrator"
         },
         {
           "text": "sürpriz",
-          "startMs": 72124,
-          "endMs": 72624,
+          "startMs": 71808,
+          "endMs": 72308,
           "speaker": "narrator"
         },
         {
           "text": "yapacakmış",
-          "startMs": 72624,
-          "endMs": 73491,
+          "startMs": 72308,
+          "endMs": 73175,
           "speaker": "narrator"
         }
       ],
@@ -691,5 +707,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

@@ -1,11 +1,30 @@
 {
   "pageNumber": 22,
-  "durationMs": 74448,
+  "durationMs": 74160,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "horse_neigh",
+        "atMs": 11506
+      },
+      {
+        "id": "door_knock",
+        "atMs": 19439
+      },
+      {
+        "id": "page_turn",
+        "atMs": 21057
+      },
+      {
+        "id": "footsteps",
+        "atMs": 28691
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -181,59 +200,60 @@
       "speaker": "nuray",
       "text": "Şimdi mi? Ayakkabılarım ayağımdayken mi?",
       "startMs": 23854,
-      "endMs": 30198,
+      "endMs": 30027,
       "sentences": [
         {
           "text": "Şimdi mi?",
           "startMs": 23854,
-          "endMs": 25942,
+          "endMs": 25866,
           "kind": "dialogue"
         },
         {
           "text": "Ayakkabılarım ayağımdayken mi?",
-          "startMs": 26782,
-          "endMs": 30118,
+          "startMs": 26706,
+          "endMs": 29947,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Şimdi",
-          "startMs": 23963,
-          "endMs": 24484,
+          "startMs": 23959,
+          "endMs": 24461,
           "speaker": "nuray"
         },
         {
           "text": "mi",
-          "startMs": 24484,
-          "endMs": 24722,
+          "startMs": 24461,
+          "endMs": 24690,
           "speaker": "nuray"
         },
         {
           "text": "Ayakkabılarım",
-          "startMs": 26891,
-          "endMs": 27739,
+          "startMs": 26812,
+          "endMs": 27639,
           "speaker": "nuray"
         },
         {
           "text": "ayağımdayken",
-          "startMs": 27739,
-          "endMs": 28647,
+          "startMs": 27639,
+          "endMs": 28524,
           "speaker": "nuray"
         },
         {
           "text": "mi",
-          "startMs": 28647,
-          "endMs": 28870,
+          "startMs": 28524,
+          "endMs": 28740,
           "speaker": "nuray"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
-      "role": "elder_female",
+      "role": "girl_child",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-5Hz",
-        "volume": "+0%"
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -241,75 +261,75 @@
     {
       "speaker": "dede",
       "text": "Ayakkabıların ayağındayken de, montun sırtındayken de. Haydi bakalım.",
-      "startMs": 30748,
-      "endMs": 41948,
+      "startMs": 30577,
+      "endMs": 41777,
       "sentences": [
         {
           "text": "Ayakkabıların ayağındayken de,",
-          "startMs": 30748,
-          "endMs": 34612,
+          "startMs": 30577,
+          "endMs": 34441,
           "kind": "dialogue"
         },
         {
           "text": "montun sırtındayken de.",
-          "startMs": 35032,
-          "endMs": 38440,
+          "startMs": 34861,
+          "endMs": 38269,
           "kind": "dialogue"
         },
         {
           "text": "Haydi bakalım.",
-          "startMs": 39260,
-          "endMs": 41948,
+          "startMs": 39089,
+          "endMs": 41777,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Ayakkabıların",
-          "startMs": 30858,
-          "endMs": 32002,
+          "startMs": 30687,
+          "endMs": 31831,
           "speaker": "dede"
         },
         {
           "text": "ayağındayken",
-          "startMs": 32002,
-          "endMs": 32993,
+          "startMs": 31831,
+          "endMs": 32822,
           "speaker": "dede"
         },
         {
           "text": "de",
-          "startMs": 32993,
-          "endMs": 33176,
+          "startMs": 32822,
+          "endMs": 33005,
           "speaker": "dede"
         },
         {
           "text": "montun",
-          "startMs": 35142,
-          "endMs": 35813,
+          "startMs": 34971,
+          "endMs": 35642,
           "speaker": "dede"
         },
         {
           "text": "sırtındayken",
-          "startMs": 35813,
-          "endMs": 36865,
+          "startMs": 35642,
+          "endMs": 36694,
           "speaker": "dede"
         },
         {
           "text": "de",
-          "startMs": 36865,
-          "endMs": 37017,
+          "startMs": 36694,
+          "endMs": 36846,
           "speaker": "dede"
         },
         {
           "text": "Haydi",
-          "startMs": 39370,
-          "endMs": 39995,
+          "startMs": 39199,
+          "endMs": 39824,
           "speaker": "dede"
         },
         {
           "text": "bakalım",
-          "startMs": 39995,
-          "endMs": 40620,
+          "startMs": 39824,
+          "endMs": 40449,
           "speaker": "dede"
         }
       ],
@@ -326,195 +346,195 @@
     {
       "speaker": "narrator",
       "text": "Nuray eşikte, montunun fermuarını yarıya kadar çekmiş hâliyle gözlerini kapatıp duayı fısıldamış. Bitirince içindeki ağır taş sanki yerinden kalkmış, onun yerine hafif, kabarcıklı bir sevinç gelmiş.",
-      "startMs": 42498,
-      "endMs": 68218,
+      "startMs": 42327,
+      "endMs": 68047,
       "sentences": [
         {
           "text": "Nuray eşikte,",
-          "startMs": 42498,
-          "endMs": 44994,
+          "startMs": 42327,
+          "endMs": 44823,
           "kind": "narration"
         },
         {
           "text": "montunun fermuarını yarıya kadar çekmiş hâliyle gözlerini kapatıp duayı fısıldamış.",
-          "startMs": 45774,
-          "endMs": 53358,
+          "startMs": 45603,
+          "endMs": 53187,
           "kind": "narration"
         },
         {
           "text": "Bitirince içindeki ağır taş sanki yerinden kalkmış,",
-          "startMs": 54538,
-          "endMs": 59866,
+          "startMs": 54367,
+          "endMs": 59695,
           "kind": "narration"
         },
         {
           "text": "onun yerine hafif,",
-          "startMs": 60646,
-          "endMs": 63550,
+          "startMs": 60475,
+          "endMs": 63379,
           "kind": "narration"
         },
         {
           "text": "kabarcıklı bir sevinç gelmiş.",
-          "startMs": 64330,
-          "endMs": 67858,
+          "startMs": 64159,
+          "endMs": 67687,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Nuray",
-          "startMs": 42612,
-          "endMs": 43060,
+          "startMs": 42441,
+          "endMs": 42889,
           "speaker": "narrator"
         },
         {
           "text": "eşikte",
-          "startMs": 43076,
-          "endMs": 43685,
+          "startMs": 42905,
+          "endMs": 43514,
           "speaker": "narrator"
         },
         {
           "text": "montunun",
-          "startMs": 45888,
-          "endMs": 46481,
+          "startMs": 45717,
+          "endMs": 46310,
           "speaker": "narrator"
         },
         {
           "text": "fermuarını",
-          "startMs": 46481,
-          "endMs": 47330,
+          "startMs": 46310,
+          "endMs": 47159,
           "speaker": "narrator"
         },
         {
           "text": "yarıya",
-          "startMs": 47330,
-          "endMs": 47763,
+          "startMs": 47159,
+          "endMs": 47592,
           "speaker": "narrator"
         },
         {
           "text": "kadar",
-          "startMs": 47763,
-          "endMs": 48195,
+          "startMs": 47592,
+          "endMs": 48024,
           "speaker": "narrator"
         },
         {
           "text": "çekmiş",
-          "startMs": 48195,
-          "endMs": 48708,
+          "startMs": 48024,
+          "endMs": 48537,
           "speaker": "narrator"
         },
         {
           "text": "hâliyle",
-          "startMs": 48708,
-          "endMs": 49221,
+          "startMs": 48537,
+          "endMs": 49050,
           "speaker": "narrator"
         },
         {
           "text": "gözlerini",
-          "startMs": 49237,
-          "endMs": 49862,
+          "startMs": 49066,
+          "endMs": 49691,
           "speaker": "narrator"
         },
         {
           "text": "kapatıp",
-          "startMs": 49862,
-          "endMs": 50359,
+          "startMs": 49691,
+          "endMs": 50188,
           "speaker": "narrator"
         },
         {
           "text": "duayı",
-          "startMs": 50391,
-          "endMs": 50839,
+          "startMs": 50220,
+          "endMs": 50668,
           "speaker": "narrator"
         },
         {
           "text": "fısıldamış",
-          "startMs": 50840,
-          "endMs": 51721,
+          "startMs": 50669,
+          "endMs": 51550,
           "speaker": "narrator"
         },
         {
           "text": "Bitirince",
-          "startMs": 54652,
-          "endMs": 55325,
+          "startMs": 54481,
+          "endMs": 55154,
           "speaker": "narrator"
         },
         {
           "text": "içindeki",
-          "startMs": 55325,
-          "endMs": 55998,
+          "startMs": 55154,
+          "endMs": 55827,
           "speaker": "narrator"
         },
         {
           "text": "ağır",
-          "startMs": 56014,
-          "endMs": 56398,
+          "startMs": 55843,
+          "endMs": 56227,
           "speaker": "narrator"
         },
         {
           "text": "taş",
-          "startMs": 56414,
-          "endMs": 56719,
+          "startMs": 56243,
+          "endMs": 56548,
           "speaker": "narrator"
         },
         {
           "text": "sanki",
-          "startMs": 56719,
-          "endMs": 57184,
+          "startMs": 56548,
+          "endMs": 57013,
           "speaker": "narrator"
         },
         {
           "text": "yerinden",
-          "startMs": 57184,
-          "endMs": 57761,
+          "startMs": 57013,
+          "endMs": 57590,
           "speaker": "narrator"
         },
         {
           "text": "kalkmış",
-          "startMs": 57761,
-          "endMs": 58482,
+          "startMs": 57590,
+          "endMs": 58311,
           "speaker": "narrator"
         },
         {
           "text": "onun",
-          "startMs": 60760,
-          "endMs": 61160,
+          "startMs": 60589,
+          "endMs": 60989,
           "speaker": "narrator"
         },
         {
           "text": "yerine",
-          "startMs": 61176,
-          "endMs": 61641,
+          "startMs": 61005,
+          "endMs": 61470,
           "speaker": "narrator"
         },
         {
           "text": "hafif",
-          "startMs": 61641,
-          "endMs": 62154,
+          "startMs": 61470,
+          "endMs": 61983,
           "speaker": "narrator"
         },
         {
           "text": "kabarcıklı",
-          "startMs": 64444,
-          "endMs": 65197,
+          "startMs": 64273,
+          "endMs": 65026,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 65197,
-          "endMs": 65389,
+          "startMs": 65026,
+          "endMs": 65218,
           "speaker": "narrator"
         },
         {
           "text": "sevinç",
-          "startMs": 65389,
-          "endMs": 65870,
+          "startMs": 65218,
+          "endMs": 65699,
           "speaker": "narrator"
         },
         {
           "text": "gelmiş",
-          "startMs": 65902,
-          "endMs": 66575,
+          "startMs": 65731,
+          "endMs": 66404,
           "speaker": "narrator"
         }
       ],
@@ -531,63 +551,65 @@
     {
       "speaker": "nuray",
       "text": "Okudum! Geç oldu ama okudum.",
-      "startMs": 68768,
-      "endMs": 74384,
+      "startMs": 68597,
+      "endMs": 74091,
       "sentences": [
         {
           "text": "Okudum!",
-          "startMs": 68768,
-          "endMs": 70664,
+          "startMs": 68597,
+          "endMs": 70442,
           "kind": "dialogue"
         },
         {
           "text": "Geç oldu ama okudum.",
-          "startMs": 71384,
-          "endMs": 74384,
+          "startMs": 71162,
+          "endMs": 74091,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Okudum",
-          "startMs": 68877,
-          "endMs": 69398,
+          "startMs": 68703,
+          "endMs": 69211,
           "speaker": "nuray"
         },
         {
           "text": "Geç",
-          "startMs": 71493,
-          "endMs": 71746,
+          "startMs": 71268,
+          "endMs": 71514,
           "speaker": "nuray"
         },
         {
           "text": "oldu",
-          "startMs": 71806,
-          "endMs": 72252,
+          "startMs": 71572,
+          "endMs": 72006,
           "speaker": "nuray"
         },
         {
           "text": "ama",
-          "startMs": 72267,
-          "endMs": 72579,
+          "startMs": 72021,
+          "endMs": 72325,
           "speaker": "nuray"
         },
         {
           "text": "okudum",
-          "startMs": 72579,
-          "endMs": 73100,
+          "startMs": 72325,
+          "endMs": 72832,
           "speaker": "nuray"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
-      "role": "elder_female",
+      "role": "girl_child",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-5Hz",
-        "volume": "+0%"
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

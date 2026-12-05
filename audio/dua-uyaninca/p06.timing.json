@@ -1,11 +1,38 @@
 {
   "pageNumber": 6,
-  "durationMs": 81288,
+  "durationMs": 80952,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_chirp",
+        "atMs": 4344
+      },
+      {
+        "id": "footsteps",
+        "atMs": 8617
+      },
+      {
+        "id": "bird_song",
+        "atMs": 32057
+      },
+      {
+        "id": "page_turn",
+        "atMs": 37163
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 68376
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 79447
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -405,47 +432,48 @@
       "speaker": "nuray",
       "text": "Ben açtım… galiba?",
       "startMs": 43266,
-      "endMs": 49086,
+      "endMs": 48765,
       "sentences": [
         {
           "text": "Ben açtım…",
           "startMs": 43266,
-          "endMs": 45642,
+          "endMs": 45399,
           "kind": "dialogue"
         },
         {
           "text": "galiba?",
-          "startMs": 46942,
-          "endMs": 49006,
+          "startMs": 46699,
+          "endMs": 48685,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 43380,
-          "endMs": 43684,
+          "startMs": 43371,
+          "endMs": 43645,
           "speaker": "nuray"
         },
         {
           "text": "açtım",
-          "startMs": 43700,
-          "endMs": 44277,
+          "startMs": 43659,
+          "endMs": 44176,
           "speaker": "nuray"
         },
         {
           "text": "galiba",
-          "startMs": 47051,
-          "endMs": 47750,
+          "startMs": 46804,
+          "endMs": 47477,
           "speaker": "nuray"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
-      "role": "elder_female",
+      "role": "girl_child",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-5Hz",
-        "volume": "+0%"
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -453,171 +481,171 @@
     {
       "speaker": "dede",
       "text": "Sen açtın ama seni uykudan çeken Allah'tır. Mavi'yi de O uyandırdı, güneşi de O doğurdu. Sarı boncuk güneşin rengi, sana bunu hatırlatsın.",
-      "startMs": 49636,
-      "endMs": 70752,
+      "startMs": 49315,
+      "endMs": 70431,
       "sentences": [
         {
           "text": "Sen açtın ama seni uykudan çeken Allah'tır.",
-          "startMs": 49636,
-          "endMs": 54772,
+          "startMs": 49315,
+          "endMs": 54451,
           "kind": "dialogue"
         },
         {
           "text": "Mavi'yi de O uyandırdı,",
-          "startMs": 55652,
-          "endMs": 59156,
+          "startMs": 55331,
+          "endMs": 58835,
           "kind": "dialogue"
         },
         {
           "text": "güneşi de O doğurdu.",
-          "startMs": 59576,
-          "endMs": 62744,
+          "startMs": 59255,
+          "endMs": 62423,
           "kind": "dialogue"
         },
         {
           "text": "Sarı boncuk güneşin rengi,",
-          "startMs": 63564,
-          "endMs": 67068,
+          "startMs": 63243,
+          "endMs": 66747,
           "kind": "dialogue"
         },
         {
           "text": "sana bunu hatırlatsın.",
-          "startMs": 67488,
-          "endMs": 70752,
+          "startMs": 67167,
+          "endMs": 70431,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Sen",
-          "startMs": 49750,
-          "endMs": 50054,
+          "startMs": 49429,
+          "endMs": 49733,
           "speaker": "dede"
         },
         {
           "text": "açtın",
-          "startMs": 50294,
-          "endMs": 50855,
+          "startMs": 49973,
+          "endMs": 50534,
           "speaker": "dede"
         },
         {
           "text": "ama",
-          "startMs": 50887,
-          "endMs": 51176,
+          "startMs": 50566,
+          "endMs": 50855,
           "speaker": "dede"
         },
         {
           "text": "seni",
-          "startMs": 51176,
-          "endMs": 51528,
+          "startMs": 50855,
+          "endMs": 51207,
           "speaker": "dede"
         },
         {
           "text": "uykudan",
-          "startMs": 51528,
-          "endMs": 52089,
+          "startMs": 51207,
+          "endMs": 51768,
           "speaker": "dede"
         },
         {
           "text": "çeken",
-          "startMs": 52089,
-          "endMs": 52538,
+          "startMs": 51768,
+          "endMs": 52217,
           "speaker": "dede"
         },
         {
           "text": "Allah'tır",
-          "startMs": 52538,
-          "endMs": 53275,
+          "startMs": 52217,
+          "endMs": 52954,
           "speaker": "dede"
         },
         {
           "text": "Mavi'yi",
-          "startMs": 55762,
-          "endMs": 56540,
+          "startMs": 55441,
+          "endMs": 56219,
           "speaker": "dede"
         },
         {
           "text": "de",
-          "startMs": 56540,
-          "endMs": 56692,
+          "startMs": 56219,
+          "endMs": 56371,
           "speaker": "dede"
         },
         {
           "text": "O",
-          "startMs": 56692,
-          "endMs": 56906,
+          "startMs": 56371,
+          "endMs": 56585,
           "speaker": "dede"
         },
         {
           "text": "uyandırdı",
-          "startMs": 56906,
-          "endMs": 57683,
+          "startMs": 56585,
+          "endMs": 57362,
           "speaker": "dede"
         },
         {
           "text": "güneşi",
-          "startMs": 59686,
-          "endMs": 60403,
+          "startMs": 59365,
+          "endMs": 60082,
           "speaker": "dede"
         },
         {
           "text": "de",
-          "startMs": 60403,
-          "endMs": 60555,
+          "startMs": 60082,
+          "endMs": 60234,
           "speaker": "dede"
         },
         {
           "text": "O",
-          "startMs": 60555,
-          "endMs": 60769,
+          "startMs": 60234,
+          "endMs": 60448,
           "speaker": "dede"
         },
         {
           "text": "doğurdu",
-          "startMs": 60769,
-          "endMs": 61302,
+          "startMs": 60448,
+          "endMs": 60981,
           "speaker": "dede"
         },
         {
           "text": "Sarı",
-          "startMs": 63674,
-          "endMs": 64117,
+          "startMs": 63353,
+          "endMs": 63796,
           "speaker": "dede"
         },
         {
           "text": "boncuk",
-          "startMs": 64117,
-          "endMs": 64604,
+          "startMs": 63796,
+          "endMs": 64283,
           "speaker": "dede"
         },
         {
           "text": "güneşin",
-          "startMs": 64604,
-          "endMs": 65123,
+          "startMs": 64283,
+          "endMs": 64802,
           "speaker": "dede"
         },
         {
           "text": "rengi",
-          "startMs": 65123,
-          "endMs": 65656,
+          "startMs": 64802,
+          "endMs": 65335,
           "speaker": "dede"
         },
         {
           "text": "sana",
-          "startMs": 67598,
-          "endMs": 68041,
+          "startMs": 67277,
+          "endMs": 67720,
           "speaker": "dede"
         },
         {
           "text": "bunu",
-          "startMs": 68056,
-          "endMs": 68376,
+          "startMs": 67735,
+          "endMs": 68055,
           "speaker": "dede"
         },
         {
           "text": "hatırlatsın",
-          "startMs": 68376,
-          "endMs": 69382,
+          "startMs": 68055,
+          "endMs": 69061,
           "speaker": "dede"
         }
       ],
@@ -634,111 +662,111 @@
     {
       "speaker": "narrator",
       "text": "Nuray sarı boncuğu güneşe doğru tutmuş. Boncuğun içinde minicik bir ışık parlayınca kıkır kıkır gülmüş.",
-      "startMs": 71302,
-      "endMs": 81218,
+      "startMs": 70981,
+      "endMs": 80897,
       "sentences": [
         {
           "text": "Nuray sarı boncuğu güneşe doğru tutmuş.",
-          "startMs": 71302,
-          "endMs": 75166,
+          "startMs": 70981,
+          "endMs": 74845,
           "kind": "narration"
         },
         {
           "text": "Boncuğun içinde minicik bir ışık parlayınca kıkır kıkır gülmüş.",
-          "startMs": 75986,
-          "endMs": 81218,
+          "startMs": 75665,
+          "endMs": 80897,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Nuray",
-          "startMs": 71410,
-          "endMs": 71793,
+          "startMs": 71089,
+          "endMs": 71472,
           "speaker": "narrator"
         },
         {
           "text": "sarı",
-          "startMs": 71793,
-          "endMs": 72101,
+          "startMs": 71472,
+          "endMs": 71780,
           "speaker": "narrator"
         },
         {
           "text": "boncuğu",
-          "startMs": 72102,
-          "endMs": 72587,
+          "startMs": 71781,
+          "endMs": 72266,
           "speaker": "narrator"
         },
         {
           "text": "güneşe",
-          "startMs": 72587,
-          "endMs": 73043,
+          "startMs": 72266,
+          "endMs": 72722,
           "speaker": "narrator"
         },
         {
           "text": "doğru",
-          "startMs": 73043,
-          "endMs": 73381,
+          "startMs": 72722,
+          "endMs": 73060,
           "speaker": "narrator"
         },
         {
           "text": "tutmuş",
-          "startMs": 73381,
-          "endMs": 73969,
+          "startMs": 73060,
+          "endMs": 73648,
           "speaker": "narrator"
         },
         {
           "text": "Boncuğun",
-          "startMs": 76094,
-          "endMs": 76594,
+          "startMs": 75773,
+          "endMs": 76273,
           "speaker": "narrator"
         },
         {
           "text": "içinde",
-          "startMs": 76609,
-          "endMs": 77065,
+          "startMs": 76288,
+          "endMs": 76744,
           "speaker": "narrator"
         },
         {
           "text": "minicik",
-          "startMs": 77065,
-          "endMs": 77565,
+          "startMs": 76744,
+          "endMs": 77244,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 77565,
-          "endMs": 77712,
+          "startMs": 77244,
+          "endMs": 77391,
           "speaker": "narrator"
         },
         {
           "text": "ışık",
-          "startMs": 77712,
-          "endMs": 78006,
+          "startMs": 77391,
+          "endMs": 77685,
           "speaker": "narrator"
         },
         {
           "text": "parlayınca",
-          "startMs": 78021,
-          "endMs": 78741,
+          "startMs": 77700,
+          "endMs": 78420,
           "speaker": "narrator"
         },
         {
           "text": "kıkır",
-          "startMs": 78741,
-          "endMs": 79080,
+          "startMs": 78420,
+          "endMs": 78759,
           "speaker": "narrator"
         },
         {
           "text": "kıkır",
-          "startMs": 79080,
-          "endMs": 79447,
+          "startMs": 78759,
+          "endMs": 79126,
           "speaker": "narrator"
         },
         {
           "text": "gülmüş",
-          "startMs": 79447,
-          "endMs": 79991,
+          "startMs": 79126,
+          "endMs": 79670,
           "speaker": "narrator"
         }
       ],
@@ -752,5 +780,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

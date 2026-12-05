@@ -1,11 +1,26 @@
 {
   "pageNumber": 3,
-  "durationMs": 65352,
+  "durationMs": 65112,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "horse_neigh",
+        "atMs": 24456
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 36745
+      },
+      {
+        "id": "bird_song",
+        "atMs": 48963
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -271,71 +286,72 @@
       "speaker": "nuray",
       "text": "Benim ilk sözüm çorap oldu galiba, Dede.",
       "startMs": 28774,
-      "endMs": 34954,
+      "endMs": 34852,
       "sentences": [
         {
           "text": "Benim ilk sözüm çorap oldu galiba,",
           "startMs": 28774,
-          "endMs": 32662,
+          "endMs": 32586,
           "kind": "dialogue"
         },
         {
           "text": "Dede.",
-          "startMs": 33082,
-          "endMs": 34954,
+          "startMs": 33006,
+          "endMs": 34852,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Benim",
-          "startMs": 28883,
-          "endMs": 29270,
+          "startMs": 28881,
+          "endMs": 29258,
           "speaker": "nuray"
         },
         {
           "text": "ilk",
-          "startMs": 29315,
-          "endMs": 29553,
+          "startMs": 29302,
+          "endMs": 29534,
           "speaker": "nuray"
         },
         {
           "text": "sözüm",
-          "startMs": 29568,
-          "endMs": 29969,
+          "startMs": 29548,
+          "endMs": 29940,
           "speaker": "nuray"
         },
         {
           "text": "çorap",
-          "startMs": 29984,
-          "endMs": 30341,
+          "startMs": 29955,
+          "endMs": 30302,
           "speaker": "nuray"
         },
         {
           "text": "oldu",
-          "startMs": 30356,
-          "endMs": 30684,
+          "startMs": 30317,
+          "endMs": 30637,
           "speaker": "nuray"
         },
         {
           "text": "galiba",
-          "startMs": 30684,
-          "endMs": 31338,
+          "startMs": 30637,
+          "endMs": 31275,
           "speaker": "nuray"
         },
         {
           "text": "Dede",
-          "startMs": 33191,
-          "endMs": 33623,
+          "startMs": 33112,
+          "endMs": 33534,
           "speaker": "nuray"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
-      "role": "elder_female",
+      "role": "girl_child",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-5Hz",
-        "volume": "+0%"
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -343,57 +359,57 @@
     {
       "speaker": "narrator",
       "text": "Dedesi öyle bir gülmüş ki omuzları sallanmış.",
-      "startMs": 35504,
-      "endMs": 40016,
+      "startMs": 35402,
+      "endMs": 39914,
       "sentences": [
         {
           "text": "Dedesi öyle bir gülmüş ki omuzları sallanmış.",
-          "startMs": 35504,
-          "endMs": 40016,
+          "startMs": 35402,
+          "endMs": 39914,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Dedesi",
-          "startMs": 35612,
-          "endMs": 36186,
+          "startMs": 35510,
+          "endMs": 36084,
           "speaker": "narrator"
         },
         {
           "text": "öyle",
-          "startMs": 36230,
-          "endMs": 36598,
+          "startMs": 36128,
+          "endMs": 36496,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 36598,
-          "endMs": 36745,
+          "startMs": 36496,
+          "endMs": 36643,
           "speaker": "narrator"
         },
         {
           "text": "gülmüş",
-          "startMs": 36745,
-          "endMs": 37215,
+          "startMs": 36643,
+          "endMs": 37113,
           "speaker": "narrator"
         },
         {
           "text": "ki",
-          "startMs": 37230,
-          "endMs": 37348,
+          "startMs": 37128,
+          "endMs": 37246,
           "speaker": "narrator"
         },
         {
           "text": "omuzları",
-          "startMs": 37362,
-          "endMs": 37921,
+          "startMs": 37260,
+          "endMs": 37819,
           "speaker": "narrator"
         },
         {
           "text": "sallanmış",
-          "startMs": 37921,
-          "endMs": 38774,
+          "startMs": 37819,
+          "endMs": 38672,
           "speaker": "narrator"
         }
       ],
@@ -410,165 +426,165 @@
     {
       "speaker": "dede",
       "text": "Çorap da lazım, ona bir şey demem. Ama ondan önce söylenecek çok güzel bir söz var. Peygamber Efendimiz uyanınca hep onu söylermiş.",
-      "startMs": 40566,
-      "endMs": 58754,
+      "startMs": 40464,
+      "endMs": 58652,
       "sentences": [
         {
           "text": "Çorap da lazım,",
-          "startMs": 40566,
-          "endMs": 43278,
+          "startMs": 40464,
+          "endMs": 43176,
           "kind": "dialogue"
         },
         {
           "text": "ona bir şey demem.",
-          "startMs": 43698,
-          "endMs": 46722,
+          "startMs": 43596,
+          "endMs": 46620,
           "kind": "dialogue"
         },
         {
           "text": "Ama ondan önce söylenecek çok güzel bir söz var.",
-          "startMs": 47542,
-          "endMs": 52750,
+          "startMs": 47440,
+          "endMs": 52648,
           "kind": "dialogue"
         },
         {
           "text": "Peygamber Efendimiz uyanınca hep onu söylermiş.",
-          "startMs": 53570,
-          "endMs": 58754,
+          "startMs": 53468,
+          "endMs": 58652,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Çorap",
-          "startMs": 40676,
-          "endMs": 41164,
+          "startMs": 40574,
+          "endMs": 41062,
           "speaker": "dede"
         },
         {
           "text": "da",
-          "startMs": 41195,
-          "endMs": 41317,
+          "startMs": 41093,
+          "endMs": 41215,
           "speaker": "dede"
         },
         {
           "text": "lazım",
-          "startMs": 41317,
-          "endMs": 41942,
+          "startMs": 41215,
+          "endMs": 41840,
           "speaker": "dede"
         },
         {
           "text": "ona",
-          "startMs": 43808,
-          "endMs": 44190,
+          "startMs": 43706,
+          "endMs": 44088,
           "speaker": "dede"
         },
         {
           "text": "bir",
-          "startMs": 44281,
-          "endMs": 44479,
+          "startMs": 44179,
+          "endMs": 44377,
           "speaker": "dede"
         },
         {
           "text": "şey",
-          "startMs": 44479,
-          "endMs": 44799,
+          "startMs": 44377,
+          "endMs": 44697,
           "speaker": "dede"
         },
         {
           "text": "demem",
-          "startMs": 44799,
-          "endMs": 45333,
+          "startMs": 44697,
+          "endMs": 45231,
           "speaker": "dede"
         },
         {
           "text": "Ama",
-          "startMs": 47652,
-          "endMs": 47942,
+          "startMs": 47550,
+          "endMs": 47840,
           "speaker": "dede"
         },
         {
           "text": "ondan",
-          "startMs": 48171,
-          "endMs": 48643,
+          "startMs": 48069,
+          "endMs": 48541,
           "speaker": "dede"
         },
         {
           "text": "önce",
-          "startMs": 48643,
-          "endMs": 48963,
+          "startMs": 48541,
+          "endMs": 48861,
           "speaker": "dede"
         },
         {
           "text": "söylenecek",
-          "startMs": 48963,
-          "endMs": 49771,
+          "startMs": 48861,
+          "endMs": 49669,
           "speaker": "dede"
         },
         {
           "text": "çok",
-          "startMs": 49771,
-          "endMs": 50031,
+          "startMs": 49669,
+          "endMs": 49929,
           "speaker": "dede"
         },
         {
           "text": "güzel",
-          "startMs": 50031,
-          "endMs": 50503,
+          "startMs": 49929,
+          "endMs": 50401,
           "speaker": "dede"
         },
         {
           "text": "bir",
-          "startMs": 50503,
-          "endMs": 50686,
+          "startMs": 50401,
+          "endMs": 50584,
           "speaker": "dede"
         },
         {
           "text": "söz",
-          "startMs": 50686,
-          "endMs": 51037,
+          "startMs": 50584,
+          "endMs": 50935,
           "speaker": "dede"
         },
         {
           "text": "var",
-          "startMs": 51037,
-          "endMs": 51342,
+          "startMs": 50935,
+          "endMs": 51240,
           "speaker": "dede"
         },
         {
           "text": "Peygamber",
-          "startMs": 53680,
-          "endMs": 54702,
+          "startMs": 53578,
+          "endMs": 54600,
           "speaker": "dede"
         },
         {
           "text": "Efendimiz",
-          "startMs": 54702,
-          "endMs": 55434,
+          "startMs": 54600,
+          "endMs": 55332,
           "speaker": "dede"
         },
         {
           "text": "uyanınca",
-          "startMs": 55434,
-          "endMs": 56028,
+          "startMs": 55332,
+          "endMs": 55926,
           "speaker": "dede"
         },
         {
           "text": "hep",
-          "startMs": 56028,
-          "endMs": 56302,
+          "startMs": 55926,
+          "endMs": 56200,
           "speaker": "dede"
         },
         {
           "text": "onu",
-          "startMs": 56302,
-          "endMs": 56531,
+          "startMs": 56200,
+          "endMs": 56429,
           "speaker": "dede"
         },
         {
           "text": "söylermiş",
-          "startMs": 56531,
-          "endMs": 57369,
+          "startMs": 56429,
+          "endMs": 57267,
           "speaker": "dede"
         }
       ],
@@ -585,69 +601,71 @@
     {
       "speaker": "nuray",
       "text": "Bana da öğretir misin? Hemen şimdi!",
-      "startMs": 59304,
-      "endMs": 65304,
+      "startMs": 59202,
+      "endMs": 65052,
       "sentences": [
         {
           "text": "Bana da öğretir misin?",
-          "startMs": 59304,
-          "endMs": 62136,
+          "startMs": 59202,
+          "endMs": 61958,
           "kind": "dialogue"
         },
         {
           "text": "Hemen şimdi!",
-          "startMs": 62976,
-          "endMs": 65304,
+          "startMs": 62798,
+          "endMs": 65052,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Bana",
-          "startMs": 59413,
-          "endMs": 59740,
+          "startMs": 59308,
+          "endMs": 59626,
           "speaker": "nuray"
         },
         {
           "text": "da",
-          "startMs": 59740,
-          "endMs": 59904,
+          "startMs": 59626,
+          "endMs": 59785,
           "speaker": "nuray"
         },
         {
           "text": "öğretir",
-          "startMs": 59904,
-          "endMs": 60455,
+          "startMs": 59785,
+          "endMs": 60319,
           "speaker": "nuray"
         },
         {
           "text": "misin",
-          "startMs": 60455,
-          "endMs": 60946,
+          "startMs": 60319,
+          "endMs": 60795,
           "speaker": "nuray"
         },
         {
           "text": "Hemen",
-          "startMs": 63085,
-          "endMs": 63531,
+          "startMs": 62904,
+          "endMs": 63335,
           "speaker": "nuray"
         },
         {
           "text": "şimdi",
-          "startMs": 63531,
-          "endMs": 64052,
+          "startMs": 63336,
+          "endMs": 63839,
           "speaker": "nuray"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
-      "role": "elder_female",
+      "role": "girl_child",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-5Hz",
-        "volume": "+0%"
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

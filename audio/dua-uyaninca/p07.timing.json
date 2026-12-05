@@ -1,11 +1,26 @@
 {
   "pageNumber": 7,
-  "durationMs": 92448,
+  "durationMs": 91896,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "horse_neigh",
+        "atMs": 2476
+      },
+      {
+        "id": "door_knock",
+        "atMs": 53198
+      },
+      {
+        "id": "water_pour",
+        "atMs": 77206
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -314,101 +329,102 @@
       "speaker": "nuray",
       "text": "Dede… uyurken ben neredeyim? Hiçbir şey duymuyorum, hiçbir şey görmüyorum.",
       "startMs": 36924,
-      "endMs": 50260,
+      "endMs": 49883,
       "sentences": [
         {
           "text": "Dede…",
           "startMs": 36924,
-          "endMs": 38892,
+          "endMs": 38767,
           "kind": "dialogue"
         },
         {
           "text": "uyurken ben neredeyim?",
-          "startMs": 40192,
-          "endMs": 43120,
+          "startMs": 40067,
+          "endMs": 42919,
           "kind": "dialogue"
         },
         {
           "text": "Hiçbir şey duymuyorum,",
-          "startMs": 43960,
-          "endMs": 46912,
+          "startMs": 43759,
+          "endMs": 46637,
           "kind": "dialogue"
         },
         {
           "text": "hiçbir şey görmüyorum.",
-          "startMs": 47332,
-          "endMs": 50260,
+          "startMs": 47057,
+          "endMs": 49883,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Dede",
-          "startMs": 37038,
-          "endMs": 37502,
+          "startMs": 37030,
+          "endMs": 37451,
           "speaker": "nuray"
         },
         {
           "text": "uyurken",
-          "startMs": 40301,
-          "endMs": 40941,
+          "startMs": 40173,
+          "endMs": 40795,
           "speaker": "nuray"
         },
         {
           "text": "ben",
-          "startMs": 40941,
-          "endMs": 41224,
+          "startMs": 40795,
+          "endMs": 41069,
           "speaker": "nuray"
         },
         {
           "text": "neredeyim",
-          "startMs": 41224,
-          "endMs": 41878,
+          "startMs": 41069,
+          "endMs": 41704,
           "speaker": "nuray"
         },
         {
           "text": "Hiçbir",
-          "startMs": 44069,
-          "endMs": 44530,
+          "startMs": 43865,
+          "endMs": 44313,
           "speaker": "nuray"
         },
         {
           "text": "şey",
-          "startMs": 44530,
-          "endMs": 44813,
+          "startMs": 44313,
+          "endMs": 44589,
           "speaker": "nuray"
         },
         {
           "text": "duymuyorum",
-          "startMs": 44813,
-          "endMs": 45572,
+          "startMs": 44589,
+          "endMs": 45326,
           "speaker": "nuray"
         },
         {
           "text": "hiçbir",
-          "startMs": 47441,
-          "endMs": 47917,
+          "startMs": 47163,
+          "endMs": 47625,
           "speaker": "nuray"
         },
         {
           "text": "şey",
-          "startMs": 47917,
-          "endMs": 48170,
+          "startMs": 47625,
+          "endMs": 47870,
           "speaker": "nuray"
         },
         {
           "text": "görmüyorum",
-          "startMs": 48170,
-          "endMs": 48929,
+          "startMs": 47870,
+          "endMs": 48606,
           "speaker": "nuray"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
-      "role": "elder_female",
+      "role": "girl_child",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-5Hz",
-        "volume": "+0%"
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -416,105 +432,105 @@
     {
       "speaker": "narrator",
       "text": "Dedesi mavi boncuğu Nuray'ın avucuna kapatmış, kendi kocaman eliyle de onun küçük elini sarmış.",
-      "startMs": 50810,
-      "endMs": 60278,
+      "startMs": 50433,
+      "endMs": 59901,
       "sentences": [
         {
           "text": "Dedesi mavi boncuğu Nuray'ın avucuna kapatmış,",
-          "startMs": 50810,
-          "endMs": 55130,
+          "startMs": 50433,
+          "endMs": 54753,
           "kind": "narration"
         },
         {
           "text": "kendi kocaman eliyle de onun küçük elini sarmış.",
-          "startMs": 55550,
-          "endMs": 60278,
+          "startMs": 55173,
+          "endMs": 59901,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Dedesi",
-          "startMs": 50918,
-          "endMs": 51404,
+          "startMs": 50541,
+          "endMs": 51027,
           "speaker": "narrator"
         },
         {
           "text": "mavi",
-          "startMs": 51404,
-          "endMs": 51801,
+          "startMs": 51027,
+          "endMs": 51424,
           "speaker": "narrator"
         },
         {
           "text": "boncuğu",
-          "startMs": 51801,
-          "endMs": 52286,
+          "startMs": 51424,
+          "endMs": 51909,
           "speaker": "narrator"
         },
         {
           "text": "Nuray'ın",
-          "startMs": 52301,
-          "endMs": 52727,
+          "startMs": 51924,
+          "endMs": 52350,
           "speaker": "narrator"
         },
         {
           "text": "avucuna",
-          "startMs": 52727,
-          "endMs": 53198,
+          "startMs": 52350,
+          "endMs": 52821,
           "speaker": "narrator"
         },
         {
           "text": "kapatmış",
-          "startMs": 53198,
-          "endMs": 53918,
+          "startMs": 52821,
+          "endMs": 53541,
           "speaker": "narrator"
         },
         {
           "text": "kendi",
-          "startMs": 55658,
-          "endMs": 56041,
+          "startMs": 55281,
+          "endMs": 55664,
           "speaker": "narrator"
         },
         {
           "text": "kocaman",
-          "startMs": 56041,
-          "endMs": 56599,
+          "startMs": 55664,
+          "endMs": 56222,
           "speaker": "narrator"
         },
         {
           "text": "eliyle",
-          "startMs": 56629,
-          "endMs": 57055,
+          "startMs": 56252,
+          "endMs": 56678,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 57055,
-          "endMs": 57232,
+          "startMs": 56678,
+          "endMs": 56855,
           "speaker": "narrator"
         },
         {
           "text": "onun",
-          "startMs": 57247,
-          "endMs": 57555,
+          "startMs": 56870,
+          "endMs": 57178,
           "speaker": "narrator"
         },
         {
           "text": "küçük",
-          "startMs": 57570,
-          "endMs": 57938,
+          "startMs": 57193,
+          "endMs": 57561,
           "speaker": "narrator"
         },
         {
           "text": "elini",
-          "startMs": 57938,
-          "endMs": 58276,
+          "startMs": 57561,
+          "endMs": 57899,
           "speaker": "narrator"
         },
         {
           "text": "sarmış",
-          "startMs": 58276,
-          "endMs": 58952,
+          "startMs": 57899,
+          "endMs": 58575,
           "speaker": "narrator"
         }
       ],
@@ -531,177 +547,177 @@
     {
       "speaker": "dede",
       "text": "Yatağındasın, kuzum. Allah seni bir yorgan gibi dinlendirir, gece boyunca da korur. Sabah bu duayı okuyunca “Beni dinlendirdin, işte uyandım” demiş olursun.",
-      "startMs": 60828,
-      "endMs": 84956,
+      "startMs": 60451,
+      "endMs": 84579,
       "sentences": [
         {
           "text": "Yatağındasın,",
-          "startMs": 60828,
-          "endMs": 63420,
+          "startMs": 60451,
+          "endMs": 63043,
           "kind": "dialogue"
         },
         {
           "text": "kuzum.",
-          "startMs": 63840,
-          "endMs": 65808,
+          "startMs": 63463,
+          "endMs": 65431,
           "kind": "dialogue"
         },
         {
           "text": "Allah seni bir yorgan gibi dinlendirir,",
-          "startMs": 66628,
-          "endMs": 71308,
+          "startMs": 66251,
+          "endMs": 70931,
           "kind": "dialogue"
         },
         {
           "text": "gece boyunca da korur.",
-          "startMs": 71788,
-          "endMs": 74980,
+          "startMs": 71411,
+          "endMs": 74603,
           "kind": "dialogue"
         },
         {
           "text": "Sabah bu duayı okuyunca “Beni dinlendirdin,",
-          "startMs": 75800,
-          "endMs": 80696,
+          "startMs": 75423,
+          "endMs": 80319,
           "kind": "dialogue"
         },
         {
           "text": "işte uyandım” demiş olursun.",
-          "startMs": 81116,
-          "endMs": 84956,
+          "startMs": 80739,
+          "endMs": 84579,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Yatağındasın",
-          "startMs": 60938,
-          "endMs": 62112,
+          "startMs": 60561,
+          "endMs": 61735,
           "speaker": "dede"
         },
         {
           "text": "kuzum",
-          "startMs": 63950,
-          "endMs": 64621,
+          "startMs": 63573,
+          "endMs": 64244,
           "speaker": "dede"
         },
         {
           "text": "Allah",
-          "startMs": 66742,
-          "endMs": 67495,
+          "startMs": 66365,
+          "endMs": 67118,
           "speaker": "dede"
         },
         {
           "text": "seni",
-          "startMs": 67495,
-          "endMs": 67863,
+          "startMs": 67118,
+          "endMs": 67486,
           "speaker": "dede"
         },
         {
           "text": "bir",
-          "startMs": 67863,
-          "endMs": 68056,
+          "startMs": 67486,
+          "endMs": 67679,
           "speaker": "dede"
         },
         {
           "text": "yorgan",
-          "startMs": 68056,
-          "endMs": 68617,
+          "startMs": 67679,
+          "endMs": 68240,
           "speaker": "dede"
         },
         {
           "text": "gibi",
-          "startMs": 68633,
-          "endMs": 68889,
+          "startMs": 68256,
+          "endMs": 68512,
           "speaker": "dede"
         },
         {
           "text": "dinlendirir",
-          "startMs": 68889,
-          "endMs": 69819,
+          "startMs": 68512,
+          "endMs": 69442,
           "speaker": "dede"
         },
         {
           "text": "gece",
-          "startMs": 71898,
-          "endMs": 72462,
+          "startMs": 71521,
+          "endMs": 72085,
           "speaker": "dede"
         },
         {
           "text": "boyunca",
-          "startMs": 72478,
-          "endMs": 72981,
+          "startMs": 72101,
+          "endMs": 72604,
           "speaker": "dede"
         },
         {
           "text": "da",
-          "startMs": 72981,
-          "endMs": 73133,
+          "startMs": 72604,
+          "endMs": 72756,
           "speaker": "dede"
         },
         {
           "text": "korur",
-          "startMs": 73133,
-          "endMs": 73575,
+          "startMs": 72756,
+          "endMs": 73198,
           "speaker": "dede"
         },
         {
           "text": "Sabah",
-          "startMs": 75910,
-          "endMs": 76566,
+          "startMs": 75533,
+          "endMs": 76189,
           "speaker": "dede"
         },
         {
           "text": "bu",
-          "startMs": 76581,
-          "endMs": 76734,
+          "startMs": 76204,
+          "endMs": 76357,
           "speaker": "dede"
         },
         {
           "text": "duayı",
-          "startMs": 76734,
-          "endMs": 77206,
+          "startMs": 76357,
+          "endMs": 76829,
           "speaker": "dede"
         },
         {
           "text": "okuyunca",
-          "startMs": 77206,
-          "endMs": 77938,
+          "startMs": 76829,
+          "endMs": 77561,
           "speaker": "dede"
         },
         {
           "text": "Beni",
-          "startMs": 78090,
-          "endMs": 78380,
+          "startMs": 77713,
+          "endMs": 78003,
           "speaker": "dede"
         },
         {
           "text": "dinlendirdin",
-          "startMs": 78380,
-          "endMs": 79371,
+          "startMs": 78003,
+          "endMs": 78994,
           "speaker": "dede"
         },
         {
           "text": "işte",
-          "startMs": 81226,
-          "endMs": 81775,
+          "startMs": 80849,
+          "endMs": 81398,
           "speaker": "dede"
         },
         {
           "text": "uyandım",
-          "startMs": 81791,
-          "endMs": 82416,
+          "startMs": 81414,
+          "endMs": 82039,
           "speaker": "dede"
         },
         {
           "text": "demiş",
-          "startMs": 82537,
-          "endMs": 82934,
+          "startMs": 82160,
+          "endMs": 82557,
           "speaker": "dede"
         },
         {
           "text": "olursun",
-          "startMs": 82934,
-          "endMs": 83574,
+          "startMs": 82557,
+          "endMs": 83197,
           "speaker": "dede"
         }
       ],
@@ -718,87 +734,89 @@
     {
       "speaker": "nuray",
       "text": "O zaman mavi boncuk korkulu değil, yumuşak bir yorgan.",
-      "startMs": 85506,
-      "endMs": 92382,
+      "startMs": 85129,
+      "endMs": 91832,
       "sentences": [
         {
           "text": "O zaman mavi boncuk korkulu değil,",
-          "startMs": 85506,
-          "endMs": 89250,
+          "startMs": 85129,
+          "endMs": 88777,
           "kind": "dialogue"
         },
         {
           "text": "yumuşak bir yorgan.",
-          "startMs": 89670,
-          "endMs": 92382,
+          "startMs": 89197,
+          "endMs": 91832,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "O",
-          "startMs": 85615,
-          "endMs": 85675,
+          "startMs": 85236,
+          "endMs": 85294,
           "speaker": "nuray"
         },
         {
           "text": "zaman",
-          "startMs": 85749,
-          "endMs": 86180,
+          "startMs": 85367,
+          "endMs": 85787,
           "speaker": "nuray"
         },
         {
           "text": "mavi",
-          "startMs": 86181,
-          "endMs": 86597,
+          "startMs": 85787,
+          "endMs": 86194,
           "speaker": "nuray"
         },
         {
           "text": "boncuk",
-          "startMs": 86597,
-          "endMs": 87058,
+          "startMs": 86194,
+          "endMs": 86644,
           "speaker": "nuray"
         },
         {
           "text": "korkulu",
-          "startMs": 87073,
-          "endMs": 87579,
+          "startMs": 86659,
+          "endMs": 87152,
           "speaker": "nuray"
         },
         {
           "text": "değil",
-          "startMs": 87579,
-          "endMs": 88041,
+          "startMs": 87152,
+          "endMs": 87601,
           "speaker": "nuray"
         },
         {
           "text": "yumuşak",
-          "startMs": 89779,
-          "endMs": 90359,
+          "startMs": 89303,
+          "endMs": 89866,
           "speaker": "nuray"
         },
         {
           "text": "bir",
-          "startMs": 90374,
-          "endMs": 90568,
+          "startMs": 89880,
+          "endMs": 90067,
           "speaker": "nuray"
         },
         {
           "text": "yorgan",
-          "startMs": 90568,
-          "endMs": 91178,
+          "startMs": 90067,
+          "endMs": 90659,
           "speaker": "nuray"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
-      "role": "elder_female",
+      "role": "girl_child",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-5Hz",
-        "volume": "+0%"
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

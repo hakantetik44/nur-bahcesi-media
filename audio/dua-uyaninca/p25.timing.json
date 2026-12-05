@@ -1,11 +1,22 @@
 {
   "pageNumber": 25,
-  "durationMs": 62760,
+  "durationMs": 62472,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 33388
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 35185
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -211,95 +222,96 @@
       "speaker": "nuray",
       "text": "Mavi, yarın beni erkenden uyandır, olur mu? Kırıntılar senin.",
       "startMs": 20706,
-      "endMs": 32274,
+      "endMs": 31982,
       "sentences": [
         {
           "text": "Mavi,",
           "startMs": 20706,
-          "endMs": 22602,
+          "endMs": 22560,
           "kind": "dialogue"
         },
         {
           "text": "yarın beni erkenden uyandır,",
-          "startMs": 23022,
-          "endMs": 26502,
+          "startMs": 22980,
+          "endMs": 26360,
           "kind": "dialogue"
         },
         {
           "text": "olur mu?",
-          "startMs": 26922,
-          "endMs": 28914,
+          "startMs": 26780,
+          "endMs": 28697,
           "kind": "dialogue"
         },
         {
           "text": "Kırıntılar senin.",
-          "startMs": 29754,
-          "endMs": 32274,
+          "startMs": 29537,
+          "endMs": 31982,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Mavi",
-          "startMs": 20815,
-          "endMs": 21366,
+          "startMs": 20813,
+          "endMs": 21352,
           "speaker": "nuray"
         },
         {
           "text": "yarın",
-          "startMs": 23131,
-          "endMs": 23533,
+          "startMs": 23086,
+          "endMs": 23477,
           "speaker": "nuray"
         },
         {
           "text": "beni",
-          "startMs": 23533,
-          "endMs": 23860,
+          "startMs": 23477,
+          "endMs": 23796,
           "speaker": "nuray"
         },
         {
           "text": "erkenden",
-          "startMs": 23860,
-          "endMs": 24604,
+          "startMs": 23796,
+          "endMs": 24520,
           "speaker": "nuray"
         },
         {
           "text": "uyandır",
-          "startMs": 24619,
-          "endMs": 25214,
+          "startMs": 24535,
+          "endMs": 25114,
           "speaker": "nuray"
         },
         {
           "text": "olur",
-          "startMs": 27031,
-          "endMs": 27403,
+          "startMs": 26885,
+          "endMs": 27244,
           "speaker": "nuray"
         },
         {
           "text": "mu",
-          "startMs": 27418,
-          "endMs": 27686,
+          "startMs": 27258,
+          "endMs": 27515,
           "speaker": "nuray"
         },
         {
           "text": "Kırıntılar",
-          "startMs": 29863,
-          "endMs": 30592,
+          "startMs": 29643,
+          "endMs": 30349,
           "speaker": "nuray"
         },
         {
           "text": "senin",
-          "startMs": 30592,
-          "endMs": 31098,
+          "startMs": 30349,
+          "endMs": 30839,
           "speaker": "nuray"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
-      "role": "elder_female",
+      "role": "girl_child",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-5Hz",
-        "volume": "+0%"
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -307,141 +319,141 @@
     {
       "speaker": "narrator",
       "text": "Annesi kapıdan bakıp gülümsemiş. Nuray'i yorganına sarıp yatarken okunan duayı onunla birlikte okumuş, ışığı söndürmeden önce de kulağına eğilmiş.",
-      "startMs": 32824,
-      "endMs": 47552,
+      "startMs": 32532,
+      "endMs": 47260,
       "sentences": [
         {
           "text": "Annesi kapıdan bakıp gülümsemiş.",
-          "startMs": 32824,
-          "endMs": 36352,
+          "startMs": 32532,
+          "endMs": 36060,
           "kind": "narration"
         },
         {
           "text": "Nuray'i yorganına sarıp yatarken okunan duayı onunla birlikte okumuş,",
-          "startMs": 37172,
-          "endMs": 42908,
+          "startMs": 36880,
+          "endMs": 42616,
           "kind": "narration"
         },
         {
           "text": "ışığı söndürmeden önce de kulağına eğilmiş.",
-          "startMs": 43328,
-          "endMs": 47552,
+          "startMs": 43036,
+          "endMs": 47260,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Annesi",
-          "startMs": 32932,
-          "endMs": 33388,
+          "startMs": 32640,
+          "endMs": 33096,
           "speaker": "narrator"
         },
         {
           "text": "kapıdan",
-          "startMs": 33388,
-          "endMs": 33918,
+          "startMs": 33096,
+          "endMs": 33626,
           "speaker": "narrator"
         },
         {
           "text": "bakıp",
-          "startMs": 33918,
-          "endMs": 34271,
+          "startMs": 33626,
+          "endMs": 33979,
           "speaker": "narrator"
         },
         {
           "text": "gülümsemiş",
-          "startMs": 34285,
-          "endMs": 35153,
+          "startMs": 33993,
+          "endMs": 34861,
           "speaker": "narrator"
         },
         {
           "text": "Nuray'i",
-          "startMs": 37280,
-          "endMs": 37677,
+          "startMs": 36988,
+          "endMs": 37385,
           "speaker": "narrator"
         },
         {
           "text": "yorganına",
-          "startMs": 37677,
-          "endMs": 38236,
+          "startMs": 37385,
+          "endMs": 37944,
           "speaker": "narrator"
         },
         {
           "text": "sarıp",
-          "startMs": 38236,
-          "endMs": 38589,
+          "startMs": 37944,
+          "endMs": 38297,
           "speaker": "narrator"
         },
         {
           "text": "yatarken",
-          "startMs": 38604,
-          "endMs": 39221,
+          "startMs": 38312,
+          "endMs": 38929,
           "speaker": "narrator"
         },
         {
           "text": "okunan",
-          "startMs": 39236,
-          "endMs": 39707,
+          "startMs": 38944,
+          "endMs": 39415,
           "speaker": "narrator"
         },
         {
           "text": "duayı",
-          "startMs": 39707,
-          "endMs": 40148,
+          "startMs": 39415,
+          "endMs": 39856,
           "speaker": "narrator"
         },
         {
           "text": "onunla",
-          "startMs": 40148,
-          "endMs": 40560,
+          "startMs": 39856,
+          "endMs": 40268,
           "speaker": "narrator"
         },
         {
           "text": "birlikte",
-          "startMs": 40560,
-          "endMs": 41030,
+          "startMs": 40268,
+          "endMs": 40738,
           "speaker": "narrator"
         },
         {
           "text": "okumuş",
-          "startMs": 41030,
-          "endMs": 41619,
+          "startMs": 40738,
+          "endMs": 41327,
           "speaker": "narrator"
         },
         {
           "text": "ışığı",
-          "startMs": 43436,
-          "endMs": 43804,
+          "startMs": 43144,
+          "endMs": 43512,
           "speaker": "narrator"
         },
         {
           "text": "söndürmeden",
-          "startMs": 43819,
-          "endMs": 44642,
+          "startMs": 43527,
+          "endMs": 44350,
           "speaker": "narrator"
         },
         {
           "text": "önce",
-          "startMs": 44657,
-          "endMs": 44951,
+          "startMs": 44365,
+          "endMs": 44659,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 44951,
-          "endMs": 45098,
+          "startMs": 44659,
+          "endMs": 44806,
           "speaker": "narrator"
         },
         {
           "text": "kulağına",
-          "startMs": 45113,
-          "endMs": 45642,
+          "startMs": 44821,
+          "endMs": 45350,
           "speaker": "narrator"
         },
         {
           "text": "eğilmiş",
-          "startMs": 45642,
-          "endMs": 46289,
+          "startMs": 45350,
+          "endMs": 45997,
           "speaker": "narrator"
         }
       ],
@@ -458,135 +470,135 @@
     {
       "speaker": "anne",
       "text": "Uykunu güzelce uyu ki sabah dinç uyanasın. Seni uyutan da Allah, uyandıracak olan da. Hiç merak etme.",
-      "startMs": 48102,
-      "endMs": 62702,
+      "startMs": 47810,
+      "endMs": 62410,
       "sentences": [
         {
           "text": "Uykunu güzelce uyu ki sabah dinç uyanasın.",
-          "startMs": 48102,
-          "endMs": 52398,
+          "startMs": 47810,
+          "endMs": 52106,
           "kind": "dialogue"
         },
         {
           "text": "Seni uyutan da Allah,",
-          "startMs": 53218,
-          "endMs": 56170,
+          "startMs": 52926,
+          "endMs": 55878,
           "kind": "dialogue"
         },
         {
           "text": "uyandıracak olan da.",
-          "startMs": 56650,
-          "endMs": 59386,
+          "startMs": 56358,
+          "endMs": 59094,
           "kind": "dialogue"
         },
         {
           "text": "Hiç merak etme.",
-          "startMs": 60206,
-          "endMs": 62702,
+          "startMs": 59914,
+          "endMs": 62410,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Uykunu",
-          "startMs": 48210,
-          "endMs": 48637,
+          "startMs": 47918,
+          "endMs": 48345,
           "speaker": "anne"
         },
         {
           "text": "güzelce",
-          "startMs": 48637,
-          "endMs": 49254,
+          "startMs": 48345,
+          "endMs": 48962,
           "speaker": "anne"
         },
         {
           "text": "uyu",
-          "startMs": 49269,
-          "endMs": 49549,
+          "startMs": 48977,
+          "endMs": 49257,
           "speaker": "anne"
         },
         {
           "text": "ki",
-          "startMs": 49549,
-          "endMs": 49710,
+          "startMs": 49257,
+          "endMs": 49418,
           "speaker": "anne"
         },
         {
           "text": "sabah",
-          "startMs": 49710,
-          "endMs": 50137,
+          "startMs": 49418,
+          "endMs": 49845,
           "speaker": "anne"
         },
         {
           "text": "dinç",
-          "startMs": 50152,
-          "endMs": 50446,
+          "startMs": 49860,
+          "endMs": 50154,
           "speaker": "anne"
         },
         {
           "text": "uyanasın",
-          "startMs": 50490,
-          "endMs": 51152,
+          "startMs": 50198,
+          "endMs": 50860,
           "speaker": "anne"
         },
         {
           "text": "Seni",
-          "startMs": 53327,
-          "endMs": 53699,
+          "startMs": 53035,
+          "endMs": 53407,
           "speaker": "anne"
         },
         {
           "text": "uyutan",
-          "startMs": 53714,
-          "endMs": 54250,
+          "startMs": 53422,
+          "endMs": 53958,
           "speaker": "anne"
         },
         {
           "text": "da",
-          "startMs": 54250,
-          "endMs": 54384,
+          "startMs": 53958,
+          "endMs": 54092,
           "speaker": "anne"
         },
         {
           "text": "Allah",
-          "startMs": 54384,
-          "endMs": 54919,
+          "startMs": 54092,
+          "endMs": 54627,
           "speaker": "anne"
         },
         {
           "text": "uyandıracak",
-          "startMs": 56758,
-          "endMs": 57538,
+          "startMs": 56466,
+          "endMs": 57246,
           "speaker": "anne"
         },
         {
           "text": "olan",
-          "startMs": 57538,
-          "endMs": 57891,
+          "startMs": 57246,
+          "endMs": 57599,
           "speaker": "anne"
         },
         {
           "text": "da",
-          "startMs": 57891,
-          "endMs": 58097,
+          "startMs": 57599,
+          "endMs": 57805,
           "speaker": "anne"
         },
         {
           "text": "Hiç",
-          "startMs": 60314,
-          "endMs": 60520,
+          "startMs": 60022,
+          "endMs": 60228,
           "speaker": "anne"
         },
         {
           "text": "merak",
-          "startMs": 60608,
-          "endMs": 60991,
+          "startMs": 60316,
+          "endMs": 60699,
           "speaker": "anne"
         },
         {
           "text": "etme",
-          "startMs": 61006,
-          "endMs": 61432,
+          "startMs": 60714,
+          "endMs": 61140,
           "speaker": "anne"
         }
       ],
@@ -600,5 +612,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

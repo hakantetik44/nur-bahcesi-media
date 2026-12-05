@@ -1,11 +1,13 @@
 {
   "pageNumber": 9,
-  "durationMs": 73176,
+  "durationMs": 72840,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": []
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -495,104 +497,106 @@
       "speaker": "nuray",
       "text": "Dört boncuklu olanı, anneciğim! Yeşil, sarı, mavi, beyaz.",
       "startMs": 58272,
-      "endMs": 73128,
+      "endMs": 72768,
       "sentences": [
         {
           "text": "Dört boncuklu olanı,",
           "startMs": 58272,
-          "endMs": 61032,
+          "endMs": 60933,
           "kind": "dialogue"
         },
         {
           "text": "anneciğim!",
-          "startMs": 61452,
-          "endMs": 63516,
+          "startMs": 61353,
+          "endMs": 63339,
           "kind": "dialogue"
         },
         {
           "text": "Yeşil,",
-          "startMs": 64236,
-          "endMs": 66132,
+          "startMs": 64059,
+          "endMs": 65908,
           "kind": "dialogue"
         },
         {
           "text": "sarı,",
-          "startMs": 66552,
-          "endMs": 68424,
+          "startMs": 66328,
+          "endMs": 68170,
           "kind": "dialogue"
         },
         {
           "text": "mavi,",
-          "startMs": 68844,
-          "endMs": 70740,
+          "startMs": 68590,
+          "endMs": 70443,
           "kind": "dialogue"
         },
         {
           "text": "beyaz.",
-          "startMs": 71160,
-          "endMs": 73128,
+          "startMs": 70863,
+          "endMs": 72768,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Dört",
-          "startMs": 58381,
-          "endMs": 58708,
+          "startMs": 58378,
+          "endMs": 58696,
           "speaker": "nuray"
         },
         {
           "text": "boncuklu",
-          "startMs": 58708,
-          "endMs": 59333,
+          "startMs": 58696,
+          "endMs": 59301,
           "speaker": "nuray"
         },
         {
           "text": "olanı",
-          "startMs": 59333,
-          "endMs": 59780,
+          "startMs": 59302,
+          "endMs": 59735,
           "speaker": "nuray"
         },
         {
           "text": "anneciğim",
-          "startMs": 61561,
-          "endMs": 62260,
+          "startMs": 61458,
+          "endMs": 62131,
           "speaker": "nuray"
         },
         {
           "text": "Yeşil",
-          "startMs": 64345,
-          "endMs": 64910,
+          "startMs": 64166,
+          "endMs": 64718,
           "speaker": "nuray"
         },
         {
           "text": "sarı",
-          "startMs": 66661,
-          "endMs": 67152,
+          "startMs": 66434,
+          "endMs": 66912,
           "speaker": "nuray"
         },
         {
           "text": "mavi",
-          "startMs": 68953,
-          "endMs": 69504,
+          "startMs": 68697,
+          "endMs": 69235,
           "speaker": "nuray"
         },
         {
           "text": "beyaz",
-          "startMs": 71269,
-          "endMs": 71924,
+          "startMs": 70968,
+          "endMs": 71594,
           "speaker": "nuray"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
-      "role": "elder_female",
+      "role": "girl_child",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-5Hz",
-        "volume": "+0%"
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

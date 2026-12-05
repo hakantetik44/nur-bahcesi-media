@@ -1,11 +1,26 @@
 {
   "pageNumber": 21,
-  "durationMs": 65520,
+  "durationMs": 65088,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 108
+      },
+      {
+        "id": "footsteps",
+        "atMs": 1064
+      },
+      {
+        "id": "bird_song",
+        "atMs": 23523
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -277,95 +292,96 @@
       "speaker": "nuray",
       "text": "Eyvah… Dede, ben bugün unuttum. Her şey bozuldu mu?",
       "startMs": 33730,
-      "endMs": 45758,
+      "endMs": 45328,
       "sentences": [
         {
           "text": "Eyvah…",
           "startMs": 33730,
-          "endMs": 35866,
+          "endMs": 35635,
           "kind": "dialogue"
         },
         {
           "text": "Dede,",
-          "startMs": 37166,
-          "endMs": 39038,
+          "startMs": 36935,
+          "endMs": 38781,
           "kind": "dialogue"
         },
         {
           "text": "ben bugün unuttum.",
-          "startMs": 39458,
-          "endMs": 42146,
+          "startMs": 39201,
+          "endMs": 41793,
           "kind": "dialogue"
         },
         {
           "text": "Her şey bozuldu mu?",
-          "startMs": 42966,
-          "endMs": 45678,
+          "startMs": 42613,
+          "endMs": 45248,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Eyvah",
-          "startMs": 33844,
-          "endMs": 34469,
+          "startMs": 33835,
+          "endMs": 34390,
           "speaker": "nuray"
         },
         {
           "text": "Dede",
-          "startMs": 37275,
-          "endMs": 37707,
+          "startMs": 37041,
+          "endMs": 37463,
           "speaker": "nuray"
         },
         {
           "text": "ben",
-          "startMs": 39567,
-          "endMs": 39880,
+          "startMs": 39307,
+          "endMs": 39610,
           "speaker": "nuray"
         },
         {
           "text": "bugün",
-          "startMs": 39880,
-          "endMs": 40252,
+          "startMs": 39610,
+          "endMs": 39972,
           "speaker": "nuray"
         },
         {
           "text": "unuttum",
-          "startMs": 40266,
-          "endMs": 40832,
+          "startMs": 39986,
+          "endMs": 40534,
           "speaker": "nuray"
         },
         {
           "text": "Her",
-          "startMs": 43075,
-          "endMs": 43358,
+          "startMs": 42719,
+          "endMs": 42993,
           "speaker": "nuray"
         },
         {
           "text": "şey",
-          "startMs": 43358,
-          "endMs": 43611,
+          "startMs": 42993,
+          "endMs": 43238,
           "speaker": "nuray"
         },
         {
           "text": "bozuldu",
-          "startMs": 43611,
-          "endMs": 44191,
+          "startMs": 43238,
+          "endMs": 43800,
           "speaker": "nuray"
         },
         {
           "text": "mu",
-          "startMs": 44191,
-          "endMs": 44459,
+          "startMs": 43800,
+          "endMs": 44060,
           "speaker": "nuray"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
-      "role": "elder_female",
+      "role": "girl_child",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-5Hz",
-        "volume": "+0%"
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -373,171 +389,171 @@
     {
       "speaker": "narrator",
       "text": "Dedesi kapının yanındaki tabureye oturmuş, Nuray'ın ayakkabısının bağcığını onun yerine bağlamaya başlamış. Hiç acele etmeden ilmiği sıkıca çekmiş, sonra torununun gözlerinin içine bakmış.",
-      "startMs": 46308,
-      "endMs": 65464,
+      "startMs": 45878,
+      "endMs": 65034,
       "sentences": [
         {
           "text": "Dedesi kapının yanındaki tabureye oturmuş,",
-          "startMs": 46308,
-          "endMs": 50244,
+          "startMs": 45878,
+          "endMs": 49814,
           "kind": "narration"
         },
         {
           "text": "Nuray'ın ayakkabısının bağcığını onun yerine bağlamaya başlamış.",
-          "startMs": 50664,
-          "endMs": 56136,
+          "startMs": 50234,
+          "endMs": 55706,
           "kind": "narration"
         },
         {
           "text": "Hiç acele etmeden ilmiği sıkıca çekmiş,",
-          "startMs": 56956,
-          "endMs": 60940,
+          "startMs": 56526,
+          "endMs": 60510,
           "kind": "narration"
         },
         {
           "text": "sonra torununun gözlerinin içine bakmış.",
-          "startMs": 61360,
-          "endMs": 65464,
+          "startMs": 60930,
+          "endMs": 65034,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Dedesi",
-          "startMs": 46416,
-          "endMs": 46872,
+          "startMs": 45986,
+          "endMs": 46442,
           "speaker": "narrator"
         },
         {
           "text": "kapının",
-          "startMs": 46872,
-          "endMs": 47343,
+          "startMs": 46442,
+          "endMs": 46913,
           "speaker": "narrator"
         },
         {
           "text": "yanındaki",
-          "startMs": 47343,
-          "endMs": 47916,
+          "startMs": 46913,
+          "endMs": 47486,
           "speaker": "narrator"
         },
         {
           "text": "tabureye",
-          "startMs": 47916,
-          "endMs": 48416,
+          "startMs": 47486,
+          "endMs": 47986,
           "speaker": "narrator"
         },
         {
           "text": "oturmuş",
-          "startMs": 48416,
-          "endMs": 49063,
+          "startMs": 47986,
+          "endMs": 48633,
           "speaker": "narrator"
         },
         {
           "text": "Nuray'ın",
-          "startMs": 50772,
-          "endMs": 51213,
+          "startMs": 50342,
+          "endMs": 50783,
           "speaker": "narrator"
         },
         {
           "text": "ayakkabısının",
-          "startMs": 51228,
-          "endMs": 52081,
+          "startMs": 50798,
+          "endMs": 51651,
           "speaker": "narrator"
         },
         {
           "text": "bağcığını",
-          "startMs": 52081,
-          "endMs": 52743,
+          "startMs": 51651,
+          "endMs": 52313,
           "speaker": "narrator"
         },
         {
           "text": "onun",
-          "startMs": 52787,
-          "endMs": 53111,
+          "startMs": 52357,
+          "endMs": 52681,
           "speaker": "narrator"
         },
         {
           "text": "yerine",
-          "startMs": 53125,
-          "endMs": 53493,
+          "startMs": 52695,
+          "endMs": 53063,
           "speaker": "narrator"
         },
         {
           "text": "bağlamaya",
-          "startMs": 53493,
-          "endMs": 54066,
+          "startMs": 53063,
+          "endMs": 53636,
           "speaker": "narrator"
         },
         {
           "text": "başlamış",
-          "startMs": 54066,
-          "endMs": 54802,
+          "startMs": 53636,
+          "endMs": 54372,
           "speaker": "narrator"
         },
         {
           "text": "Hiç",
-          "startMs": 57064,
-          "endMs": 57255,
+          "startMs": 56634,
+          "endMs": 56825,
           "speaker": "narrator"
         },
         {
           "text": "acele",
-          "startMs": 57329,
-          "endMs": 57755,
+          "startMs": 56899,
+          "endMs": 57325,
           "speaker": "narrator"
         },
         {
           "text": "etmeden",
-          "startMs": 57756,
-          "endMs": 58300,
+          "startMs": 57326,
+          "endMs": 57870,
           "speaker": "narrator"
         },
         {
           "text": "ilmiği",
-          "startMs": 58300,
-          "endMs": 58653,
+          "startMs": 57870,
+          "endMs": 58223,
           "speaker": "narrator"
         },
         {
           "text": "sıkıca",
-          "startMs": 58653,
-          "endMs": 59064,
+          "startMs": 58223,
+          "endMs": 58634,
           "speaker": "narrator"
         },
         {
           "text": "çekmiş",
-          "startMs": 59064,
-          "endMs": 59682,
+          "startMs": 58634,
+          "endMs": 59252,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 61468,
-          "endMs": 61939,
+          "startMs": 61038,
+          "endMs": 61509,
           "speaker": "narrator"
         },
         {
           "text": "torununun",
-          "startMs": 61954,
-          "endMs": 62512,
+          "startMs": 61524,
+          "endMs": 62082,
           "speaker": "narrator"
         },
         {
           "text": "gözlerinin",
-          "startMs": 62527,
-          "endMs": 63248,
+          "startMs": 62097,
+          "endMs": 62818,
           "speaker": "narrator"
         },
         {
           "text": "içine",
-          "startMs": 63248,
-          "endMs": 63601,
+          "startMs": 62818,
+          "endMs": 63171,
           "speaker": "narrator"
         },
         {
           "text": "bakmış",
-          "startMs": 63601,
-          "endMs": 64233,
+          "startMs": 63171,
+          "endMs": 63803,
           "speaker": "narrator"
         }
       ],
@@ -551,5 +567,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

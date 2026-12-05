@@ -1,11 +1,26 @@
 {
   "pageNumber": 11,
-  "durationMs": 68520,
+  "durationMs": 68064,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "horse_neigh",
+        "atMs": 6694
+      },
+      {
+        "id": "water_pour",
+        "atMs": 45256
+      },
+      {
+        "id": "bird_song",
+        "atMs": 65947
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -146,41 +161,42 @@
       "speaker": "nuray",
       "text": "Ba'de mâ emâtenâ…",
       "startMs": 10774,
-      "endMs": 13926,
+      "endMs": 13635,
       "sentences": [
         {
           "text": "Ba'de mâ emâtenâ…",
           "startMs": 10774,
-          "endMs": 13726,
+          "endMs": 13435,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Ba'de",
-          "startMs": 10888,
-          "endMs": 11400,
+          "startMs": 10880,
+          "endMs": 11342,
           "speaker": "nuray"
         },
         {
           "text": "mâ",
-          "startMs": 11400,
-          "endMs": 11673,
+          "startMs": 11342,
+          "endMs": 11587,
           "speaker": "nuray"
         },
         {
           "text": "emâtenâ",
-          "startMs": 11689,
-          "endMs": 12330,
+          "startMs": 11602,
+          "endMs": 12179,
           "speaker": "nuray"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
-      "role": "elder_female",
+      "role": "girl_child",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-5Hz",
-        "volume": "+0%"
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -188,69 +204,69 @@
     {
       "speaker": "narrator",
       "text": "Birden susmuş, kaşlarını çatmış. Bir şey eksikmiş.",
-      "startMs": 14476,
-      "endMs": 23228,
+      "startMs": 14185,
+      "endMs": 22937,
       "sentences": [
         {
           "text": "Birden susmuş,",
-          "startMs": 14476,
-          "endMs": 16972,
+          "startMs": 14185,
+          "endMs": 16681,
           "kind": "narration"
         },
         {
           "text": "kaşlarını çatmış.",
-          "startMs": 17392,
-          "endMs": 19912,
+          "startMs": 17101,
+          "endMs": 19621,
           "kind": "narration"
         },
         {
           "text": "Bir şey eksikmiş.",
-          "startMs": 20732,
-          "endMs": 23228,
+          "startMs": 20441,
+          "endMs": 22937,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Birden",
-          "startMs": 14584,
-          "endMs": 15099,
+          "startMs": 14293,
+          "endMs": 14808,
           "speaker": "narrator"
         },
         {
           "text": "susmuş",
-          "startMs": 15099,
-          "endMs": 15717,
+          "startMs": 14808,
+          "endMs": 15426,
           "speaker": "narrator"
         },
         {
           "text": "kaşlarını",
-          "startMs": 17500,
-          "endMs": 18133,
+          "startMs": 17209,
+          "endMs": 17842,
           "speaker": "narrator"
         },
         {
           "text": "çatmış",
-          "startMs": 18133,
-          "endMs": 18780,
+          "startMs": 17842,
+          "endMs": 18489,
           "speaker": "narrator"
         },
         {
           "text": "Bir",
-          "startMs": 20840,
-          "endMs": 21031,
+          "startMs": 20549,
+          "endMs": 20740,
           "speaker": "narrator"
         },
         {
           "text": "şey",
-          "startMs": 21032,
-          "endMs": 21296,
+          "startMs": 20741,
+          "endMs": 21005,
           "speaker": "narrator"
         },
         {
           "text": "eksikmiş",
-          "startMs": 21296,
-          "endMs": 22046,
+          "startMs": 21005,
+          "endMs": 21755,
           "speaker": "narrator"
         }
       ],
@@ -267,67 +283,67 @@
     {
       "speaker": "nurgül",
       "text": "Sırayı karıştırdın! Sarı boncuk arada kaldı.",
-      "startMs": 23778,
-      "endMs": 30311,
+      "startMs": 23487,
+      "endMs": 29863,
       "sentences": [
         {
           "text": "Sırayı karıştırdın!",
-          "startMs": 23778,
-          "endMs": 26481,
+          "startMs": 23487,
+          "endMs": 26049,
           "kind": "dialogue"
         },
         {
           "text": "Sarı boncuk arada kaldı.",
-          "startMs": 27201,
-          "endMs": 30311,
+          "startMs": 26769,
+          "endMs": 29863,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Sırayı",
-          "startMs": 23880,
-          "endMs": 24409,
+          "startMs": 23593,
+          "endMs": 24054,
           "speaker": "nurgül"
         },
         {
           "text": "karıştırdın",
-          "startMs": 24409,
-          "endMs": 25231,
+          "startMs": 24054,
+          "endMs": 24918,
           "speaker": "nurgül"
         },
         {
           "text": "Sarı",
-          "startMs": 27304,
-          "endMs": 27724,
+          "startMs": 26875,
+          "endMs": 27237,
           "speaker": "nurgül"
         },
         {
           "text": "boncuk",
-          "startMs": 27725,
-          "endMs": 28159,
+          "startMs": 27237,
+          "endMs": 27701,
           "speaker": "nurgül"
         },
         {
           "text": "arada",
-          "startMs": 28159,
-          "endMs": 28509,
+          "startMs": 27701,
+          "endMs": 28047,
           "speaker": "nurgül"
         },
         {
           "text": "kaldı",
-          "startMs": 28509,
-          "endMs": 28986,
+          "startMs": 28048,
+          "endMs": 28584,
           "speaker": "nurgül"
         }
       ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "boy_child",
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
       "voiceSettings": {
-        "rate": "+0%",
+        "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 14.0
+        "childSemitones": 6.0
       },
       "emotion": null,
       "kind": "dialogue"
@@ -335,219 +351,219 @@
     {
       "speaker": "narrator",
       "text": "Nuray'ın boğazına bir yumru oturmuş, az kalsın ağlayacakmış. Dedesi ise hiç telaşlanmadan sarı boncuğu göstermiş. Nuray de derin bir nefes alıp baştan başlamış ve bu kez dört boncuğu da sırasıyla geçmiş.",
-      "startMs": 30861,
-      "endMs": 51809,
+      "startMs": 30413,
+      "endMs": 51361,
       "sentences": [
         {
           "text": "Nuray'ın boğazına bir yumru oturmuş,",
-          "startMs": 30861,
-          "endMs": 34365,
+          "startMs": 30413,
+          "endMs": 33917,
           "kind": "narration"
         },
         {
           "text": "az kalsın ağlayacakmış.",
-          "startMs": 34785,
-          "endMs": 37953,
+          "startMs": 34337,
+          "endMs": 37505,
           "kind": "narration"
         },
         {
           "text": "Dedesi ise hiç telaşlanmadan sarı boncuğu göstermiş.",
-          "startMs": 38773,
-          "endMs": 43813,
+          "startMs": 38325,
+          "endMs": 43365,
           "kind": "narration"
         },
         {
           "text": "Nuray de derin bir nefes alıp baştan başlamış ve bu kez dört boncuğu da sırasıyla geçmiş.",
-          "startMs": 44633,
-          "endMs": 51809,
+          "startMs": 44185,
+          "endMs": 51361,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Nuray'ın",
-          "startMs": 30969,
-          "endMs": 31396,
+          "startMs": 30521,
+          "endMs": 30948,
           "speaker": "narrator"
         },
         {
           "text": "boğazına",
-          "startMs": 31396,
-          "endMs": 31969,
+          "startMs": 30948,
+          "endMs": 31521,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 31969,
-          "endMs": 32160,
+          "startMs": 31521,
+          "endMs": 31712,
           "speaker": "narrator"
         },
         {
           "text": "yumru",
-          "startMs": 32161,
-          "endMs": 32513,
+          "startMs": 31713,
+          "endMs": 32065,
           "speaker": "narrator"
         },
         {
           "text": "oturmuş",
-          "startMs": 32513,
-          "endMs": 33160,
+          "startMs": 32065,
+          "endMs": 32712,
           "speaker": "narrator"
         },
         {
           "text": "az",
-          "startMs": 34893,
-          "endMs": 35129,
+          "startMs": 34445,
+          "endMs": 34681,
           "speaker": "narrator"
         },
         {
           "text": "kalsın",
-          "startMs": 35158,
-          "endMs": 35687,
+          "startMs": 34710,
+          "endMs": 35239,
           "speaker": "narrator"
         },
         {
           "text": "ağlayacakmış",
-          "startMs": 35717,
-          "endMs": 36761,
+          "startMs": 35269,
+          "endMs": 36313,
           "speaker": "narrator"
         },
         {
           "text": "Dedesi",
-          "startMs": 38881,
-          "endMs": 39352,
+          "startMs": 38433,
+          "endMs": 38904,
           "speaker": "narrator"
         },
         {
           "text": "ise",
-          "startMs": 39352,
-          "endMs": 39734,
+          "startMs": 38904,
+          "endMs": 39286,
           "speaker": "narrator"
         },
         {
           "text": "hiç",
-          "startMs": 39764,
-          "endMs": 39999,
+          "startMs": 39316,
+          "endMs": 39551,
           "speaker": "narrator"
         },
         {
           "text": "telaşlanmadan",
-          "startMs": 40014,
-          "endMs": 41014,
+          "startMs": 39566,
+          "endMs": 40566,
           "speaker": "narrator"
         },
         {
           "text": "sarı",
-          "startMs": 41014,
-          "endMs": 41293,
+          "startMs": 40566,
+          "endMs": 40845,
           "speaker": "narrator"
         },
         {
           "text": "boncuğu",
-          "startMs": 41293,
-          "endMs": 41720,
+          "startMs": 40845,
+          "endMs": 41272,
           "speaker": "narrator"
         },
         {
           "text": "göstermiş",
-          "startMs": 41720,
-          "endMs": 42587,
+          "startMs": 41272,
+          "endMs": 42139,
           "speaker": "narrator"
         },
         {
           "text": "Nuray",
-          "startMs": 44741,
-          "endMs": 45109,
+          "startMs": 44293,
+          "endMs": 44661,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 45109,
-          "endMs": 45256,
+          "startMs": 44661,
+          "endMs": 44808,
           "speaker": "narrator"
         },
         {
           "text": "derin",
-          "startMs": 45256,
-          "endMs": 45624,
+          "startMs": 44808,
+          "endMs": 45176,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 45624,
-          "endMs": 45785,
+          "startMs": 45176,
+          "endMs": 45337,
           "speaker": "narrator"
         },
         {
           "text": "nefes",
-          "startMs": 45785,
-          "endMs": 46197,
+          "startMs": 45337,
+          "endMs": 45749,
           "speaker": "narrator"
         },
         {
           "text": "alıp",
-          "startMs": 46197,
-          "endMs": 46418,
+          "startMs": 45749,
+          "endMs": 45970,
           "speaker": "narrator"
         },
         {
           "text": "baştan",
-          "startMs": 46433,
-          "endMs": 46918,
+          "startMs": 45985,
+          "endMs": 46470,
           "speaker": "narrator"
         },
         {
           "text": "başlamış",
-          "startMs": 46918,
-          "endMs": 47638,
+          "startMs": 46470,
+          "endMs": 47190,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 47830,
-          "endMs": 47962,
+          "startMs": 47382,
+          "endMs": 47514,
           "speaker": "narrator"
         },
         {
           "text": "bu",
-          "startMs": 47977,
-          "endMs": 48153,
+          "startMs": 47529,
+          "endMs": 47705,
           "speaker": "narrator"
         },
         {
           "text": "kez",
-          "startMs": 48168,
-          "endMs": 48462,
+          "startMs": 47720,
+          "endMs": 48014,
           "speaker": "narrator"
         },
         {
           "text": "dört",
-          "startMs": 48462,
-          "endMs": 48771,
+          "startMs": 48014,
+          "endMs": 48323,
           "speaker": "narrator"
         },
         {
           "text": "boncuğu",
-          "startMs": 48771,
-          "endMs": 49212,
+          "startMs": 48323,
+          "endMs": 48764,
           "speaker": "narrator"
         },
         {
           "text": "da",
-          "startMs": 49212,
-          "endMs": 49359,
+          "startMs": 48764,
+          "endMs": 48911,
           "speaker": "narrator"
         },
         {
           "text": "sırasıyla",
-          "startMs": 49359,
-          "endMs": 49947,
+          "startMs": 48911,
+          "endMs": 49499,
           "speaker": "narrator"
         },
         {
           "text": "geçmiş",
-          "startMs": 49947,
-          "endMs": 50565,
+          "startMs": 49499,
+          "endMs": 50117,
           "speaker": "narrator"
         }
       ],
@@ -564,111 +580,111 @@
     {
       "speaker": "dede",
       "text": "Gördün mü? Karışınca baştan alırız, o kadar. Nurgül, sen de söyler misin?",
-      "startMs": 52359,
-      "endMs": 68451,
+      "startMs": 51911,
+      "endMs": 68003,
       "sentences": [
         {
           "text": "Gördün mü?",
-          "startMs": 52359,
-          "endMs": 54855,
+          "startMs": 51911,
+          "endMs": 54407,
           "kind": "dialogue"
         },
         {
           "text": "Karışınca baştan alırız,",
-          "startMs": 55695,
-          "endMs": 59007,
+          "startMs": 55247,
+          "endMs": 58559,
           "kind": "dialogue"
         },
         {
           "text": "o kadar.",
-          "startMs": 59427,
-          "endMs": 61755,
+          "startMs": 58979,
+          "endMs": 61307,
           "kind": "dialogue"
         },
         {
           "text": "Nurgül,",
-          "startMs": 62575,
-          "endMs": 64807,
+          "startMs": 62127,
+          "endMs": 64359,
           "kind": "dialogue"
         },
         {
           "text": "sen de söyler misin?",
-          "startMs": 65227,
-          "endMs": 68371,
+          "startMs": 64779,
+          "endMs": 67923,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Gördün",
-          "startMs": 52469,
-          "endMs": 53247,
+          "startMs": 52021,
+          "endMs": 52799,
           "speaker": "dede"
         },
         {
           "text": "mü",
-          "startMs": 53247,
-          "endMs": 53460,
+          "startMs": 52799,
+          "endMs": 53012,
           "speaker": "dede"
         },
         {
           "text": "Karışınca",
-          "startMs": 55805,
-          "endMs": 56598,
+          "startMs": 55357,
+          "endMs": 56150,
           "speaker": "dede"
         },
         {
           "text": "baştan",
-          "startMs": 56598,
-          "endMs": 57132,
+          "startMs": 56150,
+          "endMs": 56684,
           "speaker": "dede"
         },
         {
           "text": "alırız",
-          "startMs": 57132,
-          "endMs": 57665,
+          "startMs": 56684,
+          "endMs": 57217,
           "speaker": "dede"
         },
         {
           "text": "o",
-          "startMs": 59537,
-          "endMs": 59659,
+          "startMs": 59089,
+          "endMs": 59211,
           "speaker": "dede"
         },
         {
           "text": "kadar",
-          "startMs": 59873,
-          "endMs": 60361,
+          "startMs": 59425,
+          "endMs": 59913,
           "speaker": "dede"
         },
         {
           "text": "Nurgül",
-          "startMs": 62685,
-          "endMs": 63524,
+          "startMs": 62237,
+          "endMs": 63076,
           "speaker": "dede"
         },
         {
           "text": "sen",
-          "startMs": 65337,
-          "endMs": 65734,
+          "startMs": 64889,
+          "endMs": 65286,
           "speaker": "dede"
         },
         {
           "text": "de",
-          "startMs": 65825,
-          "endMs": 65932,
+          "startMs": 65377,
+          "endMs": 65484,
           "speaker": "dede"
         },
         {
           "text": "söyler",
-          "startMs": 65947,
-          "endMs": 66527,
+          "startMs": 65499,
+          "endMs": 66079,
           "speaker": "dede"
         },
         {
           "text": "misin",
-          "startMs": 66527,
-          "endMs": 67014,
+          "startMs": 66079,
+          "endMs": 66566,
           "speaker": "dede"
         }
       ],
@@ -682,5 +698,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

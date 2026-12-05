@@ -1,11 +1,34 @@
 {
   "pageNumber": 15,
-  "durationMs": 111672,
+  "durationMs": 111168,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "footsteps",
+        "atMs": 594
+      },
+      {
+        "id": "bird_song",
+        "atMs": 29591
+      },
+      {
+        "id": "door_knock",
+        "atMs": 44128
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 70063
+      },
+      {
+        "id": "page_turn",
+        "atMs": 73416
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -314,59 +337,60 @@
       "speaker": "nuray",
       "text": "Ben söylüyordum… ama boncuklara bakarak.",
       "startMs": 35248,
-      "endMs": 42308,
+      "endMs": 41966,
       "sentences": [
         {
           "text": "Ben söylüyordum…",
           "startMs": 35248,
-          "endMs": 38056,
+          "endMs": 37788,
           "kind": "dialogue"
         },
         {
           "text": "ama boncuklara bakarak.",
-          "startMs": 39356,
-          "endMs": 42308,
+          "startMs": 39088,
+          "endMs": 41966,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 35362,
-          "endMs": 35698,
+          "startMs": 35354,
+          "endMs": 35657,
           "speaker": "nuray"
         },
         {
           "text": "söylüyordum",
-          "startMs": 35698,
-          "endMs": 36708,
+          "startMs": 35657,
+          "endMs": 36565,
           "speaker": "nuray"
         },
         {
           "text": "ama",
-          "startMs": 39465,
-          "endMs": 39718,
+          "startMs": 39194,
+          "endMs": 39440,
           "speaker": "nuray"
         },
         {
           "text": "boncuklara",
-          "startMs": 39718,
-          "endMs": 40403,
+          "startMs": 39440,
+          "endMs": 40105,
           "speaker": "nuray"
         },
         {
           "text": "bakarak",
-          "startMs": 40403,
-          "endMs": 40998,
+          "startMs": 40105,
+          "endMs": 40683,
           "speaker": "nuray"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
-      "role": "elder_female",
+      "role": "girl_child",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-5Hz",
-        "volume": "+0%"
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -374,87 +398,87 @@
     {
       "speaker": "anne",
       "text": "O zaman gözlerini kapat ve boncukları içinde düşün. Yeşil olan hangisiydi?",
-      "startMs": 42858,
-      "endMs": 51654,
+      "startMs": 42516,
+      "endMs": 51312,
       "sentences": [
         {
           "text": "O zaman gözlerini kapat ve boncukları içinde düşün.",
-          "startMs": 42858,
-          "endMs": 47706,
+          "startMs": 42516,
+          "endMs": 47364,
           "kind": "dialogue"
         },
         {
           "text": "Yeşil olan hangisiydi?",
-          "startMs": 48526,
-          "endMs": 51574,
+          "startMs": 48184,
+          "endMs": 51232,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "O",
-          "startMs": 42966,
-          "endMs": 43025,
+          "startMs": 42624,
+          "endMs": 42683,
           "speaker": "anne"
         },
         {
           "text": "zaman",
-          "startMs": 43084,
-          "endMs": 43481,
+          "startMs": 42742,
+          "endMs": 43139,
           "speaker": "anne"
         },
         {
           "text": "gözlerini",
-          "startMs": 43496,
-          "endMs": 44128,
+          "startMs": 43154,
+          "endMs": 43786,
           "speaker": "anne"
         },
         {
           "text": "kapat",
-          "startMs": 44128,
-          "endMs": 44584,
+          "startMs": 43786,
+          "endMs": 44242,
           "speaker": "anne"
         },
         {
           "text": "ve",
-          "startMs": 44716,
-          "endMs": 44893,
+          "startMs": 44374,
+          "endMs": 44551,
           "speaker": "anne"
         },
         {
           "text": "boncukları",
-          "startMs": 44893,
-          "endMs": 45540,
+          "startMs": 44551,
+          "endMs": 45198,
           "speaker": "anne"
         },
         {
           "text": "içinde",
-          "startMs": 45540,
-          "endMs": 45981,
+          "startMs": 45198,
+          "endMs": 45639,
           "speaker": "anne"
         },
         {
           "text": "düşün",
-          "startMs": 45981,
-          "endMs": 46437,
+          "startMs": 45639,
+          "endMs": 46095,
           "speaker": "anne"
         },
         {
           "text": "Yeşil",
-          "startMs": 48634,
-          "endMs": 49075,
+          "startMs": 48292,
+          "endMs": 48733,
           "speaker": "anne"
         },
         {
           "text": "olan",
-          "startMs": 49076,
-          "endMs": 49428,
+          "startMs": 48734,
+          "endMs": 49086,
           "speaker": "anne"
         },
         {
           "text": "hangisiydi",
-          "startMs": 49428,
-          "endMs": 50325,
+          "startMs": 49086,
+          "endMs": 49983,
           "speaker": "anne"
         }
       ],
@@ -471,225 +495,225 @@
     {
       "speaker": "narrator",
       "text": "Nuray gözlerini sımsıkı yummuş. Karanlığın içinde önce yeşil bir boncuk parlamış, ardından sarısı, mavisi ve en sonunda beyazı. Nuray dudaklarını kıpırdatıp duayı baştan sona söylemiş ve gözlerini açtığında kendisi de şaşırmış.",
-      "startMs": 52204,
-      "endMs": 77508,
+      "startMs": 51862,
+      "endMs": 77166,
       "sentences": [
         {
           "text": "Nuray gözlerini sımsıkı yummuş.",
-          "startMs": 52204,
-          "endMs": 55708,
+          "startMs": 51862,
+          "endMs": 55366,
           "kind": "narration"
         },
         {
           "text": "Karanlığın içinde önce yeşil bir boncuk parlamış,",
-          "startMs": 56528,
-          "endMs": 60992,
+          "startMs": 56186,
+          "endMs": 60650,
           "kind": "narration"
         },
         {
           "text": "ardından sarısı,",
-          "startMs": 61412,
-          "endMs": 64100,
+          "startMs": 61070,
+          "endMs": 63758,
           "kind": "narration"
         },
         {
           "text": "mavisi ve en sonunda beyazı.",
-          "startMs": 64520,
-          "endMs": 68120,
+          "startMs": 64178,
+          "endMs": 67778,
           "kind": "narration"
         },
         {
           "text": "Nuray dudaklarını kıpırdatıp duayı baştan sona söylemiş ve gözlerini açtığında kendisi de şaşırmış.",
-          "startMs": 68940,
-          "endMs": 77508,
+          "startMs": 68598,
+          "endMs": 77166,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Nuray",
-          "startMs": 52312,
-          "endMs": 52665,
+          "startMs": 51970,
+          "endMs": 52323,
           "speaker": "narrator"
         },
         {
           "text": "gözlerini",
-          "startMs": 52665,
-          "endMs": 53342,
+          "startMs": 52323,
+          "endMs": 53000,
           "speaker": "narrator"
         },
         {
           "text": "sımsıkı",
-          "startMs": 53342,
-          "endMs": 53886,
+          "startMs": 53000,
+          "endMs": 53544,
           "speaker": "narrator"
         },
         {
           "text": "yummuş",
-          "startMs": 53886,
-          "endMs": 54474,
+          "startMs": 53544,
+          "endMs": 54132,
           "speaker": "narrator"
         },
         {
           "text": "Karanlığın",
-          "startMs": 56636,
-          "endMs": 57225,
+          "startMs": 56294,
+          "endMs": 56883,
           "speaker": "narrator"
         },
         {
           "text": "içinde",
-          "startMs": 57239,
-          "endMs": 57680,
+          "startMs": 56897,
+          "endMs": 57338,
           "speaker": "narrator"
         },
         {
           "text": "önce",
-          "startMs": 57680,
-          "endMs": 58077,
+          "startMs": 57338,
+          "endMs": 57735,
           "speaker": "narrator"
         },
         {
           "text": "yeşil",
-          "startMs": 58078,
-          "endMs": 58460,
+          "startMs": 57736,
+          "endMs": 58118,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 58460,
-          "endMs": 58577,
+          "startMs": 58118,
+          "endMs": 58235,
           "speaker": "narrator"
         },
         {
           "text": "boncuk",
-          "startMs": 58578,
-          "endMs": 59019,
+          "startMs": 58236,
+          "endMs": 58677,
           "speaker": "narrator"
         },
         {
           "text": "parlamış",
-          "startMs": 59033,
-          "endMs": 59739,
+          "startMs": 58691,
+          "endMs": 59397,
           "speaker": "narrator"
         },
         {
           "text": "ardından",
-          "startMs": 61520,
-          "endMs": 62270,
+          "startMs": 61178,
+          "endMs": 61928,
           "speaker": "narrator"
         },
         {
           "text": "sarısı",
-          "startMs": 62270,
-          "endMs": 62844,
+          "startMs": 61928,
+          "endMs": 62502,
           "speaker": "narrator"
         },
         {
           "text": "mavisi",
-          "startMs": 64628,
-          "endMs": 65275,
+          "startMs": 64286,
+          "endMs": 64933,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 65275,
-          "endMs": 65467,
+          "startMs": 64933,
+          "endMs": 65125,
           "speaker": "narrator"
         },
         {
           "text": "en",
-          "startMs": 65481,
-          "endMs": 65746,
+          "startMs": 65139,
+          "endMs": 65404,
           "speaker": "narrator"
         },
         {
           "text": "sonunda",
-          "startMs": 65746,
-          "endMs": 66231,
+          "startMs": 65404,
+          "endMs": 65889,
           "speaker": "narrator"
         },
         {
           "text": "beyazı",
-          "startMs": 66231,
-          "endMs": 66820,
+          "startMs": 65889,
+          "endMs": 66478,
           "speaker": "narrator"
         },
         {
           "text": "Nuray",
-          "startMs": 69048,
-          "endMs": 69372,
+          "startMs": 68706,
+          "endMs": 69030,
           "speaker": "narrator"
         },
         {
           "text": "dudaklarını",
-          "startMs": 69372,
-          "endMs": 70048,
+          "startMs": 69030,
+          "endMs": 69706,
           "speaker": "narrator"
         },
         {
           "text": "kıpırdatıp",
-          "startMs": 70063,
-          "endMs": 70666,
+          "startMs": 69721,
+          "endMs": 70324,
           "speaker": "narrator"
         },
         {
           "text": "duayı",
-          "startMs": 70695,
-          "endMs": 71092,
+          "startMs": 70353,
+          "endMs": 70750,
           "speaker": "narrator"
         },
         {
           "text": "baştan",
-          "startMs": 71092,
-          "endMs": 71607,
+          "startMs": 70750,
+          "endMs": 71265,
           "speaker": "narrator"
         },
         {
           "text": "sona",
-          "startMs": 71607,
-          "endMs": 71887,
+          "startMs": 71265,
+          "endMs": 71545,
           "speaker": "narrator"
         },
         {
           "text": "söylemiş",
-          "startMs": 71887,
-          "endMs": 72548,
+          "startMs": 71545,
+          "endMs": 72206,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 72666,
-          "endMs": 72798,
+          "startMs": 72324,
+          "endMs": 72456,
           "speaker": "narrator"
         },
         {
           "text": "gözlerini",
-          "startMs": 72798,
-          "endMs": 73416,
+          "startMs": 72456,
+          "endMs": 73074,
           "speaker": "narrator"
         },
         {
           "text": "açtığında",
-          "startMs": 73416,
-          "endMs": 74048,
+          "startMs": 73074,
+          "endMs": 73706,
           "speaker": "narrator"
         },
         {
           "text": "kendisi",
-          "startMs": 74048,
-          "endMs": 74563,
+          "startMs": 73706,
+          "endMs": 74221,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 74563,
-          "endMs": 74725,
+          "startMs": 74221,
+          "endMs": 74383,
           "speaker": "narrator"
         },
         {
           "text": "şaşırmış",
-          "startMs": 74725,
-          "endMs": 75431,
+          "startMs": 74383,
+          "endMs": 75089,
           "speaker": "narrator"
         }
       ],
@@ -706,60 +730,61 @@
     {
       "speaker": "nuray",
       "text": "Söyledim! Boncuklar yokken bile söyledim!",
-      "startMs": 78058,
-      "endMs": 84394,
+      "startMs": 77716,
+      "endMs": 83879,
       "sentences": [
         {
           "text": "Söyledim!",
-          "startMs": 78058,
-          "endMs": 80122,
+          "startMs": 77716,
+          "endMs": 79702,
           "kind": "dialogue"
         },
         {
           "text": "Boncuklar yokken bile söyledim!",
-          "startMs": 80842,
-          "endMs": 84394,
+          "startMs": 80422,
+          "endMs": 83879,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Söyledim",
-          "startMs": 78167,
-          "endMs": 78881,
+          "startMs": 77821,
+          "endMs": 78508,
           "speaker": "nuray"
         },
         {
           "text": "Boncuklar",
-          "startMs": 80951,
-          "endMs": 81665,
+          "startMs": 80529,
+          "endMs": 81225,
           "speaker": "nuray"
         },
         {
           "text": "yokken",
-          "startMs": 81665,
-          "endMs": 82201,
+          "startMs": 81225,
+          "endMs": 81748,
           "speaker": "nuray"
         },
         {
           "text": "bile",
-          "startMs": 82201,
-          "endMs": 82469,
+          "startMs": 81748,
+          "endMs": 82008,
           "speaker": "nuray"
         },
         {
           "text": "söyledim",
-          "startMs": 82469,
-          "endMs": 83094,
+          "startMs": 82008,
+          "endMs": 82618,
           "speaker": "nuray"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
-      "role": "elder_female",
+      "role": "girl_child",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-5Hz",
-        "volume": "+0%"
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -767,57 +792,57 @@
     {
       "speaker": "narrator",
       "text": "Elhamdülillahillezî ahyânâ ba’de mâ emâtenâ ve ileyhi’n-nüşûr.",
-      "startMs": 85594,
-      "endMs": 91810,
+      "startMs": 85079,
+      "endMs": 91295,
       "sentences": [
         {
           "text": "Elhamdülillahillezî ahyânâ ba’de mâ emâtenâ ve ileyhi’n-nüşûr.",
-          "startMs": 85594,
-          "endMs": 91810,
+          "startMs": 85079,
+          "endMs": 91295,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Elhamdülillahillezî",
-          "startMs": 85706,
-          "endMs": 87144,
+          "startMs": 85191,
+          "endMs": 86629,
           "speaker": "narrator"
         },
         {
           "text": "ahyânâ",
-          "startMs": 87159,
-          "endMs": 87831,
+          "startMs": 86644,
+          "endMs": 87316,
           "speaker": "narrator"
         },
         {
           "text": "ba’de",
-          "startMs": 87831,
-          "endMs": 88253,
+          "startMs": 87316,
+          "endMs": 87738,
           "speaker": "narrator"
         },
         {
           "text": "mâ",
-          "startMs": 88253,
-          "endMs": 88472,
+          "startMs": 87738,
+          "endMs": 87957,
           "speaker": "narrator"
         },
         {
           "text": "emâtenâ",
-          "startMs": 88487,
-          "endMs": 89065,
+          "startMs": 87972,
+          "endMs": 88550,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 89081,
-          "endMs": 89269,
+          "startMs": 88566,
+          "endMs": 88754,
           "speaker": "narrator"
         },
         {
           "text": "ileyhi’n-nüşûr",
-          "startMs": 89269,
-          "endMs": 90206,
+          "startMs": 88754,
+          "endMs": 89691,
           "speaker": "narrator"
         }
       ],
@@ -834,69 +859,69 @@
     {
       "speaker": "narrator",
       "text": "Bizi uyuttuktan sonra uyandıran Allah’a hamdolsun. Dönüş O’nadır.",
-      "startMs": 93010,
-      "endMs": 101714,
+      "startMs": 92495,
+      "endMs": 101199,
       "sentences": [
         {
           "text": "Bizi uyuttuktan sonra uyandıran Allah’a hamdolsun.",
-          "startMs": 93010,
-          "endMs": 98410,
+          "startMs": 92495,
+          "endMs": 97895,
           "kind": "narration"
         },
         {
           "text": "Dönüş O’nadır.",
-          "startMs": 99290,
-          "endMs": 101714,
+          "startMs": 98775,
+          "endMs": 101199,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Bizi",
-          "startMs": 93125,
-          "endMs": 93553,
+          "startMs": 92610,
+          "endMs": 93038,
           "speaker": "narrator"
         },
         {
           "text": "uyuttuktan",
-          "startMs": 93569,
-          "endMs": 94441,
+          "startMs": 93054,
+          "endMs": 93926,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 94441,
-          "endMs": 94885,
+          "startMs": 93926,
+          "endMs": 94370,
           "speaker": "narrator"
         },
         {
           "text": "uyandıran",
-          "startMs": 94902,
-          "endMs": 95642,
+          "startMs": 94387,
+          "endMs": 95127,
           "speaker": "narrator"
         },
         {
           "text": "Allah’a",
-          "startMs": 95642,
-          "endMs": 96119,
+          "startMs": 95127,
+          "endMs": 95604,
           "speaker": "narrator"
         },
         {
           "text": "hamdolsun",
-          "startMs": 96119,
-          "endMs": 96974,
+          "startMs": 95604,
+          "endMs": 96459,
           "speaker": "narrator"
         },
         {
           "text": "Dönüş",
-          "startMs": 99402,
-          "endMs": 99886,
+          "startMs": 98887,
+          "endMs": 99371,
           "speaker": "narrator"
         },
         {
           "text": "O’nadır",
-          "startMs": 99902,
-          "endMs": 100465,
+          "startMs": 99387,
+          "endMs": 99950,
           "speaker": "narrator"
         }
       ],
@@ -913,69 +938,69 @@
     {
       "speaker": "narrator",
       "text": "Bizi uyuttuktan sonra uyandıran Allah’a hamdolsun. Dönüş O’nadır.",
-      "startMs": 102914,
-      "endMs": 111618,
+      "startMs": 102399,
+      "endMs": 111103,
       "sentences": [
         {
           "text": "Bizi uyuttuktan sonra uyandıran Allah’a hamdolsun.",
-          "startMs": 102914,
-          "endMs": 108314,
+          "startMs": 102399,
+          "endMs": 107799,
           "kind": "narration"
         },
         {
           "text": "Dönüş O’nadır.",
-          "startMs": 109194,
-          "endMs": 111618,
+          "startMs": 108679,
+          "endMs": 111103,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Bizi",
-          "startMs": 103029,
-          "endMs": 103457,
+          "startMs": 102514,
+          "endMs": 102942,
           "speaker": "narrator"
         },
         {
           "text": "uyuttuktan",
-          "startMs": 103473,
-          "endMs": 104345,
+          "startMs": 102958,
+          "endMs": 103830,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 104345,
-          "endMs": 104789,
+          "startMs": 103830,
+          "endMs": 104274,
           "speaker": "narrator"
         },
         {
           "text": "uyandıran",
-          "startMs": 104806,
-          "endMs": 105546,
+          "startMs": 104291,
+          "endMs": 105031,
           "speaker": "narrator"
         },
         {
           "text": "Allah’a",
-          "startMs": 105546,
-          "endMs": 106023,
+          "startMs": 105031,
+          "endMs": 105508,
           "speaker": "narrator"
         },
         {
           "text": "hamdolsun",
-          "startMs": 106023,
-          "endMs": 106878,
+          "startMs": 105508,
+          "endMs": 106363,
           "speaker": "narrator"
         },
         {
           "text": "Dönüş",
-          "startMs": 109306,
-          "endMs": 109790,
+          "startMs": 108791,
+          "endMs": 109275,
           "speaker": "narrator"
         },
         {
           "text": "O’nadır",
-          "startMs": 109806,
-          "endMs": 110369,
+          "startMs": 109291,
+          "endMs": 109854,
           "speaker": "narrator"
         }
       ],
@@ -989,5 +1014,6 @@
       "emotion": null,
       "kind": "memorize_meaning"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

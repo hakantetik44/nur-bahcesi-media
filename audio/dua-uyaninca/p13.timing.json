@@ -1,11 +1,34 @@
 {
   "pageNumber": 13,
-  "durationMs": 74616,
+  "durationMs": 74472,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_song",
+        "atMs": 9417
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 24111
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 58221
+      },
+      {
+        "id": "door_knock",
+        "atMs": 67638
+      },
+      {
+        "id": "page_turn",
+        "atMs": 68538
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -260,53 +283,54 @@
       "speaker": "nuray",
       "text": "Dört boncuk oldu, babacığım!",
       "startMs": 26496,
-      "endMs": 31644,
+      "endMs": 31494,
       "sentences": [
         {
           "text": "Dört boncuk oldu,",
           "startMs": 26496,
-          "endMs": 29136,
+          "endMs": 29062,
           "kind": "dialogue"
         },
         {
           "text": "babacığım!",
-          "startMs": 29556,
-          "endMs": 31644,
+          "startMs": 29482,
+          "endMs": 31494,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Dört",
-          "startMs": 26605,
-          "endMs": 26962,
+          "startMs": 26602,
+          "endMs": 26948,
           "speaker": "nuray"
         },
         {
           "text": "boncuk",
-          "startMs": 26962,
-          "endMs": 27453,
+          "startMs": 26948,
+          "endMs": 27425,
           "speaker": "nuray"
         },
         {
           "text": "oldu",
-          "startMs": 27453,
-          "endMs": 27915,
+          "startMs": 27425,
+          "endMs": 27871,
           "speaker": "nuray"
         },
         {
           "text": "babacığım",
-          "startMs": 29665,
-          "endMs": 30394,
+          "startMs": 29587,
+          "endMs": 30290,
           "speaker": "nuray"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
-      "role": "elder_female",
+      "role": "girl_child",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-5Hz",
-        "volume": "+0%"
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -314,255 +338,255 @@
     {
       "speaker": "narrator",
       "text": "Nuray bileğini havaya kaldırmış. Babası boncukları sorunca Nuray her birini anlatmış: yeşil teşekkür, sarı güneş, mavi uyku, beyaz dönüş. Babası dinledikçe gülümsemesi büyümüş, sonunda çay bardağını bırakıp Nuray'ın bileğindeki boncuklara tek tek dokunmuş.",
-      "startMs": 32194,
-      "endMs": 63730,
+      "startMs": 32044,
+      "endMs": 63580,
       "sentences": [
         {
           "text": "Nuray bileğini havaya kaldırmış.",
-          "startMs": 32194,
-          "endMs": 35554,
+          "startMs": 32044,
+          "endMs": 35404,
           "kind": "narration"
         },
         {
           "text": "Babası boncukları sorunca Nuray her birini anlatmış:",
-          "startMs": 36374,
-          "endMs": 41246,
+          "startMs": 36224,
+          "endMs": 41096,
           "kind": "narration"
         },
         {
           "text": "yeşil teşekkür,",
-          "startMs": 41766,
-          "endMs": 44286,
+          "startMs": 41616,
+          "endMs": 44136,
           "kind": "narration"
         },
         {
           "text": "sarı güneş,",
-          "startMs": 44706,
-          "endMs": 46914,
+          "startMs": 44556,
+          "endMs": 46764,
           "kind": "narration"
         },
         {
           "text": "mavi uyku,",
-          "startMs": 47334,
-          "endMs": 49662,
+          "startMs": 47184,
+          "endMs": 49512,
           "kind": "narration"
         },
         {
           "text": "beyaz dönüş.",
-          "startMs": 50082,
-          "endMs": 52362,
+          "startMs": 49932,
+          "endMs": 52212,
           "kind": "narration"
         },
         {
           "text": "Babası dinledikçe gülümsemesi büyümüş,",
-          "startMs": 53182,
-          "endMs": 56854,
+          "startMs": 53032,
+          "endMs": 56704,
           "kind": "narration"
         },
         {
           "text": "sonunda çay bardağını bırakıp Nuray'ın bileğindeki boncuklara tek tek dokunmuş.",
-          "startMs": 57274,
-          "endMs": 63730,
+          "startMs": 57124,
+          "endMs": 63580,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Nuray",
-          "startMs": 32302,
-          "endMs": 32685,
+          "startMs": 32152,
+          "endMs": 32535,
           "speaker": "narrator"
         },
         {
           "text": "bileğini",
-          "startMs": 32685,
-          "endMs": 33141,
+          "startMs": 32535,
+          "endMs": 32991,
           "speaker": "narrator"
         },
         {
           "text": "havaya",
-          "startMs": 33141,
-          "endMs": 33538,
+          "startMs": 32991,
+          "endMs": 33388,
           "speaker": "narrator"
         },
         {
           "text": "kaldırmış",
-          "startMs": 33552,
-          "endMs": 34346,
+          "startMs": 33402,
+          "endMs": 34196,
           "speaker": "narrator"
         },
         {
           "text": "Babası",
-          "startMs": 36482,
-          "endMs": 36982,
+          "startMs": 36332,
+          "endMs": 36832,
           "speaker": "narrator"
         },
         {
           "text": "boncukları",
-          "startMs": 36982,
-          "endMs": 37673,
+          "startMs": 36832,
+          "endMs": 37523,
           "speaker": "narrator"
         },
         {
           "text": "sorunca",
-          "startMs": 37674,
-          "endMs": 38188,
+          "startMs": 37524,
+          "endMs": 38038,
           "speaker": "narrator"
         },
         {
           "text": "Nuray",
-          "startMs": 38188,
-          "endMs": 38585,
+          "startMs": 38038,
+          "endMs": 38435,
           "speaker": "narrator"
         },
         {
           "text": "her",
-          "startMs": 38585,
-          "endMs": 38894,
+          "startMs": 38435,
+          "endMs": 38744,
           "speaker": "narrator"
         },
         {
           "text": "birini",
-          "startMs": 38894,
-          "endMs": 39247,
+          "startMs": 38744,
+          "endMs": 39097,
           "speaker": "narrator"
         },
         {
           "text": "anlatmış",
-          "startMs": 39247,
-          "endMs": 40012,
+          "startMs": 39097,
+          "endMs": 39862,
           "speaker": "narrator"
         },
         {
           "text": "yeşil",
-          "startMs": 41874,
-          "endMs": 42345,
+          "startMs": 41724,
+          "endMs": 42195,
           "speaker": "narrator"
         },
         {
           "text": "teşekkür",
-          "startMs": 42345,
-          "endMs": 43080,
+          "startMs": 42195,
+          "endMs": 42930,
           "speaker": "narrator"
         },
         {
           "text": "sarı",
-          "startMs": 44814,
-          "endMs": 45182,
+          "startMs": 44664,
+          "endMs": 45032,
           "speaker": "narrator"
         },
         {
           "text": "güneş",
-          "startMs": 45182,
-          "endMs": 45726,
+          "startMs": 45032,
+          "endMs": 45576,
           "speaker": "narrator"
         },
         {
           "text": "mavi",
-          "startMs": 47442,
-          "endMs": 47942,
+          "startMs": 47292,
+          "endMs": 47792,
           "speaker": "narrator"
         },
         {
           "text": "uyku",
-          "startMs": 47957,
-          "endMs": 48383,
+          "startMs": 47807,
+          "endMs": 48233,
           "speaker": "narrator"
         },
         {
           "text": "beyaz",
-          "startMs": 50190,
-          "endMs": 50646,
+          "startMs": 50040,
+          "endMs": 50496,
           "speaker": "narrator"
         },
         {
           "text": "dönüş",
-          "startMs": 50646,
-          "endMs": 51131,
+          "startMs": 50496,
+          "endMs": 50981,
           "speaker": "narrator"
         },
         {
           "text": "Babası",
-          "startMs": 53290,
-          "endMs": 53761,
+          "startMs": 53140,
+          "endMs": 53611,
           "speaker": "narrator"
         },
         {
           "text": "dinledikçe",
-          "startMs": 53761,
-          "endMs": 54423,
+          "startMs": 53611,
+          "endMs": 54273,
           "speaker": "narrator"
         },
         {
           "text": "gülümsemesi",
-          "startMs": 54423,
-          "endMs": 55129,
+          "startMs": 54273,
+          "endMs": 54979,
           "speaker": "narrator"
         },
         {
           "text": "büyümüş",
-          "startMs": 55129,
-          "endMs": 55643,
+          "startMs": 54979,
+          "endMs": 55493,
           "speaker": "narrator"
         },
         {
           "text": "sonunda",
-          "startMs": 57382,
-          "endMs": 57912,
+          "startMs": 57232,
+          "endMs": 57762,
           "speaker": "narrator"
         },
         {
           "text": "çay",
-          "startMs": 57912,
-          "endMs": 58221,
+          "startMs": 57762,
+          "endMs": 58071,
           "speaker": "narrator"
         },
         {
           "text": "bardağını",
-          "startMs": 58221,
-          "endMs": 58838,
+          "startMs": 58071,
+          "endMs": 58688,
           "speaker": "narrator"
         },
         {
           "text": "bırakıp",
-          "startMs": 58838,
-          "endMs": 59265,
+          "startMs": 58688,
+          "endMs": 59115,
           "speaker": "narrator"
         },
         {
           "text": "Nuray'ın",
-          "startMs": 59279,
-          "endMs": 59706,
+          "startMs": 59129,
+          "endMs": 59556,
           "speaker": "narrator"
         },
         {
           "text": "bileğindeki",
-          "startMs": 59706,
-          "endMs": 60338,
+          "startMs": 59556,
+          "endMs": 60188,
           "speaker": "narrator"
         },
         {
           "text": "boncuklara",
-          "startMs": 60338,
-          "endMs": 61000,
+          "startMs": 60188,
+          "endMs": 60850,
           "speaker": "narrator"
         },
         {
           "text": "tek",
-          "startMs": 61000,
-          "endMs": 61279,
+          "startMs": 60850,
+          "endMs": 61129,
           "speaker": "narrator"
         },
         {
           "text": "tek",
-          "startMs": 61294,
-          "endMs": 61529,
+          "startMs": 61144,
+          "endMs": 61379,
           "speaker": "narrator"
         },
         {
           "text": "dokunmuş",
-          "startMs": 61544,
-          "endMs": 62206,
+          "startMs": 61394,
+          "endMs": 62056,
           "speaker": "narrator"
         }
       ],
@@ -579,105 +603,105 @@
     {
       "speaker": "baba",
       "text": "Demek güzel bir sözle başlamak insanın içini açıyor. Yarın sabah ben de sizinle söyleyeyim.",
-      "startMs": 64280,
-      "endMs": 74556,
+      "startMs": 64130,
+      "endMs": 74406,
       "sentences": [
         {
           "text": "Demek güzel bir sözle başlamak insanın içini açıyor.",
-          "startMs": 64280,
-          "endMs": 69584,
+          "startMs": 64130,
+          "endMs": 69434,
           "kind": "dialogue"
         },
         {
           "text": "Yarın sabah ben de sizinle söyleyeyim.",
-          "startMs": 70404,
-          "endMs": 74556,
+          "startMs": 70254,
+          "endMs": 74406,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Demek",
-          "startMs": 64388,
-          "endMs": 65094,
+          "startMs": 64238,
+          "endMs": 64944,
           "speaker": "baba"
         },
         {
           "text": "güzel",
-          "startMs": 65094,
-          "endMs": 65594,
+          "startMs": 64944,
+          "endMs": 65444,
           "speaker": "baba"
         },
         {
           "text": "bir",
-          "startMs": 65594,
-          "endMs": 65785,
+          "startMs": 65444,
+          "endMs": 65635,
           "speaker": "baba"
         },
         {
           "text": "sözle",
-          "startMs": 65785,
-          "endMs": 66227,
+          "startMs": 65635,
+          "endMs": 66077,
           "speaker": "baba"
         },
         {
           "text": "başlamak",
-          "startMs": 66227,
-          "endMs": 66815,
+          "startMs": 66077,
+          "endMs": 66665,
           "speaker": "baba"
         },
         {
           "text": "insanın",
-          "startMs": 66830,
-          "endMs": 67330,
+          "startMs": 66680,
+          "endMs": 67180,
           "speaker": "baba"
         },
         {
           "text": "içini",
-          "startMs": 67330,
-          "endMs": 67638,
+          "startMs": 67180,
+          "endMs": 67488,
           "speaker": "baba"
         },
         {
           "text": "açıyor",
-          "startMs": 67638,
-          "endMs": 68168,
+          "startMs": 67488,
+          "endMs": 68018,
           "speaker": "baba"
         },
         {
           "text": "Yarın",
-          "startMs": 70512,
-          "endMs": 71086,
+          "startMs": 70362,
+          "endMs": 70936,
           "speaker": "baba"
         },
         {
           "text": "sabah",
-          "startMs": 71086,
-          "endMs": 71571,
+          "startMs": 70936,
+          "endMs": 71421,
           "speaker": "baba"
         },
         {
           "text": "ben",
-          "startMs": 71586,
-          "endMs": 71806,
+          "startMs": 71436,
+          "endMs": 71656,
           "speaker": "baba"
         },
         {
           "text": "de",
-          "startMs": 71836,
-          "endMs": 71924,
+          "startMs": 71686,
+          "endMs": 71774,
           "speaker": "baba"
         },
         {
           "text": "sizinle",
-          "startMs": 71924,
-          "endMs": 72439,
+          "startMs": 71774,
+          "endMs": 72289,
           "speaker": "baba"
         },
         {
           "text": "söyleyeyim",
-          "startMs": 72439,
-          "endMs": 73203,
+          "startMs": 72289,
+          "endMs": 73053,
           "speaker": "baba"
         }
       ],
@@ -691,5 +715,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

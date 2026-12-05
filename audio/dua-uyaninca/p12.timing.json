@@ -1,11 +1,30 @@
 {
   "pageNumber": 12,
-  "durationMs": 70296,
+  "durationMs": 69816,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_song",
+        "atMs": 32881
+      },
+      {
+        "id": "footsteps",
+        "atMs": 57210
+      },
+      {
+        "id": "door_knock",
+        "atMs": 62052
+      },
+      {
+        "id": "page_turn",
+        "atMs": 62952
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -265,107 +284,108 @@
       "speaker": "nuray",
       "text": "Gel, bileğimi tut. Ben söyleyeyim, sen arkamdan söyle. Yeşilden başlıyoruz.",
       "startMs": 27154,
-      "endMs": 42210,
+      "endMs": 41845,
       "sentences": [
         {
           "text": "Gel,",
           "startMs": 27154,
-          "endMs": 29026,
+          "endMs": 28998,
           "kind": "dialogue"
         },
         {
           "text": "bileğimi tut.",
-          "startMs": 29446,
-          "endMs": 31654,
+          "startMs": 29418,
+          "endMs": 31551,
           "kind": "dialogue"
         },
         {
           "text": "Ben söyleyeyim,",
-          "startMs": 32474,
-          "endMs": 34970,
+          "startMs": 32371,
+          "endMs": 34772,
           "kind": "dialogue"
         },
         {
           "text": "sen arkamdan söyle.",
-          "startMs": 35390,
-          "endMs": 38390,
+          "startMs": 35192,
+          "endMs": 38096,
           "kind": "dialogue"
         },
         {
           "text": "Yeşilden başlıyoruz.",
-          "startMs": 39210,
-          "endMs": 42210,
+          "startMs": 38916,
+          "endMs": 41845,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Gel",
-          "startMs": 27263,
-          "endMs": 27709,
+          "startMs": 27260,
+          "endMs": 27695,
           "speaker": "nuray"
         },
         {
           "text": "bileğimi",
-          "startMs": 29555,
-          "endMs": 30076,
+          "startMs": 29523,
+          "endMs": 30026,
           "speaker": "nuray"
         },
         {
           "text": "tut",
-          "startMs": 30091,
-          "endMs": 30359,
+          "startMs": 30041,
+          "endMs": 30299,
           "speaker": "nuray"
         },
         {
           "text": "Ben",
-          "startMs": 32583,
-          "endMs": 32881,
+          "startMs": 32477,
+          "endMs": 32765,
           "speaker": "nuray"
         },
         {
           "text": "söyleyeyim",
-          "startMs": 32881,
-          "endMs": 33699,
+          "startMs": 32765,
+          "endMs": 33559,
           "speaker": "nuray"
         },
         {
           "text": "sen",
-          "startMs": 35499,
-          "endMs": 35797,
+          "startMs": 35298,
+          "endMs": 35587,
           "speaker": "nuray"
         },
         {
           "text": "arkamdan",
-          "startMs": 35812,
-          "endMs": 36585,
+          "startMs": 35602,
+          "endMs": 36355,
           "speaker": "nuray"
         },
         {
           "text": "söyle",
-          "startMs": 36585,
-          "endMs": 37121,
+          "startMs": 36355,
+          "endMs": 36875,
           "speaker": "nuray"
         },
         {
           "text": "Yeşilden",
-          "startMs": 39319,
-          "endMs": 40004,
+          "startMs": 39022,
+          "endMs": 39689,
           "speaker": "nuray"
         },
         {
           "text": "başlıyoruz",
-          "startMs": 40004,
-          "endMs": 40896,
+          "startMs": 39689,
+          "endMs": 40557,
           "speaker": "nuray"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
-      "role": "elder_female",
+      "role": "girl_child",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-5Hz",
-        "volume": "+0%"
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -373,177 +393,177 @@
     {
       "speaker": "narrator",
       "text": "Nurgül kardeşinin yanına, yere çömelmiş. İki kardeş boncuklara sırayla dokunarak duayı yavaş yavaş okumuşlar. Nurgül'ün sesi önce kısık çıkmış, sonra yavaş yavaş açılmış.",
-      "startMs": 42760,
-      "endMs": 63912,
+      "startMs": 42395,
+      "endMs": 63547,
       "sentences": [
         {
           "text": "Nurgül kardeşinin yanına,",
-          "startMs": 42760,
-          "endMs": 45856,
+          "startMs": 42395,
+          "endMs": 45491,
           "kind": "narration"
         },
         {
           "text": "yere çömelmiş.",
-          "startMs": 46276,
-          "endMs": 48772,
+          "startMs": 45911,
+          "endMs": 48407,
           "kind": "narration"
         },
         {
           "text": "İki kardeş boncuklara sırayla dokunarak duayı yavaş yavaş okumuşlar.",
-          "startMs": 49592,
-          "endMs": 55664,
+          "startMs": 49227,
+          "endMs": 55299,
           "kind": "narration"
         },
         {
           "text": "Nurgül'ün sesi önce kısık çıkmış,",
-          "startMs": 56484,
-          "endMs": 60156,
+          "startMs": 56119,
+          "endMs": 59791,
           "kind": "narration"
         },
         {
           "text": "sonra yavaş yavaş açılmış.",
-          "startMs": 60576,
-          "endMs": 63912,
+          "startMs": 60211,
+          "endMs": 63547,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Nurgül",
-          "startMs": 42868,
-          "endMs": 43339,
+          "startMs": 42503,
+          "endMs": 42974,
           "speaker": "narrator"
         },
         {
           "text": "kardeşinin",
-          "startMs": 43339,
-          "endMs": 44133,
+          "startMs": 42974,
+          "endMs": 43768,
           "speaker": "narrator"
         },
         {
           "text": "yanına",
-          "startMs": 44133,
-          "endMs": 44618,
+          "startMs": 43768,
+          "endMs": 44253,
           "speaker": "narrator"
         },
         {
           "text": "yere",
-          "startMs": 46384,
-          "endMs": 46737,
+          "startMs": 46019,
+          "endMs": 46372,
           "speaker": "narrator"
         },
         {
           "text": "çömelmiş",
-          "startMs": 46737,
-          "endMs": 47531,
+          "startMs": 46372,
+          "endMs": 47166,
           "speaker": "narrator"
         },
         {
           "text": "İki",
-          "startMs": 49700,
-          "endMs": 49965,
+          "startMs": 49335,
+          "endMs": 49600,
           "speaker": "narrator"
         },
         {
           "text": "kardeş",
-          "startMs": 49965,
-          "endMs": 50524,
+          "startMs": 49600,
+          "endMs": 50159,
           "speaker": "narrator"
         },
         {
           "text": "boncuklara",
-          "startMs": 50524,
-          "endMs": 51171,
+          "startMs": 50159,
+          "endMs": 50806,
           "speaker": "narrator"
         },
         {
           "text": "sırayla",
-          "startMs": 51171,
-          "endMs": 51686,
+          "startMs": 50806,
+          "endMs": 51321,
           "speaker": "narrator"
         },
         {
           "text": "dokunarak",
-          "startMs": 51686,
-          "endMs": 52289,
+          "startMs": 51321,
+          "endMs": 51924,
           "speaker": "narrator"
         },
         {
           "text": "duayı",
-          "startMs": 52318,
-          "endMs": 52803,
+          "startMs": 51953,
+          "endMs": 52438,
           "speaker": "narrator"
         },
         {
           "text": "yavaş",
-          "startMs": 52803,
-          "endMs": 53230,
+          "startMs": 52438,
+          "endMs": 52865,
           "speaker": "narrator"
         },
         {
           "text": "yavaş",
-          "startMs": 53230,
-          "endMs": 53597,
+          "startMs": 52865,
+          "endMs": 53232,
           "speaker": "narrator"
         },
         {
           "text": "okumuşlar",
-          "startMs": 53597,
-          "endMs": 54318,
+          "startMs": 53232,
+          "endMs": 53953,
           "speaker": "narrator"
         },
         {
           "text": "Nurgül'ün",
-          "startMs": 56592,
-          "endMs": 57210,
+          "startMs": 56227,
+          "endMs": 56845,
           "speaker": "narrator"
         },
         {
           "text": "sesi",
-          "startMs": 57210,
-          "endMs": 57622,
+          "startMs": 56845,
+          "endMs": 57257,
           "speaker": "narrator"
         },
         {
           "text": "önce",
-          "startMs": 57622,
-          "endMs": 58048,
+          "startMs": 57257,
+          "endMs": 57683,
           "speaker": "narrator"
         },
         {
           "text": "kısık",
-          "startMs": 58063,
-          "endMs": 58401,
+          "startMs": 57698,
+          "endMs": 58036,
           "speaker": "narrator"
         },
         {
           "text": "çıkmış",
-          "startMs": 58416,
-          "endMs": 58945,
+          "startMs": 58051,
+          "endMs": 58580,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 60684,
-          "endMs": 61155,
+          "startMs": 60319,
+          "endMs": 60790,
           "speaker": "narrator"
         },
         {
           "text": "yavaş",
-          "startMs": 61155,
-          "endMs": 61655,
+          "startMs": 60790,
+          "endMs": 61290,
           "speaker": "narrator"
         },
         {
           "text": "yavaş",
-          "startMs": 61655,
-          "endMs": 62052,
+          "startMs": 61290,
+          "endMs": 61687,
           "speaker": "narrator"
         },
         {
           "text": "açılmış",
-          "startMs": 62052,
-          "endMs": 62699,
+          "startMs": 61687,
+          "endMs": 62334,
           "speaker": "narrator"
         }
       ],
@@ -560,63 +580,65 @@
     {
       "speaker": "nuray",
       "text": "Oldu! Hem de hiç homurdanmadan.",
-      "startMs": 64462,
-      "endMs": 70246,
+      "startMs": 64097,
+      "endMs": 69762,
       "sentences": [
         {
           "text": "Oldu!",
-          "startMs": 64462,
-          "endMs": 66334,
+          "startMs": 64097,
+          "endMs": 65948,
           "kind": "dialogue"
         },
         {
           "text": "Hem de hiç homurdanmadan.",
-          "startMs": 67054,
-          "endMs": 70246,
+          "startMs": 66668,
+          "endMs": 69762,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Oldu",
-          "startMs": 64571,
-          "endMs": 65017,
+          "startMs": 64204,
+          "endMs": 64640,
           "speaker": "nuray"
         },
         {
           "text": "Hem",
-          "startMs": 67163,
-          "endMs": 67371,
+          "startMs": 66774,
+          "endMs": 66977,
           "speaker": "nuray"
         },
         {
           "text": "de",
-          "startMs": 67431,
-          "endMs": 67639,
+          "startMs": 67035,
+          "endMs": 67238,
           "speaker": "nuray"
         },
         {
           "text": "hiç",
-          "startMs": 67639,
-          "endMs": 67937,
+          "startMs": 67238,
+          "endMs": 67527,
           "speaker": "nuray"
         },
         {
           "text": "homurdanmadan",
-          "startMs": 67952,
-          "endMs": 69008,
+          "startMs": 67542,
+          "endMs": 68569,
           "speaker": "nuray"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
-      "role": "elder_female",
+      "role": "girl_child",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-5Hz",
-        "volume": "+0%"
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }
