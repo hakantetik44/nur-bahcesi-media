@@ -1,11 +1,13 @@
 {
   "pageNumber": 2,
-  "durationMs": 55968,
+  "durationMs": 56040,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": []
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -385,34 +387,34 @@
       "speaker": "ceyda",
       "text": "Onlarınki yeni.",
       "startMs": 49658,
-      "endMs": 52178,
+      "endMs": 52250,
       "sentences": [
         {
           "text": "Onlarınki yeni.",
           "startMs": 49658,
-          "endMs": 52178,
+          "endMs": 52250,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Onlarınki",
-          "startMs": 49767,
-          "endMs": 50496,
+          "startMs": 49768,
+          "endMs": 50515,
           "speaker": "ceyda"
         },
         {
           "text": "yeni",
-          "startMs": 50496,
-          "endMs": 50928,
+          "startMs": 50515,
+          "endMs": 50957,
           "speaker": "ceyda"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
       "role": "elder_female",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-12Hz",
+        "rate": "-18%",
+        "pitch": "-16Hz",
         "volume": "+0%"
       },
       "emotion": null,
@@ -421,39 +423,39 @@
     {
       "speaker": "bilal",
       "text": "Bizimki de iş görür.",
-      "startMs": 52728,
-      "endMs": 55920,
+      "startMs": 52800,
+      "endMs": 55992,
       "sentences": [
         {
           "text": "Bizimki de iş görür.",
-          "startMs": 52728,
-          "endMs": 55920,
+          "startMs": 52800,
+          "endMs": 55992,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Bizimki",
-          "startMs": 52838,
-          "endMs": 53631,
+          "startMs": 52910,
+          "endMs": 53703,
           "speaker": "bilal"
         },
         {
           "text": "de",
-          "startMs": 53631,
-          "endMs": 53799,
+          "startMs": 53703,
+          "endMs": 53871,
           "speaker": "bilal"
         },
         {
           "text": "iş",
-          "startMs": 53799,
-          "endMs": 54119,
+          "startMs": 53871,
+          "endMs": 54191,
           "speaker": "bilal"
         },
         {
           "text": "görür",
-          "startMs": 54119,
-          "endMs": 54561,
+          "startMs": 54191,
+          "endMs": 54633,
           "speaker": "bilal"
         }
       ],
@@ -467,5 +469,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

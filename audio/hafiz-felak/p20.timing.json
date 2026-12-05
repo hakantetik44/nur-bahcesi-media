@@ -1,11 +1,26 @@
 {
   "pageNumber": 20,
-  "durationMs": 65232,
+  "durationMs": 65304,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_song",
+        "atMs": 5176
+      },
+      {
+        "id": "water_pour",
+        "atMs": 12171
+      },
+      {
+        "id": "footsteps",
+        "atMs": 59530
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -379,46 +394,46 @@
       "speaker": "ceyda",
       "text": "Okuyunca yumurta kırılmaz mı;",
       "startMs": 51658,
-      "endMs": 54970,
+      "endMs": 55042,
       "sentences": [
         {
           "text": "Okuyunca yumurta kırılmaz mı;",
           "startMs": 51658,
-          "endMs": 54970,
+          "endMs": 55042,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Okuyunca",
-          "startMs": 51767,
-          "endMs": 52407,
+          "startMs": 51768,
+          "endMs": 52424,
           "speaker": "ceyda"
         },
         {
           "text": "yumurta",
-          "startMs": 52407,
-          "endMs": 52913,
+          "startMs": 52424,
+          "endMs": 52942,
           "speaker": "ceyda"
         },
         {
           "text": "kırılmaz",
-          "startMs": 52913,
-          "endMs": 53538,
+          "startMs": 52942,
+          "endMs": 53583,
           "speaker": "ceyda"
         },
         {
           "text": "mı",
-          "startMs": 53538,
-          "endMs": 53731,
+          "startMs": 53583,
+          "endMs": 53781,
           "speaker": "ceyda"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
       "role": "elder_female",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-12Hz",
+        "rate": "-18%",
+        "pitch": "-16Hz",
         "volume": "+0%"
       },
       "emotion": null,
@@ -427,75 +442,75 @@
     {
       "speaker": "dede",
       "text": "O sözü burda tutmayız, evladım; Sûre tılsım değil;",
-      "startMs": 55520,
-      "endMs": 65176,
+      "startMs": 55592,
+      "endMs": 65248,
       "sentences": [
         {
           "text": "O sözü burda tutmayız,",
-          "startMs": 55520,
-          "endMs": 58928,
+          "startMs": 55592,
+          "endMs": 59000,
           "kind": "dialogue"
         },
         {
           "text": "evladım;",
-          "startMs": 59348,
-          "endMs": 61796,
+          "startMs": 59420,
+          "endMs": 61868,
           "kind": "dialogue"
         },
         {
           "text": "Sûre tılsım değil;",
-          "startMs": 62296,
-          "endMs": 65176,
+          "startMs": 62368,
+          "endMs": 65248,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "O",
-          "startMs": 55630,
-          "endMs": 55752,
+          "startMs": 55702,
+          "endMs": 55824,
           "speaker": "dede"
         },
         {
           "text": "sözü",
-          "startMs": 56012,
-          "endMs": 56423,
+          "startMs": 56084,
+          "endMs": 56495,
           "speaker": "dede"
         },
         {
           "text": "burda",
-          "startMs": 56423,
-          "endMs": 56819,
+          "startMs": 56495,
+          "endMs": 56891,
           "speaker": "dede"
         },
         {
           "text": "tutmayız",
-          "startMs": 56820,
-          "endMs": 57597,
+          "startMs": 56892,
+          "endMs": 57669,
           "speaker": "dede"
         },
         {
           "text": "evladım",
-          "startMs": 59458,
-          "endMs": 60434,
+          "startMs": 59530,
+          "endMs": 60506,
           "speaker": "dede"
         },
         {
           "text": "Sûre",
-          "startMs": 62406,
-          "endMs": 62818,
+          "startMs": 62478,
+          "endMs": 62890,
           "speaker": "dede"
         },
         {
           "text": "tılsım",
-          "startMs": 62833,
-          "endMs": 63336,
+          "startMs": 62905,
+          "endMs": 63408,
           "speaker": "dede"
         },
         {
           "text": "değil",
-          "startMs": 63336,
-          "endMs": 63778,
+          "startMs": 63408,
+          "endMs": 63850,
           "speaker": "dede"
         }
       ],
@@ -509,5 +524,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

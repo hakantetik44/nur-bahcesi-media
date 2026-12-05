@@ -2,10 +2,33 @@
   "pageNumber": 21,
   "durationMs": 73536,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_song",
+        "atMs": 17054
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 17987
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 27595
+      },
+      {
+        "id": "door_knock",
+        "atMs": 30068
+      },
+      {
+        "id": "footsteps",
+        "atMs": 34588
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -464,28 +487,28 @@
       "words": [
         {
           "text": "Bu",
-          "startMs": 54537,
-          "endMs": 54775,
+          "startMs": 54538,
+          "endMs": 54782,
           "speaker": "ceyda"
         },
         {
           "text": "mu",
-          "startMs": 54775,
-          "endMs": 55073,
+          "startMs": 54782,
+          "endMs": 55087,
           "speaker": "ceyda"
         },
         {
           "text": "dede",
-          "startMs": 56829,
-          "endMs": 57231,
+          "startMs": 56830,
+          "endMs": 57242,
           "speaker": "ceyda"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
       "role": "elder_female",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-12Hz",
+        "rate": "-18%",
+        "pitch": "-16Hz",
         "volume": "+0%"
       },
       "emotion": null,
@@ -619,5 +642,6 @@
       "emotion": null,
       "kind": "dua_meaning"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

@@ -1,11 +1,22 @@
 {
   "pageNumber": 29,
-  "durationMs": 55512,
+  "durationMs": 55560,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 10822
+      },
+      {
+        "id": "footsteps",
+        "atMs": 13912
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -367,34 +378,34 @@
       "speaker": "ceyda",
       "text": "Kapalı kalmış.",
       "startMs": 49626,
-      "endMs": 51954,
+      "endMs": 52002,
       "sentences": [
         {
           "text": "Kapalı kalmış.",
           "startMs": 49626,
-          "endMs": 51954,
+          "endMs": 52002,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Kapalı",
-          "startMs": 49735,
-          "endMs": 50137,
+          "startMs": 49736,
+          "endMs": 50148,
           "speaker": "ceyda"
         },
         {
           "text": "kalmış",
-          "startMs": 50137,
-          "endMs": 50747,
+          "startMs": 50148,
+          "endMs": 50773,
           "speaker": "ceyda"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
       "role": "elder_female",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-12Hz",
+        "rate": "-18%",
+        "pitch": "-16Hz",
         "volume": "+0%"
       },
       "emotion": null,
@@ -403,27 +414,27 @@
     {
       "speaker": "bilal",
       "text": "Sen kapatmıştın.",
-      "startMs": 52504,
-      "endMs": 55456,
+      "startMs": 52552,
+      "endMs": 55504,
       "sentences": [
         {
           "text": "Sen kapatmıştın.",
-          "startMs": 52504,
-          "endMs": 55456,
+          "startMs": 52552,
+          "endMs": 55504,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Sen",
-          "startMs": 52614,
-          "endMs": 52980,
+          "startMs": 52662,
+          "endMs": 53028,
           "speaker": "bilal"
         },
         {
           "text": "kapatmıştın",
-          "startMs": 53118,
-          "endMs": 54108,
+          "startMs": 53166,
+          "endMs": 54156,
           "speaker": "bilal"
         }
       ],
@@ -437,5 +448,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

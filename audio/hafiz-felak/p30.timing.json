@@ -1,11 +1,26 @@
 {
   "pageNumber": 30,
-  "durationMs": 58224,
+  "durationMs": 58272,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "page_turn",
+        "atMs": 1285
+      },
+      {
+        "id": "door_knock",
+        "atMs": 4248
+      },
+      {
+        "id": "footsteps",
+        "atMs": 36296
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -373,34 +388,34 @@
       "speaker": "ceyda",
       "text": "Kabuk duruyor.",
       "startMs": 52150,
-      "endMs": 54502,
+      "endMs": 54550,
       "sentences": [
         {
           "text": "Kabuk duruyor.",
           "startMs": 52150,
-          "endMs": 54502,
+          "endMs": 54550,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Kabuk",
-          "startMs": 52259,
-          "endMs": 52646,
+          "startMs": 52260,
+          "endMs": 52657,
           "speaker": "ceyda"
         },
         {
           "text": "duruyor",
-          "startMs": 52661,
-          "endMs": 53211,
+          "startMs": 52672,
+          "endMs": 53236,
           "speaker": "ceyda"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
       "role": "elder_female",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-12Hz",
+        "rate": "-18%",
+        "pitch": "-16Hz",
         "volume": "+0%"
       },
       "emotion": null,
@@ -409,27 +424,27 @@
     {
       "speaker": "bilal",
       "text": "Bıraktığımız yerde.",
-      "startMs": 55052,
-      "endMs": 58172,
+      "startMs": 55100,
+      "endMs": 58220,
       "sentences": [
         {
           "text": "Bıraktığımız yerde.",
-          "startMs": 55052,
-          "endMs": 58172,
+          "startMs": 55100,
+          "endMs": 58220,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Bıraktığımız",
-          "startMs": 55162,
-          "endMs": 56260,
+          "startMs": 55210,
+          "endMs": 56308,
           "speaker": "bilal"
         },
         {
           "text": "yerde",
-          "startMs": 56260,
-          "endMs": 56778,
+          "startMs": 56308,
+          "endMs": 56826,
           "speaker": "bilal"
         }
       ],
@@ -443,5 +458,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

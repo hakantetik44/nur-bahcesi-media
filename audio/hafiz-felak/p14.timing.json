@@ -1,11 +1,22 @@
 {
   "pageNumber": 14,
-  "durationMs": 74424,
+  "durationMs": 74496,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_song",
+        "atMs": 5566
+      },
+      {
+        "id": "footsteps",
+        "atMs": 53616
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -416,46 +427,46 @@
       "speaker": "ceyda",
       "text": "Karanlığın yüzü var mı?",
       "startMs": 56432,
-      "endMs": 59440,
+      "endMs": 59512,
       "sentences": [
         {
           "text": "Karanlığın yüzü var mı?",
           "startMs": 56432,
-          "endMs": 59360,
+          "endMs": 59432,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Karanlığın",
-          "startMs": 56541,
-          "endMs": 57226,
+          "startMs": 56542,
+          "endMs": 57244,
           "speaker": "ceyda"
         },
         {
           "text": "yüzü",
-          "startMs": 57226,
-          "endMs": 57553,
+          "startMs": 57244,
+          "endMs": 57579,
           "speaker": "ceyda"
         },
         {
           "text": "var",
-          "startMs": 57553,
-          "endMs": 57851,
+          "startMs": 57579,
+          "endMs": 57884,
           "speaker": "ceyda"
         },
         {
           "text": "mı",
-          "startMs": 57851,
-          "endMs": 58089,
+          "startMs": 57884,
+          "endMs": 58128,
           "speaker": "ceyda"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
       "role": "elder_female",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-12Hz",
+        "rate": "-18%",
+        "pitch": "-16Hz",
         "volume": "+0%"
       },
       "emotion": null,
@@ -464,57 +475,57 @@
     {
       "speaker": "dede",
       "text": "Yüzü yok, evladım. Çökünce sığınılır.",
-      "startMs": 59990,
-      "endMs": 68670,
+      "startMs": 60062,
+      "endMs": 68742,
       "sentences": [
         {
           "text": "Yüzü yok,",
-          "startMs": 59990,
-          "endMs": 62270,
+          "startMs": 60062,
+          "endMs": 62342,
           "kind": "dialogue"
         },
         {
           "text": "evladım.",
-          "startMs": 62690,
-          "endMs": 65066,
+          "startMs": 62762,
+          "endMs": 65138,
           "kind": "dialogue"
         },
         {
           "text": "Çökünce sığınılır.",
-          "startMs": 65886,
-          "endMs": 68670,
+          "startMs": 65958,
+          "endMs": 68742,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Yüzü",
-          "startMs": 60100,
-          "endMs": 60664,
+          "startMs": 60172,
+          "endMs": 60736,
           "speaker": "dede"
         },
         {
           "text": "yok",
-          "startMs": 60665,
-          "endMs": 60969,
+          "startMs": 60737,
+          "endMs": 61041,
           "speaker": "dede"
         },
         {
           "text": "evladım",
-          "startMs": 62800,
-          "endMs": 63730,
+          "startMs": 62872,
+          "endMs": 63802,
           "speaker": "dede"
         },
         {
           "text": "Çökünce",
-          "startMs": 65996,
-          "endMs": 66606,
+          "startMs": 66068,
+          "endMs": 66678,
           "speaker": "dede"
         },
         {
           "text": "sığınılır",
-          "startMs": 66606,
-          "endMs": 67277,
+          "startMs": 66678,
+          "endMs": 67349,
           "speaker": "dede"
         }
       ],
@@ -531,45 +542,45 @@
     {
       "speaker": "narrator",
       "text": "Karanlığı çöktüğü zaman gecenin şerrinden.",
-      "startMs": 69870,
-      "endMs": 74358,
+      "startMs": 69942,
+      "endMs": 74430,
       "sentences": [
         {
           "text": "Karanlığı çöktüğü zaman gecenin şerrinden.",
-          "startMs": 69870,
-          "endMs": 74358,
+          "startMs": 69942,
+          "endMs": 74430,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Karanlığı",
-          "startMs": 69982,
-          "endMs": 70685,
+          "startMs": 70054,
+          "endMs": 70757,
           "speaker": "narrator"
         },
         {
           "text": "çöktüğü",
-          "startMs": 70685,
-          "endMs": 71138,
+          "startMs": 70757,
+          "endMs": 71210,
           "speaker": "narrator"
         },
         {
           "text": "zaman",
-          "startMs": 71138,
-          "endMs": 71607,
+          "startMs": 71210,
+          "endMs": 71679,
           "speaker": "narrator"
         },
         {
           "text": "gecenin",
-          "startMs": 71607,
-          "endMs": 72091,
+          "startMs": 71679,
+          "endMs": 72163,
           "speaker": "narrator"
         },
         {
           "text": "şerrinden",
-          "startMs": 72091,
-          "endMs": 72998,
+          "startMs": 72163,
+          "endMs": 73070,
           "speaker": "narrator"
         }
       ],
@@ -583,5 +594,6 @@
       "emotion": null,
       "kind": "memorize_meaning"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

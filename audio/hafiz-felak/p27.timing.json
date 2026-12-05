@@ -1,11 +1,22 @@
 {
   "pageNumber": 27,
-  "durationMs": 55008,
+  "durationMs": 55080,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "kitchen_clink",
+        "atMs": 7227
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 8400
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -392,44 +403,45 @@
       "speaker": "ceyda",
       "text": "Biri samanda kaldı.",
       "startMs": 52140,
-      "endMs": 54948,
+      "endMs": 55020,
       "sentences": [
         {
           "text": "Biri samanda kaldı.",
           "startMs": 52140,
-          "endMs": 54948,
+          "endMs": 55020,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Biri",
-          "startMs": 52249,
-          "endMs": 52562,
+          "startMs": 52250,
+          "endMs": 52571,
           "speaker": "ceyda"
         },
         {
           "text": "samanda",
-          "startMs": 52562,
-          "endMs": 53082,
+          "startMs": 52571,
+          "endMs": 53104,
           "speaker": "ceyda"
         },
         {
           "text": "kaldı",
-          "startMs": 53097,
-          "endMs": 53663,
+          "startMs": 53119,
+          "endMs": 53699,
           "speaker": "ceyda"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
       "role": "elder_female",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-12Hz",
+        "rate": "-18%",
+        "pitch": "-16Hz",
         "volume": "+0%"
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

@@ -1,11 +1,22 @@
 {
   "pageNumber": 10,
-  "durationMs": 87600,
+  "durationMs": 87648,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_song",
+        "atMs": 7172
+      },
+      {
+        "id": "footsteps",
+        "atMs": 72656
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -452,40 +463,40 @@
       "speaker": "ceyda",
       "text": "Bu ışık mı?",
       "startMs": 66576,
-      "endMs": 68816,
+      "endMs": 68864,
       "sentences": [
         {
           "text": "Bu ışık mı?",
           "startMs": 66576,
-          "endMs": 68736,
+          "endMs": 68784,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Bu",
-          "startMs": 66685,
-          "endMs": 66893,
+          "startMs": 66686,
+          "endMs": 66900,
           "speaker": "ceyda"
         },
         {
           "text": "ışık",
-          "startMs": 66893,
-          "endMs": 67265,
+          "startMs": 66900,
+          "endMs": 67281,
           "speaker": "ceyda"
         },
         {
           "text": "mı",
-          "startMs": 67295,
-          "endMs": 67518,
+          "startMs": 67311,
+          "endMs": 67540,
           "speaker": "ceyda"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
       "role": "elder_female",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-12Hz",
+        "rate": "-18%",
+        "pitch": "-16Hz",
         "volume": "+0%"
       },
       "emotion": null,
@@ -494,75 +505,75 @@
     {
       "speaker": "dede",
       "text": "Bu bir tahta, evladım. Sabahı getiren Rabbe sığınılır.",
-      "startMs": 69366,
-      "endMs": 79558,
+      "startMs": 69414,
+      "endMs": 79606,
       "sentences": [
         {
           "text": "Bu bir tahta,",
-          "startMs": 69366,
-          "endMs": 72078,
+          "startMs": 69414,
+          "endMs": 72126,
           "kind": "dialogue"
         },
         {
           "text": "evladım.",
-          "startMs": 72498,
-          "endMs": 74874,
+          "startMs": 72546,
+          "endMs": 74922,
           "kind": "dialogue"
         },
         {
           "text": "Sabahı getiren Rabbe sığınılır.",
-          "startMs": 75694,
-          "endMs": 79558,
+          "startMs": 75742,
+          "endMs": 79606,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Bu",
-          "startMs": 69476,
-          "endMs": 69720,
+          "startMs": 69524,
+          "endMs": 69768,
           "speaker": "dede"
         },
         {
           "text": "bir",
-          "startMs": 69934,
-          "endMs": 70147,
+          "startMs": 69982,
+          "endMs": 70195,
           "speaker": "dede"
         },
         {
           "text": "tahta",
-          "startMs": 70147,
-          "endMs": 70681,
+          "startMs": 70195,
+          "endMs": 70729,
           "speaker": "dede"
         },
         {
           "text": "evladım",
-          "startMs": 72608,
-          "endMs": 73538,
+          "startMs": 72656,
+          "endMs": 73586,
           "speaker": "dede"
         },
         {
           "text": "Sabahı",
-          "startMs": 75804,
-          "endMs": 76475,
+          "startMs": 75852,
+          "endMs": 76523,
           "speaker": "dede"
         },
         {
           "text": "getiren",
-          "startMs": 76475,
-          "endMs": 77039,
+          "startMs": 76523,
+          "endMs": 77087,
           "speaker": "dede"
         },
         {
           "text": "Rabbe",
-          "startMs": 77039,
-          "endMs": 77451,
+          "startMs": 77087,
+          "endMs": 77499,
           "speaker": "dede"
         },
         {
           "text": "sığınılır",
-          "startMs": 77451,
-          "endMs": 78122,
+          "startMs": 77499,
+          "endMs": 78170,
           "speaker": "dede"
         }
       ],
@@ -579,57 +590,57 @@
     {
       "speaker": "narrator",
       "text": "De ki: Sabah aydınlığının Rabbine sığınırım.",
-      "startMs": 80758,
-      "endMs": 87542,
+      "startMs": 80806,
+      "endMs": 87590,
       "sentences": [
         {
           "text": "De ki:",
-          "startMs": 80758,
-          "endMs": 82774,
+          "startMs": 80806,
+          "endMs": 82822,
           "kind": "narration"
         },
         {
           "text": "Sabah aydınlığının Rabbine sığınırım.",
-          "startMs": 83294,
-          "endMs": 87542,
+          "startMs": 83342,
+          "endMs": 87590,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "De",
-          "startMs": 80870,
-          "endMs": 81167,
+          "startMs": 80918,
+          "endMs": 81215,
           "speaker": "narrator"
         },
         {
           "text": "ki",
-          "startMs": 81198,
-          "endMs": 81464,
+          "startMs": 81246,
+          "endMs": 81512,
           "speaker": "narrator"
         },
         {
           "text": "Sabah",
-          "startMs": 83406,
-          "endMs": 84094,
+          "startMs": 83454,
+          "endMs": 84142,
           "speaker": "narrator"
         },
         {
           "text": "aydınlığının",
-          "startMs": 84094,
-          "endMs": 84875,
+          "startMs": 84142,
+          "endMs": 84923,
           "speaker": "narrator"
         },
         {
           "text": "Rabbine",
-          "startMs": 84875,
-          "endMs": 85437,
+          "startMs": 84923,
+          "endMs": 85485,
           "speaker": "narrator"
         },
         {
           "text": "sığınırım",
-          "startMs": 85437,
-          "endMs": 86140,
+          "startMs": 85485,
+          "endMs": 86188,
           "speaker": "narrator"
         }
       ],
@@ -643,5 +654,6 @@
       "emotion": null,
       "kind": "memorize_meaning"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

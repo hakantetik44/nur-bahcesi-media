@@ -1,11 +1,18 @@
 {
   "pageNumber": 17,
-  "durationMs": 52584,
+  "durationMs": 52632,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "footsteps",
+        "atMs": 50310
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -337,40 +344,40 @@
       "speaker": "ceyda",
       "text": "İp yalnız ipmiş.",
       "startMs": 44574,
-      "endMs": 47166,
+      "endMs": 47214,
       "sentences": [
         {
           "text": "İp yalnız ipmiş.",
           "startMs": 44574,
-          "endMs": 47166,
+          "endMs": 47214,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "İp",
-          "startMs": 44683,
-          "endMs": 44832,
+          "startMs": 44684,
+          "endMs": 44837,
           "speaker": "ceyda"
         },
         {
           "text": "yalnız",
-          "startMs": 44906,
-          "endMs": 45412,
+          "startMs": 44913,
+          "endMs": 45431,
           "speaker": "ceyda"
         },
         {
           "text": "ipmiş",
-          "startMs": 45427,
-          "endMs": 45963,
+          "startMs": 45447,
+          "endMs": 45995,
           "speaker": "ceyda"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
       "role": "elder_female",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-12Hz",
+        "rate": "-18%",
+        "pitch": "-16Hz",
         "volume": "+0%"
       },
       "emotion": null,
@@ -379,33 +386,33 @@
     {
       "speaker": "dede",
       "text": "Öyle, evladım.",
-      "startMs": 47716,
-      "endMs": 52528,
+      "startMs": 47764,
+      "endMs": 52576,
       "sentences": [
         {
           "text": "Öyle,",
-          "startMs": 47716,
-          "endMs": 49732,
+          "startMs": 47764,
+          "endMs": 49780,
           "kind": "dialogue"
         },
         {
           "text": "evladım.",
-          "startMs": 50152,
-          "endMs": 52528,
+          "startMs": 50200,
+          "endMs": 52576,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Öyle",
-          "startMs": 47826,
-          "endMs": 48406,
+          "startMs": 47874,
+          "endMs": 48454,
           "speaker": "dede"
         },
         {
           "text": "evladım",
-          "startMs": 50262,
-          "endMs": 51192,
+          "startMs": 50310,
+          "endMs": 51240,
           "speaker": "dede"
         }
       ],
@@ -419,5 +426,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

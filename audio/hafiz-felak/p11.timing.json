@@ -1,11 +1,26 @@
 {
   "pageNumber": 11,
-  "durationMs": 60984,
+  "durationMs": 61056,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 3255
+      },
+      {
+        "id": "page_turn",
+        "atMs": 15520
+      },
+      {
+        "id": "footsteps",
+        "atMs": 58722
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -379,40 +394,40 @@
       "speaker": "ceyda",
       "text": "Sabahı O getiriyor.",
       "startMs": 52602,
-      "endMs": 55554,
+      "endMs": 55626,
       "sentences": [
         {
           "text": "Sabahı O getiriyor.",
           "startMs": 52602,
-          "endMs": 55554,
+          "endMs": 55626,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Sabahı",
-          "startMs": 52711,
-          "endMs": 53321,
+          "startMs": 52712,
+          "endMs": 53337,
           "speaker": "ceyda"
         },
         {
           "text": "O",
-          "startMs": 53381,
-          "endMs": 53529,
+          "startMs": 53398,
+          "endMs": 53551,
           "speaker": "ceyda"
         },
         {
           "text": "getiriyor",
-          "startMs": 53529,
-          "endMs": 54259,
+          "startMs": 53551,
+          "endMs": 54298,
           "speaker": "ceyda"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
       "role": "elder_female",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-12Hz",
+        "rate": "-18%",
+        "pitch": "-16Hz",
         "volume": "+0%"
       },
       "emotion": null,
@@ -421,33 +436,33 @@
     {
       "speaker": "dede",
       "text": "Öyle, evladım.",
-      "startMs": 56104,
-      "endMs": 60916,
+      "startMs": 56176,
+      "endMs": 60988,
       "sentences": [
         {
           "text": "Öyle,",
-          "startMs": 56104,
-          "endMs": 58120,
+          "startMs": 56176,
+          "endMs": 58192,
           "kind": "dialogue"
         },
         {
           "text": "evladım.",
-          "startMs": 58540,
-          "endMs": 60916,
+          "startMs": 58612,
+          "endMs": 60988,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Öyle",
-          "startMs": 56214,
-          "endMs": 56794,
+          "startMs": 56286,
+          "endMs": 56866,
           "speaker": "dede"
         },
         {
           "text": "evladım",
-          "startMs": 58650,
-          "endMs": 59580,
+          "startMs": 58722,
+          "endMs": 59652,
           "speaker": "dede"
         }
       ],
@@ -461,5 +476,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

@@ -1,11 +1,34 @@
 {
   "pageNumber": 9,
-  "durationMs": 63480,
+  "durationMs": 63528,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "horse_neigh",
+        "atMs": 1358
+      },
+      {
+        "id": "page_turn",
+        "atMs": 16492
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 39093
+      },
+      {
+        "id": "door_knock",
+        "atMs": 47141
+      },
+      {
+        "id": "footsteps",
+        "atMs": 61202
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -373,46 +396,46 @@
       "speaker": "ceyda",
       "text": "Kim bozdu, dede?",
       "startMs": 50778,
-      "endMs": 55406,
+      "endMs": 55454,
       "sentences": [
         {
           "text": "Kim bozdu,",
           "startMs": 50778,
-          "endMs": 53034,
+          "endMs": 53082,
           "kind": "dialogue"
         },
         {
           "text": "dede?",
-          "startMs": 53454,
-          "endMs": 55326,
+          "startMs": 53502,
+          "endMs": 55374,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Kim",
-          "startMs": 50887,
-          "endMs": 51140,
+          "startMs": 50888,
+          "endMs": 51148,
           "speaker": "ceyda"
         },
         {
           "text": "bozdu",
-          "startMs": 51170,
-          "endMs": 51750,
+          "startMs": 51178,
+          "endMs": 51773,
           "speaker": "ceyda"
         },
         {
           "text": "dede",
-          "startMs": 53563,
-          "endMs": 53965,
+          "startMs": 53612,
+          "endMs": 54024,
           "speaker": "ceyda"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
       "role": "elder_female",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-12Hz",
+        "rate": "-18%",
+        "pitch": "-16Hz",
         "volume": "+0%"
       },
       "emotion": null,
@@ -421,45 +444,45 @@
     {
       "speaker": "dede",
       "text": "Gel, bakalım, evladım.",
-      "startMs": 55956,
-      "endMs": 63420,
+      "startMs": 56004,
+      "endMs": 63468,
       "sentences": [
         {
           "text": "Gel,",
-          "startMs": 55956,
-          "endMs": 57876,
+          "startMs": 56004,
+          "endMs": 57924,
           "kind": "dialogue"
         },
         {
           "text": "bakalım,",
-          "startMs": 58296,
-          "endMs": 60624,
+          "startMs": 58344,
+          "endMs": 60672,
           "kind": "dialogue"
         },
         {
           "text": "evladım.",
-          "startMs": 61044,
-          "endMs": 63420,
+          "startMs": 61092,
+          "endMs": 63468,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Gel",
-          "startMs": 56066,
-          "endMs": 56463,
+          "startMs": 56114,
+          "endMs": 56511,
           "speaker": "dede"
         },
         {
           "text": "bakalım",
-          "startMs": 58406,
-          "endMs": 59291,
+          "startMs": 58454,
+          "endMs": 59339,
           "speaker": "dede"
         },
         {
           "text": "evladım",
-          "startMs": 61154,
-          "endMs": 62084,
+          "startMs": 61202,
+          "endMs": 62132,
           "speaker": "dede"
         }
       ],
@@ -473,5 +496,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

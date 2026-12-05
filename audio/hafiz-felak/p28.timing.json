@@ -1,11 +1,34 @@
 {
   "pageNumber": 28,
-  "durationMs": 48384,
+  "durationMs": 48480,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "kitchen_clink",
+        "atMs": 755
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 6800
+      },
+      {
+        "id": "water_pour",
+        "atMs": 14758
+      },
+      {
+        "id": "door_knock",
+        "atMs": 31082
+      },
+      {
+        "id": "page_turn",
+        "atMs": 31982
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -343,40 +366,40 @@
       "speaker": "ceyda",
       "text": "Sepeti sabaha bırakıyorum.",
       "startMs": 42654,
-      "endMs": 45798,
+      "endMs": 45894,
       "sentences": [
         {
           "text": "Sepeti sabaha bırakıyorum.",
           "startMs": 42654,
-          "endMs": 45798,
+          "endMs": 45894,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Sepeti",
-          "startMs": 42763,
-          "endMs": 43284,
+          "startMs": 42764,
+          "endMs": 43298,
           "speaker": "ceyda"
         },
         {
           "text": "sabaha",
-          "startMs": 43284,
-          "endMs": 43745,
+          "startMs": 43298,
+          "endMs": 43771,
           "speaker": "ceyda"
         },
         {
           "text": "bırakıyorum",
-          "startMs": 43745,
-          "endMs": 44504,
+          "startMs": 43771,
+          "endMs": 44548,
           "speaker": "ceyda"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
       "role": "elder_female",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-12Hz",
+        "rate": "-18%",
+        "pitch": "-16Hz",
         "volume": "+0%"
       },
       "emotion": null,
@@ -385,21 +408,21 @@
     {
       "speaker": "bilal",
       "text": "Tamam.",
-      "startMs": 46348,
-      "endMs": 48316,
+      "startMs": 46444,
+      "endMs": 48412,
       "sentences": [
         {
           "text": "Tamam.",
-          "startMs": 46348,
-          "endMs": 48316,
+          "startMs": 46444,
+          "endMs": 48412,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Tamam",
-          "startMs": 46458,
-          "endMs": 47053,
+          "startMs": 46554,
+          "endMs": 47149,
           "speaker": "bilal"
         }
       ],
@@ -413,5 +436,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

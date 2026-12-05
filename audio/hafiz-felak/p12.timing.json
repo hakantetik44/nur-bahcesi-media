@@ -1,11 +1,22 @@
 {
   "pageNumber": 12,
-  "durationMs": 75408,
+  "durationMs": 75456,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "page_turn",
+        "atMs": 5046
+      },
+      {
+        "id": "footsteps",
+        "atMs": 64220
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -422,40 +433,40 @@
       "speaker": "ceyda",
       "text": "Tavuk mu şer?",
       "startMs": 57876,
-      "endMs": 60284,
+      "endMs": 60332,
       "sentences": [
         {
           "text": "Tavuk mu şer?",
           "startMs": 57876,
-          "endMs": 60204,
+          "endMs": 60252,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Tavuk",
-          "startMs": 57985,
-          "endMs": 58372,
+          "startMs": 57986,
+          "endMs": 58383,
           "speaker": "ceyda"
         },
         {
           "text": "mu",
-          "startMs": 58387,
-          "endMs": 58565,
+          "startMs": 58398,
+          "endMs": 58581,
           "speaker": "ceyda"
         },
         {
           "text": "şer",
-          "startMs": 58565,
-          "endMs": 58967,
+          "startMs": 58581,
+          "endMs": 58993,
           "speaker": "ceyda"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
       "role": "elder_female",
       "voiceSettings": {
-        "rate": "-16%",
-        "pitch": "-12Hz",
+        "rate": "-18%",
+        "pitch": "-16Hz",
         "volume": "+0%"
       },
       "emotion": null,
@@ -464,69 +475,69 @@
     {
       "speaker": "dede",
       "text": "Tavuk şer olmaz, evladım. Şerden O’na sığınılır.",
-      "startMs": 60834,
-      "endMs": 70330,
+      "startMs": 60882,
+      "endMs": 70378,
       "sentences": [
         {
           "text": "Tavuk şer olmaz,",
-          "startMs": 60834,
-          "endMs": 63642,
+          "startMs": 60882,
+          "endMs": 63690,
           "kind": "dialogue"
         },
         {
           "text": "evladım.",
-          "startMs": 64062,
-          "endMs": 66438,
+          "startMs": 64110,
+          "endMs": 66486,
           "kind": "dialogue"
         },
         {
           "text": "Şerden O’na sığınılır.",
-          "startMs": 67258,
-          "endMs": 70330,
+          "startMs": 67306,
+          "endMs": 70378,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Tavuk",
-          "startMs": 60944,
-          "endMs": 61402,
+          "startMs": 60992,
+          "endMs": 61450,
           "speaker": "dede"
         },
         {
           "text": "şer",
-          "startMs": 61402,
-          "endMs": 61691,
+          "startMs": 61450,
+          "endMs": 61739,
           "speaker": "dede"
         },
         {
           "text": "olmaz",
-          "startMs": 61691,
-          "endMs": 62255,
+          "startMs": 61739,
+          "endMs": 62303,
           "speaker": "dede"
         },
         {
           "text": "evladım",
-          "startMs": 64172,
-          "endMs": 65102,
+          "startMs": 64220,
+          "endMs": 65150,
           "speaker": "dede"
         },
         {
           "text": "Şerden",
-          "startMs": 67368,
-          "endMs": 68039,
+          "startMs": 67416,
+          "endMs": 68087,
           "speaker": "dede"
         },
         {
           "text": "O’na",
-          "startMs": 68039,
-          "endMs": 68283,
+          "startMs": 68087,
+          "endMs": 68331,
           "speaker": "dede"
         },
         {
           "text": "sığınılır",
-          "startMs": 68283,
-          "endMs": 68923,
+          "startMs": 68331,
+          "endMs": 68971,
           "speaker": "dede"
         }
       ],
@@ -543,33 +554,33 @@
     {
       "speaker": "narrator",
       "text": "Yarattığı şeylerin şerrinden.",
-      "startMs": 71530,
-      "endMs": 75346,
+      "startMs": 71578,
+      "endMs": 75394,
       "sentences": [
         {
           "text": "Yarattığı şeylerin şerrinden.",
-          "startMs": 71530,
-          "endMs": 75346,
+          "startMs": 71578,
+          "endMs": 75394,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Yarattığı",
-          "startMs": 71642,
-          "endMs": 72486,
+          "startMs": 71690,
+          "endMs": 72534,
           "speaker": "narrator"
         },
         {
           "text": "şeylerin",
-          "startMs": 72486,
-          "endMs": 73095,
+          "startMs": 72534,
+          "endMs": 73143,
           "speaker": "narrator"
         },
         {
           "text": "şerrinden",
-          "startMs": 73095,
-          "endMs": 73955,
+          "startMs": 73143,
+          "endMs": 74003,
           "speaker": "narrator"
         }
       ],
@@ -583,5 +594,6 @@
       "emotion": null,
       "kind": "memorize_meaning"
     }
-  ]
+  ],
+  "sfxMixed": true
 }
