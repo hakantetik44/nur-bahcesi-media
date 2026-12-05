@@ -2,10 +2,25 @@
   "pageNumber": 4,
   "durationMs": 66048,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "fire_crackle",
+        "atMs": 1447
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 25741
+      },
+      {
+        "id": "door_knock",
+        "atMs": 47543
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -490,5 +505,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }
