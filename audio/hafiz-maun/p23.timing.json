@@ -1,11 +1,26 @@
 {
   "pageNumber": 23,
-  "durationMs": 36288,
+  "durationMs": 36312,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "footsteps",
+        "atMs": 1461
+      },
+      {
+        "id": "water_pour",
+        "atMs": 2394
+      },
+      {
+        "id": "door_knock",
+        "atMs": 4584
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -211,50 +226,50 @@
       "speaker": "çağatay",
       "text": "O torba ne? Oyun mu?",
       "startMs": 23850,
-      "endMs": 29177,
+      "endMs": 29194,
       "sentences": [
         {
           "text": "O torba ne?",
           "startMs": 23850,
-          "endMs": 26211,
+          "endMs": 26219,
           "kind": "dialogue"
         },
         {
           "text": "Oyun mu?",
-          "startMs": 27051,
-          "endMs": 29097,
+          "startMs": 27059,
+          "endMs": 29114,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "O",
-          "startMs": 23953,
-          "endMs": 24066,
+          "startMs": 23954,
+          "endMs": 24067,
           "speaker": "çağatay"
         },
         {
           "text": "torba",
-          "startMs": 24305,
-          "endMs": 24754,
+          "startMs": 24306,
+          "endMs": 24758,
           "speaker": "çağatay"
         },
         {
           "text": "ne",
-          "startMs": 24754,
-          "endMs": 24993,
+          "startMs": 24758,
+          "endMs": 24997,
           "speaker": "çağatay"
         },
         {
           "text": "Oyun",
-          "startMs": 27153,
-          "endMs": 27641,
+          "startMs": 27162,
+          "endMs": 27652,
           "speaker": "çağatay"
         },
         {
           "text": "mu",
-          "startMs": 27641,
-          "endMs": 27850,
+          "startMs": 27652,
+          "endMs": 27862,
           "speaker": "çağatay"
         }
       ],
@@ -264,7 +279,7 @@
         "rate": "-4%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 13.0
+        "childSemitones": 12.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -272,51 +287,51 @@
     {
       "speaker": "derin",
       "text": "Yarın cebimde duracak. Gerekirse veririm.",
-      "startMs": 29727,
-      "endMs": 36235,
+      "startMs": 29744,
+      "endMs": 36252,
       "sentences": [
         {
           "text": "Yarın cebimde duracak.",
-          "startMs": 29727,
-          "endMs": 32727,
+          "startMs": 29744,
+          "endMs": 32744,
           "kind": "dialogue"
         },
         {
           "text": "Gerekirse veririm.",
-          "startMs": 33547,
-          "endMs": 36235,
+          "startMs": 33564,
+          "endMs": 36252,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Yarın",
-          "startMs": 29836,
-          "endMs": 30223,
+          "startMs": 29853,
+          "endMs": 30240,
           "speaker": "derin"
         },
         {
           "text": "cebimde",
-          "startMs": 30238,
-          "endMs": 30759,
+          "startMs": 30255,
+          "endMs": 30776,
           "speaker": "derin"
         },
         {
           "text": "duracak",
-          "startMs": 30759,
-          "endMs": 31324,
+          "startMs": 30776,
+          "endMs": 31341,
           "speaker": "derin"
         },
         {
           "text": "Gerekirse",
-          "startMs": 33656,
-          "endMs": 34430,
+          "startMs": 33673,
+          "endMs": 34447,
           "speaker": "derin"
         },
         {
           "text": "veririm",
-          "startMs": 34430,
-          "endMs": 34936,
+          "startMs": 34447,
+          "endMs": 34953,
           "speaker": "derin"
         }
       ],
@@ -330,5 +345,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

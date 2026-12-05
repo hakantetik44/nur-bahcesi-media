@@ -2,10 +2,25 @@
   "pageNumber": 22,
   "durationMs": 53568,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "water_pour",
+        "atMs": 1064
+      },
+      {
+        "id": "page_turn",
+        "atMs": 5564
+      },
+      {
+        "id": "footsteps",
+        "atMs": 48135
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -450,5 +465,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

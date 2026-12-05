@@ -2,10 +2,21 @@
   "pageNumber": 18,
   "durationMs": 55104,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "water_pour",
+        "atMs": 682
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 15196
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -289,38 +300,38 @@
       "speaker": "çağatay",
       "text": "Düşen zeytinleri mi yediniz?",
       "startMs": 37426,
-      "endMs": 40871,
+      "endMs": 40886,
       "sentences": [
         {
           "text": "Düşen zeytinleri mi yediniz?",
           "startMs": 37426,
-          "endMs": 40791,
+          "endMs": 40806,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Düşen",
-          "startMs": 37530,
-          "endMs": 38199,
+          "startMs": 37531,
+          "endMs": 38202,
           "speaker": "çağatay"
         },
         {
           "text": "zeytinleri",
-          "startMs": 38200,
-          "endMs": 38853,
+          "startMs": 38203,
+          "endMs": 38860,
           "speaker": "çağatay"
         },
         {
           "text": "mi",
-          "startMs": 38853,
-          "endMs": 38995,
+          "startMs": 38860,
+          "endMs": 39002,
           "speaker": "çağatay"
         },
         {
           "text": "yediniz",
-          "startMs": 38995,
-          "endMs": 39536,
+          "startMs": 39002,
+          "endMs": 39545,
           "speaker": "çağatay"
         }
       ],
@@ -330,7 +341,7 @@
         "rate": "-4%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 13.0
+        "childSemitones": 13.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -338,69 +349,69 @@
     {
       "speaker": "derin",
       "text": "Bir kısmı toza gitti. Bir kısmı evine vardı.",
-      "startMs": 41421,
-      "endMs": 48193,
+      "startMs": 41436,
+      "endMs": 48208,
       "sentences": [
         {
           "text": "Bir kısmı toza gitti.",
-          "startMs": 41421,
-          "endMs": 44301,
+          "startMs": 41436,
+          "endMs": 44316,
           "kind": "dialogue"
         },
         {
           "text": "Bir kısmı evine vardı.",
-          "startMs": 45121,
-          "endMs": 48193,
+          "startMs": 45136,
+          "endMs": 48208,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Bir",
-          "startMs": 41530,
-          "endMs": 41783,
+          "startMs": 41545,
+          "endMs": 41798,
           "speaker": "derin"
         },
         {
           "text": "kısmı",
-          "startMs": 41783,
-          "endMs": 42200,
+          "startMs": 41798,
+          "endMs": 42215,
           "speaker": "derin"
         },
         {
           "text": "toza",
-          "startMs": 42200,
-          "endMs": 42542,
+          "startMs": 42215,
+          "endMs": 42557,
           "speaker": "derin"
         },
         {
           "text": "gitti",
-          "startMs": 42542,
-          "endMs": 43033,
+          "startMs": 42557,
+          "endMs": 43048,
           "speaker": "derin"
         },
         {
           "text": "Bir",
-          "startMs": 45230,
-          "endMs": 45483,
+          "startMs": 45245,
+          "endMs": 45498,
           "speaker": "derin"
         },
         {
           "text": "kısmı",
-          "startMs": 45483,
-          "endMs": 45944,
+          "startMs": 45498,
+          "endMs": 45959,
           "speaker": "derin"
         },
         {
           "text": "evine",
-          "startMs": 45944,
-          "endMs": 46346,
+          "startMs": 45959,
+          "endMs": 46361,
           "speaker": "derin"
         },
         {
           "text": "vardı",
-          "startMs": 46346,
-          "endMs": 46912,
+          "startMs": 46361,
+          "endMs": 46927,
           "speaker": "derin"
         }
       ],
@@ -417,51 +428,51 @@
     {
       "speaker": "anne",
       "text": "Anlattığını işittim. Kabı buraya bıraktım.",
-      "startMs": 48743,
-      "endMs": 55035,
+      "startMs": 48758,
+      "endMs": 55050,
       "sentences": [
         {
           "text": "Anlattığını işittim.",
-          "startMs": 48743,
-          "endMs": 51431,
+          "startMs": 48758,
+          "endMs": 51446,
           "kind": "dialogue"
         },
         {
           "text": "Kabı buraya bıraktım.",
-          "startMs": 52251,
-          "endMs": 55035,
+          "startMs": 52266,
+          "endMs": 55050,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Anlattığını",
-          "startMs": 48851,
-          "endMs": 49587,
+          "startMs": 48866,
+          "endMs": 49602,
           "speaker": "anne"
         },
         {
           "text": "işittim",
-          "startMs": 49587,
-          "endMs": 50190,
+          "startMs": 49602,
+          "endMs": 50205,
           "speaker": "anne"
         },
         {
           "text": "Kabı",
-          "startMs": 52359,
-          "endMs": 52712,
+          "startMs": 52374,
+          "endMs": 52727,
           "speaker": "anne"
         },
         {
           "text": "buraya",
-          "startMs": 52712,
-          "endMs": 53124,
+          "startMs": 52727,
+          "endMs": 53139,
           "speaker": "anne"
         },
         {
           "text": "bıraktım",
-          "startMs": 53124,
-          "endMs": 53742,
+          "startMs": 53139,
+          "endMs": 53757,
           "speaker": "anne"
         }
       ],
@@ -475,5 +486,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }
