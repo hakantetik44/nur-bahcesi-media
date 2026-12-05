@@ -2,10 +2,25 @@
   "pageNumber": 33,
   "durationMs": 49056,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "page_turn",
+        "atMs": 1476
+      },
+      {
+        "id": "footsteps",
+        "atMs": 29867
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 37524
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -492,5 +507,6 @@
       "emotion": "happy",
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }
