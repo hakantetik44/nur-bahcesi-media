@@ -1,377 +1,329 @@
 {
   "pageNumber": 30,
-  "durationMs": 45840,
+  "durationMs": 19765,
   "bed": null,
-  "sfx": null,
-  "style": "masal-v3",
-  "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "sfx": {
+    "hits": [
+      {
+        "id": "kitchen_clink",
+        "atMs": 2320
+      },
+      {
+        "id": "water_pour",
+        "atMs": 4939
+      },
+      {
+        "id": "page_turn",
+        "atMs": 11024
+      },
+      {
+        "id": "door_knock",
+        "atMs": 15514
+      }
+    ]
+  },
+  "style": "kizagan-v1",
   "narrationRule": "per-character-v1",
+  "sourceSig": "nehirinannesisofrayıkuruyormustenceremasayayaklasmısnehirmutfaktakimuslugagitmiselleriniyıkakuzumbirazyeterbirazannecokacmamnehirevmuslugunuazacmıselleriniyıkamıshemenkapatmısparmaklarınınucuhalabahceninserinliginitasıyormus||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nehir’in annesi sofrayı kuruyormuş, tencere masaya yaklaşmış. Nehir mutfaktaki musluğa gitmiş.",
-      "startMs": 0,
-      "endMs": 12832,
+      "startMs": 300,
+      "endMs": 5785,
       "sentences": [
         {
-          "text": "Nehir’in annesi sofrayı kuruyormuş,",
-          "startMs": 0,
-          "endMs": 4104,
-          "kind": "narration"
-        },
-        {
-          "text": "tencere masaya yaklaşmış.",
-          "startMs": 4524,
-          "endMs": 8076,
-          "kind": "narration"
+          "text": "Nehir’in annesi sofrayı kuruyormuş, tencere masaya yaklaşmış.",
+          "startMs": 300,
+          "endMs": 3559
         },
         {
           "text": "Nehir mutfaktaki musluğa gitmiş.",
-          "startMs": 8896,
-          "endMs": 12832,
-          "kind": "narration"
+          "startMs": 3859,
+          "endMs": 5785
         }
       ],
       "words": [
         {
           "text": "Nehir’in",
-          "startMs": 108,
-          "endMs": 873,
+          "startMs": 300,
+          "endMs": 980,
           "speaker": "narrator"
         },
         {
           "text": "annesi",
-          "startMs": 873,
-          "endMs": 1373,
+          "startMs": 980,
+          "endMs": 1320,
           "speaker": "narrator"
         },
         {
           "text": "sofrayı",
-          "startMs": 1373,
-          "endMs": 1902,
+          "startMs": 1320,
+          "endMs": 1680,
           "speaker": "narrator"
         },
         {
-          "text": "kuruyormuş",
-          "startMs": 1902,
-          "endMs": 2623,
+          "text": "kuruyormuş,",
+          "startMs": 1680,
+          "endMs": 2120,
           "speaker": "narrator"
         },
         {
           "text": "tencere",
-          "startMs": 4632,
-          "endMs": 5426,
+          "startMs": 2320,
+          "endMs": 2580,
           "speaker": "narrator"
         },
         {
           "text": "masaya",
-          "startMs": 5426,
-          "endMs": 5897,
+          "startMs": 2580,
+          "endMs": 2880,
           "speaker": "narrator"
         },
         {
-          "text": "yaklaşmış",
-          "startMs": 5897,
-          "endMs": 6750,
+          "text": "yaklaşmış.",
+          "startMs": 2880,
+          "endMs": 3320,
           "speaker": "narrator"
         },
         {
           "text": "Nehir",
-          "startMs": 9004,
-          "endMs": 9695,
+          "startMs": 3859,
+          "endMs": 4479,
           "speaker": "narrator"
         },
         {
           "text": "mutfaktaki",
-          "startMs": 9696,
-          "endMs": 10431,
+          "startMs": 4479,
+          "endMs": 4939,
           "speaker": "narrator"
         },
         {
           "text": "musluğa",
-          "startMs": 10431,
-          "endMs": 10931,
+          "startMs": 4939,
+          "endMs": 5279,
           "speaker": "narrator"
         },
         {
-          "text": "gitmiş",
-          "startMs": 10931,
-          "endMs": 11519,
+          "text": "gitmiş.",
+          "startMs": 5279,
+          "endMs": 5579,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "anne",
+      "voiceRef": "anne",
       "text": "Ellerini yıka, kuzum, biraz yeter.",
-      "startMs": 13382,
-      "endMs": 20990,
+      "startMs": 6205,
+      "endMs": 8873,
       "sentences": [
         {
-          "text": "Ellerini yıka,",
-          "startMs": 13382,
-          "endMs": 15758,
-          "kind": "dialogue"
-        },
-        {
-          "text": "kuzum,",
-          "startMs": 16178,
-          "endMs": 18122,
-          "kind": "dialogue"
-        },
-        {
-          "text": "biraz yeter.",
-          "startMs": 18542,
-          "endMs": 20990,
-          "kind": "dialogue"
+          "text": "Ellerini yıka, kuzum, biraz yeter.",
+          "startMs": 6205,
+          "endMs": 8873
         }
       ],
       "words": [
         {
           "text": "Ellerini",
-          "startMs": 13490,
-          "endMs": 14049,
+          "startMs": 6205,
+          "endMs": 6865,
           "speaker": "anne"
         },
         {
-          "text": "yıka",
-          "startMs": 14049,
-          "endMs": 14417,
+          "text": "yıka,",
+          "startMs": 6865,
+          "endMs": 7245,
           "speaker": "anne"
         },
         {
-          "text": "kuzum",
-          "startMs": 16286,
-          "endMs": 16816,
+          "text": "kuzum,",
+          "startMs": 7245,
+          "endMs": 7785,
           "speaker": "anne"
         },
         {
           "text": "biraz",
-          "startMs": 18650,
-          "endMs": 19224,
+          "startMs": 7785,
+          "endMs": 8145,
           "speaker": "anne"
         },
         {
-          "text": "yeter",
-          "startMs": 19224,
-          "endMs": 19768,
+          "text": "yeter.",
+          "startMs": 8145,
+          "endMs": 8465,
           "speaker": "anne"
         }
-      ],
-      "voiceRef": "tr-TR-EmelNeural",
-      "role": "adult_female",
-      "voiceSettings": {
-        "rate": "-12%",
-        "pitch": "+6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "nehir",
+      "voiceRef": "nehir",
       "text": "Biraz, Anne. Çok açmam.",
-      "startMs": 21540,
-      "endMs": 28592,
+      "startMs": 9293,
+      "endMs": 11814,
       "sentences": [
         {
-          "text": "Biraz,",
-          "startMs": 21540,
-          "endMs": 23422,
-          "kind": "dialogue"
-        },
-        {
-          "text": "Anne.",
-          "startMs": 23842,
-          "endMs": 25689,
-          "kind": "dialogue"
+          "text": "Biraz, Anne.",
+          "startMs": 9293,
+          "endMs": 10329
         },
         {
           "text": "Çok açmam.",
-          "startMs": 26509,
-          "endMs": 28592,
-          "kind": "dialogue"
+          "startMs": 10629,
+          "endMs": 11814
         }
       ],
       "words": [
         {
-          "text": "Biraz",
-          "startMs": 21646,
-          "endMs": 22280,
+          "text": "Biraz,",
+          "startMs": 9293,
+          "endMs": 9858,
           "speaker": "nehir"
         },
         {
-          "text": "Anne",
-          "startMs": 23949,
-          "endMs": 24398,
+          "text": "Anne.",
+          "startMs": 9858,
+          "endMs": 10329,
           "speaker": "nehir"
         },
         {
           "text": "Çok",
-          "startMs": 26614,
-          "endMs": 26844,
+          "startMs": 10629,
+          "endMs": 11024,
           "speaker": "nehir"
         },
         {
-          "text": "açmam",
-          "startMs": 26844,
-          "endMs": 27389,
+          "text": "açmam.",
+          "startMs": 11024,
+          "endMs": 11814,
           "speaker": "nehir"
         }
-      ],
-      "voiceRef": "tr-TR-EmelNeural",
-      "role": "girl_child",
-      "voiceSettings": {
-        "rate": "-6%",
-        "pitch": "+0Hz",
-        "volume": "+0%",
-        "childSemitones": 6.9
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nehir ev musluğunu az açmış, ellerini yıkamış, hemen kapatmış. Parmaklarının ucu hâlâ bahçenin serinliğini taşıyormuş.",
-      "startMs": 29142,
-      "endMs": 45778,
+      "startMs": 12234,
+      "endMs": 19345,
       "sentences": [
         {
-          "text": "Nehir ev musluğunu az açmış,",
-          "startMs": 29142,
-          "endMs": 32934,
-          "kind": "narration"
-        },
-        {
-          "text": "ellerini yıkamış,",
-          "startMs": 33354,
-          "endMs": 36306,
-          "kind": "narration"
-        },
-        {
-          "text": "hemen kapatmış.",
-          "startMs": 36726,
-          "endMs": 39582,
-          "kind": "narration"
+          "text": "Nehir ev musluğunu az açmış, ellerini yıkamış, hemen kapatmış.",
+          "startMs": 12234,
+          "endMs": 16233
         },
         {
           "text": "Parmaklarının ucu hâlâ bahçenin serinliğini taşıyormuş.",
-          "startMs": 40402,
-          "endMs": 45778,
-          "kind": "narration"
+          "startMs": 16533,
+          "endMs": 19345
         }
       ],
       "words": [
         {
           "text": "Nehir",
-          "startMs": 29250,
-          "endMs": 29941,
+          "startMs": 13014,
+          "endMs": 13434,
           "speaker": "narrator"
         },
         {
           "text": "ev",
-          "startMs": 29942,
-          "endMs": 30162,
+          "startMs": 13434,
+          "endMs": 13514,
           "speaker": "narrator"
         },
         {
           "text": "musluğunu",
-          "startMs": 30162,
-          "endMs": 30721,
+          "startMs": 13514,
+          "endMs": 13854,
           "speaker": "narrator"
         },
         {
           "text": "az",
-          "startMs": 30721,
-          "endMs": 31000,
+          "startMs": 13854,
+          "endMs": 14014,
           "speaker": "narrator"
         },
         {
-          "text": "açmış",
-          "startMs": 31000,
-          "endMs": 31559,
+          "text": "açmış,",
+          "startMs": 14014,
+          "endMs": 14354,
           "speaker": "narrator"
         },
         {
           "text": "ellerini",
-          "startMs": 33462,
-          "endMs": 34286,
+          "startMs": 14554,
+          "endMs": 14774,
           "speaker": "narrator"
         },
         {
-          "text": "yıkamış",
-          "startMs": 34286,
-          "endMs": 34918,
+          "text": "yıkamış,",
+          "startMs": 14774,
+          "endMs": 15174,
           "speaker": "narrator"
         },
         {
           "text": "hemen",
-          "startMs": 36834,
-          "endMs": 37452,
+          "startMs": 15334,
+          "endMs": 15514,
           "speaker": "narrator"
         },
         {
-          "text": "kapatmış",
-          "startMs": 37452,
-          "endMs": 38305,
+          "text": "kapatmış.",
+          "startMs": 15514,
+          "endMs": 16014,
           "speaker": "narrator"
         },
         {
           "text": "Parmaklarının",
-          "startMs": 40510,
-          "endMs": 41628,
+          "startMs": 16533,
+          "endMs": 17473,
           "speaker": "narrator"
         },
         {
           "text": "ucu",
-          "startMs": 41643,
-          "endMs": 41937,
+          "startMs": 17473,
+          "endMs": 17633,
           "speaker": "narrator"
         },
         {
           "text": "hâlâ",
-          "startMs": 41937,
-          "endMs": 42378,
+          "startMs": 17633,
+          "endMs": 17933,
           "speaker": "narrator"
         },
         {
           "text": "bahçenin",
-          "startMs": 42378,
-          "endMs": 42951,
+          "startMs": 17933,
+          "endMs": 18353,
           "speaker": "narrator"
         },
         {
           "text": "serinliğini",
-          "startMs": 42952,
-          "endMs": 43525,
+          "startMs": 18353,
+          "endMs": 18713,
           "speaker": "narrator"
         },
         {
-          "text": "taşıyormuş",
-          "startMs": 43525,
-          "endMs": 44393,
+          "text": "taşıyormuş.",
+          "startMs": 18713,
+          "endMs": 19213,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     }
-  ]
+  ],
+  "wordMatch": 0.829,
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

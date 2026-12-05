@@ -2,13 +2,37 @@
   "v": 1,
   "pageNumber": 11,
   "bed": "night",
-  "bedVolume": 0.22,
+  "bedVolume": 1.0,
   "hits": [
     {
+      "id": "water_pour",
+      "atMs": 300,
+      "volume": 0.5,
+      "keyword": "nehir"
+    },
+    {
+      "id": "door_knock",
+      "atMs": 1580,
+      "volume": 0.5,
+      "keyword": "kapı çal"
+    },
+    {
+      "id": "bird_song",
+      "atMs": 3400,
+      "volume": 0.5,
+      "keyword": "şarkı söyl"
+    },
+    {
       "id": "footsteps",
-      "atMs": 11916,
+      "atMs": 5003,
       "volume": 0.5,
       "keyword": "adım"
+    },
+    {
+      "id": "page_turn",
+      "atMs": 17680,
+      "volume": 0.5,
+      "keyword": "kitabı aç"
     }
   ]
 }

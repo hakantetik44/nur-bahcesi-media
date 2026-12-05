@@ -1,312 +1,283 @@
 {
   "pageNumber": 18,
-  "durationMs": 33792,
+  "durationMs": 21562,
   "bed": null,
-  "sfx": null,
-  "style": "masal-v3",
-  "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 1280
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 15590
+      },
+      {
+        "id": "water_pour",
+        "atMs": 16710
+      }
+    ]
+  },
+  "style": "kizagan-v1",
   "narrationRule": "per-character-v1",
+  "sourceSig": "nehirmuslugukapatmıslegendekisuyabakmıskenardabirazartmısciceklerindibinekoyayımmıkoybosagitmesinnehirartanıgullerintopragınayavascadokmustoprakkoyulasmısnehirbunugoruncegulumsemis||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nehir musluğu kapatmış, leğendeki suya bakmış. Kenarda biraz artmış.",
-      "startMs": 0,
-      "endMs": 10912,
+      "startMs": 300,
+      "endMs": 4596,
       "sentences": [
         {
-          "text": "Nehir musluğu kapatmış,",
-          "startMs": 0,
-          "endMs": 3288,
-          "kind": "narration"
-        },
-        {
-          "text": "leğendeki suya bakmış.",
-          "startMs": 3708,
-          "endMs": 6900,
-          "kind": "narration"
+          "text": "Nehir musluğu kapatmış, leğendeki suya bakmış.",
+          "startMs": 300,
+          "endMs": 2962
         },
         {
           "text": "Kenarda biraz artmış.",
-          "startMs": 7720,
-          "endMs": 10912,
-          "kind": "narration"
+          "startMs": 3262,
+          "endMs": 4596
         }
       ],
       "words": [
         {
           "text": "Nehir",
-          "startMs": 108,
-          "endMs": 726,
+          "startMs": 300,
+          "endMs": 940,
           "speaker": "narrator"
         },
         {
           "text": "musluğu",
-          "startMs": 726,
-          "endMs": 1123,
+          "startMs": 940,
+          "endMs": 1280,
           "speaker": "narrator"
         },
         {
-          "text": "kapatmış",
-          "startMs": 1123,
-          "endMs": 1932,
+          "text": "kapatmış,",
+          "startMs": 1280,
+          "endMs": 1720,
           "speaker": "narrator"
         },
         {
           "text": "leğendeki",
-          "startMs": 3816,
-          "endMs": 4610,
+          "startMs": 1960,
+          "endMs": 2260,
           "speaker": "narrator"
         },
         {
           "text": "suya",
-          "startMs": 4610,
-          "endMs": 4949,
+          "startMs": 2260,
+          "endMs": 2480,
           "speaker": "narrator"
         },
         {
-          "text": "bakmış",
-          "startMs": 4949,
-          "endMs": 5552,
+          "text": "bakmış.",
+          "startMs": 2480,
+          "endMs": 2840,
           "speaker": "narrator"
         },
         {
           "text": "Kenarda",
-          "startMs": 7828,
-          "endMs": 8534,
+          "startMs": 3262,
+          "endMs": 3942,
           "speaker": "narrator"
         },
         {
           "text": "biraz",
-          "startMs": 8549,
-          "endMs": 9005,
+          "startMs": 3942,
+          "endMs": 4182,
           "speaker": "narrator"
         },
         {
-          "text": "artmış",
-          "startMs": 9005,
-          "endMs": 9564,
+          "text": "artmış.",
+          "startMs": 4182,
+          "endMs": 4482,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "nehir",
+      "voiceRef": "nehir",
       "text": "Çiçeklerin dibine koyayım mı?",
-      "startMs": 11462,
-      "endMs": 14631,
+      "startMs": 5016,
+      "endMs": 9917,
       "sentences": [
         {
           "text": "Çiçeklerin dibine koyayım mı?",
-          "startMs": 11462,
-          "endMs": 14551,
-          "kind": "dialogue"
+          "startMs": 5016,
+          "endMs": 9917
         }
       ],
       "words": [
         {
           "text": "Çiçeklerin",
-          "startMs": 11568,
-          "endMs": 12219,
+          "startMs": 8316,
+          "endMs": 8856,
           "speaker": "nehir"
         },
         {
           "text": "dibine",
-          "startMs": 12219,
-          "endMs": 12609,
+          "startMs": 8856,
+          "endMs": 9196,
           "speaker": "nehir"
         },
         {
           "text": "koyayım",
-          "startMs": 12623,
-          "endMs": 13100,
+          "startMs": 9196,
+          "endMs": 9576,
           "speaker": "nehir"
         },
         {
-          "text": "mı",
-          "startMs": 13100,
-          "endMs": 13331,
+          "text": "mı?",
+          "startMs": 9576,
+          "endMs": 9756,
           "speaker": "nehir"
         }
-      ],
-      "voiceRef": "tr-TR-EmelNeural",
-      "role": "girl_child",
-      "voiceSettings": {
-        "rate": "-6%",
-        "pitch": "+0Hz",
-        "volume": "+0%",
-        "childSemitones": 6.9
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "nail",
+      "voiceRef": "nail",
       "text": "Koy. Boşa gitmesin.",
-      "startMs": 15181,
-      "endMs": 20322,
+      "startMs": 10337,
+      "endMs": 14190,
       "sentences": [
         {
           "text": "Koy.",
-          "startMs": 15181,
-          "endMs": 17003,
-          "kind": "dialogue"
+          "startMs": 10337,
+          "endMs": 11074
         },
         {
           "text": "Boşa gitmesin.",
-          "startMs": 17823,
-          "endMs": 20322,
-          "kind": "dialogue"
+          "startMs": 11374,
+          "endMs": 14190
         }
       ],
       "words": [
         {
-          "text": "Koy",
-          "startMs": 15286,
-          "endMs": 15601,
+          "text": "Koy.",
+          "startMs": 10337,
+          "endMs": 11074,
           "speaker": "nail"
         },
         {
           "text": "Boşa",
-          "startMs": 17926,
-          "endMs": 18432,
+          "startMs": 12894,
+          "endMs": 13334,
           "speaker": "nail"
         },
         {
-          "text": "gitmesin",
-          "startMs": 18432,
-          "endMs": 19107,
+          "text": "gitmesin.",
+          "startMs": 13334,
+          "endMs": 13994,
           "speaker": "nail"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "boy_child",
-      "voiceSettings": {
-        "rate": "-4%",
-        "pitch": "+0Hz",
-        "volume": "+0%",
-        "childSemitones": 16.81
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nehir artanı güllerin toprağına yavaşça dökmüş. Toprak koyulaşmış, Nehir bunu görünce gülümsemiş.",
-      "startMs": 20872,
-      "endMs": 33728,
+      "startMs": 14610,
+      "endMs": 21142,
       "sentences": [
         {
           "text": "Nehir artanı güllerin toprağına yavaşça dökmüş.",
-          "startMs": 20872,
-          "endMs": 25768,
-          "kind": "narration"
+          "startMs": 14610,
+          "endMs": 17276
         },
         {
-          "text": "Toprak koyulaşmış,",
-          "startMs": 26588,
-          "endMs": 29588,
-          "kind": "narration"
-        },
-        {
-          "text": "Nehir bunu görünce gülümsemiş.",
-          "startMs": 30008,
-          "endMs": 33728,
-          "kind": "narration"
+          "text": "Toprak koyulaşmış, Nehir bunu görünce gülümsemiş.",
+          "startMs": 17576,
+          "endMs": 21142
         }
       ],
       "words": [
         {
           "text": "Nehir",
-          "startMs": 20980,
-          "endMs": 21642,
+          "startMs": 14610,
+          "endMs": 15310,
           "speaker": "narrator"
         },
         {
           "text": "artanı",
-          "startMs": 21642,
-          "endMs": 22127,
+          "startMs": 15310,
+          "endMs": 15590,
           "speaker": "narrator"
         },
         {
           "text": "güllerin",
-          "startMs": 22127,
-          "endMs": 22657,
+          "startMs": 15590,
+          "endMs": 15930,
           "speaker": "narrator"
         },
         {
           "text": "toprağına",
-          "startMs": 22657,
-          "endMs": 23274,
+          "startMs": 15930,
+          "endMs": 16310,
           "speaker": "narrator"
         },
         {
           "text": "yavaşça",
-          "startMs": 23274,
-          "endMs": 23819,
+          "startMs": 16310,
+          "endMs": 16710,
           "speaker": "narrator"
         },
         {
-          "text": "dökmüş",
-          "startMs": 23819,
-          "endMs": 24421,
+          "text": "dökmüş.",
+          "startMs": 16710,
+          "endMs": 17050,
           "speaker": "narrator"
         },
         {
           "text": "Toprak",
-          "startMs": 26696,
-          "endMs": 27329,
+          "startMs": 18236,
+          "endMs": 18856,
           "speaker": "narrator"
         },
         {
-          "text": "koyulaşmış",
-          "startMs": 27329,
-          "endMs": 28196,
+          "text": "koyulaşmış,",
+          "startMs": 18856,
+          "endMs": 19436,
           "speaker": "narrator"
         },
         {
           "text": "Nehir",
-          "startMs": 30116,
-          "endMs": 30793,
+          "startMs": 19736,
+          "endMs": 19976,
           "speaker": "narrator"
         },
         {
           "text": "bunu",
-          "startMs": 30793,
-          "endMs": 31072,
+          "startMs": 19976,
+          "endMs": 20156,
           "speaker": "narrator"
         },
         {
           "text": "görünce",
-          "startMs": 31072,
-          "endMs": 31557,
+          "startMs": 20156,
+          "endMs": 20476,
           "speaker": "narrator"
         },
         {
-          "text": "gülümsemiş",
-          "startMs": 31558,
-          "endMs": 32396,
+          "text": "gülümsemiş.",
+          "startMs": 20476,
+          "endMs": 20996,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     }
-  ]
+  ],
+  "wordMatch": 0.964,
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

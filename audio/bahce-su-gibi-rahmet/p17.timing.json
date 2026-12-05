@@ -1,342 +1,323 @@
 {
   "pageNumber": 17,
-  "durationMs": 32808,
+  "durationMs": 18885,
   "bed": null,
-  "sfx": null,
-  "style": "masal-v3",
-  "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "sfx": {
+    "hits": [
+      {
+        "id": "water_pour",
+        "atMs": 300
+      },
+      {
+        "id": "door_knock",
+        "atMs": 2900
+      },
+      {
+        "id": "page_turn",
+        "atMs": 11529
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 17465
+      }
+    ]
+  },
+  "style": "kizagan-v1",
   "narrationRule": "per-character-v1",
+  "sourceSig": "nehircamurlukabugulegeninsuyundabirkezcalkalayıpbırakmıstekneortadasakinsakindonmustamamnailtekneburadayuzsunkacmıyorartıknehirinicirahatlamısyelkendiyetaktıgıyaprakbukezsuyunustundedimdikkalmıs||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nehir çamurlu kabuğu leğenin suyunda bir kez çalkalayıp bırakmış. Tekne ortada sakin sakin dönmüş.",
-      "startMs": 0,
-      "endMs": 10756,
+      "startMs": 300,
+      "endMs": 6390,
       "sentences": [
         {
           "text": "Nehir çamurlu kabuğu leğenin suyunda bir kez çalkalayıp bırakmış.",
-          "startMs": 0,
-          "endMs": 5880,
-          "kind": "narration"
+          "startMs": 300,
+          "endMs": 3862
         },
         {
           "text": "Tekne ortada sakin sakin dönmüş.",
-          "startMs": 6700,
-          "endMs": 10756,
-          "kind": "narration"
+          "startMs": 4162,
+          "endMs": 6390
         }
       ],
       "words": [
         {
           "text": "Nehir",
-          "startMs": 108,
-          "endMs": 785,
+          "startMs": 300,
+          "endMs": 1380,
           "speaker": "narrator"
         },
         {
           "text": "çamurlu",
-          "startMs": 785,
-          "endMs": 1299,
+          "startMs": 1380,
+          "endMs": 1740,
           "speaker": "narrator"
         },
         {
           "text": "kabuğu",
-          "startMs": 1300,
-          "endMs": 1667,
+          "startMs": 1740,
+          "endMs": 2060,
           "speaker": "narrator"
         },
         {
           "text": "leğenin",
-          "startMs": 1667,
-          "endMs": 2079,
+          "startMs": 2060,
+          "endMs": 2260,
           "speaker": "narrator"
         },
         {
           "text": "suyunda",
-          "startMs": 2079,
-          "endMs": 2594,
+          "startMs": 2260,
+          "endMs": 2580,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 2608,
-          "endMs": 2844,
+          "startMs": 2580,
+          "endMs": 2740,
           "speaker": "narrator"
         },
         {
           "text": "kez",
-          "startMs": 2844,
-          "endMs": 3108,
+          "startMs": 2740,
+          "endMs": 2900,
           "speaker": "narrator"
         },
         {
           "text": "çalkalayıp",
-          "startMs": 3108,
-          "endMs": 3829,
+          "startMs": 2900,
+          "endMs": 3360,
           "speaker": "narrator"
         },
         {
-          "text": "bırakmış",
-          "startMs": 3844,
-          "endMs": 4505,
+          "text": "bırakmış.",
+          "startMs": 3360,
+          "endMs": 3720,
           "speaker": "narrator"
         },
         {
           "text": "Tekne",
-          "startMs": 6808,
-          "endMs": 7264,
+          "startMs": 4162,
+          "endMs": 5002,
           "speaker": "narrator"
         },
         {
           "text": "ortada",
-          "startMs": 7279,
-          "endMs": 7808,
+          "startMs": 5002,
+          "endMs": 5262,
           "speaker": "narrator"
         },
         {
           "text": "sakin",
-          "startMs": 7808,
-          "endMs": 8323,
+          "startMs": 5262,
+          "endMs": 5602,
           "speaker": "narrator"
         },
         {
           "text": "sakin",
-          "startMs": 8323,
-          "endMs": 8852,
+          "startMs": 5602,
+          "endMs": 5922,
           "speaker": "narrator"
         },
         {
-          "text": "dönmüş",
-          "startMs": 8867,
-          "endMs": 9426,
+          "text": "dönmüş.",
+          "startMs": 5922,
+          "endMs": 6390,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "nehir",
+      "voiceRef": "nehir",
       "text": "Tamam, Nail. Tekne burada yüzsün.",
-      "startMs": 11306,
-      "endMs": 19001,
+      "startMs": 6810,
+      "endMs": 11109,
       "sentences": [
         {
-          "text": "Tamam,",
-          "startMs": 11306,
-          "endMs": 13151,
-          "kind": "dialogue"
-        },
-        {
-          "text": "Nail.",
-          "startMs": 13571,
-          "endMs": 15421,
-          "kind": "dialogue"
+          "text": "Tamam, Nail.",
+          "startMs": 6810,
+          "endMs": 8142
         },
         {
           "text": "Tekne burada yüzsün.",
-          "startMs": 16241,
-          "endMs": 19001,
-          "kind": "dialogue"
+          "startMs": 8442,
+          "endMs": 11109
         }
       ],
       "words": [
         {
-          "text": "Tamam",
-          "startMs": 11412,
-          "endMs": 11905,
+          "text": "Tamam,",
+          "startMs": 6810,
+          "endMs": 7536,
           "speaker": "nehir"
         },
         {
-          "text": "Nail",
-          "startMs": 13678,
-          "endMs": 14245,
+          "text": "Nail.",
+          "startMs": 7536,
+          "endMs": 8142,
           "speaker": "nehir"
         },
         {
           "text": "Tekne",
-          "startMs": 16347,
-          "endMs": 16767,
+          "startMs": 8442,
+          "endMs": 9182,
           "speaker": "nehir"
         },
         {
           "text": "burada",
-          "startMs": 16767,
-          "endMs": 17157,
+          "startMs": 9182,
+          "endMs": 10071,
           "speaker": "nehir"
         },
         {
-          "text": "yüzsün",
-          "startMs": 17157,
-          "endMs": 17764,
+          "text": "yüzsün.",
+          "startMs": 10071,
+          "endMs": 11109,
           "speaker": "nehir"
         }
-      ],
-      "voiceRef": "tr-TR-EmelNeural",
-      "role": "girl_child",
-      "voiceSettings": {
-        "rate": "-6%",
-        "pitch": "+0Hz",
-        "volume": "+0%",
-        "childSemitones": 6.9
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "nail",
+      "voiceRef": "nail",
       "text": "Kaçmıyor artık!",
-      "startMs": 19551,
-      "endMs": 22202,
+      "startMs": 11529,
+      "endMs": 13004,
       "sentences": [
         {
           "text": "Kaçmıyor artık!",
-          "startMs": 19551,
-          "endMs": 22202,
-          "kind": "dialogue"
+          "startMs": 11529,
+          "endMs": 13004
         }
       ],
       "words": [
         {
           "text": "Kaçmıyor",
-          "startMs": 19655,
-          "endMs": 20446,
+          "startMs": 11529,
+          "endMs": 12371,
           "speaker": "nail"
         },
         {
-          "text": "artık",
-          "startMs": 20446,
-          "endMs": 20954,
+          "text": "artık!",
+          "startMs": 12371,
+          "endMs": 13004,
           "speaker": "nail"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "boy_child",
-      "voiceSettings": {
-        "rate": "-4%",
-        "pitch": "+0Hz",
-        "volume": "+0%",
-        "childSemitones": 16.81
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nehir’in içi rahatlamış. Yelken diye taktığı yaprak bu kez suyun üstünde dimdik kalmış.",
-      "startMs": 22752,
-      "endMs": 32740,
+      "startMs": 13424,
+      "endMs": 18465,
       "sentences": [
         {
           "text": "Nehir’in içi rahatlamış.",
-          "startMs": 22752,
-          "endMs": 26040,
-          "kind": "narration"
+          "startMs": 13424,
+          "endMs": 14905
         },
         {
           "text": "Yelken diye taktığı yaprak bu kez suyun üstünde dimdik kalmış.",
-          "startMs": 26860,
-          "endMs": 32740,
-          "kind": "narration"
+          "startMs": 15205,
+          "endMs": 18465
         }
       ],
       "words": [
         {
           "text": "Nehir’in",
-          "startMs": 22860,
-          "endMs": 23610,
+          "startMs": 13424,
+          "endMs": 14084,
           "speaker": "narrator"
         },
         {
           "text": "içi",
-          "startMs": 23610,
-          "endMs": 23846,
+          "startMs": 14084,
+          "endMs": 14284,
           "speaker": "narrator"
         },
         {
-          "text": "rahatlamış",
-          "startMs": 23846,
-          "endMs": 24669,
+          "text": "rahatlamış.",
+          "startMs": 14284,
+          "endMs": 14684,
           "speaker": "narrator"
         },
         {
           "text": "Yelken",
-          "startMs": 26968,
-          "endMs": 27880,
+          "startMs": 15205,
+          "endMs": 16065,
           "speaker": "narrator"
         },
         {
           "text": "diye",
-          "startMs": 27910,
-          "endMs": 28101,
+          "startMs": 16065,
+          "endMs": 16185,
           "speaker": "narrator"
         },
         {
           "text": "taktığı",
-          "startMs": 28101,
-          "endMs": 28542,
+          "startMs": 16185,
+          "endMs": 16545,
           "speaker": "narrator"
         },
         {
           "text": "yaprak",
-          "startMs": 28557,
-          "endMs": 29101,
+          "startMs": 16545,
+          "endMs": 16885,
           "speaker": "narrator"
         },
         {
           "text": "bu",
-          "startMs": 29160,
-          "endMs": 29321,
+          "startMs": 16885,
+          "endMs": 17045,
           "speaker": "narrator"
         },
         {
           "text": "kez",
-          "startMs": 29321,
-          "endMs": 29571,
+          "startMs": 17045,
+          "endMs": 17245,
           "speaker": "narrator"
         },
         {
           "text": "suyun",
-          "startMs": 29571,
-          "endMs": 29924,
+          "startMs": 17245,
+          "endMs": 17465,
           "speaker": "narrator"
         },
         {
           "text": "üstünde",
-          "startMs": 29924,
-          "endMs": 30380,
+          "startMs": 17465,
+          "endMs": 17725,
           "speaker": "narrator"
         },
         {
           "text": "dimdik",
-          "startMs": 30380,
-          "endMs": 30762,
+          "startMs": 17725,
+          "endMs": 17965,
           "speaker": "narrator"
         },
         {
-          "text": "kalmış",
-          "startMs": 30762,
-          "endMs": 31365,
+          "text": "kalmış.",
+          "startMs": 17965,
+          "endMs": 18345,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     }
-  ]
+  ],
+  "wordMatch": 0.706,
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

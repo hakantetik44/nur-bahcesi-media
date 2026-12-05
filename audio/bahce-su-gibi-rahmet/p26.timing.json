@@ -1,455 +1,425 @@
 {
   "pageNumber": 26,
-  "durationMs": 46296,
+  "durationMs": 23632,
   "bed": null,
-  "sfx": null,
-  "style": "masal-v3",
-  "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "sfx": {
+    "hits": [
+      {
+        "id": "water_pour",
+        "atMs": 2260
+      },
+      {
+        "id": "page_turn",
+        "atMs": 5842
+      },
+      {
+        "id": "footsteps",
+        "atMs": 11541
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 20016
+      }
+    ]
+  },
+  "style": "kizagan-v1",
   "narrationRule": "per-character-v1",
+  "sourceSig": "nehirlegeninbasınadonuncededesinimuslugunonundeabdestalırkenbulmusdedesimusluguinceacmısherseferindeavucunaazıcıksualmıspeygamberimizabdestiniikiavucdolusukadarsuylaalırmısevladımazsuyladatertemizolunurbukadarcıkmıbenimderemkocamandınehirgulmusamayolaakıttıgısuaklınagelinceyanaklarıbirazkızarmıs||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nehir leğenin başına dönünce dedesini musluğun önünde abdest alırken bulmuş. Dedesi musluğu ince açmış, her seferinde avucuna azıcık su almış.",
-      "startMs": 0,
-      "endMs": 16072,
+      "startMs": 300,
+      "endMs": 8161,
       "sentences": [
         {
           "text": "Nehir leğenin başına dönünce dedesini musluğun önünde abdest alırken bulmuş.",
-          "startMs": 0,
-          "endMs": 6672,
-          "kind": "narration"
+          "startMs": 300,
+          "endMs": 3862
         },
         {
-          "text": "Dedesi musluğu ince açmış,",
-          "startMs": 7492,
-          "endMs": 11260,
-          "kind": "narration"
-        },
-        {
-          "text": "her seferinde avucuna azıcık su almış.",
-          "startMs": 11680,
-          "endMs": 16072,
-          "kind": "narration"
+          "text": "Dedesi musluğu ince açmış, her seferinde avucuna azıcık su almış.",
+          "startMs": 4162,
+          "endMs": 8161
         }
       ],
       "words": [
         {
           "text": "Nehir",
-          "startMs": 108,
-          "endMs": 873,
+          "startMs": 300,
+          "endMs": 1060,
           "speaker": "narrator"
         },
         {
           "text": "leğenin",
-          "startMs": 873,
-          "endMs": 1241,
+          "startMs": 1060,
+          "endMs": 1260,
           "speaker": "narrator"
         },
         {
           "text": "başına",
-          "startMs": 1241,
-          "endMs": 1697,
+          "startMs": 1260,
+          "endMs": 1540,
           "speaker": "narrator"
         },
         {
           "text": "dönünce",
-          "startMs": 1697,
-          "endMs": 2152,
+          "startMs": 1540,
+          "endMs": 1860,
           "speaker": "narrator"
         },
         {
           "text": "dedesini",
-          "startMs": 2152,
-          "endMs": 2711,
+          "startMs": 1860,
+          "endMs": 2260,
           "speaker": "narrator"
         },
         {
           "text": "musluğun",
-          "startMs": 2711,
-          "endMs": 3226,
+          "startMs": 2260,
+          "endMs": 2580,
           "speaker": "narrator"
         },
         {
           "text": "önünde",
-          "startMs": 3226,
-          "endMs": 3623,
+          "startMs": 2580,
+          "endMs": 2800,
           "speaker": "narrator"
         },
         {
           "text": "abdest",
-          "startMs": 3652,
-          "endMs": 4197,
+          "startMs": 2800,
+          "endMs": 3100,
           "speaker": "narrator"
         },
         {
           "text": "alırken",
-          "startMs": 4197,
-          "endMs": 4741,
+          "startMs": 3100,
+          "endMs": 3440,
           "speaker": "narrator"
         },
         {
-          "text": "bulmuş",
-          "startMs": 4741,
-          "endMs": 5255,
+          "text": "bulmuş.",
+          "startMs": 3440,
+          "endMs": 3760,
           "speaker": "narrator"
         },
         {
           "text": "Dedesi",
-          "startMs": 7600,
-          "endMs": 8453,
+          "startMs": 4162,
+          "endMs": 5262,
           "speaker": "narrator"
         },
         {
           "text": "musluğu",
-          "startMs": 8453,
-          "endMs": 8924,
+          "startMs": 5262,
+          "endMs": 5642,
           "speaker": "narrator"
         },
         {
           "text": "ince",
-          "startMs": 8924,
-          "endMs": 9262,
+          "startMs": 5642,
+          "endMs": 5842,
           "speaker": "narrator"
         },
         {
-          "text": "açmış",
-          "startMs": 9262,
-          "endMs": 9880,
+          "text": "açmış,",
+          "startMs": 5842,
+          "endMs": 6162,
           "speaker": "narrator"
         },
         {
           "text": "her",
-          "startMs": 11788,
-          "endMs": 12229,
+          "startMs": 6322,
+          "endMs": 6482,
           "speaker": "narrator"
         },
         {
           "text": "seferinde",
-          "startMs": 12274,
-          "endMs": 12921,
+          "startMs": 6482,
+          "endMs": 6862,
           "speaker": "narrator"
         },
         {
           "text": "avucuna",
-          "startMs": 12935,
-          "endMs": 13524,
+          "startMs": 6862,
+          "endMs": 7222,
           "speaker": "narrator"
         },
         {
           "text": "azıcık",
-          "startMs": 13524,
-          "endMs": 13994,
+          "startMs": 7222,
+          "endMs": 7542,
           "speaker": "narrator"
         },
         {
           "text": "su",
-          "startMs": 13994,
-          "endMs": 14185,
+          "startMs": 7542,
+          "endMs": 7662,
           "speaker": "narrator"
         },
         {
-          "text": "almış",
-          "startMs": 14185,
-          "endMs": 14700,
+          "text": "almış.",
+          "startMs": 7662,
+          "endMs": 7962,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "dede",
+      "voiceRef": "dede",
       "text": "Peygamberimiz abdestini iki avuç dolusu kadar suyla alırmış, evlâdım. Az suyla da tertemiz olunur.",
-      "startMs": 16622,
-      "endMs": 30222,
+      "startMs": 8581,
+      "endMs": 14218,
       "sentences": [
         {
-          "text": "Peygamberimiz abdestini iki avuç dolusu kadar suyla alırmış,",
-          "startMs": 16622,
-          "endMs": 22838,
-          "kind": "dialogue"
-        },
-        {
-          "text": "evlâdım.",
-          "startMs": 23258,
-          "endMs": 25634,
-          "kind": "dialogue"
+          "text": "Peygamberimiz abdestini iki avuç dolusu kadar suyla alırmış, evlâdım.",
+          "startMs": 8581,
+          "endMs": 12288
         },
         {
           "text": "Az suyla da tertemiz olunur.",
-          "startMs": 26454,
-          "endMs": 30222,
-          "kind": "dialogue"
+          "startMs": 12588,
+          "endMs": 14218
         }
       ],
       "words": [
         {
           "text": "Peygamberimiz",
-          "startMs": 16732,
-          "endMs": 18074,
+          "startMs": 8581,
+          "endMs": 9261,
           "speaker": "dede"
         },
         {
           "text": "abdestini",
-          "startMs": 18074,
-          "endMs": 18790,
+          "startMs": 9261,
+          "endMs": 9781,
           "speaker": "dede"
         },
         {
           "text": "iki",
-          "startMs": 18836,
-          "endMs": 19095,
+          "startMs": 9781,
+          "endMs": 9961,
           "speaker": "dede"
         },
         {
           "text": "avuç",
-          "startMs": 19095,
-          "endMs": 19415,
+          "startMs": 9961,
+          "endMs": 10261,
           "speaker": "dede"
         },
         {
           "text": "dolusu",
-          "startMs": 19431,
-          "endMs": 19857,
+          "startMs": 10261,
+          "endMs": 10641,
           "speaker": "dede"
         },
         {
           "text": "kadar",
-          "startMs": 19857,
-          "endMs": 20269,
+          "startMs": 10641,
+          "endMs": 10781,
           "speaker": "dede"
         },
         {
           "text": "suyla",
-          "startMs": 20269,
-          "endMs": 20681,
+          "startMs": 10781,
+          "endMs": 11181,
           "speaker": "dede"
         },
         {
-          "text": "alırmış",
-          "startMs": 20681,
-          "endMs": 21351,
+          "text": "alırmış,",
+          "startMs": 11181,
+          "endMs": 11541,
           "speaker": "dede"
         },
         {
-          "text": "evlâdım",
-          "startMs": 23368,
-          "endMs": 24298,
+          "text": "evlâdım.",
+          "startMs": 11541,
+          "endMs": 12288,
           "speaker": "dede"
         },
         {
           "text": "Az",
-          "startMs": 26564,
-          "endMs": 26839,
+          "startMs": 12588,
+          "endMs": 12868,
           "speaker": "dede"
         },
         {
           "text": "suyla",
-          "startMs": 26976,
-          "endMs": 27433,
+          "startMs": 12868,
+          "endMs": 13128,
           "speaker": "dede"
         },
         {
           "text": "da",
-          "startMs": 27433,
-          "endMs": 27601,
+          "startMs": 13128,
+          "endMs": 13228,
           "speaker": "dede"
         },
         {
           "text": "tertemiz",
-          "startMs": 27616,
-          "endMs": 28302,
+          "startMs": 13228,
+          "endMs": 13708,
           "speaker": "dede"
         },
         {
-          "text": "olunur",
-          "startMs": 28302,
-          "endMs": 28775,
+          "text": "olunur.",
+          "startMs": 13708,
+          "endMs": 14088,
           "speaker": "dede"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "elder_male",
-      "voiceSettings": {
-        "rate": "-18%",
-        "pitch": "-14Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "nehir",
+      "voiceRef": "nehir",
       "text": "Bu kadarcık mı? Benim derem kocamandı!",
-      "startMs": 30772,
-      "endMs": 36861,
+      "startMs": 14638,
+      "endMs": 18496,
       "sentences": [
         {
           "text": "Bu kadarcık mı?",
-          "startMs": 30772,
-          "endMs": 33117,
-          "kind": "dialogue"
+          "startMs": 14638,
+          "endMs": 16713
         },
         {
           "text": "Benim derem kocamandı!",
-          "startMs": 33957,
-          "endMs": 36861,
-          "kind": "dialogue"
+          "startMs": 17013,
+          "endMs": 18496
         }
       ],
       "words": [
         {
           "text": "Bu",
-          "startMs": 30878,
-          "endMs": 31021,
+          "startMs": 14638,
+          "endMs": 14957,
           "speaker": "nehir"
         },
         {
           "text": "kadarcık",
-          "startMs": 31021,
-          "endMs": 31653,
+          "startMs": 14957,
+          "endMs": 16234,
           "speaker": "nehir"
         },
         {
-          "text": "mı",
-          "startMs": 31668,
-          "endMs": 31927,
+          "text": "mı?",
+          "startMs": 16234,
+          "endMs": 16713,
           "speaker": "nehir"
         },
         {
           "text": "Benim",
-          "startMs": 34063,
-          "endMs": 34411,
+          "startMs": 17013,
+          "endMs": 17013,
           "speaker": "nehir"
         },
         {
           "text": "derem",
-          "startMs": 34425,
-          "endMs": 34801,
+          "startMs": 17013,
+          "endMs": 17513,
           "speaker": "nehir"
         },
         {
-          "text": "kocamandı",
-          "startMs": 34801,
-          "endMs": 35568,
+          "text": "kocamandı!",
+          "startMs": 17513,
+          "endMs": 18293,
           "speaker": "nehir"
         }
-      ],
-      "voiceRef": "tr-TR-EmelNeural",
-      "role": "girl_child",
-      "voiceSettings": {
-        "rate": "-6%",
-        "pitch": "+0Hz",
-        "volume": "+0%",
-        "childSemitones": 6.9
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nehir gülmüş, ama yola akıttığı su aklına gelince yanakları biraz kızarmış.",
-      "startMs": 37411,
-      "endMs": 46231,
+      "startMs": 18916,
+      "endMs": 23212,
       "sentences": [
         {
-          "text": "Nehir gülmüş,",
-          "startMs": 37411,
-          "endMs": 40051,
-          "kind": "narration"
-        },
-        {
-          "text": "ama yola akıttığı su aklına gelince yanakları biraz kızarmış.",
-          "startMs": 40471,
-          "endMs": 46231,
-          "kind": "narration"
+          "text": "Nehir gülmüş, ama yola akıttığı su aklına gelince yanakları biraz kızarmış.",
+          "startMs": 18916,
+          "endMs": 23212
         }
       ],
       "words": [
         {
           "text": "Nehir",
-          "startMs": 37519,
-          "endMs": 38137,
+          "startMs": 18916,
+          "endMs": 20016,
           "speaker": "narrator"
         },
         {
-          "text": "gülmüş",
-          "startMs": 38137,
-          "endMs": 38710,
+          "text": "gülmüş,",
+          "startMs": 20016,
+          "endMs": 20376,
           "speaker": "narrator"
         },
         {
           "text": "ama",
-          "startMs": 40579,
-          "endMs": 40932,
+          "startMs": 20376,
+          "endMs": 20676,
           "speaker": "narrator"
         },
         {
           "text": "yola",
-          "startMs": 41123,
-          "endMs": 41403,
+          "startMs": 20676,
+          "endMs": 20916,
           "speaker": "narrator"
         },
         {
           "text": "akıttığı",
-          "startMs": 41403,
-          "endMs": 41991,
+          "startMs": 20916,
+          "endMs": 21276,
           "speaker": "narrator"
         },
         {
           "text": "su",
-          "startMs": 41991,
-          "endMs": 42197,
+          "startMs": 21276,
+          "endMs": 21396,
           "speaker": "narrator"
         },
         {
           "text": "aklına",
-          "startMs": 42197,
-          "endMs": 42638,
+          "startMs": 21396,
+          "endMs": 21676,
           "speaker": "narrator"
         },
         {
           "text": "gelince",
-          "startMs": 42638,
-          "endMs": 43123,
+          "startMs": 21676,
+          "endMs": 21956,
           "speaker": "narrator"
         },
         {
           "text": "yanakları",
-          "startMs": 43123,
-          "endMs": 43726,
+          "startMs": 21956,
+          "endMs": 22356,
           "speaker": "narrator"
         },
         {
           "text": "biraz",
-          "startMs": 43726,
-          "endMs": 44168,
+          "startMs": 22356,
+          "endMs": 22596,
           "speaker": "narrator"
         },
         {
-          "text": "kızarmış",
-          "startMs": 44168,
-          "endMs": 44873,
+          "text": "kızarmış.",
+          "startMs": 22596,
+          "endMs": 23056,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     }
-  ]
+  ],
+  "wordMatch": 0.882,
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

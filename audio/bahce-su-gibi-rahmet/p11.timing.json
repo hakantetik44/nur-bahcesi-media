@@ -1,692 +1,514 @@
 {
   "pageNumber": 11,
-  "durationMs": 85344,
+  "durationMs": 30858,
   "bed": null,
-  "sfx": null,
-  "style": "masal-v3",
-  "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "sfx": {
+    "hits": [
+      {
+        "id": "water_pour",
+        "atMs": 300
+      },
+      {
+        "id": "door_knock",
+        "atMs": 1580
+      },
+      {
+        "id": "bird_song",
+        "atMs": 3400
+      },
+      {
+        "id": "footsteps",
+        "atMs": 5003
+      },
+      {
+        "id": "page_turn",
+        "atMs": 17680
+      }
+    ]
+  },
+  "style": "kizagan-v1",
   "narrationRule": "per-character-v1",
+  "sourceSig": "nehirindedesisesinialcaltmısayetiyumusakbirseslesoylemiskurandiyorevladımyeyinicinfakatisrafetmeyinallahisrafırazıyerinibulurisrafmıettimsuyubosyereyolaakıttınsurahmettirolculuacılıncahembizehemtopragayeternehirayetiaklınınbirkosesindetutmusyoldakisubirikintilerinebakmıs|وكلواواشربواولاتسرفواانهلايحبالمسرفينyeyinicinfakatisrafetmeyincunkuallahisrafedenlerisevmeznimetleriyiyinicinfakatsacıpsavurmayınallahisrafedenlerisevmez|",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nehir’in dedesi sesini alçaltmış, âyeti yumuşak bir sesle söylemiş.",
-      "startMs": 0,
-      "endMs": 8364,
+      "startMs": 300,
+      "endMs": 4003,
       "sentences": [
         {
-          "text": "Nehir’in dedesi sesini alçaltmış,",
-          "startMs": 0,
-          "endMs": 4056,
-          "kind": "narration"
-        },
-        {
-          "text": "âyeti yumuşak bir sesle söylemiş.",
-          "startMs": 4476,
-          "endMs": 8364,
-          "kind": "narration"
+          "text": "Nehir’in dedesi sesini alçaltmış, âyeti yumuşak bir sesle söylemiş.",
+          "startMs": 300,
+          "endMs": 4003
         }
       ],
       "words": [
         {
           "text": "Nehir’in",
-          "startMs": 108,
-          "endMs": 888,
+          "startMs": 300,
+          "endMs": 1020,
           "speaker": "narrator"
         },
         {
           "text": "dedesi",
-          "startMs": 902,
-          "endMs": 1285,
+          "startMs": 1020,
+          "endMs": 1280,
           "speaker": "narrator"
         },
         {
           "text": "sesini",
-          "startMs": 1285,
-          "endMs": 1755,
+          "startMs": 1280,
+          "endMs": 1580,
           "speaker": "narrator"
         },
         {
-          "text": "alçaltmış",
-          "startMs": 1755,
-          "endMs": 2638,
+          "text": "alçaltmış,",
+          "startMs": 1580,
+          "endMs": 2060,
           "speaker": "narrator"
         },
         {
           "text": "âyeti",
-          "startMs": 4584,
-          "endMs": 5128,
+          "startMs": 2060,
+          "endMs": 2680,
           "speaker": "narrator"
         },
         {
           "text": "yumuşak",
-          "startMs": 5128,
-          "endMs": 5643,
+          "startMs": 2680,
+          "endMs": 3020,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 5643,
-          "endMs": 5849,
+          "startMs": 3020,
+          "endMs": 3120,
           "speaker": "narrator"
         },
         {
           "text": "sesle",
-          "startMs": 5849,
-          "endMs": 6305,
+          "startMs": 3120,
+          "endMs": 3400,
           "speaker": "narrator"
         },
         {
-          "text": "söylemiş",
-          "startMs": 6305,
-          "endMs": 7011,
+          "text": "söylemiş.",
+          "startMs": 3400,
+          "endMs": 3780,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "dede",
+      "voiceRef": "dede",
       "text": "Kur’an diyor, evlâdım: yeyin, için, fakat israf etmeyin. Allah israfı razı yerini bulur.",
-      "startMs": 8914,
-      "endMs": 28230,
+      "startMs": 4423,
+      "endMs": 10660,
       "sentences": [
         {
-          "text": "Kur’an diyor,",
-          "startMs": 8914,
-          "endMs": 11386,
-          "kind": "dialogue"
-        },
-        {
-          "text": "evlâdım:",
-          "startMs": 11806,
-          "endMs": 14278,
-          "kind": "dialogue"
-        },
-        {
-          "text": "yeyin,",
-          "startMs": 14798,
-          "endMs": 16934,
-          "kind": "dialogue"
-        },
-        {
-          "text": "için,",
-          "startMs": 17354,
-          "endMs": 19346,
-          "kind": "dialogue"
-        },
-        {
-          "text": "fakat israf etmeyin.",
-          "startMs": 19766,
-          "endMs": 23006,
-          "kind": "dialogue"
+          "text": "Kur’an diyor, evlâdım: yeyin, için, fakat israf etmeyin.",
+          "startMs": 4423,
+          "endMs": 8423
         },
         {
           "text": "Allah israfı razı yerini bulur.",
-          "startMs": 23826,
-          "endMs": 28170,
-          "kind": "dialogue"
+          "startMs": 8723,
+          "endMs": 10660
         }
       ],
       "words": [
         {
           "text": "Kur’an",
-          "startMs": 9024,
-          "endMs": 9634,
+          "startMs": 4423,
+          "endMs": 4803,
           "speaker": "dede"
         },
         {
-          "text": "diyor",
-          "startMs": 9649,
-          "endMs": 10031,
+          "text": "diyor,",
+          "startMs": 4803,
+          "endMs": 5003,
           "speaker": "dede"
         },
         {
-          "text": "evlâdım",
-          "startMs": 11916,
-          "endMs": 12907,
+          "text": "evlâdım:",
+          "startMs": 5003,
+          "endMs": 5905,
           "speaker": "dede"
         },
         {
-          "text": "yeyin",
-          "startMs": 14908,
-          "endMs": 15610,
+          "text": "yeyin,",
+          "startMs": 5905,
+          "endMs": 6583,
           "speaker": "dede"
         },
         {
-          "text": "için",
-          "startMs": 17464,
-          "endMs": 18089,
+          "text": "için,",
+          "startMs": 6583,
+          "endMs": 6783,
           "speaker": "dede"
         },
         {
           "text": "fakat",
-          "startMs": 19876,
-          "endMs": 20456,
+          "startMs": 6783,
+          "endMs": 7423,
           "speaker": "dede"
         },
         {
           "text": "israf",
-          "startMs": 20486,
-          "endMs": 21020,
+          "startMs": 7423,
+          "endMs": 7803,
           "speaker": "dede"
         },
         {
-          "text": "etmeyin",
-          "startMs": 21020,
-          "endMs": 21645,
+          "text": "etmeyin.",
+          "startMs": 7803,
+          "endMs": 8183,
           "speaker": "dede"
         },
         {
           "text": "Allah",
-          "startMs": 23940,
-          "endMs": 24693,
+          "startMs": 8723,
+          "endMs": 9063,
           "speaker": "dede"
         },
         {
           "text": "israfı",
-          "startMs": 24693,
-          "endMs": 25334,
+          "startMs": 9063,
+          "endMs": 9683,
           "speaker": "dede"
         },
         {
           "text": "razı",
-          "startMs": 25334,
-          "endMs": 25799,
+          "startMs": 9683,
+          "endMs": 9983,
           "speaker": "dede"
         },
         {
           "text": "yerini",
-          "startMs": 25799,
-          "endMs": 26215,
+          "startMs": 9983,
+          "endMs": 10223,
           "speaker": "dede"
         },
         {
-          "text": "bulur",
-          "startMs": 26215,
-          "endMs": 26680,
+          "text": "bulur.",
+          "startMs": 10223,
+          "endMs": 10523,
           "speaker": "dede"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "elder_male",
-      "voiceSettings": {
-        "rate": "-18%",
-        "pitch": "-14Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "nehir",
+      "voiceRef": "nehir",
       "text": "İsraf mı ettim?",
-      "startMs": 28780,
-      "endMs": 31333,
+      "startMs": 11080,
+      "endMs": 13301,
       "sentences": [
         {
           "text": "İsraf mı ettim?",
-          "startMs": 28780,
-          "endMs": 31253,
-          "kind": "dialogue"
+          "startMs": 11080,
+          "endMs": 13301
         }
       ],
       "words": [
         {
           "text": "İsraf",
-          "startMs": 28886,
-          "endMs": 29391,
+          "startMs": 11080,
+          "endMs": 11934,
           "speaker": "nehir"
         },
         {
           "text": "mı",
-          "startMs": 29391,
-          "endMs": 29536,
+          "startMs": 11934,
+          "endMs": 12275,
           "speaker": "nehir"
         },
         {
-          "text": "ettim",
-          "startMs": 29536,
-          "endMs": 30012,
+          "text": "ettim?",
+          "startMs": 12275,
+          "endMs": 13301,
           "speaker": "nehir"
         }
-      ],
-      "voiceRef": "tr-TR-EmelNeural",
-      "role": "girl_child",
-      "voiceSettings": {
-        "rate": "-6%",
-        "pitch": "+0Hz",
-        "volume": "+0%",
-        "childSemitones": 6.9
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "dede",
+      "voiceRef": "dede",
       "text": "Suyu boş yere yola akıttın. Su rahmettir; ölçülü açılınca hem bize hem toprağa yeter.",
-      "startMs": 31883,
-      "endMs": 44531,
+      "startMs": 13721,
+      "endMs": 19953,
       "sentences": [
         {
           "text": "Suyu boş yere yola akıttın.",
-          "startMs": 31883,
-          "endMs": 35435,
-          "kind": "dialogue"
+          "startMs": 13721,
+          "endMs": 15800
         },
         {
-          "text": "Su rahmettir;",
-          "startMs": 36255,
-          "endMs": 38943,
-          "kind": "dialogue"
-        },
-        {
-          "text": "ölçülü açılınca hem bize hem toprağa yeter.",
-          "startMs": 39443,
-          "endMs": 44531,
-          "kind": "dialogue"
+          "text": "Su rahmettir; ölçülü açılınca hem bize hem toprağa yeter.",
+          "startMs": 16100,
+          "endMs": 19953
         }
       ],
       "words": [
         {
           "text": "Suyu",
-          "startMs": 31993,
-          "endMs": 32451,
+          "startMs": 13721,
+          "endMs": 14501,
           "speaker": "dede"
         },
         {
           "text": "boş",
-          "startMs": 32451,
-          "endMs": 32832,
+          "startMs": 14501,
+          "endMs": 14701,
           "speaker": "dede"
         },
         {
           "text": "yere",
-          "startMs": 32832,
-          "endMs": 33106,
+          "startMs": 14701,
+          "endMs": 14901,
           "speaker": "dede"
         },
         {
           "text": "yola",
-          "startMs": 33106,
-          "endMs": 33350,
+          "startMs": 14901,
+          "endMs": 15141,
           "speaker": "dede"
         },
         {
-          "text": "akıttın",
-          "startMs": 33350,
-          "endMs": 34051,
+          "text": "akıttın.",
+          "startMs": 15141,
+          "endMs": 15601,
           "speaker": "dede"
         },
         {
           "text": "Su",
-          "startMs": 36365,
-          "endMs": 36686,
+          "startMs": 16100,
+          "endMs": 16340,
           "speaker": "dede"
         },
         {
-          "text": "rahmettir",
-          "startMs": 36747,
-          "endMs": 37539,
+          "text": "rahmettir;",
+          "startMs": 16340,
+          "endMs": 16920,
           "speaker": "dede"
         },
         {
           "text": "ölçülü",
-          "startMs": 39553,
-          "endMs": 40300,
+          "startMs": 17120,
+          "endMs": 17680,
           "speaker": "dede"
         },
         {
           "text": "açılınca",
-          "startMs": 40300,
-          "endMs": 41093,
+          "startMs": 17680,
+          "endMs": 18240,
           "speaker": "dede"
         },
         {
           "text": "hem",
-          "startMs": 41124,
-          "endMs": 41459,
+          "startMs": 18240,
+          "endMs": 18560,
           "speaker": "dede"
         },
         {
           "text": "bize",
-          "startMs": 41474,
-          "endMs": 41794,
+          "startMs": 18560,
+          "endMs": 18780,
           "speaker": "dede"
         },
         {
           "text": "hem",
-          "startMs": 41794,
-          "endMs": 42114,
+          "startMs": 18780,
+          "endMs": 18960,
           "speaker": "dede"
         },
         {
           "text": "toprağa",
-          "startMs": 42114,
-          "endMs": 42587,
+          "startMs": 18960,
+          "endMs": 19380,
           "speaker": "dede"
         },
         {
-          "text": "yeter",
-          "startMs": 42602,
-          "endMs": 43105,
+          "text": "yeter.",
+          "startMs": 19380,
+          "endMs": 19580,
           "speaker": "dede"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "elder_male",
-      "voiceSettings": {
-        "rate": "-18%",
-        "pitch": "-14Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nehir âyeti aklının bir köşesinde tutmuş. Yoldaki su birikintilerine bakmış.",
-      "startMs": 45081,
-      "endMs": 54373,
+      "startMs": 20373,
+      "endMs": 24828,
       "sentences": [
         {
           "text": "Nehir âyeti aklının bir köşesinde tutmuş.",
-          "startMs": 45081,
-          "endMs": 49545,
-          "kind": "narration"
+          "startMs": 20373,
+          "endMs": 22603
         },
         {
           "text": "Yoldaki su birikintilerine bakmış.",
-          "startMs": 50365,
-          "endMs": 54373,
-          "kind": "narration"
+          "startMs": 22903,
+          "endMs": 24828
         }
       ],
       "words": [
         {
           "text": "Nehir",
-          "startMs": 45189,
-          "endMs": 45895,
+          "startMs": 20373,
+          "endMs": 21033,
           "speaker": "narrator"
         },
         {
           "text": "âyeti",
-          "startMs": 45895,
-          "endMs": 46204,
+          "startMs": 21033,
+          "endMs": 21293,
           "speaker": "narrator"
         },
         {
           "text": "aklının",
-          "startMs": 46204,
-          "endMs": 46719,
+          "startMs": 21293,
+          "endMs": 21553,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 46719,
-          "endMs": 46925,
+          "startMs": 21553,
+          "endMs": 21693,
           "speaker": "narrator"
         },
         {
           "text": "köşesinde",
-          "startMs": 46925,
-          "endMs": 47572,
+          "startMs": 21693,
+          "endMs": 22093,
           "speaker": "narrator"
         },
         {
-          "text": "tutmuş",
-          "startMs": 47572,
-          "endMs": 48160,
+          "text": "tutmuş.",
+          "startMs": 22093,
+          "endMs": 22453,
           "speaker": "narrator"
         },
         {
           "text": "Yoldaki",
-          "startMs": 50473,
-          "endMs": 51253,
+          "startMs": 22903,
+          "endMs": 23603,
           "speaker": "narrator"
         },
         {
           "text": "su",
-          "startMs": 51253,
-          "endMs": 51503,
+          "startMs": 23603,
+          "endMs": 23743,
           "speaker": "narrator"
         },
         {
           "text": "birikintilerine",
-          "startMs": 51503,
-          "endMs": 52400,
+          "startMs": 23743,
+          "endMs": 24283,
           "speaker": "narrator"
         },
         {
-          "text": "bakmış",
-          "startMs": 52400,
-          "endMs": 53017,
+          "text": "bakmış.",
+          "startMs": 24283,
+          "endMs": 24623,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "narrator",
-      "text": "Yeyin, için, fakat israf etmeyin. Çünkü Allah israf edenleri sevmez.",
-      "startMs": 55573,
-      "endMs": 69485,
-      "sentences": [
-        {
-          "text": "Yeyin,",
-          "startMs": 55573,
-          "endMs": 57757,
-          "kind": "narration"
-        },
-        {
-          "text": "için,",
-          "startMs": 58177,
-          "endMs": 60217,
-          "kind": "narration"
-        },
-        {
-          "text": "fakat israf etmeyin.",
-          "startMs": 60637,
-          "endMs": 63973,
-          "kind": "narration"
-        },
-        {
-          "text": "Çünkü Allah israf edenleri sevmez.",
-          "startMs": 64793,
-          "endMs": 69425,
-          "kind": "narration"
-        }
-      ],
-      "words": [
-        {
-          "text": "Yeyin",
-          "startMs": 55685,
-          "endMs": 56404,
-          "speaker": "narrator"
-        },
-        {
-          "text": "için",
-          "startMs": 58289,
-          "endMs": 58930,
-          "speaker": "narrator"
-        },
-        {
-          "text": "fakat",
-          "startMs": 60749,
-          "endMs": 61343,
-          "speaker": "narrator"
-        },
-        {
-          "text": "israf",
-          "startMs": 61374,
-          "endMs": 61921,
-          "speaker": "narrator"
-        },
-        {
-          "text": "etmeyin",
-          "startMs": 61921,
-          "endMs": 62562,
-          "speaker": "narrator"
-        },
-        {
-          "text": "Çünkü",
-          "startMs": 64908,
-          "endMs": 65385,
-          "speaker": "narrator"
-        },
-        {
-          "text": "Allah",
-          "startMs": 65385,
-          "endMs": 65944,
-          "speaker": "narrator"
-        },
-        {
-          "text": "israf",
-          "startMs": 65977,
-          "endMs": 66537,
-          "speaker": "narrator"
-        },
-        {
-          "text": "edenleri",
-          "startMs": 66537,
-          "endMs": 67112,
-          "speaker": "narrator"
-        },
-        {
-          "text": "sevmez",
-          "startMs": 67112,
-          "endMs": 67918,
-          "speaker": "narrator"
-        }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-20%",
-        "pitch": "-6Hz",
-        "volume": "-6%"
-      },
-      "emotion": null,
-      "kind": "dua_text"
-    },
-    {
-      "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nimetleri yiyin, için, fakat saçıp savurmayın. Allah israf edenleri sevmez.",
-      "startMs": 70685,
-      "endMs": 85293,
+      "startMs": 25248,
+      "endMs": 30438,
       "sentences": [
         {
-          "text": "Nimetleri yiyin,",
-          "startMs": 70685,
-          "endMs": 73685,
-          "kind": "narration"
-        },
-        {
-          "text": "için,",
-          "startMs": 74105,
-          "endMs": 76145,
-          "kind": "narration"
-        },
-        {
-          "text": "fakat saçıp savurmayın.",
-          "startMs": 76565,
-          "endMs": 80069,
-          "kind": "narration"
+          "text": "Nimetleri yiyin, için, fakat saçıp savurmayın.",
+          "startMs": 25248,
+          "endMs": 28359
         },
         {
           "text": "Allah israf edenleri sevmez.",
-          "startMs": 80889,
-          "endMs": 85233,
-          "kind": "narration"
+          "startMs": 28659,
+          "endMs": 30438
         }
       ],
       "words": [
         {
           "text": "Nimetleri",
-          "startMs": 70797,
-          "endMs": 71844,
+          "startMs": 25948,
+          "endMs": 26428,
           "speaker": "narrator"
         },
         {
-          "text": "yiyin",
-          "startMs": 71844,
-          "endMs": 72313,
+          "text": "yiyin,",
+          "startMs": 26428,
+          "endMs": 26788,
           "speaker": "narrator"
         },
         {
-          "text": "için",
-          "startMs": 74217,
-          "endMs": 74858,
+          "text": "için,",
+          "startMs": 26988,
+          "endMs": 27048,
           "speaker": "narrator"
         },
         {
           "text": "fakat",
-          "startMs": 76677,
-          "endMs": 77365,
+          "startMs": 27288,
+          "endMs": 27508,
           "speaker": "narrator"
         },
         {
           "text": "saçıp",
-          "startMs": 77365,
-          "endMs": 77771,
+          "startMs": 27508,
+          "endMs": 27748,
           "speaker": "narrator"
         },
         {
-          "text": "savurmayın",
-          "startMs": 77771,
-          "endMs": 78661,
+          "text": "savurmayın.",
+          "startMs": 27748,
+          "endMs": 28188,
           "speaker": "narrator"
         },
         {
           "text": "Allah",
-          "startMs": 81004,
-          "endMs": 81761,
+          "startMs": 28659,
+          "endMs": 29139,
           "speaker": "narrator"
         },
         {
           "text": "israf",
-          "startMs": 81777,
-          "endMs": 82337,
+          "startMs": 29139,
+          "endMs": 29499,
           "speaker": "narrator"
         },
         {
           "text": "edenleri",
-          "startMs": 82337,
-          "endMs": 82945,
+          "startMs": 29499,
+          "endMs": 29859,
           "speaker": "narrator"
         },
         {
-          "text": "sevmez",
-          "startMs": 82945,
-          "endMs": 83735,
+          "text": "sevmez.",
+          "startMs": 29859,
+          "endMs": 30239,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-20%",
-        "pitch": "-6Hz",
-        "volume": "-6%"
-      },
-      "emotion": null,
-      "kind": "dua_meaning"
+      ]
     }
-  ]
+  ],
+  "wordMatch": 0.847,
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

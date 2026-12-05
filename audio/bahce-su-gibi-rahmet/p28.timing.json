@@ -1,313 +1,260 @@
 {
   "pageNumber": 28,
-  "durationMs": 28392,
+  "durationMs": 12598,
   "bed": null,
-  "sfx": null,
-  "style": "masal-v3",
-  "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "sfx": {
+    "hits": [
+      {
+        "id": "water_pour",
+        "atMs": 1200
+      },
+      {
+        "id": "footsteps",
+        "atMs": 10528
+      }
+    ]
+  },
+  "style": "kizagan-v1",
   "narrationRule": "per-character-v1",
+  "sourceSig": "mutfaktannehirinannesininsesibirdahagelmisnehirgelkuzumnehirteknesinesenburadabeklediyefısıldamıssonraayagakalkmısgeliyorumanne||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Mutfaktan Nehir’in annesinin sesi bir daha gelmiş.",
-      "startMs": 0,
-      "endMs": 5064,
+      "startMs": 300,
+      "endMs": 2819,
       "sentences": [
         {
           "text": "Mutfaktan Nehir’in annesinin sesi bir daha gelmiş.",
-          "startMs": 0,
-          "endMs": 5064,
-          "kind": "narration"
+          "startMs": 300,
+          "endMs": 2819
         }
       ],
       "words": [
         {
           "text": "Mutfaktan",
-          "startMs": 108,
-          "endMs": 1167,
+          "startMs": 799,
+          "endMs": 1200,
           "speaker": "narrator"
         },
         {
           "text": "Nehir’in",
-          "startMs": 1167,
-          "endMs": 1667,
+          "startMs": 1200,
+          "endMs": 1500,
           "speaker": "narrator"
         },
         {
           "text": "annesinin",
-          "startMs": 1667,
-          "endMs": 2314,
+          "startMs": 1500,
+          "endMs": 1860,
           "speaker": "narrator"
         },
         {
           "text": "sesi",
-          "startMs": 2314,
-          "endMs": 2667,
+          "startMs": 1860,
+          "endMs": 2100,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 2667,
-          "endMs": 2858,
+          "startMs": 2100,
+          "endMs": 2220,
           "speaker": "narrator"
         },
         {
           "text": "daha",
-          "startMs": 2858,
-          "endMs": 3123,
+          "startMs": 2220,
+          "endMs": 2340,
           "speaker": "narrator"
         },
         {
-          "text": "gelmiş",
-          "startMs": 3123,
-          "endMs": 3726,
+          "text": "gelmiş.",
+          "startMs": 2340,
+          "endMs": 2620,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "anne",
+      "voiceRef": "anne",
       "text": "Nehir, gel kuzum!",
-      "startMs": 5614,
-      "endMs": 10090,
+      "startMs": 3239,
+      "endMs": 4718,
       "sentences": [
         {
-          "text": "Nehir,",
-          "startMs": 5614,
-          "endMs": 7534,
-          "kind": "dialogue"
-        },
-        {
-          "text": "gel kuzum!",
-          "startMs": 7954,
-          "endMs": 10090,
-          "kind": "dialogue"
+          "text": "Nehir, gel kuzum!",
+          "startMs": 3239,
+          "endMs": 4718
         }
       ],
       "words": [
         {
-          "text": "Nehir",
-          "startMs": 5722,
-          "endMs": 6237,
+          "text": "Nehir,",
+          "startMs": 3239,
+          "endMs": 3879,
           "speaker": "anne"
         },
         {
           "text": "gel",
-          "startMs": 8062,
-          "endMs": 8386,
+          "startMs": 3879,
+          "endMs": 4279,
           "speaker": "anne"
         },
         {
-          "text": "kuzum",
-          "startMs": 8386,
-          "endMs": 8827,
+          "text": "kuzum!",
+          "startMs": 4279,
+          "endMs": 4619,
           "speaker": "anne"
         }
-      ],
-      "voiceRef": "tr-TR-EmelNeural",
-      "role": "adult_female",
-      "voiceSettings": {
-        "rate": "-12%",
-        "pitch": "+6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nehir teknesine",
-      "startMs": 10640,
-      "endMs": 13472,
+      "startMs": 5138,
+      "endMs": 6470,
       "sentences": [
         {
           "text": "Nehir teknesine",
-          "startMs": 10640,
-          "endMs": 13472,
-          "kind": "narration"
+          "startMs": 5138,
+          "endMs": 6470
         }
       ],
       "words": [
         {
           "text": "Nehir",
-          "startMs": 10748,
-          "endMs": 11337,
+          "startMs": 5138,
+          "endMs": 5898,
           "speaker": "narrator"
         },
         {
           "text": "teknesine",
-          "startMs": 11337,
-          "endMs": 12116,
+          "startMs": 5898,
+          "endMs": 6470,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": "tag"
+      ]
     },
     {
       "speaker": "anne",
+      "voiceRef": "anne",
       "text": "Sen burada bekle",
-      "startMs": 14022,
-      "endMs": 16662,
+      "startMs": 6890,
+      "endMs": 7928,
       "sentences": [
         {
           "text": "Sen burada bekle",
-          "startMs": 14022,
-          "endMs": 16662,
-          "kind": "dialogue"
+          "startMs": 6890,
+          "endMs": 7928
         }
       ],
       "words": [
         {
           "text": "Sen",
-          "startMs": 14130,
-          "endMs": 14483,
+          "startMs": 7150,
+          "endMs": 7390,
           "speaker": "anne"
         },
         {
           "text": "burada",
-          "startMs": 14513,
-          "endMs": 14910,
+          "startMs": 7390,
+          "endMs": 7630,
           "speaker": "anne"
         },
         {
           "text": "bekle",
-          "startMs": 14910,
-          "endMs": 15424,
+          "startMs": 7630,
+          "endMs": 7928,
           "speaker": "anne"
         }
-      ],
-      "voiceRef": "tr-TR-EmelNeural",
-      "role": "adult_female",
-      "voiceSettings": {
-        "rate": "-12%",
-        "pitch": "+6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "diye fısıldamış, sonra ayağa kalkmış.",
-      "startMs": 17212,
-      "endMs": 23488,
+      "startMs": 8348,
+      "endMs": 10426,
       "sentences": [
         {
-          "text": "diye fısıldamış,",
-          "startMs": 17212,
-          "endMs": 19972,
-          "kind": "narration"
-        },
-        {
-          "text": "sonra ayağa kalkmış.",
-          "startMs": 20392,
-          "endMs": 23488,
-          "kind": "narration"
+          "text": "diye fısıldamış, sonra ayağa kalkmış.",
+          "startMs": 8348,
+          "endMs": 10426
         }
       ],
       "words": [
         {
           "text": "diye",
-          "startMs": 17320,
-          "endMs": 17747,
+          "startMs": 8348,
+          "endMs": 8648,
           "speaker": "narrator"
         },
         {
-          "text": "fısıldamış",
-          "startMs": 17762,
-          "endMs": 18629,
+          "text": "fısıldamış,",
+          "startMs": 8648,
+          "endMs": 9208,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 20500,
-          "endMs": 21103,
+          "startMs": 9468,
+          "endMs": 9628,
           "speaker": "narrator"
         },
         {
           "text": "ayağa",
-          "startMs": 21103,
-          "endMs": 21442,
+          "startMs": 9628,
+          "endMs": 9908,
           "speaker": "narrator"
         },
         {
-          "text": "kalkmış",
-          "startMs": 21456,
-          "endMs": 22147,
+          "text": "kalkmış.",
+          "startMs": 9908,
+          "endMs": 10248,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": "tag"
+      ]
     },
     {
       "speaker": "nehir",
+      "voiceRef": "nehir",
       "text": "Geliyorum, Anne!",
-      "startMs": 24038,
-      "endMs": 28339,
+      "startMs": 10846,
+      "endMs": 12178,
       "sentences": [
         {
-          "text": "Geliyorum,",
-          "startMs": 24038,
-          "endMs": 26070,
-          "kind": "dialogue"
-        },
-        {
-          "text": "Anne!",
-          "startMs": 26490,
-          "endMs": 28339,
-          "kind": "dialogue"
+          "text": "Geliyorum, Anne!",
+          "startMs": 10846,
+          "endMs": 12178
         }
       ],
       "words": [
         {
-          "text": "Geliyorum",
-          "startMs": 24143,
-          "endMs": 24802,
+          "text": "Geliyorum,",
+          "startMs": 10846,
+          "endMs": 11626,
           "speaker": "nehir"
         },
         {
-          "text": "Anne",
-          "startMs": 26597,
-          "endMs": 27004,
+          "text": "Anne!",
+          "startMs": 11626,
+          "endMs": 11906,
           "speaker": "nehir"
         }
-      ],
-      "voiceRef": "tr-TR-EmelNeural",
-      "role": "girl_child",
-      "voiceSettings": {
-        "rate": "-6%",
-        "pitch": "+0Hz",
-        "volume": "+0%",
-        "childSemitones": 6.9
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     }
-  ]
+  ],
+  "wordMatch": 0.818,
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

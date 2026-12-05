@@ -1,414 +1,371 @@
 {
   "pageNumber": 5,
-  "durationMs": 44160,
+  "durationMs": 22292,
   "bed": null,
-  "sfx": null,
-  "style": "masal-v3",
-  "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "sfx": {
+    "hits": [
+      {
+        "id": "footsteps",
+        "atMs": 1800
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 5619
+      },
+      {
+        "id": "door_knock",
+        "atMs": 11672
+      },
+      {
+        "id": "water_pour",
+        "atMs": 18757
+      }
+    ]
+  },
+  "style": "kizagan-v1",
   "narrationRule": "per-character-v1",
+  "sourceSig": "nailtekneningittigiyanabiradımatmısıslaktaskayıncaeliniyeredegdirmisbirazgulmuscunkudusecekkadarkaymamısaykayıyormussenkapatbenbakayımbendebakacagımikisinindeayaklarııslakmısmusluktansudurmadanyolainiyormusnehirbunubiranunutmus||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nail teknenin gittiği yana bir adım atmış, ıslak taş kayınca elini yere değdirmiş. Biraz gülmüş, çünkü düşecek kadar kaymamış.",
-      "startMs": 0,
-      "endMs": 16948,
+      "startMs": 300,
+      "endMs": 7720,
       "sentences": [
         {
-          "text": "Nail teknenin gittiği yana bir adım atmış,",
-          "startMs": 0,
-          "endMs": 4440,
-          "kind": "narration"
+          "text": "Nail teknenin gittiği yana bir adım atmış, ıslak taş kayınca elini yere değdirmiş.",
+          "startMs": 300,
+          "endMs": 4299
         },
         {
-          "text": "ıslak taş kayınca elini yere değdirmiş.",
-          "startMs": 4860,
-          "endMs": 9276,
-          "kind": "narration"
-        },
-        {
-          "text": "Biraz gülmüş,",
-          "startMs": 10096,
-          "endMs": 12856,
-          "kind": "narration"
-        },
-        {
-          "text": "çünkü düşecek kadar kaymamış.",
-          "startMs": 13276,
-          "endMs": 16948,
-          "kind": "narration"
+          "text": "Biraz gülmüş, çünkü düşecek kadar kaymamış.",
+          "startMs": 4599,
+          "endMs": 7720
         }
       ],
       "words": [
         {
           "text": "Nail",
-          "startMs": 108,
-          "endMs": 770,
+          "startMs": 300,
+          "endMs": 940,
           "speaker": "narrator"
         },
         {
           "text": "teknenin",
-          "startMs": 770,
-          "endMs": 1299,
+          "startMs": 940,
+          "endMs": 1280,
           "speaker": "narrator"
         },
         {
           "text": "gittiği",
-          "startMs": 1314,
-          "endMs": 1741,
+          "startMs": 1280,
+          "endMs": 1520,
           "speaker": "narrator"
         },
         {
           "text": "yana",
-          "startMs": 1741,
-          "endMs": 2005,
+          "startMs": 1520,
+          "endMs": 1660,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 2005,
-          "endMs": 2226,
+          "startMs": 1660,
+          "endMs": 1800,
           "speaker": "narrator"
         },
         {
           "text": "adım",
-          "startMs": 2226,
-          "endMs": 2520,
+          "startMs": 1800,
+          "endMs": 1980,
           "speaker": "narrator"
         },
         {
-          "text": "atmış",
-          "startMs": 2520,
-          "endMs": 3020,
+          "text": "atmış,",
+          "startMs": 1980,
+          "endMs": 2280,
           "speaker": "narrator"
         },
         {
           "text": "ıslak",
-          "startMs": 4968,
-          "endMs": 5659,
+          "startMs": 2480,
+          "endMs": 2700,
           "speaker": "narrator"
         },
         {
           "text": "taş",
-          "startMs": 5674,
-          "endMs": 6012,
+          "startMs": 2700,
+          "endMs": 2860,
           "speaker": "narrator"
         },
         {
           "text": "kayınca",
-          "startMs": 6012,
-          "endMs": 6483,
+          "startMs": 2860,
+          "endMs": 3180,
           "speaker": "narrator"
         },
         {
           "text": "elini",
-          "startMs": 6483,
-          "endMs": 6865,
+          "startMs": 3180,
+          "endMs": 3460,
           "speaker": "narrator"
         },
         {
           "text": "yere",
-          "startMs": 6865,
-          "endMs": 7160,
+          "startMs": 3460,
+          "endMs": 3620,
           "speaker": "narrator"
         },
         {
-          "text": "değdirmiş",
-          "startMs": 7160,
-          "endMs": 7910,
+          "text": "değdirmiş.",
+          "startMs": 3620,
+          "endMs": 4060,
           "speaker": "narrator"
         },
         {
           "text": "Biraz",
-          "startMs": 10204,
-          "endMs": 10954,
+          "startMs": 4599,
+          "endMs": 5619,
           "speaker": "narrator"
         },
         {
-          "text": "gülmüş",
-          "startMs": 10954,
-          "endMs": 11528,
+          "text": "gülmüş,",
+          "startMs": 5619,
+          "endMs": 6019,
           "speaker": "narrator"
         },
         {
           "text": "çünkü",
-          "startMs": 13384,
-          "endMs": 13825,
+          "startMs": 6019,
+          "endMs": 6459,
           "speaker": "narrator"
         },
         {
           "text": "düşecek",
-          "startMs": 13826,
-          "endMs": 14399,
+          "startMs": 6459,
+          "endMs": 6899,
           "speaker": "narrator"
         },
         {
           "text": "kadar",
-          "startMs": 14399,
-          "endMs": 14796,
+          "startMs": 6899,
+          "endMs": 7079,
           "speaker": "narrator"
         },
         {
-          "text": "kaymamış",
-          "startMs": 14796,
-          "endMs": 15575,
+          "text": "kaymamış.",
+          "startMs": 7079,
+          "endMs": 7619,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "nail",
+      "voiceRef": "nail",
       "text": "Ay, kayıyormuş! Sen kapat, ben bakayım.",
-      "startMs": 17498,
-      "endMs": 27735,
+      "startMs": 8140,
+      "endMs": 14064,
       "sentences": [
         {
-          "text": "Ay,",
-          "startMs": 17498,
-          "endMs": 19318,
-          "kind": "dialogue"
+          "text": "Ay, kayıyormuş!",
+          "startMs": 8140,
+          "endMs": 10950
         },
         {
-          "text": "kayıyormuş!",
-          "startMs": 19738,
-          "endMs": 21959,
-          "kind": "dialogue"
-        },
-        {
-          "text": "Sen kapat,",
-          "startMs": 22679,
-          "endMs": 24925,
-          "kind": "dialogue"
-        },
-        {
-          "text": "ben bakayım.",
-          "startMs": 25345,
-          "endMs": 27735,
-          "kind": "dialogue"
+          "text": "Sen kapat, ben bakayım.",
+          "startMs": 11250,
+          "endMs": 14064
         }
       ],
       "words": [
         {
-          "text": "Ay",
-          "startMs": 17603,
-          "endMs": 17903,
+          "text": "Ay,",
+          "startMs": 8140,
+          "endMs": 8742,
           "speaker": "nail"
         },
         {
-          "text": "kayıyormuş",
-          "startMs": 19841,
-          "endMs": 20711,
+          "text": "kayıyormuş!",
+          "startMs": 8742,
+          "endMs": 10950,
           "speaker": "nail"
         },
         {
           "text": "Sen",
-          "startMs": 22782,
-          "endMs": 23134,
+          "startMs": 11250,
+          "endMs": 11672,
           "speaker": "nail"
         },
         {
-          "text": "kapat",
-          "startMs": 23190,
-          "endMs": 23667,
+          "text": "kapat,",
+          "startMs": 11672,
+          "endMs": 12516,
           "speaker": "nail"
         },
         {
           "text": "ben",
-          "startMs": 25448,
-          "endMs": 25759,
+          "startMs": 12516,
+          "endMs": 12938,
           "speaker": "nail"
         },
         {
-          "text": "bakayım",
-          "startMs": 25984,
-          "endMs": 26505,
+          "text": "bakayım.",
+          "startMs": 12938,
+          "endMs": 14064,
           "speaker": "nail"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "boy_child",
-      "voiceSettings": {
-        "rate": "-4%",
-        "pitch": "+0Hz",
-        "volume": "+0%",
-        "childSemitones": 16.81
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "nehir",
+      "voiceRef": "nehir",
       "text": "Ben de bakacağım.",
-      "startMs": 28285,
-      "endMs": 30799,
+      "startMs": 14484,
+      "endMs": 15816,
       "sentences": [
         {
           "text": "Ben de bakacağım.",
-          "startMs": 28285,
-          "endMs": 30799,
-          "kind": "dialogue"
+          "startMs": 14484,
+          "endMs": 15816
         }
       ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 28391,
-          "endMs": 28693,
+          "startMs": 14484,
+          "endMs": 14880,
           "speaker": "nehir"
         },
         {
           "text": "de",
-          "startMs": 28693,
-          "endMs": 28822,
+          "startMs": 14880,
+          "endMs": 15144,
           "speaker": "nehir"
         },
         {
-          "text": "bakacağım",
-          "startMs": 28823,
-          "endMs": 29514,
+          "text": "bakacağım.",
+          "startMs": 15144,
+          "endMs": 15524,
           "speaker": "nehir"
         }
-      ],
-      "voiceRef": "tr-TR-EmelNeural",
-      "role": "girl_child",
-      "voiceSettings": {
-        "rate": "-6%",
-        "pitch": "+0Hz",
-        "volume": "+0%",
-        "childSemitones": 6.9
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "İkisinin de ayakları ıslakmış. Musluktan su durmadan yola iniyormuş, Nehir bunu bir an unutmuş.",
-      "startMs": 31349,
-      "endMs": 44109,
+      "startMs": 16236,
+      "endMs": 21872,
       "sentences": [
         {
           "text": "İkisinin de ayakları ıslakmış.",
-          "startMs": 31349,
-          "endMs": 35093,
-          "kind": "narration"
+          "startMs": 16236,
+          "endMs": 18457
         },
         {
-          "text": "Musluktan su durmadan yola iniyormuş,",
-          "startMs": 35913,
-          "endMs": 40257,
-          "kind": "narration"
-        },
-        {
-          "text": "Nehir bunu bir an unutmuş.",
-          "startMs": 40677,
-          "endMs": 44109,
-          "kind": "narration"
+          "text": "Musluktan su durmadan yola iniyormuş, Nehir bunu bir an unutmuş.",
+          "startMs": 18757,
+          "endMs": 21872
         }
       ],
       "words": [
         {
           "text": "İkisinin",
-          "startMs": 31457,
-          "endMs": 32237,
+          "startMs": 16236,
+          "endMs": 17336,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 32237,
-          "endMs": 32354,
+          "startMs": 17336,
+          "endMs": 17436,
           "speaker": "narrator"
         },
         {
           "text": "ayakları",
-          "startMs": 32354,
-          "endMs": 32972,
+          "startMs": 17436,
+          "endMs": 17756,
           "speaker": "narrator"
         },
         {
-          "text": "ıslakmış",
-          "startMs": 32972,
-          "endMs": 33751,
+          "text": "ıslakmış.",
+          "startMs": 17756,
+          "endMs": 18216,
           "speaker": "narrator"
         },
         {
           "text": "Musluktan",
-          "startMs": 36021,
-          "endMs": 36889,
+          "startMs": 18757,
+          "endMs": 19317,
           "speaker": "narrator"
         },
         {
           "text": "su",
-          "startMs": 36889,
-          "endMs": 37095,
+          "startMs": 19317,
+          "endMs": 19477,
           "speaker": "narrator"
         },
         {
           "text": "durmadan",
-          "startMs": 37095,
-          "endMs": 37727,
+          "startMs": 19477,
+          "endMs": 19817,
           "speaker": "narrator"
         },
         {
           "text": "yola",
-          "startMs": 37727,
-          "endMs": 38036,
+          "startMs": 19817,
+          "endMs": 20037,
           "speaker": "narrator"
         },
         {
-          "text": "iniyormuş",
-          "startMs": 38036,
-          "endMs": 38786,
+          "text": "iniyormuş,",
+          "startMs": 20037,
+          "endMs": 20457,
           "speaker": "narrator"
         },
         {
           "text": "Nehir",
-          "startMs": 40785,
-          "endMs": 41447,
+          "startMs": 20717,
+          "endMs": 20957,
           "speaker": "narrator"
         },
         {
           "text": "bunu",
-          "startMs": 41447,
-          "endMs": 41741,
+          "startMs": 20957,
+          "endMs": 21137,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 41741,
-          "endMs": 41932,
+          "startMs": 21137,
+          "endMs": 21277,
           "speaker": "narrator"
         },
         {
           "text": "an",
-          "startMs": 41932,
-          "endMs": 42124,
+          "startMs": 21277,
+          "endMs": 21357,
           "speaker": "narrator"
         },
         {
-          "text": "unutmuş",
-          "startMs": 42124,
-          "endMs": 42741,
+          "text": "unutmuş.",
+          "startMs": 21357,
+          "endMs": 21737,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     }
-  ]
+  ],
+  "wordMatch": 0.81,
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

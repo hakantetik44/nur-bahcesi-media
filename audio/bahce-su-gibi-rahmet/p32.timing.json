@@ -1,248 +1,240 @@
 {
   "pageNumber": 32,
-  "durationMs": 26640,
+  "durationMs": 13582,
   "bed": null,
-  "sfx": null,
-  "style": "masal-v3",
-  "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "sfx": {
+    "hits": [
+      {
+        "id": "water_pour",
+        "atMs": 3820
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 12424
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 13744
+      }
+    ]
+  },
+  "style": "kizagan-v1",
   "narrationRule": "per-character-v1",
+  "sourceSig": "ilklokmadansonranehirpenceredenbahceyebakmıslegenoradaicindekucukteknesiyleduruyormusyarınseniyinelegendeyuzdurecegimyoldadegildiyegecirmisicindensonragulumseyipkasıgınadonmus||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "İlk lokmadan sonra Nehir pencereden bahçeye bakmış. Leğen orada, içinde küçük teknesiyle duruyormuş.",
-      "startMs": 0,
-      "endMs": 13024,
+      "startMs": 300,
+      "endMs": 6521,
       "sentences": [
         {
           "text": "İlk lokmadan sonra Nehir pencereden bahçeye bakmış.",
-          "startMs": 0,
-          "endMs": 5328,
-          "kind": "narration"
+          "startMs": 300,
+          "endMs": 3558
         },
         {
-          "text": "Leğen orada,",
-          "startMs": 6148,
-          "endMs": 8524,
-          "kind": "narration"
-        },
-        {
-          "text": "içinde küçük teknesiyle duruyormuş.",
-          "startMs": 8944,
-          "endMs": 13024,
-          "kind": "narration"
+          "text": "Leğen orada, içinde küçük teknesiyle duruyormuş.",
+          "startMs": 3858,
+          "endMs": 6521
         }
       ],
       "words": [
         {
           "text": "İlk",
-          "startMs": 108,
-          "endMs": 270,
+          "startMs": 300,
+          "endMs": 1420,
           "speaker": "narrator"
         },
         {
           "text": "lokmadan",
-          "startMs": 535,
-          "endMs": 1211,
+          "startMs": 1420,
+          "endMs": 1780,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 1211,
-          "endMs": 1697,
+          "startMs": 1780,
+          "endMs": 2020,
           "speaker": "narrator"
         },
         {
           "text": "Nehir",
-          "startMs": 1711,
-          "endMs": 2094,
+          "startMs": 2020,
+          "endMs": 2280,
           "speaker": "narrator"
         },
         {
           "text": "pencereden",
-          "startMs": 2094,
-          "endMs": 2829,
+          "startMs": 2280,
+          "endMs": 2660,
           "speaker": "narrator"
         },
         {
           "text": "bahçeye",
-          "startMs": 2829,
-          "endMs": 3344,
+          "startMs": 2660,
+          "endMs": 3040,
           "speaker": "narrator"
         },
         {
-          "text": "bakmış",
-          "startMs": 3344,
-          "endMs": 3947,
+          "text": "bakmış.",
+          "startMs": 3040,
+          "endMs": 3360,
           "speaker": "narrator"
         },
         {
           "text": "Leğen",
-          "startMs": 6256,
-          "endMs": 6712,
+          "startMs": 3858,
+          "endMs": 4285,
           "speaker": "narrator"
         },
         {
-          "text": "orada",
-          "startMs": 6786,
-          "endMs": 7227,
+          "text": "orada,",
+          "startMs": 4285,
+          "endMs": 4798,
           "speaker": "narrator"
         },
         {
           "text": "içinde",
-          "startMs": 9052,
-          "endMs": 9758,
+          "startMs": 4798,
+          "endMs": 5218,
           "speaker": "narrator"
         },
         {
           "text": "küçük",
-          "startMs": 9758,
-          "endMs": 10170,
+          "startMs": 5218,
+          "endMs": 5458,
           "speaker": "narrator"
         },
         {
           "text": "teknesiyle",
-          "startMs": 10170,
-          "endMs": 10920,
+          "startMs": 5458,
+          "endMs": 5938,
           "speaker": "narrator"
         },
         {
-          "text": "duruyormuş",
-          "startMs": 10920,
-          "endMs": 11641,
+          "text": "duruyormuş.",
+          "startMs": 5938,
+          "endMs": 6521,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "narrator",
-      "text": "Yarın seni yine leğende yüzdüreceğim, yolda değil,” diye geçirmiş içinden. Sonra gülümseyip kaşığına dönmüş.",
-      "startMs": 13264,
-      "endMs": 26576,
+      "voiceRef": "narrator",
+      "text": "“Yarın seni yine leğende yüzdüreceğim, yolda değil,” diye geçirmiş içinden. Sonra gülümseyip kaşığına dönmüş.",
+      "startMs": 6941,
+      "endMs": 13162,
       "sentences": [
         {
-          "text": "Yarın seni yine leğende yüzdüreceğim,",
-          "startMs": 13264,
-          "endMs": 17272,
-          "kind": "narration"
-        },
-        {
-          "text": "yolda değil,” diye geçirmiş içinden.",
-          "startMs": 17692,
-          "endMs": 21892,
-          "kind": "narration"
+          "text": "“Yarın seni yine leğende yüzdüreceğim, yolda değil,” diye geçirmiş içinden.",
+          "startMs": 6941,
+          "endMs": 10644
         },
         {
           "text": "Sonra gülümseyip kaşığına dönmüş.",
-          "startMs": 22712,
-          "endMs": 26576,
-          "kind": "narration"
+          "startMs": 10944,
+          "endMs": 13162
         }
       ],
       "words": [
         {
-          "text": "Yarın",
-          "startMs": 13372,
-          "endMs": 13946,
+          "text": "“Yarın",
+          "startMs": 6941,
+          "endMs": 7721,
           "speaker": "narrator"
         },
         {
           "text": "seni",
-          "startMs": 13946,
-          "endMs": 14299,
+          "startMs": 7721,
+          "endMs": 7881,
           "speaker": "narrator"
         },
         {
           "text": "yine",
-          "startMs": 14299,
-          "endMs": 14608,
+          "startMs": 7881,
+          "endMs": 8081,
           "speaker": "narrator"
         },
         {
           "text": "leğende",
-          "startMs": 14608,
-          "endMs": 15005,
+          "startMs": 8081,
+          "endMs": 8361,
           "speaker": "narrator"
         },
         {
-          "text": "yüzdüreceğim",
-          "startMs": 15005,
-          "endMs": 15887,
+          "text": "yüzdüreceğim,",
+          "startMs": 8361,
+          "endMs": 8901,
           "speaker": "narrator"
         },
         {
           "text": "yolda",
-          "startMs": 17800,
-          "endMs": 18433,
+          "startMs": 9101,
+          "endMs": 9401,
           "speaker": "narrator"
         },
         {
-          "text": "değil",
-          "startMs": 18447,
-          "endMs": 18962,
+          "text": "değil,”",
+          "startMs": 9401,
+          "endMs": 9561,
           "speaker": "narrator"
         },
         {
           "text": "diye",
-          "startMs": 19139,
-          "endMs": 19403,
+          "startMs": 9561,
+          "endMs": 9681,
           "speaker": "narrator"
         },
         {
           "text": "geçirmiş",
-          "startMs": 19403,
-          "endMs": 20006,
+          "startMs": 9681,
+          "endMs": 10081,
           "speaker": "narrator"
         },
         {
-          "text": "içinden",
-          "startMs": 20006,
-          "endMs": 20565,
+          "text": "içinden.",
+          "startMs": 10081,
+          "endMs": 10381,
           "speaker": "narrator"
         },
         {
           "text": "Sonra",
-          "startMs": 22820,
-          "endMs": 23453,
+          "startMs": 10944,
+          "endMs": 11944,
           "speaker": "narrator"
         },
         {
           "text": "gülümseyip",
-          "startMs": 23453,
-          "endMs": 24159,
+          "startMs": 11944,
+          "endMs": 12424,
           "speaker": "narrator"
         },
         {
           "text": "kaşığına",
-          "startMs": 24203,
-          "endMs": 24673,
+          "startMs": 12424,
+          "endMs": 12724,
           "speaker": "narrator"
         },
         {
-          "text": "dönmüş",
-          "startMs": 24673,
-          "endMs": 25247,
+          "text": "dönmüş.",
+          "startMs": 12724,
+          "endMs": 13162,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": "tag"
+      ]
     }
-  ]
+  ],
+  "wordMatch": 0.852,
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

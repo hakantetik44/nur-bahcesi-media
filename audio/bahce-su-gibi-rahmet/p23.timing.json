@@ -1,414 +1,371 @@
 {
   "pageNumber": 23,
-  "durationMs": 46248,
+  "durationMs": 24394,
   "bed": null,
-  "sfx": null,
-  "style": "masal-v3",
-  "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "sfx": {
+    "hits": [
+      {
+        "id": "water_pour",
+        "atMs": 13307
+      },
+      {
+        "id": "page_turn",
+        "atMs": 14882
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 22130
+      }
+    ]
+  },
+  "style": "kizagan-v1",
   "narrationRule": "per-character-v1",
+  "sourceSig": "nehirinagabeyideyanınacomelmisparmagıylasuyakucukbirhalkacizmisteknehalkadasalınmısbirkezdahayarıstıralımmıazsuylaolurmusluguacmayalımburadayeterikisideuflemiskabuklegeninbirkenarınakaymıstasmamısnehirgulmusbukezicirahatmıs||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nehir’in ağabeyi de yanına çömelmiş, parmağıyla suya küçük bir halka çizmiş. Tekne halkada salınmış.",
-      "startMs": 0,
-      "endMs": 12976,
+      "startMs": 300,
+      "endMs": 6083,
       "sentences": [
         {
-          "text": "Nehir’in ağabeyi de yanına çömelmiş,",
-          "startMs": 0,
-          "endMs": 4128,
-          "kind": "narration"
-        },
-        {
-          "text": "parmağıyla suya küçük bir halka çizmiş.",
-          "startMs": 4548,
-          "endMs": 8988,
-          "kind": "narration"
+          "text": "Nehir’in ağabeyi de yanına çömelmiş, parmağıyla suya küçük bir halka çizmiş.",
+          "startMs": 300,
+          "endMs": 4153
         },
         {
           "text": "Tekne halkada salınmış.",
-          "startMs": 9808,
-          "endMs": 12976,
-          "kind": "narration"
+          "startMs": 4453,
+          "endMs": 6083
         }
       ],
       "words": [
         {
           "text": "Nehir’in",
-          "startMs": 108,
-          "endMs": 947,
+          "startMs": 300,
+          "endMs": 1180,
           "speaker": "narrator"
         },
         {
           "text": "ağabeyi",
-          "startMs": 961,
-          "endMs": 1388,
+          "startMs": 1180,
+          "endMs": 1440,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 1388,
-          "endMs": 1550,
+          "startMs": 1440,
+          "endMs": 1520,
           "speaker": "narrator"
         },
         {
           "text": "yanına",
-          "startMs": 1550,
-          "endMs": 1932,
+          "startMs": 1520,
+          "endMs": 1740,
           "speaker": "narrator"
         },
         {
-          "text": "çömelmiş",
-          "startMs": 1932,
-          "endMs": 2711,
+          "text": "çömelmiş,",
+          "startMs": 1740,
+          "endMs": 2200,
           "speaker": "narrator"
         },
         {
           "text": "parmağıyla",
-          "startMs": 4656,
-          "endMs": 5642,
+          "startMs": 2480,
+          "endMs": 2840,
           "speaker": "narrator"
         },
         {
           "text": "suya",
-          "startMs": 5642,
-          "endMs": 5980,
+          "startMs": 2840,
+          "endMs": 3060,
           "speaker": "narrator"
         },
         {
           "text": "küçük",
-          "startMs": 5980,
-          "endMs": 6392,
+          "startMs": 3060,
+          "endMs": 3220,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 6392,
-          "endMs": 6612,
+          "startMs": 3220,
+          "endMs": 3380,
           "speaker": "narrator"
         },
         {
           "text": "halka",
-          "startMs": 6612,
-          "endMs": 7009,
+          "startMs": 3380,
+          "endMs": 3640,
           "speaker": "narrator"
         },
         {
-          "text": "çizmiş",
-          "startMs": 7009,
-          "endMs": 7656,
+          "text": "çizmiş.",
+          "startMs": 3640,
+          "endMs": 3960,
           "speaker": "narrator"
         },
         {
           "text": "Tekne",
-          "startMs": 9916,
-          "endMs": 10402,
+          "startMs": 4453,
+          "endMs": 5133,
           "speaker": "narrator"
         },
         {
           "text": "halkada",
-          "startMs": 10416,
-          "endMs": 10931,
+          "startMs": 5133,
+          "endMs": 5453,
           "speaker": "narrator"
         },
         {
-          "text": "salınmış",
-          "startMs": 10931,
-          "endMs": 11637,
+          "text": "salınmış.",
+          "startMs": 5453,
+          "endMs": 5853,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "nail",
+      "voiceRef": "nail",
       "text": "Bir kez daha yarıştıralım mı? Az suyla.",
-      "startMs": 13526,
-      "endMs": 19861,
+      "startMs": 6503,
+      "endMs": 11392,
       "sentences": [
         {
           "text": "Bir kez daha yarıştıralım mı?",
-          "startMs": 13526,
-          "endMs": 16901,
-          "kind": "dialogue"
+          "startMs": 6503,
+          "endMs": 8872
         },
         {
           "text": "Az suyla.",
-          "startMs": 17741,
-          "endMs": 19861,
-          "kind": "dialogue"
+          "startMs": 9172,
+          "endMs": 11392
         }
       ],
       "words": [
         {
           "text": "Bir",
-          "startMs": 13631,
-          "endMs": 14016,
+          "startMs": 8183,
+          "endMs": 8303,
           "speaker": "nail"
         },
         {
           "text": "kez",
-          "startMs": 14088,
-          "endMs": 14373,
+          "startMs": 8303,
+          "endMs": 8380,
           "speaker": "nail"
         },
         {
           "text": "daha",
-          "startMs": 14373,
-          "endMs": 14658,
+          "startMs": 8380,
+          "endMs": 8484,
           "speaker": "nail"
         },
         {
           "text": "yarıştıralım",
-          "startMs": 14658,
-          "endMs": 15414,
+          "startMs": 8484,
+          "endMs": 8794,
           "speaker": "nail"
         },
         {
-          "text": "mı",
-          "startMs": 15414,
-          "endMs": 15599,
+          "text": "mı?",
+          "startMs": 8794,
+          "endMs": 8872,
           "speaker": "nail"
         },
         {
           "text": "Az",
-          "startMs": 17844,
-          "endMs": 18137,
+          "startMs": 9172,
+          "endMs": 9727,
           "speaker": "nail"
         },
         {
-          "text": "suyla",
-          "startMs": 18166,
-          "endMs": 18626,
+          "text": "suyla.",
+          "startMs": 9727,
+          "endMs": 11392,
           "speaker": "nail"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "boy_child",
-      "voiceSettings": {
-        "rate": "-4%",
-        "pitch": "+0Hz",
-        "volume": "+0%",
-        "childSemitones": 16.81
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "nehir",
+      "voiceRef": "nehir",
       "text": "Olur. Musluğu açmayalım. Burada yeter.",
-      "startMs": 20411,
-      "endMs": 28832,
+      "startMs": 11812,
+      "endMs": 16437,
       "sentences": [
         {
           "text": "Olur.",
-          "startMs": 20411,
-          "endMs": 22256,
-          "kind": "dialogue"
+          "startMs": 11812,
+          "endMs": 13007
         },
         {
           "text": "Musluğu açmayalım.",
-          "startMs": 23076,
-          "endMs": 25641,
-          "kind": "dialogue"
+          "startMs": 13307,
+          "endMs": 14947
         },
         {
           "text": "Burada yeter.",
-          "startMs": 26461,
-          "endMs": 28832,
-          "kind": "dialogue"
+          "startMs": 15247,
+          "endMs": 16437
         }
       ],
       "words": [
         {
-          "text": "Olur",
-          "startMs": 20517,
-          "endMs": 20923,
+          "text": "Olur.",
+          "startMs": 11812,
+          "endMs": 13007,
           "speaker": "nehir"
         },
         {
           "text": "Musluğu",
-          "startMs": 23182,
-          "endMs": 23644,
+          "startMs": 13307,
+          "endMs": 13982,
           "speaker": "nehir"
         },
         {
-          "text": "açmayalım",
-          "startMs": 23658,
-          "endMs": 24379,
+          "text": "açmayalım.",
+          "startMs": 13982,
+          "endMs": 14947,
           "speaker": "nehir"
         },
         {
           "text": "Burada",
-          "startMs": 26567,
-          "endMs": 27056,
+          "startMs": 15247,
+          "endMs": 15842,
           "speaker": "nehir"
         },
         {
-          "text": "yeter",
-          "startMs": 27056,
-          "endMs": 27617,
+          "text": "yeter.",
+          "startMs": 15842,
+          "endMs": 16437,
           "speaker": "nehir"
         }
-      ],
-      "voiceRef": "tr-TR-EmelNeural",
-      "role": "girl_child",
-      "voiceSettings": {
-        "rate": "-6%",
-        "pitch": "+0Hz",
-        "volume": "+0%",
-        "childSemitones": 6.9
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "İkisi de üflemiş, kabuk leğenin bir kenarına kaymış, taşmamış. Nehir gülmüş, bu kez içi rahatmış.",
-      "startMs": 29382,
-      "endMs": 46198,
+      "startMs": 16857,
+      "endMs": 23974,
       "sentences": [
         {
-          "text": "İkisi de üflemiş,",
-          "startMs": 29382,
-          "endMs": 32262,
-          "kind": "narration"
+          "text": "İkisi de üflemiş, kabuk leğenin bir kenarına kaymış, taşmamış.",
+          "startMs": 16857,
+          "endMs": 20710
         },
         {
-          "text": "kabuk leğenin bir kenarına kaymış,",
-          "startMs": 32682,
-          "endMs": 36474,
-          "kind": "narration"
-        },
-        {
-          "text": "taşmamış.",
-          "startMs": 36894,
-          "endMs": 39150,
-          "kind": "narration"
-        },
-        {
-          "text": "Nehir gülmüş,",
-          "startMs": 39970,
-          "endMs": 42610,
-          "kind": "narration"
-        },
-        {
-          "text": "bu kez içi rahatmış.",
-          "startMs": 43030,
-          "endMs": 46198,
-          "kind": "narration"
+          "text": "Nehir gülmüş, bu kez içi rahatmış.",
+          "startMs": 21010,
+          "endMs": 23974
         }
       ],
       "words": [
         {
           "text": "İkisi",
-          "startMs": 29490,
-          "endMs": 30049,
+          "startMs": 16857,
+          "endMs": 17737,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 30049,
-          "endMs": 30211,
+          "startMs": 17737,
+          "endMs": 17857,
           "speaker": "narrator"
         },
         {
-          "text": "üflemiş",
-          "startMs": 30211,
-          "endMs": 30931,
+          "text": "üflemiş,",
+          "startMs": 17857,
+          "endMs": 18277,
           "speaker": "narrator"
         },
         {
           "text": "kabuk",
-          "startMs": 32790,
-          "endMs": 33290,
+          "startMs": 18517,
+          "endMs": 18757,
           "speaker": "narrator"
         },
         {
           "text": "leğenin",
-          "startMs": 33305,
-          "endMs": 33702,
+          "startMs": 18757,
+          "endMs": 18977,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 33717,
-          "endMs": 33908,
+          "startMs": 18977,
+          "endMs": 19117,
           "speaker": "narrator"
         },
         {
           "text": "kenarına",
-          "startMs": 33908,
-          "endMs": 34437,
+          "startMs": 19117,
+          "endMs": 19477,
           "speaker": "narrator"
         },
         {
-          "text": "kaymış",
-          "startMs": 34437,
-          "endMs": 35055,
+          "text": "kaymış,",
+          "startMs": 19477,
+          "endMs": 19837,
           "speaker": "narrator"
         },
         {
-          "text": "taşmamış",
-          "startMs": 37002,
-          "endMs": 37899,
+          "text": "taşmamış.",
+          "startMs": 20037,
+          "endMs": 20517,
           "speaker": "narrator"
         },
         {
           "text": "Nehir",
-          "startMs": 40078,
-          "endMs": 40696,
+          "startMs": 21010,
+          "endMs": 22130,
           "speaker": "narrator"
         },
         {
-          "text": "gülmüş",
-          "startMs": 40696,
-          "endMs": 41269,
+          "text": "gülmüş,",
+          "startMs": 22130,
+          "endMs": 22510,
           "speaker": "narrator"
         },
         {
           "text": "bu",
-          "startMs": 43138,
-          "endMs": 43329,
+          "startMs": 22690,
+          "endMs": 22950,
           "speaker": "narrator"
         },
         {
           "text": "kez",
-          "startMs": 43550,
-          "endMs": 43859,
+          "startMs": 22950,
+          "endMs": 23170,
           "speaker": "narrator"
         },
         {
           "text": "içi",
-          "startMs": 43874,
-          "endMs": 44080,
+          "startMs": 23170,
+          "endMs": 23450,
           "speaker": "narrator"
         },
         {
-          "text": "rahatmış",
-          "startMs": 44080,
-          "endMs": 44844,
+          "text": "rahatmış.",
+          "startMs": 23450,
+          "endMs": 23790,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     }
-  ]
+  ],
+  "wordMatch": 0.683,
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

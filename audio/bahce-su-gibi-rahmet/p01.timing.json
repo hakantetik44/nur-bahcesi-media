@@ -1,328 +1,301 @@
 {
   "pageNumber": 1,
-  "durationMs": 33312,
+  "durationMs": 16983,
   "bed": null,
-  "sfx": null,
-  "style": "masal-v3",
-  "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "sfx": {
+    "hits": [
+      {
+        "id": "water_pour",
+        "atMs": 14212
+      }
+    ]
+  },
+  "style": "kizagan-v1",
   "narrationRule": "per-character-v1",
+  "sourceSig": "nehirinavucundakucukbircevizkabuguvarmısortasınaincebircopsaplamısbiryapragıdabayrakdiyetakmıssimdidereolsunteknemaksınnehirinicikıpırkıpırolmusparmagımuslugunbasmayerinedegmishenuzcevirmemis||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nehir’in avucunda küçük bir ceviz kabuğu varmış. Ortasına ince bir çöp saplamış, bir yaprağı da bayrak diye takmış.",
-      "startMs": 0,
-      "endMs": 14320,
+      "startMs": 300,
+      "endMs": 7268,
       "sentences": [
         {
           "text": "Nehir’in avucunda küçük bir ceviz kabuğu varmış.",
-          "startMs": 0,
-          "endMs": 4872,
-          "kind": "narration"
+          "startMs": 300,
+          "endMs": 3265
         },
         {
-          "text": "Ortasına ince bir çöp saplamış,",
-          "startMs": 5692,
-          "endMs": 9724,
-          "kind": "narration"
-        },
-        {
-          "text": "bir yaprağı da bayrak diye takmış.",
-          "startMs": 10144,
-          "endMs": 14320,
-          "kind": "narration"
+          "text": "Ortasına ince bir çöp saplamış, bir yaprağı da bayrak diye takmış.",
+          "startMs": 3565,
+          "endMs": 7268
         }
       ],
       "words": [
         {
           "text": "Nehir’in",
-          "startMs": 108,
-          "endMs": 932,
+          "startMs": 919,
+          "endMs": 1460,
           "speaker": "narrator"
         },
         {
           "text": "avucunda",
-          "startMs": 932,
-          "endMs": 1520,
+          "startMs": 1460,
+          "endMs": 1800,
           "speaker": "narrator"
         },
         {
           "text": "küçük",
-          "startMs": 1520,
-          "endMs": 1932,
+          "startMs": 1800,
+          "endMs": 2040,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 1932,
-          "endMs": 2167,
+          "startMs": 2040,
+          "endMs": 2220,
           "speaker": "narrator"
         },
         {
           "text": "ceviz",
-          "startMs": 2167,
-          "endMs": 2594,
+          "startMs": 2220,
+          "endMs": 2460,
           "speaker": "narrator"
         },
         {
           "text": "kabuğu",
-          "startMs": 2594,
-          "endMs": 2902,
+          "startMs": 2460,
+          "endMs": 2780,
           "speaker": "narrator"
         },
         {
-          "text": "varmış",
-          "startMs": 2902,
-          "endMs": 3505,
+          "text": "varmış.",
+          "startMs": 2780,
+          "endMs": 3080,
           "speaker": "narrator"
         },
         {
           "text": "Ortasına",
-          "startMs": 5800,
-          "endMs": 6683,
+          "startMs": 3965,
+          "endMs": 4365,
           "speaker": "narrator"
         },
         {
           "text": "ince",
-          "startMs": 6683,
-          "endMs": 7036,
+          "startMs": 4365,
+          "endMs": 4665,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 7036,
-          "endMs": 7242,
+          "startMs": 4665,
+          "endMs": 4765,
           "speaker": "narrator"
         },
         {
           "text": "çöp",
-          "startMs": 7242,
-          "endMs": 7536,
+          "startMs": 4765,
+          "endMs": 4965,
           "speaker": "narrator"
         },
         {
-          "text": "saplamış",
-          "startMs": 7536,
-          "endMs": 8286,
+          "text": "saplamış,",
+          "startMs": 4965,
+          "endMs": 5445,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 10252,
-          "endMs": 10635,
+          "startMs": 5625,
+          "endMs": 5785,
           "speaker": "narrator"
         },
         {
           "text": "yaprağı",
-          "startMs": 10929,
-          "endMs": 11429,
+          "startMs": 5785,
+          "endMs": 6125,
           "speaker": "narrator"
         },
         {
           "text": "da",
-          "startMs": 11429,
-          "endMs": 11576,
+          "startMs": 6125,
+          "endMs": 6205,
           "speaker": "narrator"
         },
         {
           "text": "bayrak",
-          "startMs": 11576,
-          "endMs": 12076,
+          "startMs": 6205,
+          "endMs": 6525,
           "speaker": "narrator"
         },
         {
           "text": "diye",
-          "startMs": 12091,
-          "endMs": 12341,
+          "startMs": 6525,
+          "endMs": 6645,
           "speaker": "narrator"
         },
         {
-          "text": "takmış",
-          "startMs": 12341,
-          "endMs": 12973,
+          "text": "takmış.",
+          "startMs": 6645,
+          "endMs": 7005,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "nehir",
+      "voiceRef": "nehir",
       "text": "Şimdi dere olsun. Teknem aksın.",
-      "startMs": 14870,
-      "endMs": 20668,
+      "startMs": 7688,
+      "endMs": 10949,
       "sentences": [
         {
           "text": "Şimdi dere olsun.",
-          "startMs": 14870,
-          "endMs": 17528,
-          "kind": "dialogue"
+          "startMs": 7688,
+          "endMs": 9316
         },
         {
           "text": "Teknem aksın.",
-          "startMs": 18348,
-          "endMs": 20668,
-          "kind": "dialogue"
+          "startMs": 9616,
+          "endMs": 10949
         }
       ],
       "words": [
         {
           "text": "Şimdi",
-          "startMs": 14976,
-          "endMs": 15423,
+          "startMs": 7688,
+          "endMs": 8276,
           "speaker": "nehir"
         },
         {
           "text": "dere",
-          "startMs": 15423,
-          "endMs": 15711,
+          "startMs": 8276,
+          "endMs": 8748,
           "speaker": "nehir"
         },
         {
-          "text": "olsun",
-          "startMs": 15711,
-          "endMs": 16273,
+          "text": "olsun.",
+          "startMs": 8748,
+          "endMs": 8988,
           "speaker": "nehir"
         },
         {
           "text": "Teknem",
-          "startMs": 18453,
-          "endMs": 18956,
+          "startMs": 9616,
+          "endMs": 10356,
           "speaker": "nehir"
         },
         {
-          "text": "aksın",
-          "startMs": 18971,
-          "endMs": 19473,
+          "text": "aksın.",
+          "startMs": 10356,
+          "endMs": 10736,
           "speaker": "nehir"
         }
-      ],
-      "voiceRef": "tr-TR-EmelNeural",
-      "role": "girl_child",
-      "voiceSettings": {
-        "rate": "-6%",
-        "pitch": "+0Hz",
-        "volume": "+0%",
-        "childSemitones": 6.9
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nehir’in içi kıpır kıpır olmuş. Parmağı musluğun basma yerine değmiş, henüz çevirmemiş.",
-      "startMs": 21218,
-      "endMs": 33258,
+      "startMs": 11369,
+      "endMs": 16563,
       "sentences": [
         {
           "text": "Nehir’in içi kıpır kıpır olmuş.",
-          "startMs": 21218,
-          "endMs": 24914,
-          "kind": "narration"
+          "startMs": 11369,
+          "endMs": 13152
         },
         {
-          "text": "Parmağı musluğun basma yerine değmiş,",
-          "startMs": 25734,
-          "endMs": 29958,
-          "kind": "narration"
-        },
-        {
-          "text": "henüz çevirmemiş.",
-          "startMs": 30378,
-          "endMs": 33258,
-          "kind": "narration"
+          "text": "Parmağı musluğun basma yerine değmiş, henüz çevirmemiş.",
+          "startMs": 13452,
+          "endMs": 16563
         }
       ],
       "words": [
         {
           "text": "Nehir’in",
-          "startMs": 21326,
-          "endMs": 22106,
+          "startMs": 11369,
+          "endMs": 12029,
           "speaker": "narrator"
         },
         {
           "text": "içi",
-          "startMs": 22120,
-          "endMs": 22341,
+          "startMs": 12029,
+          "endMs": 12229,
           "speaker": "narrator"
         },
         {
           "text": "kıpır",
-          "startMs": 22341,
-          "endMs": 22694,
+          "startMs": 12229,
+          "endMs": 12449,
           "speaker": "narrator"
         },
         {
           "text": "kıpır",
-          "startMs": 22694,
-          "endMs": 23047,
+          "startMs": 12449,
+          "endMs": 12689,
           "speaker": "narrator"
         },
         {
-          "text": "olmuş",
-          "startMs": 23047,
-          "endMs": 23532,
+          "text": "olmuş.",
+          "startMs": 12689,
+          "endMs": 12909,
           "speaker": "narrator"
         },
         {
           "text": "Parmağı",
-          "startMs": 25842,
-          "endMs": 26578,
+          "startMs": 13452,
+          "endMs": 14212,
           "speaker": "narrator"
         },
         {
           "text": "musluğun",
-          "startMs": 26578,
-          "endMs": 27078,
+          "startMs": 14212,
+          "endMs": 14552,
           "speaker": "narrator"
         },
         {
           "text": "basma",
-          "startMs": 27078,
-          "endMs": 27548,
+          "startMs": 14552,
+          "endMs": 14832,
           "speaker": "narrator"
         },
         {
           "text": "yerine",
-          "startMs": 27548,
-          "endMs": 27931,
+          "startMs": 14832,
+          "endMs": 15112,
           "speaker": "narrator"
         },
         {
-          "text": "değmiş",
-          "startMs": 27931,
-          "endMs": 28504,
+          "text": "değmiş,",
+          "startMs": 15112,
+          "endMs": 15432,
           "speaker": "narrator"
         },
         {
           "text": "henüz",
-          "startMs": 30486,
-          "endMs": 31075,
+          "startMs": 15592,
+          "endMs": 15812,
           "speaker": "narrator"
         },
         {
-          "text": "çevirmemiş",
-          "startMs": 31075,
-          "endMs": 31942,
+          "text": "çevirmemiş.",
+          "startMs": 15812,
+          "endMs": 16332,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     }
-  ]
+  ],
+  "wordMatch": 0.914,
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

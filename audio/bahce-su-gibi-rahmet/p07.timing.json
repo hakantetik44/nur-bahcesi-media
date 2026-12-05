@@ -1,292 +1,262 @@
 {
   "pageNumber": 7,
-  "durationMs": 33288,
+  "durationMs": 14908,
   "bed": null,
-  "sfx": null,
-  "style": "masal-v3",
-  "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "sfx": {
+    "hits": [
+      {
+        "id": "water_pour",
+        "atMs": 780
+      },
+      {
+        "id": "door_knock",
+        "atMs": 2180
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 13563
+      }
+    ]
+  },
+  "style": "kizagan-v1",
   "narrationRule": "per-character-v1",
+  "sourceSig": "nehirmuslugakosmussuyusıkıcakapatmısyolıslakkalmıscoraplarıvıcıkvıcıkolmusteknemgittisurahiyielinealmısicibosmusnehirinbogazıbirandugumlenmisiceridetencerebekliyormus||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nehir musluğa koşmuş, suyu sıkıca kapatmış. Yol ıslak kalmış, çorapları vıcık vıcık olmuş.",
-      "startMs": 0,
-      "endMs": 14644,
+      "startMs": 300,
+      "endMs": 6086,
       "sentences": [
         {
-          "text": "Nehir musluğa koşmuş,",
-          "startMs": 0,
-          "endMs": 3288,
-          "kind": "narration"
+          "text": "Nehir musluğa koşmuş, suyu sıkıca kapatmış.",
+          "startMs": 300,
+          "endMs": 2817
         },
         {
-          "text": "suyu sıkıca kapatmış.",
-          "startMs": 3708,
-          "endMs": 6900,
-          "kind": "narration"
-        },
-        {
-          "text": "Yol ıslak kalmış,",
-          "startMs": 7720,
-          "endMs": 10744,
-          "kind": "narration"
-        },
-        {
-          "text": "çorapları vıcık vıcık olmuş.",
-          "startMs": 11164,
-          "endMs": 14644,
-          "kind": "narration"
+          "text": "Yol ıslak kalmış, çorapları vıcık vıcık olmuş.",
+          "startMs": 3117,
+          "endMs": 6086
         }
       ],
       "words": [
         {
           "text": "Nehir",
-          "startMs": 108,
-          "endMs": 741,
+          "startMs": 300,
+          "endMs": 780,
           "speaker": "narrator"
         },
         {
           "text": "musluğa",
-          "startMs": 741,
-          "endMs": 1241,
+          "startMs": 780,
+          "endMs": 1100,
           "speaker": "narrator"
         },
         {
-          "text": "koşmuş",
-          "startMs": 1241,
-          "endMs": 1873,
+          "text": "koşmuş,",
+          "startMs": 1100,
+          "endMs": 1500,
           "speaker": "narrator"
         },
         {
           "text": "suyu",
-          "startMs": 3816,
-          "endMs": 4243,
+          "startMs": 1640,
+          "endMs": 1900,
           "speaker": "narrator"
         },
         {
           "text": "sıkıca",
-          "startMs": 4243,
-          "endMs": 4757,
+          "startMs": 1900,
+          "endMs": 2180,
           "speaker": "narrator"
         },
         {
-          "text": "kapatmış",
-          "startMs": 4758,
-          "endMs": 5552,
+          "text": "kapatmış.",
+          "startMs": 2180,
+          "endMs": 2600,
           "speaker": "narrator"
         },
         {
           "text": "Yol",
-          "startMs": 7828,
-          "endMs": 8255,
+          "startMs": 3117,
+          "endMs": 3857,
           "speaker": "narrator"
         },
         {
           "text": "ıslak",
-          "startMs": 8314,
-          "endMs": 8755,
+          "startMs": 3857,
+          "endMs": 4197,
           "speaker": "narrator"
         },
         {
-          "text": "kalmış",
-          "startMs": 8770,
-          "endMs": 9358,
+          "text": "kalmış,",
+          "startMs": 4197,
+          "endMs": 4537,
           "speaker": "narrator"
         },
         {
           "text": "çorapları",
-          "startMs": 11272,
-          "endMs": 11993,
+          "startMs": 4677,
+          "endMs": 5137,
           "speaker": "narrator"
         },
         {
           "text": "vıcık",
-          "startMs": 11993,
-          "endMs": 12361,
+          "startMs": 5137,
+          "endMs": 5357,
           "speaker": "narrator"
         },
         {
           "text": "vıcık",
-          "startMs": 12361,
-          "endMs": 12743,
+          "startMs": 5357,
+          "endMs": 5557,
           "speaker": "narrator"
         },
         {
-          "text": "olmuş",
-          "startMs": 12743,
-          "endMs": 13258,
+          "text": "olmuş.",
+          "startMs": 5557,
+          "endMs": 5877,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "nehir",
+      "voiceRef": "nehir",
       "text": "Teknem gitti…",
-      "startMs": 15194,
-      "endMs": 17765,
+      "startMs": 6506,
+      "endMs": 7690,
       "sentences": [
         {
           "text": "Teknem gitti…",
-          "startMs": 15194,
-          "endMs": 17565,
-          "kind": "dialogue"
+          "startMs": 6506,
+          "endMs": 7690
         }
       ],
       "words": [
         {
           "text": "Teknem",
-          "startMs": 15300,
-          "endMs": 15789,
+          "startMs": 6506,
+          "endMs": 7098,
           "speaker": "nehir"
         },
         {
-          "text": "gitti",
-          "startMs": 15803,
-          "endMs": 16292,
+          "text": "gitti…",
+          "startMs": 7098,
+          "endMs": 7690,
           "speaker": "nehir"
         }
-      ],
-      "voiceRef": "tr-TR-EmelNeural",
-      "role": "girl_child",
-      "voiceSettings": {
-        "rate": "-6%",
-        "pitch": "+0Hz",
-        "volume": "+0%",
-        "childSemitones": 6.9
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Sürahiyi eline almış, içi boşmuş. Nehir’in boğazı bir an düğümlenmiş, içeride tencere bekliyormuş.",
-      "startMs": 18315,
-      "endMs": 33223,
+      "startMs": 8110,
+      "endMs": 14488,
       "sentences": [
         {
-          "text": "Sürahiyi eline almış,",
-          "startMs": 18315,
-          "endMs": 21579,
-          "kind": "narration"
+          "text": "Sürahiyi eline almış, içi boşmuş.",
+          "startMs": 8110,
+          "endMs": 10483
         },
         {
-          "text": "içi boşmuş.",
-          "startMs": 21999,
-          "endMs": 24399,
-          "kind": "narration"
-        },
-        {
-          "text": "Nehir’in boğazı bir an düğümlenmiş,",
-          "startMs": 25219,
-          "endMs": 29155,
-          "kind": "narration"
-        },
-        {
-          "text": "içeride tencere bekliyormuş.",
-          "startMs": 29575,
-          "endMs": 33223,
-          "kind": "narration"
+          "text": "Nehir’in boğazı bir an düğümlenmiş, içeride tencere bekliyormuş.",
+          "startMs": 10783,
+          "endMs": 14488
         }
       ],
       "words": [
         {
           "text": "Sürahiyi",
-          "startMs": 18423,
-          "endMs": 19262,
+          "startMs": 8110,
+          "endMs": 9050,
           "speaker": "narrator"
         },
         {
           "text": "eline",
-          "startMs": 19262,
-          "endMs": 19600,
+          "startMs": 9050,
+          "endMs": 9330,
           "speaker": "narrator"
         },
         {
-          "text": "almış",
-          "startMs": 19600,
-          "endMs": 20173,
+          "text": "almış,",
+          "startMs": 9330,
+          "endMs": 9670,
           "speaker": "narrator"
         },
         {
           "text": "içi",
-          "startMs": 22107,
-          "endMs": 22460,
+          "startMs": 9870,
+          "endMs": 10050,
           "speaker": "narrator"
         },
         {
-          "text": "boşmuş",
-          "startMs": 22504,
-          "endMs": 23151,
+          "text": "boşmuş.",
+          "startMs": 10050,
+          "endMs": 10350,
           "speaker": "narrator"
         },
         {
           "text": "Nehir’in",
-          "startMs": 25327,
-          "endMs": 26092,
+          "startMs": 11622,
+          "endMs": 12063,
           "speaker": "narrator"
         },
         {
           "text": "boğazı",
-          "startMs": 26092,
-          "endMs": 26563,
+          "startMs": 12063,
+          "endMs": 12343,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 26563,
-          "endMs": 26739,
+          "startMs": 12343,
+          "endMs": 12483,
           "speaker": "narrator"
         },
         {
           "text": "an",
-          "startMs": 26739,
-          "endMs": 26960,
+          "startMs": 12483,
+          "endMs": 12583,
           "speaker": "narrator"
         },
         {
-          "text": "düğümlenmiş",
-          "startMs": 26960,
-          "endMs": 27768,
+          "text": "düğümlenmiş,",
+          "startMs": 12583,
+          "endMs": 13063,
           "speaker": "narrator"
         },
         {
           "text": "içeride",
-          "startMs": 29683,
-          "endMs": 30448,
+          "startMs": 13163,
+          "endMs": 13443,
           "speaker": "narrator"
         },
         {
           "text": "tencere",
-          "startMs": 30448,
-          "endMs": 31007,
+          "startMs": 13563,
+          "endMs": 13783,
           "speaker": "narrator"
         },
         {
-          "text": "bekliyormuş",
-          "startMs": 31007,
-          "endMs": 31845,
+          "text": "bekliyormuş.",
+          "startMs": 13783,
+          "endMs": 14283,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     }
-  ]
+  ],
+  "wordMatch": 0.893,
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

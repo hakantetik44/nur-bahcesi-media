@@ -1,311 +1,291 @@
 {
   "pageNumber": 25,
-  "durationMs": 33360,
+  "durationMs": 17254,
   "bed": null,
-  "sfx": null,
-  "style": "masal-v3",
-  "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "sfx": {
+    "hits": [
+      {
+        "id": "kitchen_clink",
+        "atMs": 1400
+      },
+      {
+        "id": "footsteps",
+        "atMs": 2700
+      },
+      {
+        "id": "water_pour",
+        "atMs": 3712
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 6200
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 12770
+      }
+    ]
+  },
+  "style": "kizagan-v1",
   "narrationRule": "per-character-v1",
+  "sourceSig": "mutfaktantencereninusulusulkaynamasesigelmisnehiresigeyaklasıpdinlemiskaynıyorannekaynıyorkuzumgetirdiginsuylanehirbunuduyuncagulumsemissogankokusuartıkpismisyemekkokusunadonmus||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Mutfaktan tencerenin usul usul kaynama sesi gelmiş. Nehir eşiğe yaklaşıp dinlemiş.",
-      "startMs": 0,
-      "endMs": 9940,
+      "startMs": 300,
+      "endMs": 5488,
       "sentences": [
         {
           "text": "Mutfaktan tencerenin usul usul kaynama sesi gelmiş.",
-          "startMs": 0,
-          "endMs": 5376,
-          "kind": "narration"
+          "startMs": 300,
+          "endMs": 3412
         },
         {
           "text": "Nehir eşiğe yaklaşıp dinlemiş.",
-          "startMs": 6196,
-          "endMs": 9940,
-          "kind": "narration"
+          "startMs": 3712,
+          "endMs": 5488
         }
       ],
       "words": [
         {
           "text": "Mutfaktan",
-          "startMs": 108,
-          "endMs": 1152,
+          "startMs": 300,
+          "endMs": 1400,
           "speaker": "narrator"
         },
         {
           "text": "tencerenin",
-          "startMs": 1182,
-          "endMs": 1902,
+          "startMs": 1400,
+          "endMs": 1840,
           "speaker": "narrator"
         },
         {
           "text": "usul",
-          "startMs": 1932,
-          "endMs": 2299,
+          "startMs": 1840,
+          "endMs": 2160,
           "speaker": "narrator"
         },
         {
           "text": "usul",
-          "startMs": 2300,
-          "endMs": 2638,
+          "startMs": 2160,
+          "endMs": 2340,
           "speaker": "narrator"
         },
         {
           "text": "kaynama",
-          "startMs": 2638,
-          "endMs": 3108,
+          "startMs": 2340,
+          "endMs": 2700,
           "speaker": "narrator"
         },
         {
           "text": "sesi",
-          "startMs": 3108,
-          "endMs": 3447,
+          "startMs": 2700,
+          "endMs": 2900,
           "speaker": "narrator"
         },
         {
-          "text": "gelmiş",
-          "startMs": 3447,
-          "endMs": 4049,
+          "text": "gelmiş.",
+          "startMs": 2900,
+          "endMs": 3120,
           "speaker": "narrator"
         },
         {
           "text": "Nehir",
-          "startMs": 6304,
-          "endMs": 6981,
+          "startMs": 3712,
+          "endMs": 4312,
           "speaker": "narrator"
         },
         {
           "text": "eşiğe",
-          "startMs": 6981,
-          "endMs": 7393,
+          "startMs": 4312,
+          "endMs": 4612,
           "speaker": "narrator"
         },
         {
           "text": "yaklaşıp",
-          "startMs": 7393,
-          "endMs": 7951,
+          "startMs": 4612,
+          "endMs": 4972,
           "speaker": "narrator"
         },
         {
-          "text": "dinlemiş",
-          "startMs": 7981,
-          "endMs": 8613,
+          "text": "dinlemiş.",
+          "startMs": 4972,
+          "endMs": 5332,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "nehir",
+      "voiceRef": "nehir",
       "text": "Kaynıyor, Anne?",
-      "startMs": 10490,
-      "endMs": 14858,
+      "startMs": 5908,
+      "endMs": 7388,
       "sentences": [
         {
+          "text": "Kaynıyor, Anne?",
+          "startMs": 5908,
+          "endMs": 7388
+        }
+      ],
+      "words": [
+        {
           "text": "Kaynıyor,",
-          "startMs": 10490,
-          "endMs": 12506,
-          "kind": "dialogue"
+          "startMs": 5908,
+          "endMs": 6859,
+          "speaker": "nehir"
         },
         {
           "text": "Anne?",
-          "startMs": 12926,
-          "endMs": 14778,
-          "kind": "dialogue"
-        }
-      ],
-      "words": [
-        {
-          "text": "Kaynıyor",
-          "startMs": 10595,
-          "endMs": 11328,
-          "speaker": "nehir"
-        },
-        {
-          "text": "Anne",
-          "startMs": 13033,
-          "endMs": 13440,
+          "startMs": 6859,
+          "endMs": 7388,
           "speaker": "nehir"
         }
-      ],
-      "voiceRef": "tr-TR-EmelNeural",
-      "role": "girl_child",
-      "voiceSettings": {
-        "rate": "-6%",
-        "pitch": "+0Hz",
-        "volume": "+0%",
-        "childSemitones": 6.9
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "anne",
+      "voiceRef": "anne",
       "text": "Kaynıyor, kuzum. Getirdiğin suyla.",
-      "startMs": 15408,
-      "endMs": 23152,
+      "startMs": 7808,
+      "endMs": 11070,
       "sentences": [
         {
-          "text": "Kaynıyor,",
-          "startMs": 15408,
-          "endMs": 17472,
-          "kind": "dialogue"
-        },
-        {
-          "text": "kuzum.",
-          "startMs": 17892,
-          "endMs": 19764,
-          "kind": "dialogue"
+          "text": "Kaynıyor, kuzum.",
+          "startMs": 7808,
+          "endMs": 9289
         },
         {
           "text": "Getirdiğin suyla.",
-          "startMs": 20584,
-          "endMs": 23152,
-          "kind": "dialogue"
+          "startMs": 9589,
+          "endMs": 11070
         }
       ],
       "words": [
         {
-          "text": "Kaynıyor",
-          "startMs": 15516,
-          "endMs": 16266,
+          "text": "Kaynıyor,",
+          "startMs": 7808,
+          "endMs": 8648,
           "speaker": "anne"
         },
         {
-          "text": "kuzum",
-          "startMs": 18000,
-          "endMs": 18500,
+          "text": "kuzum.",
+          "startMs": 8648,
+          "endMs": 9148,
           "speaker": "anne"
         },
         {
           "text": "Getirdiğin",
-          "startMs": 20692,
-          "endMs": 21383,
+          "startMs": 9589,
+          "endMs": 10469,
           "speaker": "anne"
         },
         {
-          "text": "suyla",
-          "startMs": 21384,
-          "endMs": 21884,
+          "text": "suyla.",
+          "startMs": 10469,
+          "endMs": 10849,
           "speaker": "anne"
         }
-      ],
-      "voiceRef": "tr-TR-EmelNeural",
-      "role": "adult_female",
-      "voiceSettings": {
-        "rate": "-12%",
-        "pitch": "+6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nehir bunu duyunca gülümsemiş. Soğan kokusu artık pişmiş yemek kokusuna dönmüş.",
-      "startMs": 23702,
-      "endMs": 33306,
+      "startMs": 11490,
+      "endMs": 16834,
       "sentences": [
         {
           "text": "Nehir bunu duyunca gülümsemiş.",
-          "startMs": 23702,
-          "endMs": 27446,
-          "kind": "narration"
+          "startMs": 11490,
+          "endMs": 13417
         },
         {
           "text": "Soğan kokusu artık pişmiş yemek kokusuna dönmüş.",
-          "startMs": 28266,
-          "endMs": 33306,
-          "kind": "narration"
+          "startMs": 13717,
+          "endMs": 16834
         }
       ],
       "words": [
         {
           "text": "Nehir",
-          "startMs": 23810,
-          "endMs": 24501,
+          "startMs": 11490,
+          "endMs": 12290,
           "speaker": "narrator"
         },
         {
           "text": "bunu",
-          "startMs": 24502,
-          "endMs": 24781,
+          "startMs": 12290,
+          "endMs": 12450,
           "speaker": "narrator"
         },
         {
           "text": "duyunca",
-          "startMs": 24781,
-          "endMs": 25266,
+          "startMs": 12450,
+          "endMs": 12770,
           "speaker": "narrator"
         },
         {
-          "text": "gülümsemiş",
-          "startMs": 25266,
-          "endMs": 26119,
+          "text": "gülümsemiş.",
+          "startMs": 12770,
+          "endMs": 13290,
           "speaker": "narrator"
         },
         {
           "text": "Soğan",
-          "startMs": 28374,
-          "endMs": 28963,
+          "startMs": 13717,
+          "endMs": 14817,
           "speaker": "narrator"
         },
         {
           "text": "kokusu",
-          "startMs": 28963,
-          "endMs": 29492,
+          "startMs": 14817,
+          "endMs": 15137,
           "speaker": "narrator"
         },
         {
           "text": "artık",
-          "startMs": 29492,
-          "endMs": 29963,
+          "startMs": 15137,
+          "endMs": 15417,
           "speaker": "narrator"
         },
         {
           "text": "pişmiş",
-          "startMs": 29992,
-          "endMs": 30536,
+          "startMs": 15417,
+          "endMs": 15817,
           "speaker": "narrator"
         },
         {
           "text": "yemek",
-          "startMs": 30536,
-          "endMs": 30801,
+          "startMs": 15817,
+          "endMs": 15997,
           "speaker": "narrator"
         },
         {
           "text": "kokusuna",
-          "startMs": 30801,
-          "endMs": 31389,
+          "startMs": 15997,
+          "endMs": 16377,
           "speaker": "narrator"
         },
         {
-          "text": "dönmüş",
-          "startMs": 31389,
-          "endMs": 31963,
+          "text": "dönmüş.",
+          "startMs": 16377,
+          "endMs": 16717,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     }
-  ]
+  ],
+  "wordMatch": 0.929,
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

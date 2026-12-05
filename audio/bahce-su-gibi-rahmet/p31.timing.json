@@ -1,432 +1,386 @@
 {
   "pageNumber": 31,
-  "durationMs": 46080,
+  "durationMs": 23316,
   "bed": null,
-  "sfx": null,
-  "style": "masal-v3",
-  "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "sfx": {
+    "hits": [
+      {
+        "id": "page_turn",
+        "atMs": 1700
+      },
+      {
+        "id": "water_pour",
+        "atMs": 7678
+      },
+      {
+        "id": "footsteps",
+        "atMs": 10959
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 15205
+      }
+    ]
+  },
+  "style": "kizagan-v1",
   "narrationRule": "per-character-v1",
+  "sourceSig": "nehirinannesielininehirinsacınadegdirmisoturkuzumyemekılıkdedemikiavucsuylaabdestaldıannebendeikiavuclayuzumuyıkadımmasallahsanakuzumgetirdiginsudatenceredenehirsandalyesineoturmuskarnıguruldamıscunkusabahtanberibahcedecokkosmus||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nehir’in annesi elini Nehir’in saçına değdirmiş.",
-      "startMs": 0,
-      "endMs": 4920,
+      "startMs": 300,
+      "endMs": 2528,
       "sentences": [
         {
           "text": "Nehir’in annesi elini Nehir’in saçına değdirmiş.",
-          "startMs": 0,
-          "endMs": 4920,
-          "kind": "narration"
+          "startMs": 300,
+          "endMs": 2528
         }
       ],
       "words": [
         {
           "text": "Nehir’in",
-          "startMs": 108,
-          "endMs": 976,
+          "startMs": 300,
+          "endMs": 700,
           "speaker": "narrator"
         },
         {
           "text": "annesi",
-          "startMs": 976,
-          "endMs": 1505,
+          "startMs": 700,
+          "endMs": 1000,
           "speaker": "narrator"
         },
         {
           "text": "elini",
-          "startMs": 1505,
-          "endMs": 1873,
+          "startMs": 1000,
+          "endMs": 1300,
           "speaker": "narrator"
         },
         {
           "text": "Nehir’in",
-          "startMs": 1873,
-          "endMs": 2344,
+          "startMs": 1300,
+          "endMs": 1700,
           "speaker": "narrator"
         },
         {
           "text": "saçına",
-          "startMs": 2344,
-          "endMs": 2814,
+          "startMs": 1700,
+          "endMs": 1980,
           "speaker": "narrator"
         },
         {
-          "text": "değdirmiş",
-          "startMs": 2814,
-          "endMs": 3579,
+          "text": "değdirmiş.",
+          "startMs": 1980,
+          "endMs": 2380,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "anne",
+      "voiceRef": "anne",
       "text": "Otur, kuzum. Yemek ılık.",
-      "startMs": 5470,
-      "endMs": 12710,
+      "startMs": 2948,
+      "endMs": 5618,
       "sentences": [
         {
-          "text": "Otur,",
-          "startMs": 5470,
-          "endMs": 7342,
-          "kind": "dialogue"
-        },
-        {
-          "text": "kuzum.",
-          "startMs": 7762,
-          "endMs": 9634,
-          "kind": "dialogue"
+          "text": "Otur, kuzum.",
+          "startMs": 2948,
+          "endMs": 4281
         },
         {
           "text": "Yemek ılık.",
-          "startMs": 10454,
-          "endMs": 12710,
-          "kind": "dialogue"
+          "startMs": 4581,
+          "endMs": 5618
         }
       ],
       "words": [
         {
-          "text": "Otur",
-          "startMs": 5578,
-          "endMs": 6034,
+          "text": "Otur,",
+          "startMs": 2948,
+          "endMs": 3588,
           "speaker": "anne"
         },
         {
-          "text": "kuzum",
-          "startMs": 7870,
-          "endMs": 8370,
+          "text": "kuzum.",
+          "startMs": 3588,
+          "endMs": 4088,
           "speaker": "anne"
         },
         {
           "text": "Yemek",
-          "startMs": 10562,
-          "endMs": 10974,
+          "startMs": 4581,
+          "endMs": 5161,
           "speaker": "anne"
         },
         {
-          "text": "ılık",
-          "startMs": 10989,
-          "endMs": 11327,
+          "text": "ılık.",
+          "startMs": 5161,
+          "endMs": 5441,
           "speaker": "anne"
         }
-      ],
-      "voiceRef": "tr-TR-EmelNeural",
-      "role": "adult_female",
-      "voiceSettings": {
-        "rate": "-12%",
-        "pitch": "+6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "nehir",
+      "voiceRef": "nehir",
       "text": "Dedem iki avuç suyla abdest aldı, Anne! Ben de iki avuçla yüzümü yıkadım.",
-      "startMs": 13260,
-      "endMs": 23654,
+      "startMs": 6038,
+      "endMs": 11667,
       "sentences": [
         {
-          "text": "Dedem iki avuç suyla abdest aldı,",
-          "startMs": 13260,
-          "endMs": 17068,
-          "kind": "dialogue"
-        },
-        {
-          "text": "Anne!",
-          "startMs": 17488,
-          "endMs": 19337,
-          "kind": "dialogue"
+          "text": "Dedem iki avuç suyla abdest aldı, Anne!",
+          "startMs": 6038,
+          "endMs": 8999
         },
         {
           "text": "Ben de iki avuçla yüzümü yıkadım.",
-          "startMs": 20057,
-          "endMs": 23654,
-          "kind": "dialogue"
+          "startMs": 9299,
+          "endMs": 11667
         }
       ],
       "words": [
         {
           "text": "Dedem",
-          "startMs": 13366,
-          "endMs": 13758,
+          "startMs": 6038,
+          "endMs": 6778,
           "speaker": "nehir"
         },
         {
           "text": "iki",
-          "startMs": 13802,
-          "endMs": 14077,
+          "startMs": 6778,
+          "endMs": 6938,
           "speaker": "nehir"
         },
         {
           "text": "avuç",
-          "startMs": 14092,
-          "endMs": 14425,
+          "startMs": 6938,
+          "endMs": 7298,
           "speaker": "nehir"
         },
         {
           "text": "suyla",
-          "startMs": 14453,
-          "endMs": 14816,
+          "startMs": 7298,
+          "endMs": 7678,
           "speaker": "nehir"
         },
         {
           "text": "abdest",
-          "startMs": 14816,
-          "endMs": 15352,
+          "startMs": 7678,
+          "endMs": 8078,
           "speaker": "nehir"
         },
         {
-          "text": "aldı",
-          "startMs": 15381,
-          "endMs": 15802,
+          "text": "aldı,",
+          "startMs": 8078,
+          "endMs": 8498,
           "speaker": "nehir"
         },
         {
-          "text": "Anne",
-          "startMs": 17595,
-          "endMs": 18002,
+          "text": "Anne!",
+          "startMs": 8498,
+          "endMs": 8698,
           "speaker": "nehir"
         },
         {
           "text": "Ben",
-          "startMs": 20163,
-          "endMs": 20468,
+          "startMs": 9299,
+          "endMs": 9299,
           "speaker": "nehir"
         },
         {
           "text": "de",
-          "startMs": 20468,
-          "endMs": 20643,
+          "startMs": 9299,
+          "endMs": 9299,
           "speaker": "nehir"
         },
         {
           "text": "iki",
-          "startMs": 20657,
-          "endMs": 20946,
+          "startMs": 9299,
+          "endMs": 9959,
           "speaker": "nehir"
         },
         {
           "text": "avuçla",
-          "startMs": 20961,
-          "endMs": 21469,
+          "startMs": 9959,
+          "endMs": 10539,
           "speaker": "nehir"
         },
         {
           "text": "yüzümü",
-          "startMs": 21469,
-          "endMs": 21860,
+          "startMs": 10539,
+          "endMs": 10959,
           "speaker": "nehir"
         },
         {
-          "text": "yıkadım",
-          "startMs": 21860,
-          "endMs": 22368,
+          "text": "yıkadım.",
+          "startMs": 10959,
+          "endMs": 11419,
           "speaker": "nehir"
         }
-      ],
-      "voiceRef": "tr-TR-EmelNeural",
-      "role": "girl_child",
-      "voiceSettings": {
-        "rate": "-6%",
-        "pitch": "+0Hz",
-        "volume": "+0%",
-        "childSemitones": 6.9
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "anne",
-      "text": "MaşAllah sana, kuzum. Getirdiğin su da tencerede.",
-      "startMs": 24204,
-      "endMs": 33232,
+      "voiceRef": "anne",
+      "text": "Maşallah sana, kuzum. Getirdiğin su da tencerede.",
+      "startMs": 12087,
+      "endMs": 15946,
       "sentences": [
         {
-          "text": "MaşAllah sana,",
-          "startMs": 24204,
-          "endMs": 26820,
-          "kind": "dialogue"
-        },
-        {
-          "text": "kuzum.",
-          "startMs": 27300,
-          "endMs": 29172,
-          "kind": "dialogue"
+          "text": "Maşallah sana, kuzum.",
+          "startMs": 12087,
+          "endMs": 13865
         },
         {
           "text": "Getirdiğin su da tencerede.",
-          "startMs": 29992,
-          "endMs": 33232,
-          "kind": "dialogue"
+          "startMs": 14165,
+          "endMs": 15946
         }
       ],
       "words": [
         {
-          "text": "MaşAllah",
-          "startMs": 24313,
-          "endMs": 25102,
+          "text": "Maşallah",
+          "startMs": 12087,
+          "endMs": 12787,
           "speaker": "anne"
         },
         {
-          "text": "sana",
-          "startMs": 25102,
-          "endMs": 25533,
+          "text": "sana,",
+          "startMs": 12787,
+          "endMs": 13187,
           "speaker": "anne"
         },
         {
-          "text": "kuzum",
-          "startMs": 27408,
-          "endMs": 27908,
+          "text": "kuzum.",
+          "startMs": 13187,
+          "endMs": 13707,
           "speaker": "anne"
         },
         {
           "text": "Getirdiğin",
-          "startMs": 30100,
-          "endMs": 30806,
+          "startMs": 14165,
+          "endMs": 14985,
           "speaker": "anne"
         },
         {
           "text": "su",
-          "startMs": 30806,
-          "endMs": 30997,
+          "startMs": 14985,
+          "endMs": 15095,
           "speaker": "anne"
         },
         {
           "text": "da",
-          "startMs": 30997,
-          "endMs": 31159,
+          "startMs": 15095,
+          "endMs": 15205,
           "speaker": "anne"
         },
         {
-          "text": "tencerede",
-          "startMs": 31159,
-          "endMs": 31983,
+          "text": "tencerede.",
+          "startMs": 15205,
+          "endMs": 15745,
           "speaker": "anne"
         }
-      ],
-      "voiceRef": "tr-TR-EmelNeural",
-      "role": "adult_female",
-      "voiceSettings": {
-        "rate": "-12%",
-        "pitch": "+6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nehir sandalyesine oturmuş. Karnı guruldamış, çünkü sabahtan beri bahçede çok koşmuş.",
-      "startMs": 33782,
-      "endMs": 46014,
+      "startMs": 16366,
+      "endMs": 22896,
       "sentences": [
         {
           "text": "Nehir sandalyesine oturmuş.",
-          "startMs": 33782,
-          "endMs": 37478,
-          "kind": "narration"
+          "startMs": 16366,
+          "endMs": 18589
         },
         {
-          "text": "Karnı guruldamış,",
-          "startMs": 38298,
-          "endMs": 41202,
-          "kind": "narration"
-        },
-        {
-          "text": "çünkü sabahtan beri bahçede çok koşmuş.",
-          "startMs": 41622,
-          "endMs": 46014,
-          "kind": "narration"
+          "text": "Karnı guruldamış, çünkü sabahtan beri bahçede çok koşmuş.",
+          "startMs": 18889,
+          "endMs": 22896
         }
       ],
       "words": [
         {
           "text": "Nehir",
-          "startMs": 33890,
-          "endMs": 34552,
+          "startMs": 16366,
+          "endMs": 17526,
           "speaker": "narrator"
         },
         {
           "text": "sandalyesine",
-          "startMs": 34552,
-          "endMs": 35449,
+          "startMs": 17526,
+          "endMs": 18046,
           "speaker": "narrator"
         },
         {
-          "text": "oturmuş",
-          "startMs": 35449,
-          "endMs": 36111,
+          "text": "oturmuş.",
+          "startMs": 18046,
+          "endMs": 18446,
           "speaker": "narrator"
         },
         {
           "text": "Karnı",
-          "startMs": 38406,
-          "endMs": 38965,
+          "startMs": 18889,
+          "endMs": 20209,
           "speaker": "narrator"
         },
         {
-          "text": "guruldamış",
-          "startMs": 38965,
-          "endMs": 39803,
+          "text": "guruldamış,",
+          "startMs": 20209,
+          "endMs": 20669,
           "speaker": "narrator"
         },
         {
           "text": "çünkü",
-          "startMs": 41730,
-          "endMs": 42171,
+          "startMs": 20669,
+          "endMs": 21149,
           "speaker": "narrator"
         },
         {
           "text": "sabahtan",
-          "startMs": 42172,
-          "endMs": 42892,
+          "startMs": 21149,
+          "endMs": 21629,
           "speaker": "narrator"
         },
         {
           "text": "beri",
-          "startMs": 42922,
-          "endMs": 43157,
+          "startMs": 21629,
+          "endMs": 21809,
           "speaker": "narrator"
         },
         {
           "text": "bahçede",
-          "startMs": 43157,
-          "endMs": 43716,
+          "startMs": 21809,
+          "endMs": 22129,
           "speaker": "narrator"
         },
         {
           "text": "çok",
-          "startMs": 43716,
-          "endMs": 44010,
+          "startMs": 22129,
+          "endMs": 22309,
           "speaker": "narrator"
         },
         {
-          "text": "koşmuş",
-          "startMs": 44010,
-          "endMs": 44642,
+          "text": "koşmuş.",
+          "startMs": 22309,
+          "endMs": 22709,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     }
-  ]
+  ],
+  "wordMatch": 0.829,
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

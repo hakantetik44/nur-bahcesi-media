@@ -1,378 +1,337 @@
 {
   "pageNumber": 19,
-  "durationMs": 42240,
+  "durationMs": 18723,
   "bed": null,
-  "sfx": null,
-  "style": "masal-v3",
-  "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 2320
+      },
+      {
+        "id": "water_pour",
+        "atMs": 3460
+      },
+      {
+        "id": "footsteps",
+        "atMs": 5231
+      },
+      {
+        "id": "page_turn",
+        "atMs": 6915
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 17573
+      }
+    ]
+  },
+  "style": "kizagan-v1",
   "narrationRule": "per-character-v1",
+  "sourceSig": "nehirindedesilegeninyanınagelmiskapalımuslugabakmısbusefersuevdekalmısevladımazactımteknemdeduruyoriyiolmusevladımihtiyacıkadarnehirbasınısallamıslegendekikabugabakmısnehirindedesigulumsemis||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nehir’in dedesi leğenin yanına gelmiş, kapalı musluğa bakmış.",
-      "startMs": 0,
-      "endMs": 7740,
+      "startMs": 300,
+      "endMs": 3411,
       "sentences": [
         {
-          "text": "Nehir’in dedesi leğenin yanına gelmiş,",
-          "startMs": 0,
-          "endMs": 4152,
-          "kind": "narration"
-        },
-        {
-          "text": "kapalı musluğa bakmış.",
-          "startMs": 4572,
-          "endMs": 7740,
-          "kind": "narration"
+          "text": "Nehir’in dedesi leğenin yanına gelmiş, kapalı musluğa bakmış.",
+          "startMs": 300,
+          "endMs": 3411
         }
       ],
       "words": [
         {
           "text": "Nehir’in",
-          "startMs": 108,
-          "endMs": 873,
+          "startMs": 300,
+          "endMs": 1000,
           "speaker": "narrator"
         },
         {
           "text": "dedesi",
-          "startMs": 888,
-          "endMs": 1344,
+          "startMs": 1000,
+          "endMs": 1260,
           "speaker": "narrator"
         },
         {
           "text": "leğenin",
-          "startMs": 1344,
-          "endMs": 1697,
+          "startMs": 1260,
+          "endMs": 1540,
           "speaker": "narrator"
         },
         {
           "text": "yanına",
-          "startMs": 1697,
-          "endMs": 2138,
+          "startMs": 1540,
+          "endMs": 1780,
           "speaker": "narrator"
         },
         {
-          "text": "gelmiş",
-          "startMs": 2138,
-          "endMs": 2770,
+          "text": "gelmiş,",
+          "startMs": 1780,
+          "endMs": 2080,
           "speaker": "narrator"
         },
         {
           "text": "kapalı",
-          "startMs": 4680,
-          "endMs": 5283,
+          "startMs": 2320,
+          "endMs": 2560,
           "speaker": "narrator"
         },
         {
           "text": "musluğa",
-          "startMs": 5283,
-          "endMs": 5783,
+          "startMs": 2560,
+          "endMs": 2860,
           "speaker": "narrator"
         },
         {
-          "text": "bakmış",
-          "startMs": 5783,
-          "endMs": 6386,
+          "text": "bakmış.",
+          "startMs": 2860,
+          "endMs": 3180,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "dede",
+      "voiceRef": "dede",
       "text": "Bu sefer su evde kalmış, evlâdım.",
-      "startMs": 8290,
-      "endMs": 14734,
+      "startMs": 3831,
+      "endMs": 6055,
       "sentences": [
         {
-          "text": "Bu sefer su evde kalmış,",
-          "startMs": 8290,
-          "endMs": 11938,
-          "kind": "dialogue"
-        },
-        {
-          "text": "evlâdım.",
-          "startMs": 12358,
-          "endMs": 14734,
-          "kind": "dialogue"
+          "text": "Bu sefer su evde kalmış, evlâdım.",
+          "startMs": 3831,
+          "endMs": 6055
         }
       ],
       "words": [
         {
           "text": "Bu",
-          "startMs": 8400,
-          "endMs": 8705,
+          "startMs": 3831,
+          "endMs": 4011,
           "speaker": "dede"
         },
         {
           "text": "sefer",
-          "startMs": 8782,
-          "endMs": 9315,
+          "startMs": 4011,
+          "endMs": 4371,
           "speaker": "dede"
         },
         {
           "text": "su",
-          "startMs": 9315,
-          "endMs": 9529,
+          "startMs": 4371,
+          "endMs": 4531,
           "speaker": "dede"
         },
         {
           "text": "evde",
-          "startMs": 9529,
-          "endMs": 9879,
+          "startMs": 4531,
+          "endMs": 4791,
           "speaker": "dede"
         },
         {
-          "text": "kalmış",
-          "startMs": 9879,
-          "endMs": 10519,
+          "text": "kalmış,",
+          "startMs": 4791,
+          "endMs": 5231,
           "speaker": "dede"
         },
         {
-          "text": "evlâdım",
-          "startMs": 12468,
-          "endMs": 13398,
+          "text": "evlâdım.",
+          "startMs": 5231,
+          "endMs": 6055,
           "speaker": "dede"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "elder_male",
-      "voiceSettings": {
-        "rate": "-18%",
-        "pitch": "-14Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "nehir",
+      "voiceRef": "nehir",
       "text": "Az açtım. Teknem de duruyor.",
-      "startMs": 15284,
-      "endMs": 20778,
+      "startMs": 6475,
+      "endMs": 9293,
       "sentences": [
         {
           "text": "Az açtım.",
-          "startMs": 15284,
-          "endMs": 17393,
-          "kind": "dialogue"
+          "startMs": 6475,
+          "endMs": 7512
         },
         {
           "text": "Teknem de duruyor.",
-          "startMs": 18213,
-          "endMs": 20778,
-          "kind": "dialogue"
+          "startMs": 7812,
+          "endMs": 9293
         }
       ],
       "words": [
         {
           "text": "Az",
-          "startMs": 15389,
-          "endMs": 15634,
+          "startMs": 6475,
+          "endMs": 6915,
           "speaker": "nehir"
         },
         {
-          "text": "açtım",
-          "startMs": 15663,
-          "endMs": 16151,
+          "text": "açtım.",
+          "startMs": 6915,
+          "endMs": 7255,
           "speaker": "nehir"
         },
         {
           "text": "Teknem",
-          "startMs": 18319,
-          "endMs": 18824,
+          "startMs": 7812,
+          "endMs": 8367,
           "speaker": "nehir"
         },
         {
           "text": "de",
-          "startMs": 18839,
-          "endMs": 18983,
+          "startMs": 8367,
+          "endMs": 8552,
           "speaker": "nehir"
         },
         {
-          "text": "duruyor",
-          "startMs": 18983,
-          "endMs": 19516,
+          "text": "duruyor.",
+          "startMs": 8552,
+          "endMs": 9293,
           "speaker": "nehir"
         }
-      ],
-      "voiceRef": "tr-TR-EmelNeural",
-      "role": "girl_child",
-      "voiceSettings": {
-        "rate": "-6%",
-        "pitch": "+0Hz",
-        "volume": "+0%",
-        "childSemitones": 6.9
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "dede",
+      "voiceRef": "dede",
       "text": "İyi olmuş, evlâdım. İhtiyacı kadar.",
-      "startMs": 21328,
-      "endMs": 30296,
+      "startMs": 9713,
+      "endMs": 12398,
       "sentences": [
         {
-          "text": "İyi olmuş,",
-          "startMs": 21328,
-          "endMs": 23752,
-          "kind": "dialogue"
-        },
-        {
-          "text": "evlâdım.",
-          "startMs": 24172,
-          "endMs": 26548,
-          "kind": "dialogue"
+          "text": "İyi olmuş, evlâdım.",
+          "startMs": 9713,
+          "endMs": 11053
         },
         {
           "text": "İhtiyacı kadar.",
-          "startMs": 27368,
-          "endMs": 30296,
-          "kind": "dialogue"
+          "startMs": 11353,
+          "endMs": 12398
         }
       ],
       "words": [
         {
           "text": "İyi",
-          "startMs": 21438,
-          "endMs": 21774,
+          "startMs": 9713,
+          "endMs": 9853,
           "speaker": "dede"
         },
         {
-          "text": "olmuş",
-          "startMs": 21789,
-          "endMs": 22353,
+          "text": "olmuş,",
+          "startMs": 9853,
+          "endMs": 10213,
           "speaker": "dede"
         },
         {
-          "text": "evlâdım",
-          "startMs": 24282,
-          "endMs": 25212,
+          "text": "evlâdım.",
+          "startMs": 10213,
+          "endMs": 11053,
           "speaker": "dede"
         },
         {
           "text": "İhtiyacı",
-          "startMs": 27478,
-          "endMs": 28393,
+          "startMs": 11353,
+          "endMs": 11913,
           "speaker": "dede"
         },
         {
-          "text": "kadar",
-          "startMs": 28393,
-          "endMs": 28881,
+          "text": "kadar.",
+          "startMs": 11913,
+          "endMs": 12133,
           "speaker": "dede"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "elder_male",
-      "voiceSettings": {
-        "rate": "-18%",
-        "pitch": "-14Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     },
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nehir başını sallamış, leğendeki kabuğa bakmış. Nehir’in dedesi gülümsemiş.",
-      "startMs": 30846,
-      "endMs": 42190,
+      "startMs": 12818,
+      "endMs": 18303,
       "sentences": [
         {
-          "text": "Nehir başını sallamış,",
-          "startMs": 30846,
-          "endMs": 34182,
-          "kind": "narration"
-        },
-        {
-          "text": "leğendeki kabuğa bakmış.",
-          "startMs": 34602,
-          "endMs": 37842,
-          "kind": "narration"
+          "text": "Nehir başını sallamış, leğendeki kabuğa bakmış.",
+          "startMs": 12818,
+          "endMs": 15633
         },
         {
           "text": "Nehir’in dedesi gülümsemiş.",
-          "startMs": 38662,
-          "endMs": 42190,
-          "kind": "narration"
+          "startMs": 15933,
+          "endMs": 18303
         }
       ],
       "words": [
         {
           "text": "Nehir",
-          "startMs": 30954,
-          "endMs": 31572,
+          "startMs": 12818,
+          "endMs": 13398,
           "speaker": "narrator"
         },
         {
           "text": "başını",
-          "startMs": 31572,
-          "endMs": 32013,
+          "startMs": 13398,
+          "endMs": 13658,
           "speaker": "narrator"
         },
         {
-          "text": "sallamış",
-          "startMs": 32013,
-          "endMs": 32778,
+          "text": "sallamış,",
+          "startMs": 13658,
+          "endMs": 14118,
           "speaker": "narrator"
         },
         {
           "text": "leğendeki",
-          "startMs": 34710,
-          "endMs": 35504,
+          "startMs": 14458,
+          "endMs": 14758,
           "speaker": "narrator"
         },
         {
           "text": "kabuğa",
-          "startMs": 35504,
-          "endMs": 35931,
+          "startMs": 14758,
+          "endMs": 15058,
           "speaker": "narrator"
         },
         {
-          "text": "bakmış",
-          "startMs": 35931,
-          "endMs": 36519,
+          "text": "bakmış.",
+          "startMs": 15058,
+          "endMs": 15378,
           "speaker": "narrator"
         },
         {
           "text": "Nehir’in",
-          "startMs": 38770,
-          "endMs": 39550,
+          "startMs": 15933,
+          "endMs": 17333,
           "speaker": "narrator"
         },
         {
           "text": "dedesi",
-          "startMs": 39564,
-          "endMs": 39976,
+          "startMs": 17333,
+          "endMs": 17573,
           "speaker": "narrator"
         },
         {
-          "text": "gülümsemiş",
-          "startMs": 39976,
-          "endMs": 40844,
+          "text": "gülümsemiş.",
+          "startMs": 17573,
+          "endMs": 18073,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     }
-  ]
+  ],
+  "wordMatch": 0.788,
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }
