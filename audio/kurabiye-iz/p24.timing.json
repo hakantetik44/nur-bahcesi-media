@@ -2,7 +2,18 @@
   "pageNumber": 24,
   "durationMs": 82632,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 108
+      },
+      {
+        "id": "bird_song",
+        "atMs": 14066
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -622,5 +633,7 @@
       "emotion": null,
       "kind": "dua_meaning"
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

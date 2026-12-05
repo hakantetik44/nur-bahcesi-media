@@ -2,7 +2,22 @@
   "pageNumber": 6,
   "durationMs": 65472,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "water_pour",
+        "atMs": 1888
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 10803
+      },
+      {
+        "id": "page_turn",
+        "atMs": 50375
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -482,5 +497,7 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

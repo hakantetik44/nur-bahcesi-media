@@ -2,7 +2,22 @@
   "pageNumber": 10,
   "durationMs": 79848,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "footsteps",
+        "atMs": 2182
+      },
+      {
+        "id": "page_turn",
+        "atMs": 21244
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 29594
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -570,5 +585,7 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

@@ -2,7 +2,22 @@
   "pageNumber": 28,
   "durationMs": 64032,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_song",
+        "atMs": 57933
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 60672
+      },
+      {
+        "id": "door_knock",
+        "atMs": 62040
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -450,5 +465,7 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

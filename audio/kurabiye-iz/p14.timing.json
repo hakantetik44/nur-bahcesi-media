@@ -2,7 +2,26 @@
   "pageNumber": 14,
   "durationMs": 87336,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_chirp",
+        "atMs": 4000
+      },
+      {
+        "id": "page_turn",
+        "atMs": 38039
+      },
+      {
+        "id": "bird_song",
+        "atMs": 45104
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 80078
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -548,5 +567,7 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }
