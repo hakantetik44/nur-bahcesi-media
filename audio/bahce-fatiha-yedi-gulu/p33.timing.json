@@ -2,28 +2,43 @@
   "pageNumber": 33,
   "durationMs": 39648,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "horse_neigh",
+        "atMs": 3529
+      },
+      {
+        "id": "footsteps",
+        "atMs": 11294
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 14490
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
       "speaker": "kaan",
       "text": "Bizi doğru yola ilet… Bu sözü evimize kadar götürürüm.",
       "startMs": 0,
-      "endMs": 8078,
+      "endMs": 8083,
       "sentences": [
         {
           "text": "Bizi doğru yola ilet…",
           "startMs": 0,
-          "endMs": 2992,
+          "endMs": 2995,
           "kind": "dialogue"
         },
         {
           "text": "Bu sözü evimize kadar götürürüm.",
-          "startMs": 4292,
-          "endMs": 8078,
+          "startMs": 4295,
+          "endMs": 8083,
           "kind": "dialogue"
         }
       ],
@@ -36,50 +51,50 @@
         },
         {
           "text": "doğru",
-          "startMs": 630,
-          "endMs": 971,
+          "startMs": 631,
+          "endMs": 972,
           "speaker": "kaan"
         },
         {
           "text": "yola",
-          "startMs": 971,
-          "endMs": 1227,
+          "startMs": 972,
+          "endMs": 1229,
           "speaker": "kaan"
         },
         {
           "text": "ilet",
-          "startMs": 1227,
-          "endMs": 1583,
+          "startMs": 1229,
+          "endMs": 1585,
           "speaker": "kaan"
         },
         {
           "text": "Bu",
-          "startMs": 4397,
-          "endMs": 4698,
+          "startMs": 4400,
+          "endMs": 4701,
           "speaker": "kaan"
         },
         {
           "text": "sözü",
-          "startMs": 4828,
-          "endMs": 5228,
+          "startMs": 4831,
+          "endMs": 5231,
           "speaker": "kaan"
         },
         {
           "text": "evimize",
-          "startMs": 5228,
-          "endMs": 5744,
+          "startMs": 5231,
+          "endMs": 5748,
           "speaker": "kaan"
         },
         {
           "text": "kadar",
-          "startMs": 5744,
-          "endMs": 6144,
+          "startMs": 5748,
+          "endMs": 6148,
           "speaker": "kaan"
         },
         {
           "text": "götürürüm",
-          "startMs": 6144,
-          "endMs": 6803,
+          "startMs": 6148,
+          "endMs": 6808,
           "speaker": "kaan"
         }
       ],
@@ -89,7 +104,7 @@
         "rate": "-3%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 14.5
+        "childSemitones": 13.0
       },
       "emotion": null,
       "kind": "dialogue"
@@ -97,93 +112,93 @@
     {
       "speaker": "dede",
       "text": "Götür, evlâdım. Gül, koparılmadan da paylaşılır. Söz de öyle.",
-      "startMs": 8628,
-      "endMs": 23468,
+      "startMs": 8633,
+      "endMs": 23473,
       "sentences": [
         {
           "text": "Götür,",
-          "startMs": 8628,
-          "endMs": 10764,
+          "startMs": 8633,
+          "endMs": 10769,
           "kind": "dialogue"
         },
         {
           "text": "evlâdım.",
-          "startMs": 11184,
-          "endMs": 13560,
+          "startMs": 11189,
+          "endMs": 13565,
           "kind": "dialogue"
         },
         {
           "text": "Gül,",
-          "startMs": 14380,
-          "endMs": 16252,
+          "startMs": 14385,
+          "endMs": 16257,
           "kind": "dialogue"
         },
         {
           "text": "koparılmadan da paylaşılır.",
-          "startMs": 16672,
-          "endMs": 20200,
+          "startMs": 16677,
+          "endMs": 20205,
           "kind": "dialogue"
         },
         {
           "text": "Söz de öyle.",
-          "startMs": 21020,
-          "endMs": 23468,
+          "startMs": 21025,
+          "endMs": 23473,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Götür",
-          "startMs": 8738,
-          "endMs": 9455,
+          "startMs": 8743,
+          "endMs": 9460,
           "speaker": "dede"
         },
         {
           "text": "evlâdım",
-          "startMs": 11294,
-          "endMs": 12224,
+          "startMs": 11299,
+          "endMs": 12229,
           "speaker": "dede"
         },
         {
           "text": "Gül",
-          "startMs": 14490,
-          "endMs": 14902,
+          "startMs": 14495,
+          "endMs": 14907,
           "speaker": "dede"
         },
         {
           "text": "koparılmadan",
-          "startMs": 16782,
-          "endMs": 17804,
+          "startMs": 16787,
+          "endMs": 17809,
           "speaker": "dede"
         },
         {
           "text": "da",
-          "startMs": 17804,
-          "endMs": 17926,
+          "startMs": 17809,
+          "endMs": 17931,
           "speaker": "dede"
         },
         {
           "text": "paylaşılır",
-          "startMs": 17926,
-          "endMs": 18764,
+          "startMs": 17931,
+          "endMs": 18769,
           "speaker": "dede"
         },
         {
           "text": "Söz",
-          "startMs": 21130,
-          "endMs": 21603,
+          "startMs": 21135,
+          "endMs": 21608,
           "speaker": "dede"
         },
         {
           "text": "de",
-          "startMs": 21618,
-          "endMs": 21786,
+          "startMs": 21623,
+          "endMs": 21791,
           "speaker": "dede"
         },
         {
           "text": "öyle",
-          "startMs": 21786,
-          "endMs": 22167,
+          "startMs": 21791,
+          "endMs": 22172,
           "speaker": "dede"
         }
       ],
@@ -200,111 +215,111 @@
     {
       "speaker": "işıl",
       "text": "Allah yardımını verdi, koştuk. Şimdi şükür, sonra ev. Güzel bir sıra oldu.",
-      "startMs": 24018,
-      "endMs": 39578,
+      "startMs": 24023,
+      "endMs": 39583,
       "sentences": [
         {
           "text": "Allah yardımını verdi,",
-          "startMs": 24018,
-          "endMs": 27354,
+          "startMs": 24023,
+          "endMs": 27359,
           "kind": "dialogue"
         },
         {
           "text": "koştuk.",
-          "startMs": 27834,
-          "endMs": 29754,
+          "startMs": 27839,
+          "endMs": 29759,
           "kind": "dialogue"
         },
         {
           "text": "Şimdi şükür,",
-          "startMs": 30574,
-          "endMs": 33070,
+          "startMs": 30579,
+          "endMs": 33075,
           "kind": "dialogue"
         },
         {
           "text": "sonra ev.",
-          "startMs": 33550,
-          "endMs": 35878,
+          "startMs": 33555,
+          "endMs": 35883,
           "kind": "dialogue"
         },
         {
           "text": "Güzel bir sıra oldu.",
-          "startMs": 36698,
-          "endMs": 39578,
+          "startMs": 36703,
+          "endMs": 39583,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Allah",
-          "startMs": 24130,
-          "endMs": 24630,
+          "startMs": 24135,
+          "endMs": 24635,
           "speaker": "işıl"
         },
         {
           "text": "yardımını",
-          "startMs": 24646,
-          "endMs": 25364,
+          "startMs": 24651,
+          "endMs": 25369,
           "speaker": "işıl"
         },
         {
           "text": "verdi",
-          "startMs": 25364,
-          "endMs": 25943,
+          "startMs": 25369,
+          "endMs": 25948,
           "speaker": "işıl"
         },
         {
           "text": "koştuk",
-          "startMs": 27943,
-          "endMs": 28494,
+          "startMs": 27948,
+          "endMs": 28499,
           "speaker": "işıl"
         },
         {
           "text": "Şimdi",
-          "startMs": 30686,
-          "endMs": 31170,
+          "startMs": 30691,
+          "endMs": 31175,
           "speaker": "işıl"
         },
         {
           "text": "şükür",
-          "startMs": 31170,
-          "endMs": 31749,
+          "startMs": 31175,
+          "endMs": 31754,
           "speaker": "işıl"
         },
         {
           "text": "sonra",
-          "startMs": 33659,
-          "endMs": 34210,
+          "startMs": 33664,
+          "endMs": 34215,
           "speaker": "işıl"
         },
         {
           "text": "ev",
-          "startMs": 34299,
-          "endMs": 34671,
+          "startMs": 34304,
+          "endMs": 34676,
           "speaker": "işıl"
         },
         {
           "text": "Güzel",
-          "startMs": 36807,
-          "endMs": 37268,
+          "startMs": 36812,
+          "endMs": 37273,
           "speaker": "işıl"
         },
         {
           "text": "bir",
-          "startMs": 37268,
-          "endMs": 37462,
+          "startMs": 37273,
+          "endMs": 37467,
           "speaker": "işıl"
         },
         {
           "text": "sıra",
-          "startMs": 37462,
-          "endMs": 37804,
+          "startMs": 37467,
+          "endMs": 37809,
           "speaker": "işıl"
         },
         {
           "text": "oldu",
-          "startMs": 37804,
-          "endMs": 38295,
+          "startMs": 37809,
+          "endMs": 38300,
           "speaker": "işıl"
         }
       ],
@@ -318,5 +333,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

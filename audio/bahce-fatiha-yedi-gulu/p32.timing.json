@@ -2,10 +2,41 @@
   "pageNumber": 32,
   "durationMs": 121920,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "horse_neigh",
+        "atMs": 623
+      },
+      {
+        "id": "page_turn",
+        "atMs": 5400
+      },
+      {
+        "id": "door_knock",
+        "atMs": 9320
+      },
+      {
+        "id": "bird_song",
+        "atMs": 35240
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 38623
+      },
+      {
+        "id": "fire_crackle",
+        "atMs": 51304
+      },
+      {
+        "id": "footsteps",
+        "atMs": 108877
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -409,42 +440,42 @@
       "speaker": "kaan",
       "text": "Selâmün aleyküm. Topu gülün yanında ayrı, yolda tutarız. Kuralı bozmamak, arkadaşını itmemek… bu da bir yol.",
       "startMs": 50578,
-      "endMs": 70789,
+      "endMs": 70790,
       "sentences": [
         {
           "text": "Selâmün aleyküm.",
           "startMs": 50578,
-          "endMs": 53256,
+          "endMs": 53258,
           "kind": "dialogue"
         },
         {
           "text": "Topu gülün yanında ayrı,",
-          "startMs": 54076,
+          "startMs": 54078,
           "endMs": 57189,
           "kind": "dialogue"
         },
         {
           "text": "yolda tutarız.",
           "startMs": 57609,
-          "endMs": 60113,
+          "endMs": 60114,
           "kind": "dialogue"
         },
         {
           "text": "Kuralı bozmamak,",
-          "startMs": 60933,
-          "endMs": 63662,
+          "startMs": 60934,
+          "endMs": 63659,
           "kind": "dialogue"
         },
         {
           "text": "arkadaşını itmemek…",
-          "startMs": 64082,
-          "endMs": 67144,
+          "startMs": 64079,
+          "endMs": 67145,
           "kind": "dialogue"
         },
         {
           "text": "bu da bir yol.",
-          "startMs": 68444,
-          "endMs": 70789,
+          "startMs": 68445,
+          "endMs": 70790,
           "kind": "dialogue"
         }
       ],
@@ -452,37 +483,37 @@
         {
           "text": "Selâmün",
           "startMs": 50682,
-          "endMs": 51304,
+          "endMs": 51305,
           "speaker": "kaan"
         },
         {
           "text": "aleyküm",
-          "startMs": 51304,
-          "endMs": 51955,
+          "startMs": 51305,
+          "endMs": 51957,
           "speaker": "kaan"
         },
         {
           "text": "Topu",
-          "startMs": 54181,
-          "endMs": 54565,
+          "startMs": 54182,
+          "endMs": 54567,
           "speaker": "kaan"
         },
         {
           "text": "gülün",
-          "startMs": 54608,
-          "endMs": 54964,
+          "startMs": 54610,
+          "endMs": 54965,
           "speaker": "kaan"
         },
         {
           "text": "yanında",
-          "startMs": 54964,
-          "endMs": 55420,
+          "startMs": 54965,
+          "endMs": 55421,
           "speaker": "kaan"
         },
         {
           "text": "ayrı",
-          "startMs": 55420,
-          "endMs": 55832,
+          "startMs": 55421,
+          "endMs": 55833,
           "speaker": "kaan"
         },
         {
@@ -494,55 +525,55 @@
         {
           "text": "tutarız",
           "startMs": 58290,
-          "endMs": 58923,
+          "endMs": 58924,
           "speaker": "kaan"
         },
         {
           "text": "Kuralı",
-          "startMs": 61037,
+          "startMs": 61038,
           "endMs": 61633,
           "speaker": "kaan"
         },
         {
           "text": "bozmamak",
           "startMs": 61633,
-          "endMs": 62355,
+          "endMs": 62354,
           "speaker": "kaan"
         },
         {
           "text": "arkadaşını",
-          "startMs": 64186,
-          "endMs": 65125,
+          "startMs": 64184,
+          "endMs": 65123,
           "speaker": "kaan"
         },
         {
           "text": "itmemek",
-          "startMs": 65125,
-          "endMs": 65736,
+          "startMs": 65123,
+          "endMs": 65735,
           "speaker": "kaan"
         },
         {
           "text": "bu",
-          "startMs": 68547,
-          "endMs": 68829,
+          "startMs": 68548,
+          "endMs": 68830,
           "speaker": "kaan"
         },
         {
           "text": "da",
-          "startMs": 68872,
-          "endMs": 69026,
+          "startMs": 68873,
+          "endMs": 69027,
           "speaker": "kaan"
         },
         {
           "text": "bir",
-          "startMs": 69069,
-          "endMs": 69280,
+          "startMs": 69070,
+          "endMs": 69281,
           "speaker": "kaan"
         },
         {
           "text": "yol",
-          "startMs": 69280,
-          "endMs": 69591,
+          "startMs": 69281,
+          "endMs": 69592,
           "speaker": "kaan"
         }
       ],
@@ -552,7 +583,7 @@
         "rate": "-3%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 14.5
+        "childSemitones": 14.0
       },
       "emotion": null,
       "kind": "dialogue"
@@ -560,123 +591,123 @@
     {
       "speaker": "atlas",
       "text": "Ve aleyküm selâm. Doğru yol, oyunun da içinden geçer. Gel, ama goncalara uzak duralım.",
-      "startMs": 71339,
-      "endMs": 86731,
+      "startMs": 71340,
+      "endMs": 86732,
       "sentences": [
         {
           "text": "Ve aleyküm selâm.",
-          "startMs": 71339,
-          "endMs": 74003,
+          "startMs": 71340,
+          "endMs": 74004,
           "kind": "dialogue"
         },
         {
           "text": "Doğru yol,",
-          "startMs": 74823,
-          "endMs": 76935,
+          "startMs": 74824,
+          "endMs": 76936,
           "kind": "dialogue"
         },
         {
           "text": "oyunun da içinden geçer.",
-          "startMs": 77355,
-          "endMs": 80427,
+          "startMs": 77356,
+          "endMs": 80428,
           "kind": "dialogue"
         },
         {
           "text": "Gel,",
-          "startMs": 81247,
-          "endMs": 83119,
+          "startMs": 81248,
+          "endMs": 83120,
           "kind": "dialogue"
         },
         {
           "text": "ama goncalara uzak duralım.",
-          "startMs": 83539,
-          "endMs": 86731,
+          "startMs": 83540,
+          "endMs": 86732,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Ve",
-          "startMs": 71448,
-          "endMs": 71656,
+          "startMs": 71449,
+          "endMs": 71657,
           "speaker": "atlas"
         },
         {
           "text": "aleyküm",
-          "startMs": 71671,
-          "endMs": 72266,
+          "startMs": 71672,
+          "endMs": 72267,
           "speaker": "atlas"
         },
         {
           "text": "selâm",
-          "startMs": 72266,
-          "endMs": 72728,
+          "startMs": 72267,
+          "endMs": 72729,
           "speaker": "atlas"
         },
         {
           "text": "Doğru",
-          "startMs": 74932,
-          "endMs": 75349,
+          "startMs": 74933,
+          "endMs": 75350,
           "speaker": "atlas"
         },
         {
           "text": "yol",
-          "startMs": 75349,
-          "endMs": 75765,
+          "startMs": 75350,
+          "endMs": 75766,
           "speaker": "atlas"
         },
         {
           "text": "oyunun",
-          "startMs": 77464,
-          "endMs": 77881,
+          "startMs": 77465,
+          "endMs": 77882,
           "speaker": "atlas"
         },
         {
           "text": "da",
-          "startMs": 77881,
-          "endMs": 78029,
+          "startMs": 77882,
+          "endMs": 78030,
           "speaker": "atlas"
         },
         {
           "text": "içinden",
-          "startMs": 78030,
-          "endMs": 78640,
+          "startMs": 78031,
+          "endMs": 78641,
           "speaker": "atlas"
         },
         {
           "text": "geçer",
-          "startMs": 78640,
-          "endMs": 79160,
+          "startMs": 78641,
+          "endMs": 79161,
           "speaker": "atlas"
         },
         {
           "text": "Gel",
-          "startMs": 81356,
-          "endMs": 81802,
+          "startMs": 81357,
+          "endMs": 81803,
           "speaker": "atlas"
         },
         {
           "text": "ama",
-          "startMs": 83648,
-          "endMs": 83901,
+          "startMs": 83649,
+          "endMs": 83902,
           "speaker": "atlas"
         },
         {
           "text": "goncalara",
-          "startMs": 83901,
-          "endMs": 84541,
+          "startMs": 83902,
+          "endMs": 84542,
           "speaker": "atlas"
         },
         {
           "text": "uzak",
-          "startMs": 84541,
-          "endMs": 84913,
+          "startMs": 84542,
+          "endMs": 84914,
           "speaker": "atlas"
         },
         {
           "text": "duralım",
-          "startMs": 84928,
-          "endMs": 85404,
+          "startMs": 84929,
+          "endMs": 85405,
           "speaker": "atlas"
         }
       ],
@@ -693,105 +724,105 @@
     {
       "speaker": "işıl",
       "text": "Ve sesimizi alçaltalım. Güller dinliyor gibi, Kaan. Şaka ayrı, birazcık ciddi.",
-      "startMs": 87281,
-      "endMs": 102553,
+      "startMs": 87282,
+      "endMs": 102554,
       "sentences": [
         {
           "text": "Ve sesimizi alçaltalım.",
-          "startMs": 87281,
-          "endMs": 90401,
+          "startMs": 87282,
+          "endMs": 90402,
           "kind": "dialogue"
         },
         {
           "text": "Güller dinliyor gibi,",
-          "startMs": 91221,
-          "endMs": 94173,
+          "startMs": 91222,
+          "endMs": 94174,
           "kind": "dialogue"
         },
         {
           "text": "Kaan.",
-          "startMs": 94593,
-          "endMs": 96465,
+          "startMs": 94594,
+          "endMs": 96466,
           "kind": "dialogue"
         },
         {
           "text": "Şaka ayrı,",
-          "startMs": 97285,
-          "endMs": 99589,
+          "startMs": 97286,
+          "endMs": 99590,
           "kind": "dialogue"
         },
         {
           "text": "birazcık ciddi.",
-          "startMs": 100009,
-          "endMs": 102553,
+          "startMs": 100010,
+          "endMs": 102554,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Ve",
-          "startMs": 87390,
-          "endMs": 87583,
+          "startMs": 87391,
+          "endMs": 87584,
           "speaker": "işıl"
         },
         {
           "text": "sesimizi",
-          "startMs": 87583,
-          "endMs": 88238,
+          "startMs": 87584,
+          "endMs": 88239,
           "speaker": "işıl"
         },
         {
           "text": "alçaltalım",
-          "startMs": 88238,
-          "endMs": 89072,
+          "startMs": 88239,
+          "endMs": 89073,
           "speaker": "işıl"
         },
         {
           "text": "Güller",
-          "startMs": 91330,
-          "endMs": 91895,
+          "startMs": 91331,
+          "endMs": 91896,
           "speaker": "işıl"
         },
         {
           "text": "dinliyor",
-          "startMs": 91896,
-          "endMs": 92506,
+          "startMs": 91897,
+          "endMs": 92507,
           "speaker": "işıl"
         },
         {
           "text": "gibi",
-          "startMs": 92506,
-          "endMs": 92907,
+          "startMs": 92507,
+          "endMs": 92908,
           "speaker": "işıl"
         },
         {
           "text": "Kaan",
-          "startMs": 94702,
-          "endMs": 95119,
+          "startMs": 94703,
+          "endMs": 95120,
           "speaker": "işıl"
         },
         {
           "text": "Şaka",
-          "startMs": 97394,
-          "endMs": 97811,
+          "startMs": 97395,
+          "endMs": 97812,
           "speaker": "işıl"
         },
         {
           "text": "ayrı",
-          "startMs": 97826,
-          "endMs": 98302,
+          "startMs": 97827,
+          "endMs": 98303,
           "speaker": "işıl"
         },
         {
           "text": "birazcık",
-          "startMs": 100118,
-          "endMs": 100773,
+          "startMs": 100119,
+          "endMs": 100774,
           "speaker": "işıl"
         },
         {
           "text": "ciddi",
-          "startMs": 100788,
-          "endMs": 101338,
+          "startMs": 100789,
+          "endMs": 101339,
           "speaker": "işıl"
         }
       ],
@@ -808,129 +839,129 @@
     {
       "speaker": "dede",
       "text": "Top, taş yolda kalsın, evlâdım. Gülün hakkı ayrı, oyunun hakkı ayrı. İkisi de güzel.",
-      "startMs": 103103,
-      "endMs": 121867,
+      "startMs": 103104,
+      "endMs": 121868,
       "sentences": [
         {
           "text": "Top,",
-          "startMs": 103103,
-          "endMs": 104975,
+          "startMs": 103104,
+          "endMs": 104976,
           "kind": "dialogue"
         },
         {
           "text": "taş yolda kalsın,",
-          "startMs": 105395,
-          "endMs": 108347,
+          "startMs": 105396,
+          "endMs": 108348,
           "kind": "dialogue"
         },
         {
           "text": "evlâdım.",
-          "startMs": 108767,
-          "endMs": 111143,
+          "startMs": 108768,
+          "endMs": 111144,
           "kind": "dialogue"
         },
         {
           "text": "Gülün hakkı ayrı,",
-          "startMs": 111963,
-          "endMs": 115035,
+          "startMs": 111964,
+          "endMs": 115036,
           "kind": "dialogue"
         },
         {
           "text": "oyunun hakkı ayrı.",
-          "startMs": 115455,
-          "endMs": 118407,
+          "startMs": 115456,
+          "endMs": 118408,
           "kind": "dialogue"
         },
         {
           "text": "İkisi de güzel.",
-          "startMs": 119227,
-          "endMs": 121867,
+          "startMs": 119228,
+          "endMs": 121868,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Top",
-          "startMs": 103213,
-          "endMs": 103579,
+          "startMs": 103214,
+          "endMs": 103580,
           "speaker": "dede"
         },
         {
           "text": "taş",
-          "startMs": 105505,
-          "endMs": 105917,
+          "startMs": 105506,
+          "endMs": 105918,
           "speaker": "dede"
         },
         {
           "text": "yolda",
-          "startMs": 105978,
-          "endMs": 106374,
+          "startMs": 105979,
+          "endMs": 106375,
           "speaker": "dede"
         },
         {
           "text": "kalsın",
-          "startMs": 106374,
-          "endMs": 107015,
+          "startMs": 106375,
+          "endMs": 107016,
           "speaker": "dede"
         },
         {
           "text": "evlâdım",
-          "startMs": 108877,
-          "endMs": 109807,
+          "startMs": 108878,
+          "endMs": 109808,
           "speaker": "dede"
         },
         {
           "text": "Gülün",
-          "startMs": 112073,
-          "endMs": 112729,
+          "startMs": 112074,
+          "endMs": 112730,
           "speaker": "dede"
         },
         {
           "text": "hakkı",
-          "startMs": 112729,
-          "endMs": 113141,
+          "startMs": 112730,
+          "endMs": 113142,
           "speaker": "dede"
         },
         {
           "text": "ayrı",
-          "startMs": 113141,
-          "endMs": 113583,
+          "startMs": 113142,
+          "endMs": 113584,
           "speaker": "dede"
         },
         {
           "text": "oyunun",
-          "startMs": 115565,
-          "endMs": 116190,
+          "startMs": 115566,
+          "endMs": 116191,
           "speaker": "dede"
         },
         {
           "text": "hakkı",
-          "startMs": 116190,
-          "endMs": 116587,
+          "startMs": 116191,
+          "endMs": 116588,
           "speaker": "dede"
         },
         {
           "text": "ayrı",
-          "startMs": 116587,
-          "endMs": 116998,
+          "startMs": 116588,
+          "endMs": 116999,
           "speaker": "dede"
         },
         {
           "text": "İkisi",
-          "startMs": 119337,
-          "endMs": 119886,
+          "startMs": 119338,
+          "endMs": 119887,
           "speaker": "dede"
         },
         {
           "text": "de",
-          "startMs": 119886,
-          "endMs": 120039,
+          "startMs": 119887,
+          "endMs": 120040,
           "speaker": "dede"
         },
         {
           "text": "güzel",
-          "startMs": 120039,
-          "endMs": 120572,
+          "startMs": 120040,
+          "endMs": 120573,
           "speaker": "dede"
         }
       ],
@@ -944,5 +975,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }
