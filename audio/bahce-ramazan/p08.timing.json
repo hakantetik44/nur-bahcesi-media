@@ -2,10 +2,29 @@
   "pageNumber": 8,
   "durationMs": 102720,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "fire_crackle",
+        "atMs": 2094
+      },
+      {
+        "id": "bird_song",
+        "atMs": 12788
+      },
+      {
+        "id": "footsteps",
+        "atMs": 31061
+      },
+      {
+        "id": "water_pour",
+        "atMs": 49998
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -820,5 +839,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

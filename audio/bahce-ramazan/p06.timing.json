@@ -2,10 +2,37 @@
   "pageNumber": 6,
   "durationMs": 156936,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_chirp",
+        "atMs": 2400
+      },
+      {
+        "id": "fire_crackle",
+        "atMs": 5368
+      },
+      {
+        "id": "door_knock",
+        "atMs": 6633
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 27701
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 41552
+      },
+      {
+        "id": "bird_song",
+        "atMs": 70265
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -1220,5 +1247,6 @@
       "emotion": null,
       "kind": "dua_meaning"
     }
-  ]
+  ],
+  "sfxMixed": true
 }
