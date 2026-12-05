@@ -1,29 +1,36 @@
 {
   "v": 1,
   "mixRecipeV": 3,
-  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 0.22, \"hits\": [{\"atMs\": 14573, \"id\": \"children_laugh\", \"keyword\": \"güld\", \"volume\": 0.5}, {\"atMs\": 15608, \"id\": \"page_turn\", \"keyword\": \"sayfa\", \"volume\": 0.5}], \"pageNumber\": 30, \"v\": 1}",
+  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 1.0, \"hits\": [{\"atMs\": 2138, \"id\": \"horse_neigh\", \"keyword\": \"at üst\", \"volume\": 0.5}, {\"atMs\": 17832, \"id\": \"children_laugh\", \"keyword\": \"güld\", \"volume\": 0.5}, {\"atMs\": 32040, \"id\": \"footsteps\", \"keyword\": \"ayak ses\", \"volume\": 0.5}], \"pageNumber\": 30, \"v\": 1}",
   "report": {
     "pageNumber": 30,
     "bed": null,
-    "durationMs": 27038,
+    "durationMs": 43538,
     "hits": [
       {
+        "id": "horse_neigh",
+        "atMs": 2138,
+        "atSec": 2.14,
+        "keyword": "at üst",
+        "volume": 0.5
+      },
+      {
         "id": "children_laugh",
-        "atMs": 14573,
-        "atSec": 14.57,
+        "atMs": 17832,
+        "atSec": 17.83,
         "keyword": "güld",
         "volume": 0.5
       },
       {
-        "id": "page_turn",
-        "atMs": 15608,
-        "atSec": 15.61,
-        "keyword": "sayfa",
+        "id": "footsteps",
+        "atMs": 32040,
+        "atSec": 32.04,
+        "keyword": "ayak ses",
         "volume": 0.5
       }
     ],
     "mixRecipeV": 3,
-    "voiceLufs": -16.9,
-    "mixedLufs": -17.4
+    "voiceLufs": -17.6,
+    "mixedLufs": -18.1
   }
 }

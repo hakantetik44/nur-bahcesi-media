@@ -1,22 +1,43 @@
 {
   "v": 1,
   "mixRecipeV": 3,
-  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 0.22, \"hits\": [{\"atMs\": 13736, \"id\": \"page_turn\", \"keyword\": \"sayfa\", \"volume\": 0.5}], \"pageNumber\": 5, \"v\": 1}",
+  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 1.0, \"hits\": [{\"atMs\": 1961, \"id\": \"page_turn\", \"keyword\": \"kitabı aç\", \"volume\": 0.5}, {\"atMs\": 12449, \"id\": \"footsteps\", \"keyword\": \"adım\", \"volume\": 0.5}, {\"atMs\": 13426, \"id\": \"horse_neigh\", \"keyword\": \"atı\", \"volume\": 0.5}, {\"atMs\": 22862, \"id\": \"door_knock\", \"keyword\": \"kapı\", \"volume\": 0.5}], \"pageNumber\": 5, \"v\": 1}",
   "report": {
     "pageNumber": 5,
     "bed": null,
-    "durationMs": 26654,
+    "durationMs": 36755,
     "hits": [
       {
         "id": "page_turn",
-        "atMs": 13736,
-        "atSec": 13.74,
-        "keyword": "sayfa",
+        "atMs": 1961,
+        "atSec": 1.96,
+        "keyword": "kitabı aç",
+        "volume": 0.5
+      },
+      {
+        "id": "footsteps",
+        "atMs": 12449,
+        "atSec": 12.45,
+        "keyword": "adım",
+        "volume": 0.5
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 13426,
+        "atSec": 13.43,
+        "keyword": "atı",
+        "volume": 0.5
+      },
+      {
+        "id": "door_knock",
+        "atMs": 22862,
+        "atSec": 22.86,
+        "keyword": "kapı",
         "volume": 0.5
       }
     ],
     "mixRecipeV": 3,
-    "voiceLufs": -17.1,
-    "mixedLufs": -17.5
+    "voiceLufs": -17.7,
+    "mixedLufs": -18.2
   }
 }

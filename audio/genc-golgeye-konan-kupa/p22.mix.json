@@ -1,22 +1,36 @@
 {
   "v": 1,
   "mixRecipeV": 3,
-  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 0.22, \"hits\": [{\"atMs\": 14024, \"id\": \"page_turn\", \"keyword\": \"sayfa\", \"volume\": 0.5}], \"pageNumber\": 22, \"v\": 1}",
+  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 1.0, \"hits\": [{\"atMs\": 13158, \"id\": \"door_knock\", \"keyword\": \"kapı açıl\", \"volume\": 0.5}, {\"atMs\": 17829, \"id\": \"horse_neigh\", \"keyword\": \"at üst\", \"volume\": 0.5}, {\"atMs\": 30441, \"id\": \"page_turn\", \"keyword\": \"sayfa\", \"volume\": 0.5}], \"pageNumber\": 22, \"v\": 1}",
   "report": {
     "pageNumber": 22,
     "bed": null,
-    "durationMs": 27038,
+    "durationMs": 48542,
     "hits": [
       {
+        "id": "door_knock",
+        "atMs": 13158,
+        "atSec": 13.16,
+        "keyword": "kapı açıl",
+        "volume": 0.5
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 17829,
+        "atSec": 17.83,
+        "keyword": "at üst",
+        "volume": 0.5
+      },
+      {
         "id": "page_turn",
-        "atMs": 14024,
-        "atSec": 14.02,
+        "atMs": 30441,
+        "atSec": 30.44,
         "keyword": "sayfa",
         "volume": 0.5
       }
     ],
     "mixRecipeV": 3,
-    "voiceLufs": -17.1,
-    "mixedLufs": -17.6
+    "voiceLufs": -17.6,
+    "mixedLufs": -18.1
   }
 }

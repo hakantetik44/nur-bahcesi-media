@@ -1,22 +1,36 @@
 {
   "v": 1,
   "mixRecipeV": 3,
-  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 0.22, \"hits\": [{\"atMs\": 13784, \"id\": \"page_turn\", \"keyword\": \"sayfa\", \"volume\": 0.5}], \"pageNumber\": 20, \"v\": 1}",
+  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 1.0, \"hits\": [{\"atMs\": 9133, \"id\": \"door_knock\", \"keyword\": \"kapıya vur\", \"volume\": 0.5}, {\"atMs\": 10500, \"id\": \"children_laugh\", \"keyword\": \"güld\", \"volume\": 0.5}, {\"atMs\": 19023, \"id\": \"horse_neigh\", \"keyword\": \"atı\", \"volume\": 0.5}], \"pageNumber\": 20, \"v\": 1}",
   "report": {
     "pageNumber": 20,
     "bed": null,
-    "durationMs": 26750,
+    "durationMs": 34414,
     "hits": [
       {
-        "id": "page_turn",
-        "atMs": 13784,
-        "atSec": 13.78,
-        "keyword": "sayfa",
+        "id": "door_knock",
+        "atMs": 9133,
+        "atSec": 9.13,
+        "keyword": "kapıya vur",
+        "volume": 0.5
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 10500,
+        "atSec": 10.5,
+        "keyword": "güld",
+        "volume": 0.5
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 19023,
+        "atSec": 19.02,
+        "keyword": "atı",
         "volume": 0.5
       }
     ],
     "mixRecipeV": 3,
-    "voiceLufs": -17.0,
-    "mixedLufs": -17.5
+    "voiceLufs": -17.7,
+    "mixedLufs": -18.2
   }
 }

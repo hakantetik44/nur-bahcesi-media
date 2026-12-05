@@ -1,22 +1,29 @@
 {
   "v": 1,
   "mixRecipeV": 3,
-  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 0.22, \"hits\": [{\"atMs\": 13472, \"id\": \"page_turn\", \"keyword\": \"sayfa\", \"volume\": 0.5}], \"pageNumber\": 2, \"v\": 1}",
+  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 1.0, \"hits\": [{\"atMs\": 16776, \"id\": \"page_turn\", \"keyword\": \"defteri\", \"volume\": 0.5}, {\"atMs\": 34558, \"id\": \"footsteps\", \"keyword\": \"adım\", \"volume\": 0.5}], \"pageNumber\": 2, \"v\": 1}",
   "report": {
     "pageNumber": 2,
     "bed": null,
-    "durationMs": 26222,
+    "durationMs": 51922,
     "hits": [
       {
         "id": "page_turn",
-        "atMs": 13472,
-        "atSec": 13.47,
-        "keyword": "sayfa",
+        "atMs": 16776,
+        "atSec": 16.78,
+        "keyword": "defteri",
+        "volume": 0.5
+      },
+      {
+        "id": "footsteps",
+        "atMs": 34558,
+        "atSec": 34.56,
+        "keyword": "adım",
         "volume": 0.5
       }
     ],
     "mixRecipeV": 3,
-    "voiceLufs": -17.1,
-    "mixedLufs": -17.5
+    "voiceLufs": -17.7,
+    "mixedLufs": -18.2
   }
 }

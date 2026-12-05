@@ -1,22 +1,43 @@
 {
   "v": 1,
   "mixRecipeV": 3,
-  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 0.22, \"hits\": [{\"atMs\": 13832, \"id\": \"page_turn\", \"keyword\": \"sayfa\", \"volume\": 0.5}], \"pageNumber\": 8, \"v\": 1}",
+  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 1.0, \"hits\": [{\"atMs\": 2079, \"id\": \"horse_neigh\", \"keyword\": \"atı\", \"volume\": 0.5}, {\"atMs\": 23590, \"id\": \"door_knock\", \"keyword\": \"kapı\", \"volume\": 0.5}, {\"atMs\": 30693, \"id\": \"footsteps\", \"keyword\": \"ayak ses\", \"volume\": 0.5}, {\"atMs\": 41041, \"id\": \"bird_song\", \"keyword\": \"şarkı söyl\", \"volume\": 0.5}], \"pageNumber\": 8, \"v\": 1}",
   "report": {
     "pageNumber": 8,
     "bed": null,
-    "durationMs": 26438,
+    "durationMs": 47642,
     "hits": [
       {
-        "id": "page_turn",
-        "atMs": 13832,
-        "atSec": 13.83,
-        "keyword": "sayfa",
+        "id": "horse_neigh",
+        "atMs": 2079,
+        "atSec": 2.08,
+        "keyword": "atı",
+        "volume": 0.5
+      },
+      {
+        "id": "door_knock",
+        "atMs": 23590,
+        "atSec": 23.59,
+        "keyword": "kapı",
+        "volume": 0.5
+      },
+      {
+        "id": "footsteps",
+        "atMs": 30693,
+        "atSec": 30.69,
+        "keyword": "ayak ses",
+        "volume": 0.5
+      },
+      {
+        "id": "bird_song",
+        "atMs": 41041,
+        "atSec": 41.04,
+        "keyword": "şarkı söyl",
         "volume": 0.5
       }
     ],
     "mixRecipeV": 3,
-    "voiceLufs": -17.1,
-    "mixedLufs": -17.6
+    "voiceLufs": -17.9,
+    "mixedLufs": -18.4
   }
 }

@@ -1,12 +1,32 @@
 {
   "pageNumber": 1,
-  "durationMs": 26880,
+  "durationMs": 41762,
   "bed": null,
   "sfx": {
     "hits": [
       {
         "id": "page_turn",
-        "atMs": 13712
+        "atMs": 13544
+      },
+      {
+        "id": "footsteps",
+        "atMs": 17026
+      },
+      {
+        "id": "door_knock",
+        "atMs": 20247
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 30300
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 31726
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 36703
       }
     ]
   },
@@ -17,190 +37,310 @@
   "cues": [
     {
       "speaker": "narrator",
-      "text": "Ekin, proje kupasının yanında görünmeyen ekip emeğini fark eder ve başarıyı paylaşmayı öğrenir. 1. sayfada başladı; günün küçük ayrıntısı onun için yeni bir anlam taşıdı.",
+      "text": "Cumartesi sabahı Ekin, kupayı iki eliyle göğsüne bastırıp okulun arkasındaki tepeye tırmandı. Patikanın iki yanında kır çiçekleri açmıştı; kupa her adımda güneşi yakalayıp yamaca küçük ışık lekeleri savuruyordu. Dün akşamki törenin alkışları hâlâ kulaklarında çınlıyordu, öyle ki kuşların sesi bile o çınlamanın arkasında kalmıştı.",
       "startMs": 0,
-      "endMs": 22408,
+      "endMs": 35068,
       "sentences": [
         {
-          "text": "Ekin,",
+          "text": "Cumartesi sabahı Ekin,",
           "startMs": 0,
-          "endMs": 1968,
+          "endMs": 3432,
           "kind": "narration"
         },
         {
-          "text": "proje kupasının yanında görünmeyen ekip emeğini fark eder ve başarıyı paylaşmayı öğrenir.",
-          "startMs": 2388,
-          "endMs": 9780,
+          "text": "kupayı iki eliyle göğsüne bastırıp okulun arkasındaki tepeye tırmandı.",
+          "startMs": 3852,
+          "endMs": 10116,
           "kind": "narration"
         },
         {
-          "text": "1.",
-          "startMs": 10600,
-          "endMs": 12784,
+          "text": "Patikanın iki yanında kır çiçekleri açmıştı;",
+          "startMs": 10936,
+          "endMs": 15712,
           "kind": "narration"
         },
         {
-          "text": "sayfada başladı;",
-          "startMs": 13604,
-          "endMs": 16460,
+          "text": "kupa her adımda güneşi yakalayıp yamaca küçük ışık lekeleri savuruyordu.",
+          "startMs": 16212,
+          "endMs": 22452,
           "kind": "narration"
         },
         {
-          "text": "günün küçük ayrıntısı onun için yeni bir anlam taşıdı.",
-          "startMs": 16960,
-          "endMs": 22408,
+          "text": "Dün akşamki törenin alkışları hâlâ kulaklarında çınlıyordu,",
+          "startMs": 23272,
+          "endMs": 29080,
+          "kind": "narration"
+        },
+        {
+          "text": "öyle ki kuşların sesi bile o çınlamanın arkasında kalmıştı.",
+          "startMs": 29500,
+          "endMs": 35068,
           "kind": "narration"
         }
       ],
       "words": [
         {
-          "text": "Ekin",
+          "text": "Cumartesi",
           "startMs": 108,
-          "endMs": 682,
+          "endMs": 1079,
           "speaker": "narrator"
         },
         {
-          "text": "proje",
-          "startMs": 2496,
-          "endMs": 3158,
+          "text": "sabahı",
+          "startMs": 1079,
+          "endMs": 1579,
           "speaker": "narrator"
         },
         {
-          "text": "kupasının",
-          "startMs": 3158,
-          "endMs": 3805,
+          "text": "Ekin",
+          "startMs": 1579,
+          "endMs": 2035,
+          "speaker": "narrator"
+        },
+        {
+          "text": "kupayı",
+          "startMs": 3960,
+          "endMs": 4519,
+          "speaker": "narrator"
+        },
+        {
+          "text": "iki",
+          "startMs": 4534,
+          "endMs": 4799,
+          "speaker": "narrator"
+        },
+        {
+          "text": "eliyle",
+          "startMs": 4799,
+          "endMs": 5210,
+          "speaker": "narrator"
+        },
+        {
+          "text": "göğsüne",
+          "startMs": 5210,
+          "endMs": 5740,
+          "speaker": "narrator"
+        },
+        {
+          "text": "bastırıp",
+          "startMs": 5740,
+          "endMs": 6372,
+          "speaker": "narrator"
+        },
+        {
+          "text": "okulun",
+          "startMs": 6402,
+          "endMs": 6857,
+          "speaker": "narrator"
+        },
+        {
+          "text": "arkasındaki",
+          "startMs": 6857,
+          "endMs": 7652,
+          "speaker": "narrator"
+        },
+        {
+          "text": "tepeye",
+          "startMs": 7652,
+          "endMs": 8078,
+          "speaker": "narrator"
+        },
+        {
+          "text": "tırmandı",
+          "startMs": 8078,
+          "endMs": 8725,
+          "speaker": "narrator"
+        },
+        {
+          "text": "Patikanın",
+          "startMs": 11044,
+          "endMs": 11941,
+          "speaker": "narrator"
+        },
+        {
+          "text": "iki",
+          "startMs": 12015,
+          "endMs": 12250,
           "speaker": "narrator"
         },
         {
           "text": "yanında",
-          "startMs": 3805,
-          "endMs": 4305,
+          "startMs": 12250,
+          "endMs": 12662,
           "speaker": "narrator"
         },
         {
-          "text": "görünmeyen",
-          "startMs": 4305,
-          "endMs": 5011,
+          "text": "kır",
+          "startMs": 12662,
+          "endMs": 12912,
           "speaker": "narrator"
         },
         {
-          "text": "ekip",
-          "startMs": 5040,
-          "endMs": 5335,
+          "text": "çiçekleri",
+          "startMs": 12912,
+          "endMs": 13544,
           "speaker": "narrator"
         },
         {
-          "text": "emeğini",
-          "startMs": 5349,
-          "endMs": 5761,
+          "text": "açmıştı",
+          "startMs": 13544,
+          "endMs": 14265,
           "speaker": "narrator"
         },
         {
-          "text": "fark",
-          "startMs": 5761,
-          "endMs": 6129,
+          "text": "kupa",
+          "startMs": 16320,
+          "endMs": 16659,
           "speaker": "narrator"
         },
         {
-          "text": "eder",
-          "startMs": 6129,
-          "endMs": 6496,
+          "text": "her",
+          "startMs": 16806,
+          "endMs": 17026,
           "speaker": "narrator"
         },
         {
-          "text": "ve",
-          "startMs": 6526,
-          "endMs": 6643,
+          "text": "adımda",
+          "startMs": 17026,
+          "endMs": 17409,
           "speaker": "narrator"
         },
         {
-          "text": "başarıyı",
-          "startMs": 6643,
-          "endMs": 7158,
+          "text": "güneşi",
+          "startMs": 17409,
+          "endMs": 17894,
           "speaker": "narrator"
         },
         {
-          "text": "paylaşmayı",
-          "startMs": 7158,
-          "endMs": 7923,
+          "text": "yakalayıp",
+          "startMs": 17894,
+          "endMs": 18497,
           "speaker": "narrator"
         },
         {
-          "text": "öğrenir",
-          "startMs": 7923,
-          "endMs": 8393,
-          "speaker": "narrator"
-        },
-        {
-          "text": "1.",
-          "startMs": 10708,
-          "endMs": 11488,
-          "speaker": "narrator"
-        },
-        {
-          "text": "sayfada",
-          "startMs": 13712,
-          "endMs": 14433,
-          "speaker": "narrator"
-        },
-        {
-          "text": "başladı",
-          "startMs": 14433,
-          "endMs": 15080,
-          "speaker": "narrator"
-        },
-        {
-          "text": "günün",
-          "startMs": 17068,
-          "endMs": 17715,
+          "text": "yamaca",
+          "startMs": 18541,
+          "endMs": 18967,
           "speaker": "narrator"
         },
         {
           "text": "küçük",
-          "startMs": 17715,
-          "endMs": 18157,
+          "startMs": 18967,
+          "endMs": 19394,
           "speaker": "narrator"
         },
         {
-          "text": "ayrıntısı",
-          "startMs": 18157,
-          "endMs": 18892,
+          "text": "ışık",
+          "startMs": 19394,
+          "endMs": 19732,
           "speaker": "narrator"
         },
         {
-          "text": "onun",
-          "startMs": 18936,
-          "endMs": 19289,
+          "text": "lekeleri",
+          "startMs": 19732,
+          "endMs": 20247,
           "speaker": "narrator"
         },
         {
-          "text": "için",
-          "startMs": 19289,
-          "endMs": 19612,
+          "text": "savuruyordu",
+          "startMs": 20247,
+          "endMs": 21041,
           "speaker": "narrator"
         },
         {
-          "text": "yeni",
-          "startMs": 19612,
-          "endMs": 19921,
+          "text": "Dün",
+          "startMs": 23380,
+          "endMs": 23586,
           "speaker": "narrator"
         },
         {
-          "text": "bir",
-          "startMs": 19921,
-          "endMs": 20098,
+          "text": "akşamki",
+          "startMs": 23880,
+          "endMs": 24483,
           "speaker": "narrator"
         },
         {
-          "text": "anlam",
-          "startMs": 20098,
-          "endMs": 20539,
+          "text": "törenin",
+          "startMs": 24483,
+          "endMs": 24969,
           "speaker": "narrator"
         },
         {
-          "text": "taşıdı",
-          "startMs": 20539,
-          "endMs": 21039,
+          "text": "alkışları",
+          "startMs": 24969,
+          "endMs": 25660,
+          "speaker": "narrator"
+        },
+        {
+          "text": "hâlâ",
+          "startMs": 25660,
+          "endMs": 26086,
+          "speaker": "narrator"
+        },
+        {
+          "text": "kulaklarında",
+          "startMs": 26086,
+          "endMs": 26851,
+          "speaker": "narrator"
+        },
+        {
+          "text": "çınlıyordu",
+          "startMs": 26851,
+          "endMs": 27601,
+          "speaker": "narrator"
+        },
+        {
+          "text": "öyle",
+          "startMs": 29608,
+          "endMs": 29961,
+          "speaker": "narrator"
+        },
+        {
+          "text": "ki",
+          "startMs": 30123,
+          "endMs": 30299,
+          "speaker": "narrator"
+        },
+        {
+          "text": "kuşların",
+          "startMs": 30300,
+          "endMs": 30888,
+          "speaker": "narrator"
+        },
+        {
+          "text": "sesi",
+          "startMs": 30888,
+          "endMs": 31285,
+          "speaker": "narrator"
+        },
+        {
+          "text": "bile",
+          "startMs": 31285,
+          "endMs": 31535,
+          "speaker": "narrator"
+        },
+        {
+          "text": "o",
+          "startMs": 31535,
+          "endMs": 31726,
+          "speaker": "narrator"
+        },
+        {
+          "text": "çınlamanın",
+          "startMs": 31726,
+          "endMs": 32388,
+          "speaker": "narrator"
+        },
+        {
+          "text": "arkasında",
+          "startMs": 32388,
+          "endMs": 33035,
+          "speaker": "narrator"
+        },
+        {
+          "text": "kalmıştı",
+          "startMs": 33035,
+          "endMs": 33726,
           "speaker": "narrator"
         }
       ],
@@ -216,43 +356,92 @@
     },
     {
       "speaker": "ekin",
-      "text": "Birlikte olunca kolaylaşıyor.",
-      "startMs": 22958,
-      "endMs": 26822,
+      "text": "Evde komodinin üstünde de güzel duruyordu ama asıl yeri bizim masa.",
+      "startMs": 35618,
+      "endMs": 41760,
       "sentences": [
         {
-          "text": "Birlikte olunca kolaylaşıyor.",
-          "startMs": 22958,
-          "endMs": 26822,
+          "text": "Evde komodinin üstünde de güzel duruyordu ama asıl yeri bizim masa.",
+          "startMs": 35618,
+          "endMs": 41760,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
-          "text": "Birlikte",
-          "startMs": 23066,
-          "endMs": 23978,
+          "text": "Evde",
+          "startMs": 35725,
+          "endMs": 36090,
           "speaker": "ekin"
         },
         {
-          "text": "olunca",
-          "startMs": 23978,
-          "endMs": 24419,
+          "text": "komodinin",
+          "startMs": 36090,
+          "endMs": 36673,
           "speaker": "ekin"
         },
         {
-          "text": "kolaylaşıyor",
-          "startMs": 24419,
-          "endMs": 25405,
+          "text": "üstünde",
+          "startMs": 36703,
+          "endMs": 37184,
+          "speaker": "ekin"
+        },
+        {
+          "text": "de",
+          "startMs": 37184,
+          "endMs": 37345,
+          "speaker": "ekin"
+        },
+        {
+          "text": "güzel",
+          "startMs": 37345,
+          "endMs": 37768,
+          "speaker": "ekin"
+        },
+        {
+          "text": "duruyordu",
+          "startMs": 37768,
+          "endMs": 38453,
+          "speaker": "ekin"
+        },
+        {
+          "text": "ama",
+          "startMs": 38687,
+          "endMs": 38964,
+          "speaker": "ekin"
+        },
+        {
+          "text": "asıl",
+          "startMs": 38964,
+          "endMs": 39314,
+          "speaker": "ekin"
+        },
+        {
+          "text": "yeri",
+          "startMs": 39314,
+          "endMs": 39577,
+          "speaker": "ekin"
+        },
+        {
+          "text": "bizim",
+          "startMs": 39577,
+          "endMs": 39912,
+          "speaker": "ekin"
+        },
+        {
+          "text": "masa",
+          "startMs": 39912,
+          "endMs": 40335,
           "speaker": "ekin"
         }
       ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "adult_male",
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "girl_child",
       "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-5Hz",
-        "volume": "+0%"
+        "rate": "-6%",
+        "pitch": "+0Hz",
+        "volume": "+0%",
+        "childSemitones": 6.0
       },
       "emotion": null,
       "kind": "dialogue"

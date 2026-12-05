@@ -1,22 +1,36 @@
 {
   "v": 1,
   "mixRecipeV": 3,
-  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 0.22, \"hits\": [{\"atMs\": 13928, \"id\": \"page_turn\", \"keyword\": \"sayfa\", \"volume\": 0.5}], \"pageNumber\": 9, \"v\": 1}",
+  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 1.0, \"hits\": [{\"atMs\": 6613, \"id\": \"door_knock\", \"keyword\": \"kapı açıl\", \"volume\": 0.5}, {\"atMs\": 7513, \"id\": \"page_turn\", \"keyword\": \"kitabı aç\", \"volume\": 0.5}, {\"atMs\": 26253, \"id\": \"footsteps\", \"keyword\": \"ayak\", \"volume\": 0.5}], \"pageNumber\": 9, \"v\": 1}",
   "report": {
     "pageNumber": 9,
     "bed": null,
-    "durationMs": 26894,
+    "durationMs": 35853,
     "hits": [
       {
+        "id": "door_knock",
+        "atMs": 6613,
+        "atSec": 6.61,
+        "keyword": "kapı açıl",
+        "volume": 0.5
+      },
+      {
         "id": "page_turn",
-        "atMs": 13928,
-        "atSec": 13.93,
-        "keyword": "sayfa",
+        "atMs": 7513,
+        "atSec": 7.51,
+        "keyword": "kitabı aç",
+        "volume": 0.5
+      },
+      {
+        "id": "footsteps",
+        "atMs": 26253,
+        "atSec": 26.25,
+        "keyword": "ayak",
         "volume": 0.5
       }
     ],
     "mixRecipeV": 3,
-    "voiceLufs": -17.1,
-    "mixedLufs": -17.6
+    "voiceLufs": -17.6,
+    "mixedLufs": -18.1
   }
 }

@@ -1,22 +1,43 @@
 {
   "v": 1,
   "mixRecipeV": 3,
-  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 0.22, \"hits\": [{\"atMs\": 14024, \"id\": \"page_turn\", \"keyword\": \"sayfa\", \"volume\": 0.5}], \"pageNumber\": 16, \"v\": 1}",
+  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 1.0, \"hits\": [{\"atMs\": 6523, \"id\": \"footsteps\", \"keyword\": \"adım\", \"volume\": 0.5}, {\"atMs\": 8141, \"id\": \"bird_song\", \"keyword\": \"şarkı söyl\", \"volume\": 0.5}, {\"atMs\": 11028, \"id\": \"bird_chirp\", \"keyword\": \"öter\", \"volume\": 0.5}, {\"atMs\": 20236, \"id\": \"page_turn\", \"keyword\": \"kitabı aç\", \"volume\": 0.5}], \"pageNumber\": 16, \"v\": 1}",
   "report": {
     "pageNumber": 16,
     "bed": null,
-    "durationMs": 27230,
+    "durationMs": 45684,
     "hits": [
       {
+        "id": "footsteps",
+        "atMs": 6523,
+        "atSec": 6.52,
+        "keyword": "adım",
+        "volume": 0.5
+      },
+      {
+        "id": "bird_song",
+        "atMs": 8141,
+        "atSec": 8.14,
+        "keyword": "şarkı söyl",
+        "volume": 0.5
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 11028,
+        "atSec": 11.03,
+        "keyword": "öter",
+        "volume": 0.5
+      },
+      {
         "id": "page_turn",
-        "atMs": 14024,
-        "atSec": 14.02,
-        "keyword": "sayfa",
+        "atMs": 20236,
+        "atSec": 20.24,
+        "keyword": "kitabı aç",
         "volume": 0.5
       }
     ],
     "mixRecipeV": 3,
-    "voiceLufs": -17.1,
-    "mixedLufs": -17.6
+    "voiceLufs": -17.6,
+    "mixedLufs": -18.1
   }
 }
