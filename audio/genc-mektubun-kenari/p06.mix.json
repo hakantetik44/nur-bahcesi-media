@@ -1,11 +1,11 @@
 {
   "v": 1,
   "mixRecipeV": 3,
-  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 0.22, \"hits\": [{\"atMs\": 108, \"id\": \"horse_neigh\", \"keyword\": \"at üst\", \"volume\": 0.5}], \"pageNumber\": 6, \"v\": 1}",
+  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 1.0, \"hits\": [{\"atMs\": 108, \"id\": \"horse_neigh\", \"keyword\": \"at üst\", \"volume\": 0.5}, {\"atMs\": 16904, \"id\": \"footsteps\", \"keyword\": \"ayak ses\", \"volume\": 0.5}], \"pageNumber\": 6, \"v\": 1}",
   "report": {
     "pageNumber": 6,
     "bed": null,
-    "durationMs": 10756,
+    "durationMs": 21944,
     "hits": [
       {
         "id": "horse_neigh",
@@ -13,10 +13,17 @@
         "atSec": 0.11,
         "keyword": "at üst",
         "volume": 0.5
+      },
+      {
+        "id": "footsteps",
+        "atMs": 16904,
+        "atSec": 16.9,
+        "keyword": "ayak ses",
+        "volume": 0.5
       }
     ],
     "mixRecipeV": 3,
-    "voiceLufs": -17.3,
-    "mixedLufs": -17.8
+    "voiceLufs": -17.2,
+    "mixedLufs": -17.7
   }
 }

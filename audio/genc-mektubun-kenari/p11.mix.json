@@ -1,14 +1,22 @@
 {
   "v": 1,
   "mixRecipeV": 3,
-  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 0.22, \"hits\": [], \"pageNumber\": 11, \"v\": 1}",
+  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 1.0, \"hits\": [{\"atMs\": 22274, \"id\": \"water_pour\", \"keyword\": \"dere\", \"volume\": 0.5}], \"pageNumber\": 11, \"v\": 1}",
   "report": {
     "pageNumber": 11,
     "bed": null,
-    "durationMs": 14512,
-    "hits": [],
+    "durationMs": 25124,
+    "hits": [
+      {
+        "id": "water_pour",
+        "atMs": 22274,
+        "atSec": 22.27,
+        "keyword": "dere",
+        "volume": 0.5
+      }
+    ],
     "mixRecipeV": 3,
-    "voiceLufs": -16.9,
-    "mixedLufs": -17.4
+    "voiceLufs": -17.0,
+    "mixedLufs": -17.5
   }
 }
