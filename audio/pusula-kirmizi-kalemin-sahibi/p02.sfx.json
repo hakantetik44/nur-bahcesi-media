@@ -2,25 +2,31 @@
   "v": 1,
   "pageNumber": 2,
   "bed": "night",
-  "bedVolume": 0.22,
+  "bedVolume": 1.0,
   "hits": [
     {
+      "id": "door_knock",
+      "atMs": 9675,
+      "volume": 0.5,
+      "keyword": "kapı"
+    },
+    {
+      "id": "footsteps",
+      "atMs": 11207,
+      "volume": 0.5,
+      "keyword": "ayak ses"
+    },
+    {
+      "id": "bird_song",
+      "atMs": 24149,
+      "volume": 0.5,
+      "keyword": "şarkı söyl"
+    },
+    {
       "id": "sea_wave",
-      "atMs": 2461,
+      "atMs": 32591,
       "volume": 0.5,
       "keyword": "sahil"
-    },
-    {
-      "id": "horse_neigh",
-      "atMs": 5384,
-      "volume": 0.5,
-      "keyword": "at üst"
-    },
-    {
-      "id": "page_turn",
-      "atMs": 13576,
-      "volume": 0.5,
-      "keyword": "sayfa"
     }
   ]
 }

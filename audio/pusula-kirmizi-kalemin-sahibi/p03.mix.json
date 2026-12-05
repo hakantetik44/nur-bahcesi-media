@@ -1,29 +1,36 @@
 {
   "v": 1,
   "mixRecipeV": 3,
-  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 0.22, \"hits\": [{\"atMs\": 5384, \"id\": \"horse_neigh\", \"keyword\": \"at üst\", \"volume\": 0.5}, {\"atMs\": 13528, \"id\": \"page_turn\", \"keyword\": \"sayfa\", \"volume\": 0.5}], \"pageNumber\": 3, \"v\": 1}",
+  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 1.0, \"hits\": [{\"atMs\": 15074, \"id\": \"door_knock\", \"keyword\": \"kapı açıl\", \"volume\": 0.5}, {\"atMs\": 15974, \"id\": \"page_turn\", \"keyword\": \"kitabı aç\", \"volume\": 0.5}, {\"atMs\": 29094, \"id\": \"horse_neigh\", \"keyword\": \"at üst\", \"volume\": 0.5}], \"pageNumber\": 3, \"v\": 1}",
   "report": {
     "pageNumber": 3,
     "bed": null,
-    "durationMs": 25883,
+    "durationMs": 40465,
     "hits": [
       {
-        "id": "horse_neigh",
-        "atMs": 5384,
-        "atSec": 5.38,
-        "keyword": "at üst",
+        "id": "door_knock",
+        "atMs": 15074,
+        "atSec": 15.07,
+        "keyword": "kapı açıl",
         "volume": 0.5
       },
       {
         "id": "page_turn",
-        "atMs": 13528,
-        "atSec": 13.53,
-        "keyword": "sayfa",
+        "atMs": 15974,
+        "atSec": 15.97,
+        "keyword": "kitabı aç",
+        "volume": 0.5
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 29094,
+        "atSec": 29.09,
+        "keyword": "at üst",
         "volume": 0.5
       }
     ],
     "mixRecipeV": 3,
-    "voiceLufs": -18.5,
-    "mixedLufs": -19.0
+    "voiceLufs": -18.2,
+    "mixedLufs": -18.7
   }
 }
