@@ -1,11 +1,34 @@
 {
   "pageNumber": 16,
-  "durationMs": 72024,
+  "durationMs": 72048,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 13319
+      },
+      {
+        "id": "page_turn",
+        "atMs": 18232
+      },
+      {
+        "id": "bird_song",
+        "atMs": 19511
+      },
+      {
+        "id": "footsteps",
+        "atMs": 22004
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 50317
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -283,12 +306,12 @@
       "speaker": "koray",
       "text": "Şimdi söyleyemem.",
       "startMs": 32614,
-      "endMs": 35341,
+      "endMs": 35343,
       "sentences": [
         {
           "text": "Şimdi söyleyemem.",
           "startMs": 32614,
-          "endMs": 35341,
+          "endMs": 35343,
           "kind": "dialogue"
         }
       ],
@@ -302,17 +325,17 @@
         {
           "text": "söyleyemem",
           "startMs": 33144,
-          "endMs": 34021,
+          "endMs": 34022,
           "speaker": "koray"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-4%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 14.78
+        "childSemitones": 15.15
       },
       "emotion": null,
       "kind": "dialogue"
@@ -320,285 +343,285 @@
     {
       "speaker": "narrator",
       "text": "Emre omuz silkti, sırasına geçti. Koray Kerim’in boş sırasının kenarına baktı, defterini açtı, ilk satırı yazdı, aklı kapıdaydı. Kalem kâğıdın üstünde bir süre asılı kaldı, sonra hareket etti. Öğretmen içeri girince sınıf sessizleşti, Koray defterine döndü.",
-      "startMs": 35891,
-      "endMs": 71975,
+      "startMs": 35893,
+      "endMs": 71977,
       "sentences": [
         {
           "text": "Emre omuz silkti,",
-          "startMs": 35891,
-          "endMs": 38723,
+          "startMs": 35893,
+          "endMs": 38725,
           "kind": "narration"
         },
         {
           "text": "sırasına geçti.",
-          "startMs": 39143,
-          "endMs": 41639,
+          "startMs": 39145,
+          "endMs": 41641,
           "kind": "narration"
         },
         {
           "text": "Koray Kerim’in boş sırasının kenarına baktı,",
-          "startMs": 42459,
-          "endMs": 46635,
+          "startMs": 42461,
+          "endMs": 46637,
           "kind": "narration"
         },
         {
           "text": "defterini açtı,",
-          "startMs": 47055,
-          "endMs": 49551,
+          "startMs": 47057,
+          "endMs": 49553,
           "kind": "narration"
         },
         {
           "text": "ilk satırı yazdı,",
-          "startMs": 49971,
-          "endMs": 52635,
+          "startMs": 49973,
+          "endMs": 52637,
           "kind": "narration"
         },
         {
           "text": "aklı kapıdaydı.",
-          "startMs": 53055,
-          "endMs": 55527,
+          "startMs": 53057,
+          "endMs": 55529,
           "kind": "narration"
         },
         {
           "text": "Kalem kâğıdın üstünde bir süre asılı kaldı,",
-          "startMs": 56347,
-          "endMs": 60523,
+          "startMs": 56349,
+          "endMs": 60525,
           "kind": "narration"
         },
         {
           "text": "sonra hareket etti.",
-          "startMs": 60943,
-          "endMs": 63679,
+          "startMs": 60945,
+          "endMs": 63681,
           "kind": "narration"
         },
         {
           "text": "Öğretmen içeri girince sınıf sessizleşti,",
-          "startMs": 64499,
-          "endMs": 68675,
+          "startMs": 64501,
+          "endMs": 68677,
           "kind": "narration"
         },
         {
           "text": "Koray defterine döndü.",
-          "startMs": 69095,
-          "endMs": 71975,
+          "startMs": 69097,
+          "endMs": 71977,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Emre",
-          "startMs": 35999,
-          "endMs": 36411,
+          "startMs": 36001,
+          "endMs": 36413,
           "speaker": "narrator"
         },
         {
           "text": "omuz",
-          "startMs": 36455,
-          "endMs": 36793,
+          "startMs": 36457,
+          "endMs": 36795,
           "speaker": "narrator"
         },
         {
           "text": "silkti",
-          "startMs": 36793,
-          "endMs": 37367,
+          "startMs": 36795,
+          "endMs": 37369,
           "speaker": "narrator"
         },
         {
           "text": "sırasına",
-          "startMs": 39251,
-          "endMs": 39869,
+          "startMs": 39253,
+          "endMs": 39871,
           "speaker": "narrator"
         },
         {
           "text": "geçti",
-          "startMs": 39869,
-          "endMs": 40413,
+          "startMs": 39871,
+          "endMs": 40415,
           "speaker": "narrator"
         },
         {
           "text": "Koray",
-          "startMs": 42567,
-          "endMs": 42964,
+          "startMs": 42569,
+          "endMs": 42966,
           "speaker": "narrator"
         },
         {
           "text": "Kerim’in",
-          "startMs": 42964,
-          "endMs": 43420,
+          "startMs": 42966,
+          "endMs": 43422,
           "speaker": "narrator"
         },
         {
           "text": "boş",
-          "startMs": 43420,
-          "endMs": 43714,
+          "startMs": 43422,
+          "endMs": 43716,
           "speaker": "narrator"
         },
         {
           "text": "sırasının",
-          "startMs": 43714,
-          "endMs": 44317,
+          "startMs": 43716,
+          "endMs": 44319,
           "speaker": "narrator"
         },
         {
           "text": "kenarına",
-          "startMs": 44317,
-          "endMs": 44832,
+          "startMs": 44319,
+          "endMs": 44834,
           "speaker": "narrator"
         },
         {
           "text": "baktı",
-          "startMs": 44832,
-          "endMs": 45303,
+          "startMs": 44834,
+          "endMs": 45305,
           "speaker": "narrator"
         },
         {
           "text": "defterini",
-          "startMs": 47163,
-          "endMs": 47810,
+          "startMs": 47165,
+          "endMs": 47812,
           "speaker": "narrator"
         },
         {
           "text": "açtı",
-          "startMs": 47810,
-          "endMs": 48340,
+          "startMs": 47812,
+          "endMs": 48342,
           "speaker": "narrator"
         },
         {
           "text": "ilk",
-          "startMs": 50079,
-          "endMs": 50285,
+          "startMs": 50081,
+          "endMs": 50287,
           "speaker": "narrator"
         },
         {
           "text": "satırı",
-          "startMs": 50315,
-          "endMs": 50800,
+          "startMs": 50317,
+          "endMs": 50802,
           "speaker": "narrator"
         },
         {
           "text": "yazdı",
-          "startMs": 50800,
-          "endMs": 51388,
+          "startMs": 50802,
+          "endMs": 51390,
           "speaker": "narrator"
         },
         {
           "text": "aklı",
-          "startMs": 53163,
-          "endMs": 53487,
+          "startMs": 53165,
+          "endMs": 53489,
           "speaker": "narrator"
         },
         {
           "text": "kapıdaydı",
-          "startMs": 53487,
-          "endMs": 54281,
+          "startMs": 53489,
+          "endMs": 54283,
           "speaker": "narrator"
         },
         {
           "text": "Kalem",
-          "startMs": 56455,
-          "endMs": 56838,
+          "startMs": 56457,
+          "endMs": 56840,
           "speaker": "narrator"
         },
         {
           "text": "kâğıdın",
-          "startMs": 56838,
-          "endMs": 57264,
+          "startMs": 56840,
+          "endMs": 57266,
           "speaker": "narrator"
         },
         {
           "text": "üstünde",
-          "startMs": 57294,
-          "endMs": 57823,
+          "startMs": 57296,
+          "endMs": 57825,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 57823,
-          "endMs": 58014,
+          "startMs": 57825,
+          "endMs": 58016,
           "speaker": "narrator"
         },
         {
           "text": "süre",
-          "startMs": 58014,
-          "endMs": 58323,
+          "startMs": 58016,
+          "endMs": 58325,
           "speaker": "narrator"
         },
         {
           "text": "asılı",
-          "startMs": 58323,
-          "endMs": 58705,
+          "startMs": 58325,
+          "endMs": 58707,
           "speaker": "narrator"
         },
         {
           "text": "kaldı",
-          "startMs": 58705,
-          "endMs": 59235,
+          "startMs": 58707,
+          "endMs": 59237,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 61051,
-          "endMs": 61522,
+          "startMs": 61053,
+          "endMs": 61524,
           "speaker": "narrator"
         },
         {
           "text": "hareket",
-          "startMs": 61522,
-          "endMs": 62007,
+          "startMs": 61524,
+          "endMs": 62009,
           "speaker": "narrator"
         },
         {
           "text": "etti",
-          "startMs": 62007,
-          "endMs": 62434,
+          "startMs": 62009,
+          "endMs": 62436,
           "speaker": "narrator"
         },
         {
           "text": "Öğretmen",
-          "startMs": 64607,
-          "endMs": 65210,
+          "startMs": 64609,
+          "endMs": 65212,
           "speaker": "narrator"
         },
         {
           "text": "içeri",
-          "startMs": 65210,
-          "endMs": 65549,
+          "startMs": 65212,
+          "endMs": 65551,
           "speaker": "narrator"
         },
         {
           "text": "girince",
-          "startMs": 65549,
-          "endMs": 66078,
+          "startMs": 65551,
+          "endMs": 66080,
           "speaker": "narrator"
         },
         {
           "text": "sınıf",
-          "startMs": 66078,
-          "endMs": 66416,
+          "startMs": 66080,
+          "endMs": 66418,
           "speaker": "narrator"
         },
         {
           "text": "sessizleşti",
-          "startMs": 66416,
-          "endMs": 67401,
+          "startMs": 66418,
+          "endMs": 67403,
           "speaker": "narrator"
         },
         {
           "text": "Koray",
-          "startMs": 69203,
-          "endMs": 69630,
+          "startMs": 69205,
+          "endMs": 69632,
           "speaker": "narrator"
         },
         {
           "text": "defterine",
-          "startMs": 69630,
-          "endMs": 70262,
+          "startMs": 69632,
+          "endMs": 70264,
           "speaker": "narrator"
         },
         {
           "text": "döndü",
-          "startMs": 70262,
-          "endMs": 70733,
+          "startMs": 70264,
+          "endMs": 70735,
           "speaker": "narrator"
         }
       ],
@@ -612,5 +635,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

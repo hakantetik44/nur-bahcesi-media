@@ -1,11 +1,34 @@
 {
   "pageNumber": 4,
-  "durationMs": 112344,
+  "durationMs": 112416,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 1652
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 31970
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 40515
+      },
+      {
+        "id": "page_turn",
+        "atMs": 57518
+      },
+      {
+        "id": "footsteps",
+        "atMs": 107832
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -421,18 +444,18 @@
       "speaker": "koray",
       "text": "Matematik ödevi hangi sayfadaymış, bakabildin mi?",
       "startMs": 55806,
-      "endMs": 62820,
+      "endMs": 62812,
       "sentences": [
         {
           "text": "Matematik ödevi hangi sayfadaymış,",
           "startMs": 55806,
-          "endMs": 59906,
+          "endMs": 59902,
           "kind": "dialogue"
         },
         {
           "text": "bakabildin mi?",
-          "startMs": 60326,
-          "endMs": 62740,
+          "startMs": 60322,
+          "endMs": 62732,
           "kind": "dialogue"
         }
       ],
@@ -440,47 +463,47 @@
         {
           "text": "Matematik",
           "startMs": 55911,
-          "endMs": 56759,
+          "endMs": 56758,
           "speaker": "koray"
         },
         {
           "text": "ödevi",
-          "startMs": 56759,
-          "endMs": 57118,
+          "startMs": 56758,
+          "endMs": 57117,
           "speaker": "koray"
         },
         {
           "text": "hangi",
-          "startMs": 57118,
-          "endMs": 57519,
+          "startMs": 57117,
+          "endMs": 57518,
           "speaker": "koray"
         },
         {
           "text": "sayfadaymış",
-          "startMs": 57519,
-          "endMs": 58539,
+          "startMs": 57518,
+          "endMs": 58537,
           "speaker": "koray"
         },
         {
           "text": "bakabildin",
-          "startMs": 60429,
-          "endMs": 61303,
+          "startMs": 60425,
+          "endMs": 61297,
           "speaker": "koray"
         },
         {
           "text": "mi",
-          "startMs": 61317,
-          "endMs": 61486,
+          "startMs": 61312,
+          "endMs": 61480,
           "speaker": "koray"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-4%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 14.78
+        "childSemitones": 15.15
       },
       "emotion": null,
       "kind": "dialogue"
@@ -488,49 +511,49 @@
     {
       "speaker": "child_boy",
       "text": "Bu sayfa. Bakabildim.",
-      "startMs": 63370,
-      "endMs": 68836,
+      "startMs": 63362,
+      "endMs": 68914,
       "sentences": [
         {
           "text": "Bu sayfa.",
-          "startMs": 63370,
-          "endMs": 65670,
+          "startMs": 63362,
+          "endMs": 65704,
           "kind": "dialogue"
         },
         {
           "text": "Bakabildim.",
-          "startMs": 66490,
-          "endMs": 68836,
+          "startMs": 66524,
+          "endMs": 68914,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Bu",
-          "startMs": 63474,
-          "endMs": 63770,
+          "startMs": 63467,
+          "endMs": 63769,
           "speaker": "child_boy"
         },
         {
           "text": "sayfa",
           "startMs": 63826,
-          "endMs": 64418,
+          "endMs": 64430,
           "speaker": "child_boy"
         },
         {
           "text": "Bakabildim",
-          "startMs": 66594,
-          "endMs": 67581,
+          "startMs": 66629,
+          "endMs": 67635,
           "speaker": "child_boy"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-3%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 12.11
+        "childSemitones": 10.0
       },
       "emotion": null,
       "kind": "dialogue"
@@ -538,67 +561,67 @@
     {
       "speaker": "koray",
       "text": "Ben de aynı sayfadayım. Birlikte bakabiliriz.",
-      "startMs": 69386,
-      "endMs": 76556,
+      "startMs": 69464,
+      "endMs": 76633,
       "sentences": [
         {
           "text": "Ben de aynı sayfadayım.",
-          "startMs": 69386,
-          "endMs": 72721,
+          "startMs": 69464,
+          "endMs": 72798,
           "kind": "dialogue"
         },
         {
           "text": "Birlikte bakabiliriz.",
-          "startMs": 73541,
-          "endMs": 76556,
+          "startMs": 73618,
+          "endMs": 76633,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 69491,
-          "endMs": 69834,
+          "startMs": 69569,
+          "endMs": 69912,
           "speaker": "koray"
         },
         {
           "text": "de",
-          "startMs": 70049,
-          "endMs": 70120,
+          "startMs": 70127,
+          "endMs": 70197,
           "speaker": "koray"
         },
         {
           "text": "aynı",
-          "startMs": 70177,
-          "endMs": 70549,
+          "startMs": 70255,
+          "endMs": 70627,
           "speaker": "koray"
         },
         {
           "text": "sayfadayım",
-          "startMs": 70549,
-          "endMs": 71406,
+          "startMs": 70627,
+          "endMs": 71484,
           "speaker": "koray"
         },
         {
           "text": "Birlikte",
-          "startMs": 73645,
-          "endMs": 74484,
+          "startMs": 73722,
+          "endMs": 74561,
           "speaker": "koray"
         },
         {
           "text": "bakabiliriz",
-          "startMs": 74484,
-          "endMs": 75336,
+          "startMs": 74561,
+          "endMs": 75413,
           "speaker": "koray"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-4%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 14.78
+        "childSemitones": 15.15
       },
       "emotion": null,
       "kind": "dialogue"
@@ -606,285 +629,285 @@
     {
       "speaker": "narrator",
       "text": "Kerim defterini biraz açtı, sayfayı paylaştı, ikisi kısa bir işlemi birlikte işaretledi. Bir sıra ötedeki kaş indi, Koray bakışını sayfada tuttu. Kısa konuştular, kaşıklar hareket etti, masa başka bir şeye dönmedi. Koray merdivene çıkarken tepsisini yerine koydu.",
-      "startMs": 77106,
-      "endMs": 112290,
+      "startMs": 77183,
+      "endMs": 112367,
       "sentences": [
         {
           "text": "Kerim defterini biraz açtı,",
-          "startMs": 77106,
-          "endMs": 80346,
+          "startMs": 77183,
+          "endMs": 80423,
           "kind": "narration"
         },
         {
           "text": "sayfayı paylaştı,",
-          "startMs": 80766,
-          "endMs": 83454,
+          "startMs": 80843,
+          "endMs": 83531,
           "kind": "narration"
         },
         {
           "text": "ikisi kısa bir işlemi birlikte işaretledi.",
-          "startMs": 83874,
-          "endMs": 88122,
+          "startMs": 83951,
+          "endMs": 88199,
           "kind": "narration"
         },
         {
           "text": "Bir sıra ötedeki kaş indi,",
-          "startMs": 88942,
-          "endMs": 92350,
+          "startMs": 89019,
+          "endMs": 92427,
           "kind": "narration"
         },
         {
           "text": "Koray bakışını sayfada tuttu.",
-          "startMs": 92770,
-          "endMs": 96058,
+          "startMs": 92847,
+          "endMs": 96135,
           "kind": "narration"
         },
         {
           "text": "Kısa konuştular,",
-          "startMs": 96878,
-          "endMs": 99398,
+          "startMs": 96955,
+          "endMs": 99475,
           "kind": "narration"
         },
         {
           "text": "kaşıklar hareket etti,",
-          "startMs": 99818,
-          "endMs": 102722,
+          "startMs": 99895,
+          "endMs": 102799,
           "kind": "narration"
         },
         {
           "text": "masa başka bir şeye dönmedi.",
-          "startMs": 103142,
-          "endMs": 106430,
+          "startMs": 103219,
+          "endMs": 106507,
           "kind": "narration"
         },
         {
           "text": "Koray merdivene çıkarken tepsisini yerine koydu.",
-          "startMs": 107250,
-          "endMs": 112290,
+          "startMs": 107327,
+          "endMs": 112367,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Kerim",
-          "startMs": 77214,
-          "endMs": 77567,
+          "startMs": 77291,
+          "endMs": 77644,
           "speaker": "narrator"
         },
         {
           "text": "defterini",
-          "startMs": 77582,
-          "endMs": 78185,
+          "startMs": 77659,
+          "endMs": 78262,
           "speaker": "narrator"
         },
         {
           "text": "biraz",
-          "startMs": 78185,
-          "endMs": 78597,
+          "startMs": 78262,
+          "endMs": 78674,
           "speaker": "narrator"
         },
         {
           "text": "açtı",
-          "startMs": 78597,
-          "endMs": 79082,
+          "startMs": 78674,
+          "endMs": 79159,
           "speaker": "narrator"
         },
         {
           "text": "sayfayı",
-          "startMs": 80874,
-          "endMs": 81448,
+          "startMs": 80951,
+          "endMs": 81525,
           "speaker": "narrator"
         },
         {
           "text": "paylaştı",
-          "startMs": 81448,
-          "endMs": 82213,
+          "startMs": 81525,
+          "endMs": 82290,
           "speaker": "narrator"
         },
         {
           "text": "ikisi",
-          "startMs": 83982,
-          "endMs": 84423,
+          "startMs": 84059,
+          "endMs": 84500,
           "speaker": "narrator"
         },
         {
           "text": "kısa",
-          "startMs": 84424,
-          "endMs": 84762,
+          "startMs": 84501,
+          "endMs": 84839,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 84762,
-          "endMs": 84953,
+          "startMs": 84839,
+          "endMs": 85030,
           "speaker": "narrator"
         },
         {
           "text": "işlemi",
-          "startMs": 84953,
-          "endMs": 85394,
+          "startMs": 85030,
+          "endMs": 85471,
           "speaker": "narrator"
         },
         {
           "text": "birlikte",
-          "startMs": 85394,
-          "endMs": 85894,
+          "startMs": 85471,
+          "endMs": 85971,
           "speaker": "narrator"
         },
         {
           "text": "işaretledi",
-          "startMs": 85894,
-          "endMs": 86879,
+          "startMs": 85971,
+          "endMs": 86956,
           "speaker": "narrator"
         },
         {
           "text": "Bir",
-          "startMs": 89050,
-          "endMs": 89315,
+          "startMs": 89127,
+          "endMs": 89392,
           "speaker": "narrator"
         },
         {
           "text": "sıra",
-          "startMs": 89315,
-          "endMs": 89639,
+          "startMs": 89392,
+          "endMs": 89716,
           "speaker": "narrator"
         },
         {
           "text": "ötedeki",
-          "startMs": 89653,
-          "endMs": 90227,
+          "startMs": 89730,
+          "endMs": 90304,
           "speaker": "narrator"
         },
         {
           "text": "kaş",
-          "startMs": 90242,
-          "endMs": 90609,
+          "startMs": 90319,
+          "endMs": 90686,
           "speaker": "narrator"
         },
         {
           "text": "indi",
-          "startMs": 90609,
-          "endMs": 91006,
+          "startMs": 90686,
+          "endMs": 91083,
           "speaker": "narrator"
         },
         {
           "text": "Koray",
-          "startMs": 92878,
-          "endMs": 93275,
+          "startMs": 92955,
+          "endMs": 93352,
           "speaker": "narrator"
         },
         {
           "text": "bakışını",
-          "startMs": 93275,
-          "endMs": 93805,
+          "startMs": 93352,
+          "endMs": 93882,
           "speaker": "narrator"
         },
         {
           "text": "sayfada",
-          "startMs": 93805,
-          "endMs": 94378,
+          "startMs": 93882,
+          "endMs": 94455,
           "speaker": "narrator"
         },
         {
           "text": "tuttu",
-          "startMs": 94378,
-          "endMs": 94864,
+          "startMs": 94455,
+          "endMs": 94941,
           "speaker": "narrator"
         },
         {
           "text": "Kısa",
-          "startMs": 96986,
-          "endMs": 97310,
+          "startMs": 97063,
+          "endMs": 97387,
           "speaker": "narrator"
         },
         {
           "text": "konuştular",
-          "startMs": 97310,
-          "endMs": 98192,
+          "startMs": 97387,
+          "endMs": 98269,
           "speaker": "narrator"
         },
         {
           "text": "kaşıklar",
-          "startMs": 99926,
-          "endMs": 100559,
+          "startMs": 100003,
+          "endMs": 100636,
           "speaker": "narrator"
         },
         {
           "text": "hareket",
-          "startMs": 100559,
-          "endMs": 101044,
+          "startMs": 100636,
+          "endMs": 101121,
           "speaker": "narrator"
         },
         {
           "text": "etti",
-          "startMs": 101044,
-          "endMs": 101456,
+          "startMs": 101121,
+          "endMs": 101533,
           "speaker": "narrator"
         },
         {
           "text": "masa",
-          "startMs": 103250,
-          "endMs": 103633,
+          "startMs": 103327,
+          "endMs": 103710,
           "speaker": "narrator"
         },
         {
           "text": "başka",
-          "startMs": 103633,
-          "endMs": 104044,
+          "startMs": 103710,
+          "endMs": 104121,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 104059,
-          "endMs": 104177,
+          "startMs": 104136,
+          "endMs": 104254,
           "speaker": "narrator"
         },
         {
           "text": "şeye",
-          "startMs": 104177,
-          "endMs": 104530,
+          "startMs": 104254,
+          "endMs": 104607,
           "speaker": "narrator"
         },
         {
           "text": "dönmedi",
-          "startMs": 104530,
-          "endMs": 105177,
+          "startMs": 104607,
+          "endMs": 105254,
           "speaker": "narrator"
         },
         {
           "text": "Koray",
-          "startMs": 107358,
-          "endMs": 107755,
+          "startMs": 107435,
+          "endMs": 107832,
           "speaker": "narrator"
         },
         {
           "text": "merdivene",
-          "startMs": 107755,
-          "endMs": 108358,
+          "startMs": 107832,
+          "endMs": 108435,
           "speaker": "narrator"
         },
         {
           "text": "çıkarken",
-          "startMs": 108373,
-          "endMs": 109049,
+          "startMs": 108450,
+          "endMs": 109126,
           "speaker": "narrator"
         },
         {
           "text": "tepsisini",
-          "startMs": 109050,
-          "endMs": 109667,
+          "startMs": 109127,
+          "endMs": 109744,
           "speaker": "narrator"
         },
         {
           "text": "yerine",
-          "startMs": 109667,
-          "endMs": 110020,
+          "startMs": 109744,
+          "endMs": 110097,
           "speaker": "narrator"
         },
         {
           "text": "koydu",
-          "startMs": 110035,
-          "endMs": 110594,
+          "startMs": 110112,
+          "endMs": 110671,
           "speaker": "narrator"
         }
       ],
@@ -898,5 +921,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

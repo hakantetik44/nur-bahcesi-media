@@ -1,11 +1,38 @@
 {
   "pageNumber": 7,
-  "durationMs": 113880,
+  "durationMs": 113904,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "water_pour",
+        "atMs": 3427
+      },
+      {
+        "id": "bird_song",
+        "atMs": 5868
+      },
+      {
+        "id": "footsteps",
+        "atMs": 12016
+      },
+      {
+        "id": "door_knock",
+        "atMs": 32860
+      },
+      {
+        "id": "page_turn",
+        "atMs": 59933
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 66744
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -595,54 +622,54 @@
       "speaker": "koray",
       "text": "Açılmadı; Al, burada;",
       "startMs": 76702,
-      "endMs": 83890,
+      "endMs": 83886,
       "sentences": [
         {
           "text": "Açılmadı;",
           "startMs": 76702,
-          "endMs": 79091,
+          "endMs": 79094,
           "kind": "dialogue"
         },
         {
           "text": "Al,",
-          "startMs": 79591,
-          "endMs": 81420,
+          "startMs": 79594,
+          "endMs": 81418,
           "kind": "dialogue"
         },
         {
           "text": "burada;",
-          "startMs": 81840,
-          "endMs": 83890,
+          "startMs": 81838,
+          "endMs": 83886,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Açılmadı",
-          "startMs": 76805,
-          "endMs": 77763,
+          "startMs": 76806,
+          "endMs": 77764,
           "speaker": "koray"
         },
         {
           "text": "Al",
-          "startMs": 79697,
-          "endMs": 79984,
+          "startMs": 79699,
+          "endMs": 79986,
           "speaker": "koray"
         },
         {
           "text": "burada",
-          "startMs": 81942,
-          "endMs": 82613,
+          "startMs": 81940,
+          "endMs": 82610,
           "speaker": "koray"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-4%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 14.78
+        "childSemitones": 15.15
       },
       "emotion": null,
       "kind": "dialogue"
@@ -650,237 +677,237 @@
     {
       "speaker": "narrator",
       "text": "Kerim teşekkür etti, merdiveni çıktı; Koray evin kapısını usulca açtı; Mümin müminin aynasıdır denirdi, hadiste böyle geçer: ayna lekeyi gösterir, evin ortasında büyütmez; O iki kelimeyi evde çoğaltmayacağını kendine tuttu.",
-      "startMs": 84440,
-      "endMs": 113832,
+      "startMs": 84436,
+      "endMs": 113828,
       "sentences": [
         {
           "text": "Kerim teşekkür etti,",
-          "startMs": 84440,
-          "endMs": 87200,
+          "startMs": 84436,
+          "endMs": 87196,
           "kind": "narration"
         },
         {
           "text": "merdiveni çıktı;",
-          "startMs": 87620,
-          "endMs": 90164,
+          "startMs": 87616,
+          "endMs": 90160,
           "kind": "narration"
         },
         {
           "text": "Koray evin kapısını usulca açtı;",
-          "startMs": 90664,
-          "endMs": 94288,
+          "startMs": 90660,
+          "endMs": 94284,
           "kind": "narration"
         },
         {
           "text": "Mümin müminin aynasıdır denirdi,",
-          "startMs": 94788,
-          "endMs": 98460,
+          "startMs": 94784,
+          "endMs": 98456,
           "kind": "narration"
         },
         {
           "text": "hadiste böyle geçer:",
-          "startMs": 98880,
-          "endMs": 101736,
+          "startMs": 98876,
+          "endMs": 101732,
           "kind": "narration"
         },
         {
           "text": "ayna lekeyi gösterir,",
-          "startMs": 102256,
-          "endMs": 105136,
+          "startMs": 102252,
+          "endMs": 105132,
           "kind": "narration"
         },
         {
           "text": "evin ortasında büyütmez;",
-          "startMs": 105556,
-          "endMs": 108604,
+          "startMs": 105552,
+          "endMs": 108600,
           "kind": "narration"
         },
         {
           "text": "O iki kelimeyi evde çoğaltmayacağını kendine tuttu.",
-          "startMs": 109104,
-          "endMs": 113832,
+          "startMs": 109100,
+          "endMs": 113828,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Kerim",
-          "startMs": 84548,
-          "endMs": 84901,
+          "startMs": 84544,
+          "endMs": 84897,
           "speaker": "narrator"
         },
         {
           "text": "teşekkür",
-          "startMs": 84916,
-          "endMs": 85504,
+          "startMs": 84912,
+          "endMs": 85500,
           "speaker": "narrator"
         },
         {
           "text": "etti",
-          "startMs": 85504,
-          "endMs": 85916,
+          "startMs": 85500,
+          "endMs": 85912,
           "speaker": "narrator"
         },
         {
           "text": "merdiveni",
-          "startMs": 87728,
-          "endMs": 88434,
+          "startMs": 87724,
+          "endMs": 88430,
           "speaker": "narrator"
         },
         {
           "text": "çıktı",
-          "startMs": 88434,
-          "endMs": 88919,
+          "startMs": 88430,
+          "endMs": 88915,
           "speaker": "narrator"
         },
         {
           "text": "Koray",
-          "startMs": 90772,
-          "endMs": 91199,
+          "startMs": 90768,
+          "endMs": 91195,
           "speaker": "narrator"
         },
         {
           "text": "evin",
-          "startMs": 91199,
-          "endMs": 91449,
+          "startMs": 91195,
+          "endMs": 91445,
           "speaker": "narrator"
         },
         {
           "text": "kapısını",
-          "startMs": 91449,
-          "endMs": 92022,
+          "startMs": 91445,
+          "endMs": 92018,
           "speaker": "narrator"
         },
         {
           "text": "usulca",
-          "startMs": 92022,
-          "endMs": 92537,
+          "startMs": 92018,
+          "endMs": 92533,
           "speaker": "narrator"
         },
         {
           "text": "açtı",
-          "startMs": 92537,
-          "endMs": 93066,
+          "startMs": 92533,
+          "endMs": 93062,
           "speaker": "narrator"
         },
         {
           "text": "Mümin",
-          "startMs": 94896,
-          "endMs": 95337,
+          "startMs": 94892,
+          "endMs": 95333,
           "speaker": "narrator"
         },
         {
           "text": "müminin",
-          "startMs": 95338,
-          "endMs": 95867,
+          "startMs": 95334,
+          "endMs": 95863,
           "speaker": "narrator"
         },
         {
           "text": "aynasıdır",
-          "startMs": 95882,
-          "endMs": 96558,
+          "startMs": 95878,
+          "endMs": 96554,
           "speaker": "narrator"
         },
         {
           "text": "denirdi",
-          "startMs": 96558,
-          "endMs": 97161,
+          "startMs": 96554,
+          "endMs": 97157,
           "speaker": "narrator"
         },
         {
           "text": "hadiste",
-          "startMs": 98988,
-          "endMs": 99635,
+          "startMs": 98984,
+          "endMs": 99631,
           "speaker": "narrator"
         },
         {
           "text": "böyle",
-          "startMs": 99635,
-          "endMs": 100032,
+          "startMs": 99631,
+          "endMs": 100028,
           "speaker": "narrator"
         },
         {
           "text": "geçer",
-          "startMs": 100032,
-          "endMs": 100562,
+          "startMs": 100028,
+          "endMs": 100558,
           "speaker": "narrator"
         },
         {
           "text": "ayna",
-          "startMs": 102364,
-          "endMs": 102703,
+          "startMs": 102360,
+          "endMs": 102699,
           "speaker": "narrator"
         },
         {
           "text": "lekeyi",
-          "startMs": 102703,
-          "endMs": 103114,
+          "startMs": 102699,
+          "endMs": 103110,
           "speaker": "narrator"
         },
         {
           "text": "gösterir",
-          "startMs": 103114,
-          "endMs": 103820,
+          "startMs": 103110,
+          "endMs": 103816,
           "speaker": "narrator"
         },
         {
           "text": "evin",
-          "startMs": 105664,
-          "endMs": 105973,
+          "startMs": 105660,
+          "endMs": 105969,
           "speaker": "narrator"
         },
         {
           "text": "ortasında",
-          "startMs": 106003,
-          "endMs": 106708,
+          "startMs": 105999,
+          "endMs": 106704,
           "speaker": "narrator"
         },
         {
           "text": "büyütmez",
-          "startMs": 106708,
-          "endMs": 107429,
+          "startMs": 106704,
+          "endMs": 107425,
           "speaker": "narrator"
         },
         {
           "text": "O",
-          "startMs": 109212,
-          "endMs": 109301,
+          "startMs": 109208,
+          "endMs": 109297,
           "speaker": "narrator"
         },
         {
           "text": "iki",
-          "startMs": 109374,
-          "endMs": 109639,
+          "startMs": 109370,
+          "endMs": 109635,
           "speaker": "narrator"
         },
         {
           "text": "kelimeyi",
-          "startMs": 109654,
-          "endMs": 110198,
+          "startMs": 109650,
+          "endMs": 110194,
           "speaker": "narrator"
         },
         {
           "text": "evde",
-          "startMs": 110198,
-          "endMs": 110565,
+          "startMs": 110194,
+          "endMs": 110561,
           "speaker": "narrator"
         },
         {
           "text": "çoğaltmayacağını",
-          "startMs": 110565,
-          "endMs": 111595,
+          "startMs": 110561,
+          "endMs": 111591,
           "speaker": "narrator"
         },
         {
           "text": "kendine",
-          "startMs": 111595,
-          "endMs": 112051,
+          "startMs": 111591,
+          "endMs": 112047,
           "speaker": "narrator"
         },
         {
           "text": "tuttu",
-          "startMs": 112051,
-          "endMs": 112565,
+          "startMs": 112047,
+          "endMs": 112561,
           "speaker": "narrator"
         }
       ],
@@ -894,5 +921,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

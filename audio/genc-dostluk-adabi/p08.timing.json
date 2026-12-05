@@ -2,10 +2,29 @@
   "pageNumber": 8,
   "durationMs": 74424,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "water_pour",
+        "atMs": 108
+      },
+      {
+        "id": "footsteps",
+        "atMs": 15089
+      },
+      {
+        "id": "door_knock",
+        "atMs": 22164
+      },
+      {
+        "id": "page_turn",
+        "atMs": 52378
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -379,12 +398,12 @@
       "speaker": "koray",
       "text": "Beni de koymuşlar;",
       "startMs": 43794,
-      "endMs": 46686,
+      "endMs": 46680,
       "sentences": [
         {
           "text": "Beni de koymuşlar;",
           "startMs": 43794,
-          "endMs": 46686,
+          "endMs": 46680,
           "kind": "dialogue"
         }
       ],
@@ -392,29 +411,29 @@
         {
           "text": "Beni",
           "startMs": 43898,
-          "endMs": 44437,
+          "endMs": 44436,
           "speaker": "koray"
         },
         {
           "text": "de",
-          "startMs": 44437,
-          "endMs": 44579,
+          "startMs": 44436,
+          "endMs": 44577,
           "speaker": "koray"
         },
         {
           "text": "koymuşlar",
-          "startMs": 44579,
-          "endMs": 45373,
+          "startMs": 44577,
+          "endMs": 45370,
           "speaker": "koray"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-4%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 14.78
+        "childSemitones": 15.15
       },
       "emotion": null,
       "kind": "dialogue"
@@ -422,213 +441,213 @@
     {
       "speaker": "narrator",
       "text": "Zil çalınca koridora çıktı; Telefonu bir kez daha açmadı; Çantasının cebine indirdi, fermuarı çekti. Kerim merdivenin başında duruyordu. Koray kareyi göstermeden yanına yaklaştı, adımını onun adımına uydurdu.",
-      "startMs": 47236,
-      "endMs": 74356,
+      "startMs": 47230,
+      "endMs": 74350,
       "sentences": [
         {
           "text": "Zil çalınca koridora çıktı;",
-          "startMs": 47236,
-          "endMs": 50452,
+          "startMs": 47230,
+          "endMs": 50446,
           "kind": "narration"
         },
         {
           "text": "Telefonu bir kez daha açmadı;",
-          "startMs": 50952,
-          "endMs": 54264,
+          "startMs": 50946,
+          "endMs": 54258,
           "kind": "narration"
         },
         {
           "text": "Çantasının cebine indirdi,",
-          "startMs": 54764,
-          "endMs": 58004,
+          "startMs": 54758,
+          "endMs": 57998,
           "kind": "narration"
         },
         {
           "text": "fermuarı çekti.",
-          "startMs": 58424,
-          "endMs": 60992,
+          "startMs": 58418,
+          "endMs": 60986,
           "kind": "narration"
         },
         {
           "text": "Kerim merdivenin başında duruyordu.",
-          "startMs": 61812,
-          "endMs": 65508,
+          "startMs": 61806,
+          "endMs": 65502,
           "kind": "narration"
         },
         {
           "text": "Koray kareyi göstermeden yanına yaklaştı,",
-          "startMs": 66328,
-          "endMs": 70576,
+          "startMs": 66322,
+          "endMs": 70570,
           "kind": "narration"
         },
         {
           "text": "adımını onun adımına uydurdu.",
-          "startMs": 70996,
-          "endMs": 74356,
+          "startMs": 70990,
+          "endMs": 74350,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Zil",
-          "startMs": 47344,
-          "endMs": 47683,
+          "startMs": 47338,
+          "endMs": 47677,
           "speaker": "narrator"
         },
         {
           "text": "çalınca",
-          "startMs": 47683,
-          "endMs": 48197,
+          "startMs": 47677,
+          "endMs": 48191,
           "speaker": "narrator"
         },
         {
           "text": "koridora",
-          "startMs": 48197,
-          "endMs": 48741,
+          "startMs": 48191,
+          "endMs": 48735,
           "speaker": "narrator"
         },
         {
           "text": "çıktı",
-          "startMs": 48741,
-          "endMs": 49212,
+          "startMs": 48735,
+          "endMs": 49206,
           "speaker": "narrator"
         },
         {
           "text": "Telefonu",
-          "startMs": 51060,
-          "endMs": 51619,
+          "startMs": 51054,
+          "endMs": 51613,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 51619,
-          "endMs": 51796,
+          "startMs": 51613,
+          "endMs": 51790,
           "speaker": "narrator"
         },
         {
           "text": "kez",
-          "startMs": 51810,
-          "endMs": 52090,
+          "startMs": 51804,
+          "endMs": 52084,
           "speaker": "narrator"
         },
         {
           "text": "daha",
-          "startMs": 52090,
-          "endMs": 52384,
+          "startMs": 52084,
+          "endMs": 52378,
           "speaker": "narrator"
         },
         {
           "text": "açmadı",
-          "startMs": 52384,
-          "endMs": 52987,
+          "startMs": 52378,
+          "endMs": 52981,
           "speaker": "narrator"
         },
         {
           "text": "Çantasının",
-          "startMs": 54872,
-          "endMs": 55622,
+          "startMs": 54866,
+          "endMs": 55616,
           "speaker": "narrator"
         },
         {
           "text": "cebine",
-          "startMs": 55622,
-          "endMs": 56093,
+          "startMs": 55616,
+          "endMs": 56087,
           "speaker": "narrator"
         },
         {
           "text": "indirdi",
-          "startMs": 56093,
-          "endMs": 56711,
+          "startMs": 56087,
+          "endMs": 56705,
           "speaker": "narrator"
         },
         {
           "text": "fermuarı",
-          "startMs": 58532,
-          "endMs": 59223,
+          "startMs": 58526,
+          "endMs": 59217,
           "speaker": "narrator"
         },
         {
           "text": "çekti",
-          "startMs": 59224,
-          "endMs": 59768,
+          "startMs": 59218,
+          "endMs": 59762,
           "speaker": "narrator"
         },
         {
           "text": "Kerim",
-          "startMs": 61920,
-          "endMs": 62273,
+          "startMs": 61914,
+          "endMs": 62267,
           "speaker": "narrator"
         },
         {
           "text": "merdivenin",
-          "startMs": 62273,
-          "endMs": 62979,
+          "startMs": 62267,
+          "endMs": 62973,
           "speaker": "narrator"
         },
         {
           "text": "başında",
-          "startMs": 62979,
-          "endMs": 63509,
+          "startMs": 62973,
+          "endMs": 63503,
           "speaker": "narrator"
         },
         {
           "text": "duruyordu",
-          "startMs": 63509,
-          "endMs": 64273,
+          "startMs": 63503,
+          "endMs": 64267,
           "speaker": "narrator"
         },
         {
           "text": "Koray",
-          "startMs": 66436,
-          "endMs": 66848,
+          "startMs": 66430,
+          "endMs": 66842,
           "speaker": "narrator"
         },
         {
           "text": "kareyi",
-          "startMs": 66848,
-          "endMs": 67216,
+          "startMs": 66842,
+          "endMs": 67210,
           "speaker": "narrator"
         },
         {
           "text": "göstermeden",
-          "startMs": 67216,
-          "endMs": 68128,
+          "startMs": 67210,
+          "endMs": 68122,
           "speaker": "narrator"
         },
         {
           "text": "yanına",
-          "startMs": 68128,
-          "endMs": 68510,
+          "startMs": 68122,
+          "endMs": 68504,
           "speaker": "narrator"
         },
         {
           "text": "yaklaştı",
-          "startMs": 68510,
-          "endMs": 69260,
+          "startMs": 68504,
+          "endMs": 69254,
           "speaker": "narrator"
         },
         {
           "text": "adımını",
-          "startMs": 71104,
-          "endMs": 71634,
+          "startMs": 71098,
+          "endMs": 71628,
           "speaker": "narrator"
         },
         {
           "text": "onun",
-          "startMs": 71648,
-          "endMs": 72001,
+          "startMs": 71642,
+          "endMs": 71995,
           "speaker": "narrator"
         },
         {
           "text": "adımına",
-          "startMs": 72016,
-          "endMs": 72487,
+          "startMs": 72010,
+          "endMs": 72481,
           "speaker": "narrator"
         },
         {
           "text": "uydurdu",
-          "startMs": 72487,
-          "endMs": 73163,
+          "startMs": 72481,
+          "endMs": 73157,
           "speaker": "narrator"
         }
       ],
@@ -642,5 +661,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

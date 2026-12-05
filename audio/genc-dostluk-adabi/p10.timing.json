@@ -1,11 +1,38 @@
 {
   "pageNumber": 10,
-  "durationMs": 95904,
+  "durationMs": 95928,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "footsteps",
+        "atMs": 9897
+      },
+      {
+        "id": "bird_song",
+        "atMs": 15895
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 25032
+      },
+      {
+        "id": "water_pour",
+        "atMs": 26194
+      },
+      {
+        "id": "door_knock",
+        "atMs": 94022
+      },
+      {
+        "id": "page_turn",
+        "atMs": 94922
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -289,18 +316,18 @@
       "speaker": "melis",
       "text": "Kerim’lerin evi nasıl? Anneleri nasıl biri?",
       "startMs": 32366,
-      "endMs": 38721,
+      "endMs": 38727,
       "sentences": [
         {
           "text": "Kerim’lerin evi nasıl?",
           "startMs": 32366,
-          "endMs": 35096,
+          "endMs": 35099,
           "kind": "dialogue"
         },
         {
           "text": "Anneleri nasıl biri?",
-          "startMs": 35936,
-          "endMs": 38641,
+          "startMs": 35939,
+          "endMs": 38647,
           "kind": "dialogue"
         }
       ],
@@ -308,37 +335,37 @@
         {
           "text": "Kerim’lerin",
           "startMs": 32472,
-          "endMs": 33136,
+          "endMs": 33137,
           "speaker": "melis"
         },
         {
           "text": "evi",
-          "startMs": 33150,
-          "endMs": 33381,
+          "startMs": 33151,
+          "endMs": 33382,
           "speaker": "melis"
         },
         {
           "text": "nasıl",
-          "startMs": 33381,
-          "endMs": 33900,
+          "startMs": 33382,
+          "endMs": 33901,
           "speaker": "melis"
         },
         {
           "text": "Anneleri",
-          "startMs": 36042,
-          "endMs": 36590,
+          "startMs": 36045,
+          "endMs": 36593,
           "speaker": "melis"
         },
         {
           "text": "nasıl",
-          "startMs": 36590,
-          "endMs": 37037,
+          "startMs": 36593,
+          "endMs": 37041,
           "speaker": "melis"
         },
         {
           "text": "biri",
-          "startMs": 37037,
-          "endMs": 37440,
+          "startMs": 37041,
+          "endMs": 37445,
           "speaker": "melis"
         }
       ],
@@ -348,7 +375,7 @@
         "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.8
+        "childSemitones": 7.46
       },
       "emotion": null,
       "kind": "dialogue"
@@ -356,55 +383,55 @@
     {
       "speaker": "koray",
       "text": "Komşumuz onlar. Bu kadar.",
-      "startMs": 39271,
-      "endMs": 44833,
+      "startMs": 39277,
+      "endMs": 44857,
       "sentences": [
         {
           "text": "Komşumuz onlar.",
-          "startMs": 39271,
-          "endMs": 41859,
+          "startMs": 39277,
+          "endMs": 41860,
           "kind": "dialogue"
         },
         {
           "text": "Bu kadar.",
-          "startMs": 42679,
-          "endMs": 44833,
+          "startMs": 42680,
+          "endMs": 44857,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Komşumuz",
-          "startMs": 39375,
-          "endMs": 40126,
+          "startMs": 39381,
+          "endMs": 40130,
           "speaker": "koray"
         },
         {
           "text": "onlar",
-          "startMs": 40126,
-          "endMs": 40565,
+          "startMs": 40130,
+          "endMs": 40569,
           "speaker": "koray"
         },
         {
           "text": "Bu",
-          "startMs": 42782,
-          "endMs": 42951,
+          "startMs": 42783,
+          "endMs": 42952,
           "speaker": "koray"
         },
         {
           "text": "kadar",
-          "startMs": 43119,
-          "endMs": 43569,
+          "startMs": 43120,
+          "endMs": 43570,
           "speaker": "koray"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-4%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 14.78
+        "childSemitones": 15.15
       },
       "emotion": null,
       "kind": "dialogue"
@@ -412,165 +439,165 @@
     {
       "speaker": "narrator",
       "text": "Melis omuz silkti, bardağı masaya koydu. Koray içinden neredeyse o iki kelimeyi ekleyecekti, suyu yuttu. Söz ağzında büyüdü, sonra indi.",
-      "startMs": 45383,
-      "endMs": 66427,
+      "startMs": 45407,
+      "endMs": 66451,
       "sentences": [
         {
           "text": "Melis omuz silkti,",
-          "startMs": 45383,
-          "endMs": 48119,
+          "startMs": 45407,
+          "endMs": 48143,
           "kind": "narration"
         },
         {
           "text": "bardağı masaya koydu.",
-          "startMs": 48539,
-          "endMs": 51491,
+          "startMs": 48563,
+          "endMs": 51515,
           "kind": "narration"
         },
         {
           "text": "Koray içinden neredeyse o iki kelimeyi ekleyecekti,",
-          "startMs": 52311,
-          "endMs": 57231,
+          "startMs": 52335,
+          "endMs": 57255,
           "kind": "narration"
         },
         {
           "text": "suyu yuttu.",
-          "startMs": 57651,
-          "endMs": 59907,
+          "startMs": 57675,
+          "endMs": 59931,
           "kind": "narration"
         },
         {
           "text": "Söz ağzında büyüdü,",
-          "startMs": 60727,
-          "endMs": 63583,
+          "startMs": 60751,
+          "endMs": 63607,
           "kind": "narration"
         },
         {
           "text": "sonra indi.",
-          "startMs": 64003,
-          "endMs": 66427,
+          "startMs": 64027,
+          "endMs": 66451,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Melis",
-          "startMs": 45491,
-          "endMs": 45903,
+          "startMs": 45515,
+          "endMs": 45927,
           "speaker": "narrator"
         },
         {
           "text": "omuz",
-          "startMs": 45918,
-          "endMs": 46241,
+          "startMs": 45942,
+          "endMs": 46265,
           "speaker": "narrator"
         },
         {
           "text": "silkti",
-          "startMs": 46241,
-          "endMs": 46800,
+          "startMs": 46265,
+          "endMs": 46824,
           "speaker": "narrator"
         },
         {
           "text": "bardağı",
-          "startMs": 48647,
-          "endMs": 49221,
+          "startMs": 48671,
+          "endMs": 49245,
           "speaker": "narrator"
         },
         {
           "text": "masaya",
-          "startMs": 49221,
-          "endMs": 49691,
+          "startMs": 49245,
+          "endMs": 49715,
           "speaker": "narrator"
         },
         {
           "text": "koydu",
-          "startMs": 49706,
-          "endMs": 50236,
+          "startMs": 49730,
+          "endMs": 50260,
           "speaker": "narrator"
         },
         {
           "text": "Koray",
-          "startMs": 52419,
-          "endMs": 52758,
+          "startMs": 52443,
+          "endMs": 52782,
           "speaker": "narrator"
         },
         {
           "text": "içinden",
-          "startMs": 52758,
-          "endMs": 53287,
+          "startMs": 52782,
+          "endMs": 53311,
           "speaker": "narrator"
         },
         {
           "text": "neredeyse",
-          "startMs": 53287,
-          "endMs": 54066,
+          "startMs": 53311,
+          "endMs": 54090,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 54213,
-          "endMs": 54346,
+          "startMs": 54237,
+          "endMs": 54370,
           "speaker": "narrator"
         },
         {
           "text": "iki",
-          "startMs": 54390,
-          "endMs": 54625,
+          "startMs": 54414,
+          "endMs": 54649,
           "speaker": "narrator"
         },
         {
           "text": "kelimeyi",
-          "startMs": 54625,
-          "endMs": 55066,
+          "startMs": 54649,
+          "endMs": 55090,
           "speaker": "narrator"
         },
         {
           "text": "ekleyecekti",
-          "startMs": 55066,
-          "endMs": 55919,
+          "startMs": 55090,
+          "endMs": 55943,
           "speaker": "narrator"
         },
         {
           "text": "suyu",
-          "startMs": 57759,
-          "endMs": 58200,
+          "startMs": 57783,
+          "endMs": 58224,
           "speaker": "narrator"
         },
         {
           "text": "yuttu",
-          "startMs": 58201,
-          "endMs": 58701,
+          "startMs": 58225,
+          "endMs": 58725,
           "speaker": "narrator"
         },
         {
           "text": "Söz",
-          "startMs": 60835,
-          "endMs": 61203,
+          "startMs": 60859,
+          "endMs": 61227,
           "speaker": "narrator"
         },
         {
           "text": "ağzında",
-          "startMs": 61203,
-          "endMs": 61791,
+          "startMs": 61227,
+          "endMs": 61815,
           "speaker": "narrator"
         },
         {
           "text": "büyüdü",
-          "startMs": 61791,
-          "endMs": 62291,
+          "startMs": 61815,
+          "endMs": 62315,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 64111,
-          "endMs": 64641,
+          "startMs": 64135,
+          "endMs": 64665,
           "speaker": "narrator"
         },
         {
           "text": "indi",
-          "startMs": 64641,
-          "endMs": 65141,
+          "startMs": 64665,
+          "endMs": 65165,
           "speaker": "narrator"
         }
       ],
@@ -587,33 +614,33 @@
     {
       "speaker": "melis",
       "text": "Sormayayım o zaman.",
-      "startMs": 66977,
-      "endMs": 69707,
+      "startMs": 67001,
+      "endMs": 69734,
       "sentences": [
         {
           "text": "Sormayayım o zaman.",
-          "startMs": 66977,
-          "endMs": 69707,
+          "startMs": 67001,
+          "endMs": 69734,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Sormayayım",
-          "startMs": 67083,
-          "endMs": 67818,
+          "startMs": 67107,
+          "endMs": 67843,
           "speaker": "melis"
         },
         {
           "text": "o",
-          "startMs": 67891,
-          "endMs": 68006,
+          "startMs": 67916,
+          "endMs": 68031,
           "speaker": "melis"
         },
         {
           "text": "zaman",
-          "startMs": 68007,
-          "endMs": 68497,
+          "startMs": 68032,
+          "endMs": 68523,
           "speaker": "melis"
         }
       ],
@@ -623,7 +650,7 @@
         "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.8
+        "childSemitones": 7.46
       },
       "emotion": null,
       "kind": "dialogue"
@@ -631,73 +658,73 @@
     {
       "speaker": "koray",
       "text": "Soru kötü değildi. Cevabı ben çoğaltmayayım yeter.",
-      "startMs": 70257,
-      "endMs": 77611,
+      "startMs": 70284,
+      "endMs": 77643,
       "sentences": [
         {
           "text": "Soru kötü değildi.",
-          "startMs": 70257,
-          "endMs": 72915,
+          "startMs": 70284,
+          "endMs": 72944,
           "kind": "dialogue"
         },
         {
           "text": "Cevabı ben çoğaltmayayım yeter.",
-          "startMs": 73735,
-          "endMs": 77611,
+          "startMs": 73764,
+          "endMs": 77643,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Soru",
-          "startMs": 70361,
-          "endMs": 70758,
+          "startMs": 70388,
+          "endMs": 70785,
           "speaker": "koray"
         },
         {
           "text": "kötü",
-          "startMs": 70758,
-          "endMs": 71070,
+          "startMs": 70785,
+          "endMs": 71097,
           "speaker": "koray"
         },
         {
           "text": "değildi",
-          "startMs": 71070,
-          "endMs": 71622,
+          "startMs": 71097,
+          "endMs": 71650,
           "speaker": "koray"
         },
         {
           "text": "Cevabı",
-          "startMs": 73840,
-          "endMs": 74656,
+          "startMs": 73869,
+          "endMs": 74686,
           "speaker": "koray"
         },
         {
           "text": "ben",
-          "startMs": 74656,
-          "endMs": 74928,
+          "startMs": 74686,
+          "endMs": 74958,
           "speaker": "koray"
         },
         {
           "text": "çoğaltmayayım",
-          "startMs": 74928,
-          "endMs": 75815,
+          "startMs": 74958,
+          "endMs": 75846,
           "speaker": "koray"
         },
         {
           "text": "yeter",
-          "startMs": 75815,
-          "endMs": 76287,
+          "startMs": 75846,
+          "endMs": 76318,
           "speaker": "koray"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-4%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 14.78
+        "childSemitones": 15.15
       },
       "emotion": null,
       "kind": "dialogue"
@@ -705,153 +732,153 @@
     {
       "speaker": "narrator",
       "text": "Melis başını salladı. Koray kız kardeşinin yanındaki sandalyeyi çekti, ödev kâğıdındaki bir işleme birlikte baktılar. Hesap tutunca Melis'in yüzü açıldı.",
-      "startMs": 78161,
-      "endMs": 95845,
+      "startMs": 78193,
+      "endMs": 95877,
       "sentences": [
         {
           "text": "Melis başını salladı.",
-          "startMs": 78161,
-          "endMs": 80993,
+          "startMs": 78193,
+          "endMs": 81025,
           "kind": "narration"
         },
         {
           "text": "Koray kız kardeşinin yanındaki sandalyeyi çekti,",
-          "startMs": 81813,
-          "endMs": 86517,
+          "startMs": 81845,
+          "endMs": 86549,
           "kind": "narration"
         },
         {
           "text": "ödev kâğıdındaki bir işleme birlikte baktılar.",
-          "startMs": 86937,
-          "endMs": 91209,
+          "startMs": 86969,
+          "endMs": 91241,
           "kind": "narration"
         },
         {
           "text": "Hesap tutunca Melis'in yüzü açıldı.",
-          "startMs": 92029,
-          "endMs": 95845,
+          "startMs": 92061,
+          "endMs": 95877,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Melis",
-          "startMs": 78269,
-          "endMs": 78652,
+          "startMs": 78301,
+          "endMs": 78684,
           "speaker": "narrator"
         },
         {
           "text": "başını",
-          "startMs": 78652,
-          "endMs": 79078,
+          "startMs": 78684,
+          "endMs": 79110,
           "speaker": "narrator"
         },
         {
           "text": "salladı",
-          "startMs": 79078,
-          "endMs": 79740,
+          "startMs": 79110,
+          "endMs": 79772,
           "speaker": "narrator"
         },
         {
           "text": "Koray",
-          "startMs": 81921,
-          "endMs": 82333,
+          "startMs": 81953,
+          "endMs": 82365,
           "speaker": "narrator"
         },
         {
           "text": "kız",
-          "startMs": 82348,
-          "endMs": 82612,
+          "startMs": 82380,
+          "endMs": 82644,
           "speaker": "narrator"
         },
         {
           "text": "kardeşinin",
-          "startMs": 82613,
-          "endMs": 83363,
+          "startMs": 82645,
+          "endMs": 83395,
           "speaker": "narrator"
         },
         {
           "text": "yanındaki",
-          "startMs": 83363,
-          "endMs": 83921,
+          "startMs": 83395,
+          "endMs": 83953,
           "speaker": "narrator"
         },
         {
           "text": "sandalyeyi",
-          "startMs": 83921,
-          "endMs": 84657,
+          "startMs": 83953,
+          "endMs": 84689,
           "speaker": "narrator"
         },
         {
           "text": "çekti",
-          "startMs": 84657,
-          "endMs": 85186,
+          "startMs": 84689,
+          "endMs": 85218,
           "speaker": "narrator"
         },
         {
           "text": "ödev",
-          "startMs": 87045,
-          "endMs": 87398,
+          "startMs": 87077,
+          "endMs": 87430,
           "speaker": "narrator"
         },
         {
           "text": "kâğıdındaki",
-          "startMs": 87398,
-          "endMs": 88163,
+          "startMs": 87430,
+          "endMs": 88195,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 88163,
-          "endMs": 88310,
+          "startMs": 88195,
+          "endMs": 88342,
           "speaker": "narrator"
         },
         {
           "text": "işleme",
-          "startMs": 88310,
-          "endMs": 88766,
+          "startMs": 88342,
+          "endMs": 88798,
           "speaker": "narrator"
         },
         {
           "text": "birlikte",
-          "startMs": 88766,
-          "endMs": 89266,
+          "startMs": 88798,
+          "endMs": 89298,
           "speaker": "narrator"
         },
         {
           "text": "baktılar",
-          "startMs": 89266,
-          "endMs": 89928,
+          "startMs": 89298,
+          "endMs": 89960,
           "speaker": "narrator"
         },
         {
           "text": "Hesap",
-          "startMs": 92137,
-          "endMs": 92578,
+          "startMs": 92169,
+          "endMs": 92610,
           "speaker": "narrator"
         },
         {
           "text": "tutunca",
-          "startMs": 92608,
-          "endMs": 93123,
+          "startMs": 92640,
+          "endMs": 93155,
           "speaker": "narrator"
         },
         {
           "text": "Melis'in",
-          "startMs": 93123,
-          "endMs": 93652,
+          "startMs": 93155,
+          "endMs": 93684,
           "speaker": "narrator"
         },
         {
           "text": "yüzü",
-          "startMs": 93652,
-          "endMs": 93990,
+          "startMs": 93684,
+          "endMs": 94022,
           "speaker": "narrator"
         },
         {
           "text": "açıldı",
-          "startMs": 93990,
-          "endMs": 94608,
+          "startMs": 94022,
+          "endMs": 94640,
           "speaker": "narrator"
         }
       ],
@@ -865,5 +892,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

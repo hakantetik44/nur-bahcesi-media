@@ -1,11 +1,34 @@
 {
   "pageNumber": 12,
-  "durationMs": 111192,
+  "durationMs": 111216,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 520
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 4500
+      },
+      {
+        "id": "footsteps",
+        "atMs": 6732
+      },
+      {
+        "id": "page_turn",
+        "atMs": 12193
+      },
+      {
+        "id": "bird_song",
+        "atMs": 13810
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -547,18 +570,18 @@
       "speaker": "koray",
       "text": "Maça çağırmadılar. Kerim’le oturdum diye.",
       "startMs": 65542,
-      "endMs": 71887,
+      "endMs": 71882,
       "sentences": [
         {
           "text": "Maça çağırmadılar.",
           "startMs": 65542,
-          "endMs": 68295,
+          "endMs": 68289,
           "kind": "dialogue"
         },
         {
           "text": "Kerim’le oturdum diye.",
-          "startMs": 69115,
-          "endMs": 71887,
+          "startMs": 69109,
+          "endMs": 71882,
           "kind": "dialogue"
         }
       ],
@@ -566,41 +589,41 @@
         {
           "text": "Maça",
           "startMs": 65646,
-          "endMs": 66058,
+          "endMs": 66057,
           "speaker": "koray"
         },
         {
           "text": "çağırmadılar",
-          "startMs": 66072,
-          "endMs": 66979,
+          "startMs": 66071,
+          "endMs": 66976,
           "speaker": "koray"
         },
         {
           "text": "Kerim’le",
-          "startMs": 69219,
-          "endMs": 69757,
+          "startMs": 69213,
+          "endMs": 69751,
           "speaker": "koray"
         },
         {
           "text": "oturdum",
-          "startMs": 69757,
-          "endMs": 70352,
+          "startMs": 69751,
+          "endMs": 70346,
           "speaker": "koray"
         },
         {
           "text": "diye",
-          "startMs": 70352,
-          "endMs": 70663,
+          "startMs": 70346,
+          "endMs": 70657,
           "speaker": "koray"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-4%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 14.78
+        "childSemitones": 15.15
       },
       "emotion": null,
       "kind": "dialogue"
@@ -608,51 +631,51 @@
     {
       "speaker": "melis",
       "text": "Maçsız da bahçe var, abi.",
-      "startMs": 72437,
-      "endMs": 77487,
+      "startMs": 72432,
+      "endMs": 77488,
       "sentences": [
         {
           "text": "Maçsız da bahçe var,",
-          "startMs": 72437,
-          "endMs": 75219,
+          "startMs": 72432,
+          "endMs": 75216,
           "kind": "dialogue"
         },
         {
           "text": "abi.",
-          "startMs": 75639,
-          "endMs": 77487,
+          "startMs": 75636,
+          "endMs": 77488,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Maçsız",
-          "startMs": 72543,
-          "endMs": 73077,
+          "startMs": 72538,
+          "endMs": 73073,
           "speaker": "melis"
         },
         {
           "text": "da",
-          "startMs": 73077,
-          "endMs": 73222,
+          "startMs": 73073,
+          "endMs": 73217,
           "speaker": "melis"
         },
         {
           "text": "bahçe",
-          "startMs": 73223,
-          "endMs": 73670,
+          "startMs": 73218,
+          "endMs": 73666,
           "speaker": "melis"
         },
         {
           "text": "var",
-          "startMs": 73670,
-          "endMs": 73973,
+          "startMs": 73666,
+          "endMs": 73969,
           "speaker": "melis"
         },
         {
           "text": "abi",
-          "startMs": 75746,
-          "endMs": 76124,
+          "startMs": 75743,
+          "endMs": 76122,
           "speaker": "melis"
         }
       ],
@@ -662,7 +685,7 @@
         "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.8
+        "childSemitones": 7.46
       },
       "emotion": null,
       "kind": "dialogue"
@@ -670,18 +693,18 @@
     {
       "speaker": "koray",
       "text": "Var. İçim cız etti.",
-      "startMs": 78037,
+      "startMs": 78038,
       "endMs": 83216,
       "sentences": [
         {
           "text": "Var.",
-          "startMs": 78037,
-          "endMs": 79859,
+          "startMs": 78038,
+          "endMs": 79857,
           "kind": "dialogue"
         },
         {
           "text": "İçim cız etti.",
-          "startMs": 80679,
+          "startMs": 80677,
           "endMs": 83216,
           "kind": "dialogue"
         }
@@ -689,36 +712,36 @@
       "words": [
         {
           "text": "Var",
-          "startMs": 78142,
+          "startMs": 78143,
           "endMs": 78543,
           "speaker": "koray"
         },
         {
           "text": "İçim",
-          "startMs": 80783,
-          "endMs": 81292,
+          "startMs": 80781,
+          "endMs": 81291,
           "speaker": "koray"
         },
         {
           "text": "cız",
-          "startMs": 81306,
-          "endMs": 81603,
+          "startMs": 81304,
+          "endMs": 81601,
           "speaker": "koray"
         },
         {
           "text": "etti",
-          "startMs": 81603,
-          "endMs": 81984,
+          "startMs": 81601,
+          "endMs": 81983,
           "speaker": "koray"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-4%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 14.78
+        "childSemitones": 15.15
       },
       "emotion": null,
       "kind": "dialogue"
@@ -940,5 +963,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

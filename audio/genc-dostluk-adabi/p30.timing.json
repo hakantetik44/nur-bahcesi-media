@@ -2,10 +2,29 @@
   "pageNumber": 30,
   "durationMs": 87576,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 4306
+      },
+      {
+        "id": "page_turn",
+        "atMs": 7897
+      },
+      {
+        "id": "footsteps",
+        "atMs": 60544
+      },
+      {
+        "id": "water_pour",
+        "atMs": 84373
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -385,12 +404,12 @@
       "speaker": "koray",
       "text": "Okula birlikte girelim.",
       "startMs": 51898,
-      "endMs": 54894,
+      "endMs": 54895,
       "sentences": [
         {
           "text": "Okula birlikte girelim.",
           "startMs": 51898,
-          "endMs": 54894,
+          "endMs": 54895,
           "kind": "dialogue"
         }
       ],
@@ -417,10 +436,10 @@
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-4%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 14.78
+        "childSemitones": 15.15
       },
       "emotion": null,
       "kind": "dialogue"
@@ -428,249 +447,249 @@
     {
       "speaker": "narrator",
       "text": "Kerim başını salladı. Okul duvarı görününce adımları aynı kaldı. Bahçe kapısından yan yana geçtiler, zil henüz çalmamıştı. Sıranın kenarına yan yana oturdular. Çantalar ayak dibine indi. Koray defterini açtı, dersin başlamasını bekledi.",
-      "startMs": 55444,
-      "endMs": 87504,
+      "startMs": 55445,
+      "endMs": 87505,
       "sentences": [
         {
           "text": "Kerim başını salladı.",
-          "startMs": 55444,
-          "endMs": 58276,
+          "startMs": 55445,
+          "endMs": 58277,
           "kind": "narration"
         },
         {
           "text": "Okul duvarı görününce adımları aynı kaldı.",
-          "startMs": 59096,
-          "endMs": 63344,
+          "startMs": 59097,
+          "endMs": 63345,
           "kind": "narration"
         },
         {
           "text": "Bahçe kapısından yan yana geçtiler,",
-          "startMs": 64164,
-          "endMs": 68076,
+          "startMs": 64165,
+          "endMs": 68077,
           "kind": "narration"
         },
         {
           "text": "zil henüz çalmamıştı.",
-          "startMs": 68496,
-          "endMs": 71520,
+          "startMs": 68497,
+          "endMs": 71521,
           "kind": "narration"
         },
         {
           "text": "Sıranın kenarına yan yana oturdular.",
-          "startMs": 72340,
-          "endMs": 76156,
+          "startMs": 72341,
+          "endMs": 76157,
           "kind": "narration"
         },
         {
           "text": "Çantalar ayak dibine indi.",
-          "startMs": 76976,
-          "endMs": 80168,
+          "startMs": 76977,
+          "endMs": 80169,
           "kind": "narration"
         },
         {
           "text": "Koray defterini açtı,",
-          "startMs": 80988,
-          "endMs": 83844,
+          "startMs": 80989,
+          "endMs": 83845,
           "kind": "narration"
         },
         {
           "text": "dersin başlamasını bekledi.",
-          "startMs": 84264,
-          "endMs": 87504,
+          "startMs": 84265,
+          "endMs": 87505,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Kerim",
-          "startMs": 55552,
-          "endMs": 55935,
+          "startMs": 55553,
+          "endMs": 55936,
           "speaker": "narrator"
         },
         {
           "text": "başını",
-          "startMs": 55935,
-          "endMs": 56376,
+          "startMs": 55936,
+          "endMs": 56377,
           "speaker": "narrator"
         },
         {
           "text": "salladı",
-          "startMs": 56376,
-          "endMs": 57023,
+          "startMs": 56377,
+          "endMs": 57024,
           "speaker": "narrator"
         },
         {
           "text": "Okul",
-          "startMs": 59204,
-          "endMs": 59543,
+          "startMs": 59205,
+          "endMs": 59544,
           "speaker": "narrator"
         },
         {
           "text": "duvarı",
-          "startMs": 59543,
-          "endMs": 59925,
+          "startMs": 59544,
+          "endMs": 59926,
           "speaker": "narrator"
         },
         {
           "text": "görününce",
-          "startMs": 59925,
-          "endMs": 60543,
+          "startMs": 59926,
+          "endMs": 60544,
           "speaker": "narrator"
         },
         {
           "text": "adımları",
-          "startMs": 60543,
-          "endMs": 61101,
+          "startMs": 60544,
+          "endMs": 61102,
           "speaker": "narrator"
         },
         {
           "text": "aynı",
-          "startMs": 61101,
-          "endMs": 61454,
+          "startMs": 61102,
+          "endMs": 61455,
           "speaker": "narrator"
         },
         {
           "text": "kaldı",
-          "startMs": 61454,
-          "endMs": 62013,
+          "startMs": 61455,
+          "endMs": 62014,
           "speaker": "narrator"
         },
         {
           "text": "Bahçe",
-          "startMs": 64272,
-          "endMs": 64669,
+          "startMs": 64273,
+          "endMs": 64670,
           "speaker": "narrator"
         },
         {
           "text": "kapısından",
-          "startMs": 64684,
-          "endMs": 65449,
+          "startMs": 64685,
+          "endMs": 65450,
           "speaker": "narrator"
         },
         {
           "text": "yan",
-          "startMs": 65449,
-          "endMs": 65743,
+          "startMs": 65450,
+          "endMs": 65744,
           "speaker": "narrator"
         },
         {
           "text": "yana",
-          "startMs": 65743,
-          "endMs": 66052,
+          "startMs": 65744,
+          "endMs": 66053,
           "speaker": "narrator"
         },
         {
           "text": "geçtiler",
-          "startMs": 66052,
-          "endMs": 66772,
+          "startMs": 66053,
+          "endMs": 66773,
           "speaker": "narrator"
         },
         {
           "text": "zil",
-          "startMs": 68604,
-          "endMs": 68957,
+          "startMs": 68605,
+          "endMs": 68958,
           "speaker": "narrator"
         },
         {
           "text": "henüz",
-          "startMs": 68957,
-          "endMs": 69413,
+          "startMs": 68958,
+          "endMs": 69414,
           "speaker": "narrator"
         },
         {
           "text": "çalmamıştı",
-          "startMs": 69413,
-          "endMs": 70266,
+          "startMs": 69414,
+          "endMs": 70267,
           "speaker": "narrator"
         },
         {
           "text": "Sıranın",
-          "startMs": 72448,
-          "endMs": 72948,
+          "startMs": 72449,
+          "endMs": 72949,
           "speaker": "narrator"
         },
         {
           "text": "kenarına",
-          "startMs": 72948,
-          "endMs": 73522,
+          "startMs": 72949,
+          "endMs": 73523,
           "speaker": "narrator"
         },
         {
           "text": "yan",
-          "startMs": 73522,
-          "endMs": 73816,
+          "startMs": 73523,
+          "endMs": 73817,
           "speaker": "narrator"
         },
         {
           "text": "yana",
-          "startMs": 73816,
-          "endMs": 74110,
+          "startMs": 73817,
+          "endMs": 74111,
           "speaker": "narrator"
         },
         {
           "text": "oturdular",
-          "startMs": 74110,
-          "endMs": 74845,
+          "startMs": 74111,
+          "endMs": 74846,
           "speaker": "narrator"
         },
         {
           "text": "Çantalar",
-          "startMs": 77084,
-          "endMs": 77731,
+          "startMs": 77085,
+          "endMs": 77732,
           "speaker": "narrator"
         },
         {
           "text": "ayak",
-          "startMs": 77731,
-          "endMs": 78040,
+          "startMs": 77732,
+          "endMs": 78041,
           "speaker": "narrator"
         },
         {
           "text": "dibine",
-          "startMs": 78055,
-          "endMs": 78481,
+          "startMs": 78056,
+          "endMs": 78482,
           "speaker": "narrator"
         },
         {
           "text": "indi",
-          "startMs": 78481,
-          "endMs": 78893,
+          "startMs": 78482,
+          "endMs": 78894,
           "speaker": "narrator"
         },
         {
           "text": "Koray",
-          "startMs": 81096,
-          "endMs": 81508,
+          "startMs": 81097,
+          "endMs": 81509,
           "speaker": "narrator"
         },
         {
           "text": "defterini",
-          "startMs": 81508,
-          "endMs": 82096,
+          "startMs": 81509,
+          "endMs": 82097,
           "speaker": "narrator"
         },
         {
           "text": "açtı",
-          "startMs": 82096,
-          "endMs": 82611,
+          "startMs": 82097,
+          "endMs": 82612,
           "speaker": "narrator"
         },
         {
           "text": "dersin",
-          "startMs": 84372,
-          "endMs": 84902,
+          "startMs": 84373,
+          "endMs": 84903,
           "speaker": "narrator"
         },
         {
           "text": "başlamasını",
-          "startMs": 84902,
-          "endMs": 85681,
+          "startMs": 84903,
+          "endMs": 85682,
           "speaker": "narrator"
         },
         {
           "text": "bekledi",
-          "startMs": 85681,
-          "endMs": 86299,
+          "startMs": 85682,
+          "endMs": 86300,
           "speaker": "narrator"
         }
       ],
@@ -684,5 +703,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

@@ -2,10 +2,25 @@
   "pageNumber": 29,
   "durationMs": 103056,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 8334
+      },
+      {
+        "id": "page_turn",
+        "atMs": 15788
+      },
+      {
+        "id": "footsteps",
+        "atMs": 69960
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -397,12 +412,12 @@
       "speaker": "koray",
       "text": "Bunu Kerim için de isterim.",
       "startMs": 50626,
-      "endMs": 53935,
+      "endMs": 53934,
       "sentences": [
         {
           "text": "Bunu Kerim için de isterim.",
           "startMs": 50626,
-          "endMs": 53935,
+          "endMs": 53934,
           "kind": "dialogue"
         }
       ],
@@ -415,7 +430,7 @@
         },
         {
           "text": "Kerim",
-          "startMs": 51274,
+          "startMs": 51273,
           "endMs": 51659,
           "speaker": "koray"
         },
@@ -428,23 +443,23 @@
         {
           "text": "de",
           "startMs": 51916,
-          "endMs": 52045,
+          "endMs": 52044,
           "speaker": "koray"
         },
         {
           "text": "isterim",
-          "startMs": 52045,
-          "endMs": 52645,
+          "startMs": 52044,
+          "endMs": 52644,
           "speaker": "koray"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-4%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 14.78
+        "childSemitones": 15.15
       },
       "emotion": null,
       "kind": "dialogue"
@@ -452,171 +467,171 @@
     {
       "speaker": "narrator",
       "text": "Mushafı kapadı, kapağıyla rafa yasladı. Kartı defterinin arasına koydu, lambayı kıstı. Uyumadan önce Kerim’in adını andı, yorganı çekti, gözünü yumdu.",
-      "startMs": 54485,
-      "endMs": 77677,
+      "startMs": 54484,
+      "endMs": 77676,
       "sentences": [
         {
           "text": "Mushafı kapadı,",
-          "startMs": 54485,
-          "endMs": 56933,
+          "startMs": 54484,
+          "endMs": 56932,
           "kind": "narration"
         },
         {
           "text": "kapağıyla rafa yasladı.",
-          "startMs": 57353,
-          "endMs": 60425,
+          "startMs": 57352,
+          "endMs": 60424,
           "kind": "narration"
         },
         {
           "text": "Kartı defterinin arasına koydu,",
-          "startMs": 61245,
-          "endMs": 64773,
+          "startMs": 61244,
+          "endMs": 64772,
           "kind": "narration"
         },
         {
           "text": "lambayı kıstı.",
-          "startMs": 65193,
-          "endMs": 67665,
+          "startMs": 65192,
+          "endMs": 67664,
           "kind": "narration"
         },
         {
           "text": "Uyumadan önce Kerim’in adını andı,",
-          "startMs": 68485,
-          "endMs": 72061,
+          "startMs": 68484,
+          "endMs": 72060,
           "kind": "narration"
         },
         {
           "text": "yorganı çekti,",
-          "startMs": 72481,
-          "endMs": 74881,
+          "startMs": 72480,
+          "endMs": 74880,
           "kind": "narration"
         },
         {
           "text": "gözünü yumdu.",
-          "startMs": 75301,
-          "endMs": 77677,
+          "startMs": 75300,
+          "endMs": 77676,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Mushafı",
-          "startMs": 54593,
-          "endMs": 55093,
+          "startMs": 54592,
+          "endMs": 55092,
           "speaker": "narrator"
         },
         {
           "text": "kapadı",
-          "startMs": 55093,
-          "endMs": 55623,
+          "startMs": 55092,
+          "endMs": 55622,
           "speaker": "narrator"
         },
         {
           "text": "kapağıyla",
-          "startMs": 57461,
-          "endMs": 58138,
+          "startMs": 57460,
+          "endMs": 58137,
           "speaker": "narrator"
         },
         {
           "text": "rafa",
-          "startMs": 58138,
-          "endMs": 58476,
+          "startMs": 58137,
+          "endMs": 58475,
           "speaker": "narrator"
         },
         {
           "text": "yasladı",
-          "startMs": 58476,
-          "endMs": 59167,
+          "startMs": 58475,
+          "endMs": 59166,
           "speaker": "narrator"
         },
         {
           "text": "Kartı",
-          "startMs": 61353,
-          "endMs": 61750,
+          "startMs": 61352,
+          "endMs": 61749,
           "speaker": "narrator"
         },
         {
           "text": "defterinin",
-          "startMs": 61765,
-          "endMs": 62442,
+          "startMs": 61764,
+          "endMs": 62441,
           "speaker": "narrator"
         },
         {
           "text": "arasına",
-          "startMs": 62442,
-          "endMs": 62927,
+          "startMs": 62441,
+          "endMs": 62926,
           "speaker": "narrator"
         },
         {
           "text": "koydu",
-          "startMs": 62942,
-          "endMs": 63456,
+          "startMs": 62941,
+          "endMs": 63455,
           "speaker": "narrator"
         },
         {
           "text": "lambayı",
-          "startMs": 65301,
-          "endMs": 65890,
+          "startMs": 65300,
+          "endMs": 65889,
           "speaker": "narrator"
         },
         {
           "text": "kıstı",
-          "startMs": 65904,
-          "endMs": 66419,
+          "startMs": 65903,
+          "endMs": 66418,
           "speaker": "narrator"
         },
         {
           "text": "Uyumadan",
-          "startMs": 68593,
-          "endMs": 69137,
+          "startMs": 68592,
+          "endMs": 69136,
           "speaker": "narrator"
         },
         {
           "text": "önce",
-          "startMs": 69152,
-          "endMs": 69490,
+          "startMs": 69151,
+          "endMs": 69489,
           "speaker": "narrator"
         },
         {
           "text": "Kerim’in",
-          "startMs": 69490,
-          "endMs": 69961,
+          "startMs": 69489,
+          "endMs": 69960,
           "speaker": "narrator"
         },
         {
           "text": "adını",
-          "startMs": 69961,
-          "endMs": 70299,
+          "startMs": 69960,
+          "endMs": 70298,
           "speaker": "narrator"
         },
         {
           "text": "andı",
-          "startMs": 70299,
-          "endMs": 70726,
+          "startMs": 70298,
+          "endMs": 70725,
           "speaker": "narrator"
         },
         {
           "text": "yorganı",
-          "startMs": 72589,
-          "endMs": 73133,
+          "startMs": 72588,
+          "endMs": 73132,
           "speaker": "narrator"
         },
         {
           "text": "çekti",
-          "startMs": 73133,
-          "endMs": 73663,
+          "startMs": 73132,
+          "endMs": 73662,
           "speaker": "narrator"
         },
         {
           "text": "gözünü",
-          "startMs": 75409,
-          "endMs": 75909,
+          "startMs": 75408,
+          "endMs": 75908,
           "speaker": "narrator"
         },
         {
           "text": "yumdu",
-          "startMs": 75909,
-          "endMs": 76424,
+          "startMs": 75908,
+          "endMs": 76423,
           "speaker": "narrator"
         }
       ],
@@ -633,99 +648,99 @@
     {
       "speaker": "narrator",
       "text": "Rabbenâ’ğfir lenâ ve li-ihvânine’llezîne sebekûnâ bi’l-îmâni ve lâ tec‘al fî kulûbinâ gıllen li’llezîne âmenû",
-      "startMs": 78877,
-      "endMs": 87973,
+      "startMs": 78876,
+      "endMs": 87972,
       "sentences": [
         {
           "text": "Rabbenâ’ğfir lenâ ve li-ihvânine’llezîne sebekûnâ bi’l-îmâni ve lâ tec‘al fî kulûbinâ gıllen li’llezîne âmenû",
-          "startMs": 78877,
-          "endMs": 87973,
+          "startMs": 78876,
+          "endMs": 87972,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Rabbenâ’ğfir",
-          "startMs": 78989,
-          "endMs": 79817,
+          "startMs": 78988,
+          "endMs": 79816,
           "speaker": "narrator"
         },
         {
           "text": "lenâ",
-          "startMs": 79817,
-          "endMs": 80192,
+          "startMs": 79816,
+          "endMs": 80191,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 80192,
-          "endMs": 80333,
+          "startMs": 80191,
+          "endMs": 80332,
           "speaker": "narrator"
         },
         {
           "text": "li-ihvânine’llezîne",
-          "startMs": 80333,
-          "endMs": 81708,
+          "startMs": 80332,
+          "endMs": 81707,
           "speaker": "narrator"
         },
         {
           "text": "sebekûnâ",
-          "startMs": 81708,
-          "endMs": 82302,
+          "startMs": 81707,
+          "endMs": 82301,
           "speaker": "narrator"
         },
         {
           "text": "bi’l-îmâni",
-          "startMs": 82302,
-          "endMs": 83005,
+          "startMs": 82301,
+          "endMs": 83004,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 83083,
-          "endMs": 83255,
+          "startMs": 83082,
+          "endMs": 83254,
           "speaker": "narrator"
         },
         {
           "text": "lâ",
-          "startMs": 83255,
-          "endMs": 83567,
+          "startMs": 83254,
+          "endMs": 83566,
           "speaker": "narrator"
         },
         {
           "text": "tec‘al",
-          "startMs": 83583,
-          "endMs": 84052,
+          "startMs": 83582,
+          "endMs": 84051,
           "speaker": "narrator"
         },
         {
           "text": "fî",
-          "startMs": 84052,
-          "endMs": 84255,
+          "startMs": 84051,
+          "endMs": 84254,
           "speaker": "narrator"
         },
         {
           "text": "kulûbinâ",
-          "startMs": 84270,
-          "endMs": 84786,
+          "startMs": 84269,
+          "endMs": 84785,
           "speaker": "narrator"
         },
         {
           "text": "gıllen",
-          "startMs": 84786,
-          "endMs": 85255,
+          "startMs": 84785,
+          "endMs": 85254,
           "speaker": "narrator"
         },
         {
           "text": "li’llezîne",
-          "startMs": 85255,
-          "endMs": 85833,
+          "startMs": 85254,
+          "endMs": 85832,
           "speaker": "narrator"
         },
         {
           "text": "âmenû",
-          "startMs": 85833,
-          "endMs": 86333,
+          "startMs": 85832,
+          "endMs": 86332,
           "speaker": "narrator"
         }
       ],
@@ -742,111 +757,111 @@
     {
       "speaker": "narrator",
       "text": "Rabbimiz, bizi ve bizden önce iman etmiş kardeşlerimizi bağışla. İnananlara karşı kalplerimizde kin bırakma.",
-      "startMs": 89173,
-      "endMs": 102989,
+      "startMs": 89172,
+      "endMs": 102988,
       "sentences": [
         {
           "text": "Rabbimiz,",
-          "startMs": 89173,
-          "endMs": 91405,
+          "startMs": 89172,
+          "endMs": 91404,
           "kind": "narration"
         },
         {
           "text": "bizi ve bizden önce iman etmiş kardeşlerimizi bağışla.",
-          "startMs": 91825,
-          "endMs": 97537,
+          "startMs": 91824,
+          "endMs": 97536,
           "kind": "narration"
         },
         {
           "text": "İnananlara karşı kalplerimizde kin bırakma.",
-          "startMs": 98357,
-          "endMs": 102989,
+          "startMs": 98356,
+          "endMs": 102988,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Rabbimiz",
-          "startMs": 89285,
-          "endMs": 90176,
+          "startMs": 89284,
+          "endMs": 90175,
           "speaker": "narrator"
         },
         {
           "text": "bizi",
-          "startMs": 91937,
-          "endMs": 92390,
+          "startMs": 91936,
+          "endMs": 92389,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 92390,
-          "endMs": 92578,
+          "startMs": 92389,
+          "endMs": 92577,
           "speaker": "narrator"
         },
         {
           "text": "bizden",
-          "startMs": 92578,
-          "endMs": 93093,
+          "startMs": 92577,
+          "endMs": 93092,
           "speaker": "narrator"
         },
         {
           "text": "önce",
-          "startMs": 93093,
-          "endMs": 93500,
+          "startMs": 93092,
+          "endMs": 93499,
           "speaker": "narrator"
         },
         {
           "text": "iman",
-          "startMs": 93500,
-          "endMs": 94000,
+          "startMs": 93499,
+          "endMs": 93999,
           "speaker": "narrator"
         },
         {
           "text": "etmiş",
-          "startMs": 94015,
-          "endMs": 94453,
+          "startMs": 94014,
+          "endMs": 94452,
           "speaker": "narrator"
         },
         {
           "text": "kardeşlerimizi",
-          "startMs": 94453,
-          "endMs": 95484,
+          "startMs": 94452,
+          "endMs": 95483,
           "speaker": "narrator"
         },
         {
           "text": "bağışla",
-          "startMs": 95484,
-          "endMs": 96140,
+          "startMs": 95483,
+          "endMs": 96139,
           "speaker": "narrator"
         },
         {
           "text": "İnananlara",
-          "startMs": 98469,
-          "endMs": 99235,
+          "startMs": 98468,
+          "endMs": 99234,
           "speaker": "narrator"
         },
         {
           "text": "karşı",
-          "startMs": 99235,
-          "endMs": 99735,
+          "startMs": 99234,
+          "endMs": 99734,
           "speaker": "narrator"
         },
         {
           "text": "kalplerimizde",
-          "startMs": 99735,
-          "endMs": 100672,
+          "startMs": 99734,
+          "endMs": 100671,
           "speaker": "narrator"
         },
         {
           "text": "kin",
-          "startMs": 100672,
-          "endMs": 100938,
+          "startMs": 100671,
+          "endMs": 100937,
           "speaker": "narrator"
         },
         {
           "text": "bırakma",
-          "startMs": 100938,
-          "endMs": 101594,
+          "startMs": 100937,
+          "endMs": 101593,
           "speaker": "narrator"
         }
       ],
@@ -860,5 +875,6 @@
       "emotion": null,
       "kind": "dua_meaning"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

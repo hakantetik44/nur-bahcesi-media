@@ -1,11 +1,38 @@
 {
   "pageNumber": 6,
-  "durationMs": 120984,
+  "durationMs": 121008,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "page_turn",
+        "atMs": 9451
+      },
+      {
+        "id": "door_knock",
+        "atMs": 16919
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 20846
+      },
+      {
+        "id": "water_pour",
+        "atMs": 24590
+      },
+      {
+        "id": "bird_song",
+        "atMs": 26066
+      },
+      {
+        "id": "footsteps",
+        "atMs": 27113
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -488,30 +515,30 @@
       "speaker": "koray",
       "text": "Göndermedim; Kare aklımda; Yarın gönderene söyleyeceğim: bunu gönderme;",
       "startMs": 60080,
-      "endMs": 72598,
+      "endMs": 72597,
       "sentences": [
         {
           "text": "Göndermedim;",
           "startMs": 60080,
-          "endMs": 62583,
+          "endMs": 62585,
           "kind": "dialogue"
         },
         {
           "text": "Kare aklımda;",
-          "startMs": 63083,
-          "endMs": 65428,
+          "startMs": 63085,
+          "endMs": 65426,
           "kind": "dialogue"
         },
         {
           "text": "Yarın gönderene söyleyeceğim:",
-          "startMs": 65928,
-          "endMs": 69446,
+          "startMs": 65926,
+          "endMs": 69443,
           "kind": "dialogue"
         },
         {
           "text": "bunu gönderme;",
-          "startMs": 69966,
-          "endMs": 72598,
+          "startMs": 69963,
+          "endMs": 72597,
           "kind": "dialogue"
         }
       ],
@@ -519,59 +546,59 @@
         {
           "text": "Göndermedim",
           "startMs": 60183,
-          "endMs": 61281,
+          "endMs": 61282,
           "speaker": "koray"
         },
         {
           "text": "Kare",
-          "startMs": 63186,
-          "endMs": 63497,
+          "startMs": 63188,
+          "endMs": 63498,
           "speaker": "koray"
         },
         {
           "text": "aklımda",
-          "startMs": 63497,
-          "endMs": 64074,
+          "startMs": 63498,
+          "endMs": 64075,
           "speaker": "koray"
         },
         {
           "text": "Yarın",
-          "startMs": 66033,
-          "endMs": 66561,
+          "startMs": 66031,
+          "endMs": 66559,
           "speaker": "koray"
         },
         {
           "text": "gönderene",
-          "startMs": 66575,
-          "endMs": 67175,
+          "startMs": 66573,
+          "endMs": 67173,
           "speaker": "koray"
         },
         {
           "text": "söyleyeceğim",
-          "startMs": 67175,
-          "endMs": 68089,
+          "startMs": 67173,
+          "endMs": 68086,
           "speaker": "koray"
         },
         {
           "text": "bunu",
-          "startMs": 70070,
-          "endMs": 70608,
+          "startMs": 70067,
+          "endMs": 70605,
           "speaker": "koray"
         },
         {
           "text": "gönderme",
-          "startMs": 70608,
-          "endMs": 71344,
+          "startMs": 70605,
+          "endMs": 71342,
           "speaker": "koray"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-4%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 14.78
+        "childSemitones": 15.15
       },
       "emotion": null,
       "kind": "dialogue"
@@ -579,99 +606,99 @@
     {
       "speaker": "baba",
       "text": "Kısaca söyle, oğlum; Bir kere daha bakmak da kalbi çeker; Kapat;",
-      "startMs": 73148,
-      "endMs": 85488,
+      "startMs": 73147,
+      "endMs": 85487,
       "sentences": [
         {
           "text": "Kısaca söyle,",
-          "startMs": 73148,
-          "endMs": 75692,
+          "startMs": 73147,
+          "endMs": 75691,
           "kind": "dialogue"
         },
         {
           "text": "oğlum;",
-          "startMs": 76112,
-          "endMs": 78176,
+          "startMs": 76111,
+          "endMs": 78175,
           "kind": "dialogue"
         },
         {
           "text": "Bir kere daha bakmak da kalbi çeker;",
-          "startMs": 78676,
-          "endMs": 83068,
+          "startMs": 78675,
+          "endMs": 83067,
           "kind": "dialogue"
         },
         {
           "text": "Kapat;",
-          "startMs": 83568,
-          "endMs": 85488,
+          "startMs": 83567,
+          "endMs": 85487,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Kısaca",
-          "startMs": 73256,
-          "endMs": 73859,
+          "startMs": 73255,
+          "endMs": 73858,
           "speaker": "baba"
         },
         {
           "text": "söyle",
-          "startMs": 73859,
-          "endMs": 74374,
+          "startMs": 73858,
+          "endMs": 74373,
           "speaker": "baba"
         },
         {
           "text": "oğlum",
-          "startMs": 76220,
-          "endMs": 76926,
+          "startMs": 76219,
+          "endMs": 76925,
           "speaker": "baba"
         },
         {
           "text": "Bir",
-          "startMs": 78784,
-          "endMs": 79167,
+          "startMs": 78783,
+          "endMs": 79166,
           "speaker": "baba"
         },
         {
           "text": "kere",
-          "startMs": 79461,
-          "endMs": 79784,
+          "startMs": 79460,
+          "endMs": 79783,
           "speaker": "baba"
         },
         {
           "text": "daha",
-          "startMs": 79784,
-          "endMs": 80064,
+          "startMs": 79783,
+          "endMs": 80063,
           "speaker": "baba"
         },
         {
           "text": "bakmak",
-          "startMs": 80064,
-          "endMs": 80564,
+          "startMs": 80063,
+          "endMs": 80563,
           "speaker": "baba"
         },
         {
           "text": "da",
-          "startMs": 80564,
-          "endMs": 80696,
+          "startMs": 80563,
+          "endMs": 80695,
           "speaker": "baba"
         },
         {
           "text": "kalbi",
-          "startMs": 80696,
-          "endMs": 81123,
+          "startMs": 80695,
+          "endMs": 81122,
           "speaker": "baba"
         },
         {
           "text": "çeker",
-          "startMs": 81123,
-          "endMs": 81637,
+          "startMs": 81122,
+          "endMs": 81636,
           "speaker": "baba"
         },
         {
           "text": "Kapat",
-          "startMs": 83676,
-          "endMs": 84220,
+          "startMs": 83675,
+          "endMs": 84219,
           "speaker": "baba"
         }
       ],
@@ -688,49 +715,49 @@
     {
       "speaker": "koray",
       "text": "Kapattım; Uzun yazmayacağım;",
-      "startMs": 86038,
-      "endMs": 91584,
+      "startMs": 86037,
+      "endMs": 91582,
       "sentences": [
         {
           "text": "Kapattım;",
-          "startMs": 86038,
-          "endMs": 88088,
+          "startMs": 86037,
+          "endMs": 88085,
           "kind": "dialogue"
         },
         {
           "text": "Uzun yazmayacağım;",
-          "startMs": 88588,
-          "endMs": 91584,
+          "startMs": 88585,
+          "endMs": 91582,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Kapattım",
-          "startMs": 86140,
-          "endMs": 86908,
+          "startMs": 86139,
+          "endMs": 86906,
           "speaker": "koray"
         },
         {
           "text": "Uzun",
-          "startMs": 88693,
-          "endMs": 89305,
+          "startMs": 88690,
+          "endMs": 89302,
           "speaker": "koray"
         },
         {
           "text": "yazmayacağım",
-          "startMs": 89305,
-          "endMs": 90273,
+          "startMs": 89302,
+          "endMs": 90270,
           "speaker": "koray"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-4%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 14.78
+        "childSemitones": 15.15
       },
       "emotion": null,
       "kind": "dialogue"
@@ -738,237 +765,237 @@
     {
       "speaker": "narrator",
       "text": "Babası gözlüğünü masaya bıraktı, Koray'ın yüzüne baktı, uzun sormadı; Koray telefonu evin orta rafına bıraktı, ekranı duvara dönüktü. Odasına geçti, yarın söyleyeceği üç kelimeyi içinden bir kez geçirdi, yorganı çekti.",
-      "startMs": 92134,
-      "endMs": 120922,
+      "startMs": 92132,
+      "endMs": 120920,
       "sentences": [
         {
           "text": "Babası gözlüğünü masaya bıraktı,",
-          "startMs": 92134,
-          "endMs": 95686,
+          "startMs": 92132,
+          "endMs": 95684,
           "kind": "narration"
         },
         {
           "text": "Koray'ın yüzüne baktı,",
-          "startMs": 96106,
-          "endMs": 98938,
+          "startMs": 96104,
+          "endMs": 98936,
           "kind": "narration"
         },
         {
           "text": "uzun sormadı;",
-          "startMs": 99358,
-          "endMs": 101758,
+          "startMs": 99356,
+          "endMs": 101756,
           "kind": "narration"
         },
         {
           "text": "Koray telefonu evin orta rafına bıraktı,",
-          "startMs": 102258,
-          "endMs": 106266,
+          "startMs": 102256,
+          "endMs": 106264,
           "kind": "narration"
         },
         {
           "text": "ekranı duvara dönüktü.",
-          "startMs": 106686,
-          "endMs": 109470,
+          "startMs": 106684,
+          "endMs": 109468,
           "kind": "narration"
         },
         {
           "text": "Odasına geçti,",
-          "startMs": 110290,
-          "endMs": 112786,
+          "startMs": 110288,
+          "endMs": 112784,
           "kind": "narration"
         },
         {
           "text": "yarın söyleyeceği üç kelimeyi içinden bir kez geçirdi,",
-          "startMs": 113206,
-          "endMs": 118102,
+          "startMs": 113204,
+          "endMs": 118100,
           "kind": "narration"
         },
         {
           "text": "yorganı çekti.",
-          "startMs": 118522,
-          "endMs": 120922,
+          "startMs": 118520,
+          "endMs": 120920,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Babası",
-          "startMs": 92242,
-          "endMs": 92728,
+          "startMs": 92240,
+          "endMs": 92726,
           "speaker": "narrator"
         },
         {
           "text": "gözlüğünü",
-          "startMs": 92728,
-          "endMs": 93331,
+          "startMs": 92726,
+          "endMs": 93329,
           "speaker": "narrator"
         },
         {
           "text": "masaya",
-          "startMs": 93331,
-          "endMs": 93772,
+          "startMs": 93329,
+          "endMs": 93770,
           "speaker": "narrator"
         },
         {
           "text": "bıraktı",
-          "startMs": 93772,
-          "endMs": 94360,
+          "startMs": 93770,
+          "endMs": 94358,
           "speaker": "narrator"
         },
         {
           "text": "Koray'ın",
-          "startMs": 96214,
-          "endMs": 96729,
+          "startMs": 96212,
+          "endMs": 96727,
           "speaker": "narrator"
         },
         {
           "text": "yüzüne",
-          "startMs": 96729,
-          "endMs": 97170,
+          "startMs": 96727,
+          "endMs": 97168,
           "speaker": "narrator"
         },
         {
           "text": "baktı",
-          "startMs": 97170,
-          "endMs": 97670,
+          "startMs": 97168,
+          "endMs": 97668,
           "speaker": "narrator"
         },
         {
           "text": "uzun",
-          "startMs": 99466,
-          "endMs": 99849,
+          "startMs": 99464,
+          "endMs": 99847,
           "speaker": "narrator"
         },
         {
           "text": "sormadı",
-          "startMs": 99849,
-          "endMs": 100510,
+          "startMs": 99847,
+          "endMs": 100508,
           "speaker": "narrator"
         },
         {
           "text": "Koray",
-          "startMs": 102366,
-          "endMs": 102763,
+          "startMs": 102364,
+          "endMs": 102761,
           "speaker": "narrator"
         },
         {
           "text": "telefonu",
-          "startMs": 102763,
-          "endMs": 103308,
+          "startMs": 102761,
+          "endMs": 103306,
           "speaker": "narrator"
         },
         {
           "text": "evin",
-          "startMs": 103308,
-          "endMs": 103631,
+          "startMs": 103306,
+          "endMs": 103629,
           "speaker": "narrator"
         },
         {
           "text": "orta",
-          "startMs": 103660,
-          "endMs": 104013,
+          "startMs": 103658,
+          "endMs": 104011,
           "speaker": "narrator"
         },
         {
           "text": "rafına",
-          "startMs": 104013,
-          "endMs": 104396,
+          "startMs": 104011,
+          "endMs": 104394,
           "speaker": "narrator"
         },
         {
           "text": "bıraktı",
-          "startMs": 104396,
-          "endMs": 104984,
+          "startMs": 104394,
+          "endMs": 104982,
           "speaker": "narrator"
         },
         {
           "text": "ekranı",
-          "startMs": 106794,
-          "endMs": 107250,
+          "startMs": 106792,
+          "endMs": 107248,
           "speaker": "narrator"
         },
         {
           "text": "duvara",
-          "startMs": 107250,
-          "endMs": 107691,
+          "startMs": 107248,
+          "endMs": 107689,
           "speaker": "narrator"
         },
         {
           "text": "dönüktü",
-          "startMs": 107691,
-          "endMs": 108280,
+          "startMs": 107689,
+          "endMs": 108278,
           "speaker": "narrator"
         },
         {
           "text": "Odasına",
-          "startMs": 110398,
-          "endMs": 110972,
+          "startMs": 110396,
+          "endMs": 110970,
           "speaker": "narrator"
         },
         {
           "text": "geçti",
-          "startMs": 110972,
-          "endMs": 111516,
+          "startMs": 110970,
+          "endMs": 111514,
           "speaker": "narrator"
         },
         {
           "text": "yarın",
-          "startMs": 113314,
-          "endMs": 113667,
+          "startMs": 113312,
+          "endMs": 113665,
           "speaker": "narrator"
         },
         {
           "text": "söyleyeceği",
-          "startMs": 113667,
-          "endMs": 114432,
+          "startMs": 113665,
+          "endMs": 114430,
           "speaker": "narrator"
         },
         {
           "text": "üç",
-          "startMs": 114432,
-          "endMs": 114638,
+          "startMs": 114430,
+          "endMs": 114636,
           "speaker": "narrator"
         },
         {
           "text": "kelimeyi",
-          "startMs": 114711,
-          "endMs": 115167,
+          "startMs": 114709,
+          "endMs": 115165,
           "speaker": "narrator"
         },
         {
           "text": "içinden",
-          "startMs": 115167,
-          "endMs": 115726,
+          "startMs": 115165,
+          "endMs": 115724,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 115726,
-          "endMs": 115858,
+          "startMs": 115724,
+          "endMs": 115856,
           "speaker": "narrator"
         },
         {
           "text": "kez",
-          "startMs": 115858,
-          "endMs": 116167,
+          "startMs": 115856,
+          "endMs": 116165,
           "speaker": "narrator"
         },
         {
           "text": "geçirdi",
-          "startMs": 116167,
-          "endMs": 116785,
+          "startMs": 116165,
+          "endMs": 116783,
           "speaker": "narrator"
         },
         {
           "text": "yorganı",
-          "startMs": 118630,
-          "endMs": 119174,
+          "startMs": 118628,
+          "endMs": 119172,
           "speaker": "narrator"
         },
         {
           "text": "çekti",
-          "startMs": 119174,
-          "endMs": 119704,
+          "startMs": 119172,
+          "endMs": 119702,
           "speaker": "narrator"
         }
       ],
@@ -982,5 +1009,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

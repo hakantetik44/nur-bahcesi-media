@@ -2,10 +2,29 @@
   "pageNumber": 11,
   "durationMs": 93888,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "cat_meow",
+        "atMs": 1697
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 4608
+      },
+      {
+        "id": "page_turn",
+        "atMs": 56035
+      },
+      {
+        "id": "footsteps",
+        "atMs": 80694
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -457,18 +476,18 @@
       "speaker": "koray",
       "text": "Dün yoktun, bu sayfa lazım olur.",
       "startMs": 52798,
-      "endMs": 58673,
+      "endMs": 58669,
       "sentences": [
         {
           "text": "Dün yoktun,",
           "startMs": 52798,
-          "endMs": 55073,
+          "endMs": 55070,
           "kind": "dialogue"
         },
         {
           "text": "bu sayfa lazım olur.",
-          "startMs": 55493,
-          "endMs": 58673,
+          "startMs": 55490,
+          "endMs": 58669,
           "kind": "dialogue"
         }
       ],
@@ -476,47 +495,47 @@
         {
           "text": "Dün",
           "startMs": 52901,
-          "endMs": 53226,
+          "endMs": 53225,
           "speaker": "koray"
         },
         {
           "text": "yoktun",
-          "startMs": 53338,
-          "endMs": 53930,
+          "startMs": 53337,
+          "endMs": 53928,
           "speaker": "koray"
         },
         {
           "text": "bu",
-          "startMs": 55597,
-          "endMs": 55911,
+          "startMs": 55594,
+          "endMs": 55908,
           "speaker": "koray"
         },
         {
           "text": "sayfa",
-          "startMs": 56038,
-          "endMs": 56551,
+          "startMs": 56035,
+          "endMs": 56548,
           "speaker": "koray"
         },
         {
           "text": "lazım",
-          "startMs": 56551,
-          "endMs": 57020,
+          "startMs": 56548,
+          "endMs": 57017,
           "speaker": "koray"
         },
         {
           "text": "olur",
-          "startMs": 57020,
-          "endMs": 57333,
+          "startMs": 57017,
+          "endMs": 57329,
           "speaker": "koray"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-4%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 14.78
+        "childSemitones": 15.15
       },
       "emotion": null,
       "kind": "dialogue"
@@ -524,267 +543,267 @@
     {
       "speaker": "narrator",
       "text": "Kerim kâğıdın kenarını düzeltti, çantasına yerleştirirken teşekkürü kısa tuttu. Kendine istediğini kardeşin için de iste denirdi, hadiste böyle geçer. Vermek oydu. Koray merdivene indi, kabarma geçti. Çantanın fermuarı kısaca öttü, Kerim kâğıdı içeri aldı.",
-      "startMs": 59223,
-      "endMs": 93823,
+      "startMs": 59219,
+      "endMs": 93819,
       "sentences": [
         {
           "text": "Kerim kâğıdın kenarını düzeltti,",
-          "startMs": 59223,
-          "endMs": 62655,
+          "startMs": 59219,
+          "endMs": 62651,
           "kind": "narration"
         },
         {
           "text": "çantasına yerleştirirken teşekkürü kısa tuttu.",
-          "startMs": 63075,
-          "endMs": 67611,
+          "startMs": 63071,
+          "endMs": 67607,
           "kind": "narration"
         },
         {
           "text": "Kendine istediğini kardeşin için de iste denirdi,",
-          "startMs": 68431,
-          "endMs": 72943,
+          "startMs": 68427,
+          "endMs": 72939,
           "kind": "narration"
         },
         {
           "text": "hadiste böyle geçer.",
-          "startMs": 73363,
-          "endMs": 76243,
+          "startMs": 73359,
+          "endMs": 76239,
           "kind": "narration"
         },
         {
           "text": "Vermek oydu.",
-          "startMs": 77063,
-          "endMs": 79343,
+          "startMs": 77059,
+          "endMs": 79339,
           "kind": "narration"
         },
         {
           "text": "Koray merdivene indi,",
-          "startMs": 80163,
-          "endMs": 83139,
+          "startMs": 80159,
+          "endMs": 83135,
           "kind": "narration"
         },
         {
           "text": "kabarma geçti.",
-          "startMs": 83559,
-          "endMs": 85983,
+          "startMs": 83555,
+          "endMs": 85979,
           "kind": "narration"
         },
         {
           "text": "Çantanın fermuarı kısaca öttü,",
-          "startMs": 86803,
-          "endMs": 90427,
+          "startMs": 86799,
+          "endMs": 90423,
           "kind": "narration"
         },
         {
           "text": "Kerim kâğıdı içeri aldı.",
-          "startMs": 90847,
-          "endMs": 93823,
+          "startMs": 90843,
+          "endMs": 93819,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Kerim",
-          "startMs": 59331,
-          "endMs": 59684,
+          "startMs": 59327,
+          "endMs": 59680,
           "speaker": "narrator"
         },
         {
           "text": "kâğıdın",
-          "startMs": 59684,
-          "endMs": 60140,
+          "startMs": 59680,
+          "endMs": 60136,
           "speaker": "narrator"
         },
         {
           "text": "kenarını",
-          "startMs": 60140,
-          "endMs": 60640,
+          "startMs": 60136,
+          "endMs": 60636,
           "speaker": "narrator"
         },
         {
           "text": "düzeltti",
-          "startMs": 60640,
-          "endMs": 61361,
+          "startMs": 60636,
+          "endMs": 61357,
           "speaker": "narrator"
         },
         {
           "text": "çantasına",
-          "startMs": 63183,
-          "endMs": 63874,
+          "startMs": 63179,
+          "endMs": 63870,
           "speaker": "narrator"
         },
         {
           "text": "yerleştirirken",
-          "startMs": 63875,
-          "endMs": 64992,
+          "startMs": 63871,
+          "endMs": 64988,
           "speaker": "narrator"
         },
         {
           "text": "teşekkürü",
-          "startMs": 64992,
-          "endMs": 65610,
+          "startMs": 64988,
+          "endMs": 65606,
           "speaker": "narrator"
         },
         {
           "text": "kısa",
-          "startMs": 65625,
-          "endMs": 65933,
+          "startMs": 65621,
+          "endMs": 65929,
           "speaker": "narrator"
         },
         {
           "text": "tuttu",
-          "startMs": 65933,
-          "endMs": 66419,
+          "startMs": 65929,
+          "endMs": 66415,
           "speaker": "narrator"
         },
         {
           "text": "Kendine",
-          "startMs": 68539,
-          "endMs": 69025,
+          "startMs": 68535,
+          "endMs": 69021,
           "speaker": "narrator"
         },
         {
           "text": "istediğini",
-          "startMs": 69025,
-          "endMs": 69628,
+          "startMs": 69021,
+          "endMs": 69624,
           "speaker": "narrator"
         },
         {
           "text": "kardeşin",
-          "startMs": 69628,
-          "endMs": 70275,
+          "startMs": 69624,
+          "endMs": 70271,
           "speaker": "narrator"
         },
         {
           "text": "için",
-          "startMs": 70275,
-          "endMs": 70554,
+          "startMs": 70271,
+          "endMs": 70550,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 70554,
-          "endMs": 70716,
+          "startMs": 70550,
+          "endMs": 70712,
           "speaker": "narrator"
         },
         {
           "text": "iste",
-          "startMs": 70716,
-          "endMs": 71025,
+          "startMs": 70712,
+          "endMs": 71021,
           "speaker": "narrator"
         },
         {
           "text": "denirdi",
-          "startMs": 71025,
-          "endMs": 71613,
+          "startMs": 71021,
+          "endMs": 71609,
           "speaker": "narrator"
         },
         {
           "text": "hadiste",
-          "startMs": 73471,
-          "endMs": 74089,
+          "startMs": 73467,
+          "endMs": 74085,
           "speaker": "narrator"
         },
         {
           "text": "böyle",
-          "startMs": 74089,
-          "endMs": 74471,
+          "startMs": 74085,
+          "endMs": 74467,
           "speaker": "narrator"
         },
         {
           "text": "geçer",
-          "startMs": 74471,
-          "endMs": 75001,
+          "startMs": 74467,
+          "endMs": 74997,
           "speaker": "narrator"
         },
         {
           "text": "Vermek",
-          "startMs": 77171,
-          "endMs": 77686,
+          "startMs": 77167,
+          "endMs": 77682,
           "speaker": "narrator"
         },
         {
           "text": "oydu",
-          "startMs": 77715,
-          "endMs": 78171,
+          "startMs": 77711,
+          "endMs": 78167,
           "speaker": "narrator"
         },
         {
           "text": "Koray",
-          "startMs": 80271,
-          "endMs": 80698,
+          "startMs": 80267,
+          "endMs": 80694,
           "speaker": "narrator"
         },
         {
           "text": "merdivene",
-          "startMs": 80698,
-          "endMs": 81360,
+          "startMs": 80694,
+          "endMs": 81356,
           "speaker": "narrator"
         },
         {
           "text": "indi",
-          "startMs": 81360,
-          "endMs": 81801,
+          "startMs": 81356,
+          "endMs": 81797,
           "speaker": "narrator"
         },
         {
           "text": "kabarma",
-          "startMs": 83667,
-          "endMs": 84211,
+          "startMs": 83663,
+          "endMs": 84207,
           "speaker": "narrator"
         },
         {
           "text": "geçti",
-          "startMs": 84211,
-          "endMs": 84741,
+          "startMs": 84207,
+          "endMs": 84737,
           "speaker": "narrator"
         },
         {
           "text": "Çantanın",
-          "startMs": 86911,
-          "endMs": 87529,
+          "startMs": 86907,
+          "endMs": 87525,
           "speaker": "narrator"
         },
         {
           "text": "fermuarı",
-          "startMs": 87529,
-          "endMs": 88176,
+          "startMs": 87525,
+          "endMs": 88172,
           "speaker": "narrator"
         },
         {
           "text": "kısaca",
-          "startMs": 88191,
-          "endMs": 88661,
+          "startMs": 88187,
+          "endMs": 88657,
           "speaker": "narrator"
         },
         {
           "text": "öttü",
-          "startMs": 88661,
-          "endMs": 89132,
+          "startMs": 88657,
+          "endMs": 89128,
           "speaker": "narrator"
         },
         {
           "text": "Kerim",
-          "startMs": 90955,
-          "endMs": 91294,
+          "startMs": 90951,
+          "endMs": 91290,
           "speaker": "narrator"
         },
         {
           "text": "kâğıdı",
-          "startMs": 91294,
-          "endMs": 91735,
+          "startMs": 91290,
+          "endMs": 91731,
           "speaker": "narrator"
         },
         {
           "text": "içeri",
-          "startMs": 91735,
-          "endMs": 92102,
+          "startMs": 91731,
+          "endMs": 92098,
           "speaker": "narrator"
         },
         {
           "text": "aldı",
-          "startMs": 92102,
-          "endMs": 92573,
+          "startMs": 92098,
+          "endMs": 92569,
           "speaker": "narrator"
         }
       ],
@@ -798,5 +817,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }
