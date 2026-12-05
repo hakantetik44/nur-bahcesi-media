@@ -2,10 +2,17 @@
   "pageNumber": 19,
   "durationMs": 46536,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "footsteps",
+        "atMs": 30334
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -260,12 +267,12 @@
       "speaker": "elif",
       "text": "Ne kadar sessiz.",
       "startMs": 29622,
-      "endMs": 32215,
+      "endMs": 32212,
       "sentences": [
         {
           "text": "Ne kadar sessiz.",
           "startMs": 29622,
-          "endMs": 32215,
+          "endMs": 32212,
           "kind": "dialogue"
         }
       ],
@@ -279,13 +286,13 @@
         {
           "text": "kadar",
           "startMs": 29902,
-          "endMs": 30335,
+          "endMs": 30334,
           "speaker": "elif"
         },
         {
           "text": "sessiz",
-          "startMs": 30335,
-          "endMs": 31014,
+          "startMs": 30334,
+          "endMs": 31012,
           "speaker": "elif"
         }
       ],
@@ -295,7 +302,7 @@
         "rate": "-8%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.09
+        "childSemitones": 6.73
       },
       "emotion": null,
       "kind": "dialogue"
@@ -303,129 +310,129 @@
     {
       "speaker": "narrator",
       "text": "Ama bu boş bir sessizlik değilmiş. Elif'e göre dolu bir sessizlikmiş. Tıpkı sevilen birinin yanında susmak gibi.",
-      "startMs": 32765,
-      "endMs": 46477,
+      "startMs": 32762,
+      "endMs": 46474,
       "sentences": [
         {
           "text": "Ama bu boş bir sessizlik değilmiş.",
-          "startMs": 32765,
-          "endMs": 36677,
+          "startMs": 32762,
+          "endMs": 36674,
           "kind": "narration"
         },
         {
           "text": "Elif'e göre dolu bir sessizlikmiş.",
-          "startMs": 37497,
-          "endMs": 41385,
+          "startMs": 37494,
+          "endMs": 41382,
           "kind": "narration"
         },
         {
           "text": "Tıpkı sevilen birinin yanında susmak gibi.",
-          "startMs": 42205,
-          "endMs": 46477,
+          "startMs": 42202,
+          "endMs": 46474,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Ama",
-          "startMs": 32873,
-          "endMs": 33182,
+          "startMs": 32870,
+          "endMs": 33179,
           "speaker": "narrator"
         },
         {
           "text": "bu",
-          "startMs": 33270,
-          "endMs": 33462,
+          "startMs": 33267,
+          "endMs": 33459,
           "speaker": "narrator"
         },
         {
           "text": "boş",
-          "startMs": 33462,
-          "endMs": 33770,
+          "startMs": 33459,
+          "endMs": 33767,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 33770,
-          "endMs": 33962,
+          "startMs": 33767,
+          "endMs": 33959,
           "speaker": "narrator"
         },
         {
           "text": "sessizlik",
-          "startMs": 33962,
-          "endMs": 34638,
+          "startMs": 33959,
+          "endMs": 34635,
           "speaker": "narrator"
         },
         {
           "text": "değilmiş",
-          "startMs": 34653,
-          "endMs": 35344,
+          "startMs": 34650,
+          "endMs": 35341,
           "speaker": "narrator"
         },
         {
           "text": "Elif'e",
-          "startMs": 37605,
-          "endMs": 38179,
+          "startMs": 37602,
+          "endMs": 38176,
           "speaker": "narrator"
         },
         {
           "text": "göre",
-          "startMs": 38179,
-          "endMs": 38473,
+          "startMs": 38176,
+          "endMs": 38470,
           "speaker": "narrator"
         },
         {
           "text": "dolu",
-          "startMs": 38473,
-          "endMs": 38796,
+          "startMs": 38470,
+          "endMs": 38793,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 38797,
-          "endMs": 38973,
+          "startMs": 38794,
+          "endMs": 38970,
           "speaker": "narrator"
         },
         {
           "text": "sessizlikmiş",
-          "startMs": 38973,
-          "endMs": 40046,
+          "startMs": 38970,
+          "endMs": 40043,
           "speaker": "narrator"
         },
         {
           "text": "Tıpkı",
-          "startMs": 42313,
-          "endMs": 42784,
+          "startMs": 42310,
+          "endMs": 42781,
           "speaker": "narrator"
         },
         {
           "text": "sevilen",
-          "startMs": 42813,
-          "endMs": 43387,
+          "startMs": 42810,
+          "endMs": 43384,
           "speaker": "narrator"
         },
         {
           "text": "birinin",
-          "startMs": 43416,
-          "endMs": 43784,
+          "startMs": 43413,
+          "endMs": 43781,
           "speaker": "narrator"
         },
         {
           "text": "yanında",
-          "startMs": 43784,
-          "endMs": 44254,
+          "startMs": 43781,
+          "endMs": 44251,
           "speaker": "narrator"
         },
         {
           "text": "susmak",
-          "startMs": 44255,
-          "endMs": 44784,
+          "startMs": 44252,
+          "endMs": 44781,
           "speaker": "narrator"
         },
         {
           "text": "gibi",
-          "startMs": 44784,
-          "endMs": 45137,
+          "startMs": 44781,
+          "endMs": 45134,
           "speaker": "narrator"
         }
       ],
@@ -439,5 +446,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

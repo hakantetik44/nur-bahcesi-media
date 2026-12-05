@@ -1,11 +1,26 @@
 {
   "pageNumber": 35,
-  "durationMs": 64584,
+  "durationMs": 64464,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 8714
+      },
+      {
+        "id": "page_turn",
+        "atMs": 35142
+      },
+      {
+        "id": "footsteps",
+        "atMs": 58327
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -139,25 +154,25 @@
       "speaker": "elif",
       "text": "Allahümme-ftah lî ebvâbe rahmetik. Bismike Allahümme emûtü ve ahyâ.",
       "startMs": 12290,
-      "endMs": 20833,
+      "endMs": 20825,
       "sentences": [
         {
           "text": "Allahümme-ftah lî ebvâbe rahmetik.",
           "startMs": 12290,
-          "endMs": 16100,
+          "endMs": 16101,
           "kind": "dialogue"
         },
         {
           "text": "Bismike Allahümme emûtü ve ahyâ.",
-          "startMs": 16920,
-          "endMs": 20833,
+          "startMs": 16921,
+          "endMs": 20825,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Allahümme-ftah",
-          "startMs": 12396,
+          "startMs": 12397,
           "endMs": 13354,
           "speaker": "elif"
         },
@@ -170,43 +185,43 @@
         {
           "text": "ebvâbe",
           "startMs": 13659,
-          "endMs": 14165,
+          "endMs": 14166,
           "speaker": "elif"
         },
         {
           "text": "rahmetik",
-          "startMs": 14165,
-          "endMs": 14818,
+          "startMs": 14166,
+          "endMs": 14819,
           "speaker": "elif"
         },
         {
           "text": "Bismike",
           "startMs": 17027,
-          "endMs": 17594,
+          "endMs": 17593,
           "speaker": "elif"
         },
         {
           "text": "Allahümme",
-          "startMs": 17594,
-          "endMs": 18292,
+          "startMs": 17593,
+          "endMs": 18289,
           "speaker": "elif"
         },
         {
           "text": "emûtü",
-          "startMs": 18292,
-          "endMs": 18799,
+          "startMs": 18289,
+          "endMs": 18796,
           "speaker": "elif"
         },
         {
           "text": "ve",
-          "startMs": 18844,
-          "endMs": 19033,
+          "startMs": 18840,
+          "endMs": 19029,
           "speaker": "elif"
         },
         {
           "text": "ahyâ",
-          "startMs": 19046,
-          "endMs": 19599,
+          "startMs": 19043,
+          "endMs": 19594,
           "speaker": "elif"
         }
       ],
@@ -216,7 +231,7 @@
         "rate": "-8%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.09
+        "childSemitones": 6.73
       },
       "emotion": null,
       "kind": "dialogue"
@@ -224,67 +239,67 @@
     {
       "speaker": "yusuf",
       "text": "İyi geceler. Yarın yine durmasını biliriz.",
-      "startMs": 21383,
-      "endMs": 28011,
+      "startMs": 21375,
+      "endMs": 27822,
       "sentences": [
         {
           "text": "İyi geceler.",
-          "startMs": 21383,
-          "endMs": 23687,
+          "startMs": 21375,
+          "endMs": 23580,
           "kind": "dialogue"
         },
         {
           "text": "Yarın yine durmasını biliriz.",
-          "startMs": 24507,
-          "endMs": 28011,
+          "startMs": 24400,
+          "endMs": 27822,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "İyi",
-          "startMs": 21491,
-          "endMs": 21741,
+          "startMs": 21478,
+          "endMs": 21718,
           "speaker": "yusuf"
         },
         {
           "text": "geceler",
-          "startMs": 21756,
-          "endMs": 22359,
+          "startMs": 21732,
+          "endMs": 22309,
           "speaker": "yusuf"
         },
         {
           "text": "Yarın",
-          "startMs": 24615,
-          "endMs": 25189,
+          "startMs": 24505,
+          "endMs": 25062,
           "speaker": "yusuf"
         },
         {
           "text": "yine",
-          "startMs": 25189,
-          "endMs": 25498,
+          "startMs": 25062,
+          "endMs": 25361,
           "speaker": "yusuf"
         },
         {
           "text": "durmasını",
-          "startMs": 25498,
-          "endMs": 26130,
+          "startMs": 25361,
+          "endMs": 25974,
           "speaker": "yusuf"
         },
         {
           "text": "biliriz",
-          "startMs": 26130,
-          "endMs": 26733,
+          "startMs": 25974,
+          "endMs": 26559,
           "speaker": "yusuf"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-2%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 0.0
+        "childSemitones": 15.3
       },
       "emotion": null,
       "kind": "dialogue"
@@ -292,177 +307,177 @@
     {
       "speaker": "narrator",
       "text": "Elif'in gözleri gülümseyerek kapanmış. Rüyasında yavaş bir saklambaç oynuyormuş. Bu kez ebe ezanmış. Ezan gelince herkes durup dinliyormuş, sonra nazikçe oynamaya devam ediyormuş.",
-      "startMs": 28561,
-      "endMs": 52369,
+      "startMs": 28372,
+      "endMs": 52180,
       "sentences": [
         {
           "text": "Elif'in gözleri gülümseyerek kapanmış.",
-          "startMs": 28561,
-          "endMs": 32785,
+          "startMs": 28372,
+          "endMs": 32596,
           "kind": "narration"
         },
         {
           "text": "Rüyasında yavaş bir saklambaç oynuyormuş.",
-          "startMs": 33605,
-          "endMs": 38237,
+          "startMs": 33416,
+          "endMs": 38048,
           "kind": "narration"
         },
         {
           "text": "Bu kez ebe ezanmış.",
-          "startMs": 39057,
-          "endMs": 42153,
+          "startMs": 38868,
+          "endMs": 41964,
           "kind": "narration"
         },
         {
           "text": "Ezan gelince herkes durup dinliyormuş,",
-          "startMs": 42973,
-          "endMs": 47485,
+          "startMs": 42784,
+          "endMs": 47296,
           "kind": "narration"
         },
         {
           "text": "sonra nazikçe oynamaya devam ediyormuş.",
-          "startMs": 47905,
-          "endMs": 52369,
+          "startMs": 47716,
+          "endMs": 52180,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Elif'in",
-          "startMs": 28669,
-          "endMs": 29316,
+          "startMs": 28480,
+          "endMs": 29127,
           "speaker": "narrator"
         },
         {
           "text": "gözleri",
-          "startMs": 29346,
-          "endMs": 29905,
+          "startMs": 29157,
+          "endMs": 29716,
           "speaker": "narrator"
         },
         {
           "text": "gülümseyerek",
-          "startMs": 29905,
-          "endMs": 30669,
+          "startMs": 29716,
+          "endMs": 30480,
           "speaker": "narrator"
         },
         {
           "text": "kapanmış",
-          "startMs": 30669,
-          "endMs": 31419,
+          "startMs": 30480,
+          "endMs": 31230,
           "speaker": "narrator"
         },
         {
           "text": "Rüyasında",
-          "startMs": 33713,
-          "endMs": 34684,
+          "startMs": 33524,
+          "endMs": 34495,
           "speaker": "narrator"
         },
         {
           "text": "yavaş",
-          "startMs": 34684,
-          "endMs": 35140,
+          "startMs": 34495,
+          "endMs": 34951,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 35140,
-          "endMs": 35331,
+          "startMs": 34951,
+          "endMs": 35142,
           "speaker": "narrator"
         },
         {
           "text": "saklambaç",
-          "startMs": 35331,
-          "endMs": 36081,
+          "startMs": 35142,
+          "endMs": 35892,
           "speaker": "narrator"
         },
         {
           "text": "oynuyormuş",
-          "startMs": 36081,
-          "endMs": 36846,
+          "startMs": 35892,
+          "endMs": 36657,
           "speaker": "narrator"
         },
         {
           "text": "Bu",
-          "startMs": 39165,
-          "endMs": 39356,
+          "startMs": 38976,
+          "endMs": 39167,
           "speaker": "narrator"
         },
         {
           "text": "kez",
-          "startMs": 39548,
-          "endMs": 39871,
+          "startMs": 39359,
+          "endMs": 39682,
           "speaker": "narrator"
         },
         {
           "text": "ebe",
-          "startMs": 39871,
-          "endMs": 40062,
+          "startMs": 39682,
+          "endMs": 39873,
           "speaker": "narrator"
         },
         {
           "text": "ezanmış",
-          "startMs": 40062,
-          "endMs": 40812,
+          "startMs": 39873,
+          "endMs": 40623,
           "speaker": "narrator"
         },
         {
           "text": "Ezan",
-          "startMs": 43081,
-          "endMs": 43758,
+          "startMs": 42892,
+          "endMs": 43569,
           "speaker": "narrator"
         },
         {
           "text": "gelince",
-          "startMs": 43773,
-          "endMs": 44243,
+          "startMs": 43584,
+          "endMs": 44054,
           "speaker": "narrator"
         },
         {
           "text": "herkes",
-          "startMs": 44243,
-          "endMs": 44817,
+          "startMs": 44054,
+          "endMs": 44628,
           "speaker": "narrator"
         },
         {
           "text": "durup",
-          "startMs": 44817,
-          "endMs": 45140,
+          "startMs": 44628,
+          "endMs": 44951,
           "speaker": "narrator"
         },
         {
           "text": "dinliyormuş",
-          "startMs": 45184,
-          "endMs": 45949,
+          "startMs": 44995,
+          "endMs": 45760,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 48013,
-          "endMs": 48616,
+          "startMs": 47824,
+          "endMs": 48427,
           "speaker": "narrator"
         },
         {
           "text": "nazikçe",
-          "startMs": 48631,
-          "endMs": 49219,
+          "startMs": 48442,
+          "endMs": 49030,
           "speaker": "narrator"
         },
         {
           "text": "oynamaya",
-          "startMs": 49219,
-          "endMs": 49822,
+          "startMs": 49030,
+          "endMs": 49633,
           "speaker": "narrator"
         },
         {
           "text": "devam",
-          "startMs": 49822,
-          "endMs": 50293,
+          "startMs": 49633,
+          "endMs": 50104,
           "speaker": "narrator"
         },
         {
           "text": "ediyormuş",
-          "startMs": 50293,
-          "endMs": 50969,
+          "startMs": 50104,
+          "endMs": 50780,
           "speaker": "narrator"
         }
       ],
@@ -479,81 +494,81 @@
     {
       "speaker": "narrator",
       "text": "Rahmet kapılarını aç. / Senin adınla uyur, Senin adınla uyanırım.",
-      "startMs": 53569,
-      "endMs": 64517,
+      "startMs": 53380,
+      "endMs": 64328,
       "sentences": [
         {
           "text": "Rahmet kapılarını aç.",
-          "startMs": 53569,
-          "endMs": 56977,
+          "startMs": 53380,
+          "endMs": 56788,
           "kind": "narration"
         },
         {
           "text": "/ Senin adınla uyur,",
-          "startMs": 57857,
-          "endMs": 60881,
+          "startMs": 57668,
+          "endMs": 60692,
           "kind": "narration"
         },
         {
           "text": "Senin adınla uyanırım.",
-          "startMs": 61301,
-          "endMs": 64517,
+          "startMs": 61112,
+          "endMs": 64328,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Rahmet",
-          "startMs": 53684,
-          "endMs": 54408,
+          "startMs": 53495,
+          "endMs": 54219,
           "speaker": "narrator"
         },
         {
           "text": "kapılarını",
-          "startMs": 54424,
-          "endMs": 55115,
+          "startMs": 54235,
+          "endMs": 54926,
           "speaker": "narrator"
         },
         {
           "text": "aç",
-          "startMs": 55115,
-          "endMs": 55428,
+          "startMs": 54926,
+          "endMs": 55239,
           "speaker": "narrator"
         },
         {
           "text": "Senin",
-          "startMs": 57969,
-          "endMs": 58516,
+          "startMs": 57780,
+          "endMs": 58327,
           "speaker": "narrator"
         },
         {
           "text": "adınla",
-          "startMs": 58516,
-          "endMs": 59000,
+          "startMs": 58327,
+          "endMs": 58811,
           "speaker": "narrator"
         },
         {
           "text": "uyur",
-          "startMs": 59000,
-          "endMs": 59407,
+          "startMs": 58811,
+          "endMs": 59218,
           "speaker": "narrator"
         },
         {
           "text": "Senin",
-          "startMs": 61413,
-          "endMs": 61944,
+          "startMs": 61224,
+          "endMs": 61755,
           "speaker": "narrator"
         },
         {
           "text": "adınla",
-          "startMs": 61944,
-          "endMs": 62413,
+          "startMs": 61755,
+          "endMs": 62224,
           "speaker": "narrator"
         },
         {
           "text": "uyanırım",
-          "startMs": 62413,
-          "endMs": 63101,
+          "startMs": 62224,
+          "endMs": 62912,
           "speaker": "narrator"
         }
       ],
@@ -567,5 +582,6 @@
       "emotion": null,
       "kind": "dua_meaning"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

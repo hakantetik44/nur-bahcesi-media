@@ -1,11 +1,22 @@
 {
   "pageNumber": 20,
-  "durationMs": 50520,
+  "durationMs": 50424,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "horse_neigh",
+        "atMs": 20657
+      },
+      {
+        "id": "page_turn",
+        "atMs": 41779
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -85,60 +96,60 @@
       "speaker": "yusuf",
       "text": "Korkmuyor musun, burası çok büyük?",
       "startMs": 6502,
-      "endMs": 12402,
+      "endMs": 12183,
       "sentences": [
         {
           "text": "Korkmuyor musun,",
           "startMs": 6502,
-          "endMs": 9070,
+          "endMs": 8959,
           "kind": "dialogue"
         },
         {
           "text": "burası çok büyük?",
-          "startMs": 9490,
-          "endMs": 12322,
+          "startMs": 9379,
+          "endMs": 12103,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Korkmuyor",
-          "startMs": 6610,
-          "endMs": 7375,
+          "startMs": 6605,
+          "endMs": 7337,
           "speaker": "yusuf"
         },
         {
           "text": "musun",
-          "startMs": 7375,
-          "endMs": 7860,
+          "startMs": 7337,
+          "endMs": 7801,
           "speaker": "yusuf"
         },
         {
           "text": "burası",
-          "startMs": 9598,
-          "endMs": 10304,
+          "startMs": 9483,
+          "endMs": 10162,
           "speaker": "yusuf"
         },
         {
           "text": "çok",
-          "startMs": 10304,
-          "endMs": 10613,
+          "startMs": 10162,
+          "endMs": 10459,
           "speaker": "yusuf"
         },
         {
           "text": "büyük",
-          "startMs": 10613,
-          "endMs": 11010,
+          "startMs": 10459,
+          "endMs": 10841,
           "speaker": "yusuf"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-2%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 0.0
+        "childSemitones": 15.3
       },
       "emotion": null,
       "kind": "dialogue"
@@ -146,57 +157,57 @@
     {
       "speaker": "elif",
       "text": "Burada korku yok. Burada yer var.",
-      "startMs": 12952,
-      "endMs": 18854,
+      "startMs": 12733,
+      "endMs": 18631,
       "sentences": [
         {
           "text": "Burada korku yok.",
-          "startMs": 12952,
-          "endMs": 15587,
+          "startMs": 12733,
+          "endMs": 15365,
           "kind": "dialogue"
         },
         {
           "text": "Burada yer var.",
-          "startMs": 16407,
-          "endMs": 18854,
+          "startMs": 16185,
+          "endMs": 18631,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Burada",
-          "startMs": 13058,
-          "endMs": 13534,
+          "startMs": 12839,
+          "endMs": 13315,
           "speaker": "elif"
         },
         {
           "text": "korku",
-          "startMs": 13548,
-          "endMs": 14010,
+          "startMs": 13328,
+          "endMs": 13790,
           "speaker": "elif"
         },
         {
           "text": "yok",
-          "startMs": 14010,
-          "endMs": 14341,
+          "startMs": 13790,
+          "endMs": 14120,
           "speaker": "elif"
         },
         {
           "text": "Burada",
-          "startMs": 16513,
-          "endMs": 17003,
+          "startMs": 16291,
+          "endMs": 16781,
           "speaker": "elif"
         },
         {
           "text": "yer",
-          "startMs": 17003,
-          "endMs": 17306,
+          "startMs": 16781,
+          "endMs": 17084,
           "speaker": "elif"
         },
         {
           "text": "var",
-          "startMs": 17306,
-          "endMs": 17609,
+          "startMs": 17084,
+          "endMs": 17386,
           "speaker": "elif"
         }
       ],
@@ -206,7 +217,7 @@
         "rate": "-8%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.09
+        "childSemitones": 6.73
       },
       "emotion": null,
       "kind": "dialogue"
@@ -214,39 +225,39 @@
     {
       "speaker": "narrator",
       "text": "Ömer de usulca katılmış:",
-      "startMs": 19404,
-      "endMs": 23052,
+      "startMs": 19181,
+      "endMs": 22829,
       "sentences": [
         {
           "text": "Ömer de usulca katılmış:",
-          "startMs": 19404,
-          "endMs": 23052,
+          "startMs": 19181,
+          "endMs": 22829,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Ömer",
-          "startMs": 19512,
-          "endMs": 20203,
+          "startMs": 19289,
+          "endMs": 19980,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 20204,
-          "endMs": 20321,
+          "startMs": 19981,
+          "endMs": 20098,
           "speaker": "narrator"
         },
         {
           "text": "usulca",
-          "startMs": 20336,
-          "endMs": 20880,
+          "startMs": 20113,
+          "endMs": 20657,
           "speaker": "narrator"
         },
         {
           "text": "katılmış",
-          "startMs": 20880,
-          "endMs": 21601,
+          "startMs": 20657,
+          "endMs": 21378,
           "speaker": "narrator"
         }
       ],
@@ -263,73 +274,73 @@
     {
       "speaker": "omer",
       "text": "Oyun yerinden farklı. Ama ikisini de seviyorum.",
-      "startMs": 23602,
-      "endMs": 30761,
+      "startMs": 23379,
+      "endMs": 30534,
       "sentences": [
         {
           "text": "Oyun yerinden farklı.",
-          "startMs": 23602,
-          "endMs": 26690,
+          "startMs": 23379,
+          "endMs": 26465,
           "kind": "dialogue"
         },
         {
           "text": "Ama ikisini de seviyorum.",
-          "startMs": 27510,
-          "endMs": 30761,
+          "startMs": 27285,
+          "endMs": 30534,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Oyun",
-          "startMs": 23706,
-          "endMs": 24205,
+          "startMs": 23483,
+          "endMs": 23981,
           "speaker": "omer"
         },
         {
           "text": "yerinden",
-          "startMs": 24219,
-          "endMs": 24774,
+          "startMs": 23996,
+          "endMs": 24550,
           "speaker": "omer"
         },
         {
           "text": "farklı",
-          "startMs": 24774,
-          "endMs": 25329,
+          "startMs": 24550,
+          "endMs": 25105,
           "speaker": "omer"
         },
         {
           "text": "Ama",
-          "startMs": 27614,
-          "endMs": 27999,
+          "startMs": 27389,
+          "endMs": 27773,
           "speaker": "omer"
         },
         {
           "text": "ikisini",
-          "startMs": 28113,
-          "endMs": 28625,
+          "startMs": 27887,
+          "endMs": 28399,
           "speaker": "omer"
         },
         {
           "text": "de",
-          "startMs": 28625,
-          "endMs": 28767,
+          "startMs": 28399,
+          "endMs": 28541,
           "speaker": "omer"
         },
         {
           "text": "seviyorum",
-          "startMs": 28768,
-          "endMs": 29464,
+          "startMs": 28542,
+          "endMs": 29238,
           "speaker": "omer"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-4%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 15.61
+        "childSemitones": 15.66
       },
       "emotion": null,
       "kind": "dialogue"
@@ -337,111 +348,111 @@
     {
       "speaker": "narrator",
       "text": "Elif başını sallamış. Kalbinde hâlâ ezanın yankısı varmış. Sanki bahçedeki ağaçlar da dinleyip yapraklarıyla.",
-      "startMs": 31311,
-      "endMs": 45503,
+      "startMs": 31084,
+      "endMs": 45276,
       "sentences": [
         {
           "text": "Elif başını sallamış.",
-          "startMs": 31311,
-          "endMs": 34527,
+          "startMs": 31084,
+          "endMs": 34300,
           "kind": "narration"
         },
         {
           "text": "Kalbinde hâlâ ezanın yankısı varmış.",
-          "startMs": 35347,
-          "endMs": 39739,
+          "startMs": 35120,
+          "endMs": 39512,
           "kind": "narration"
         },
         {
           "text": "Sanki bahçedeki ağaçlar da dinleyip yapraklarıyla.",
-          "startMs": 40559,
-          "endMs": 45503,
+          "startMs": 40332,
+          "endMs": 45276,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Elif",
-          "startMs": 31419,
-          "endMs": 31993,
+          "startMs": 31192,
+          "endMs": 31766,
           "speaker": "narrator"
         },
         {
           "text": "başını",
-          "startMs": 31993,
-          "endMs": 32434,
+          "startMs": 31766,
+          "endMs": 32207,
           "speaker": "narrator"
         },
         {
           "text": "sallamış",
-          "startMs": 32434,
-          "endMs": 33184,
+          "startMs": 32207,
+          "endMs": 32957,
           "speaker": "narrator"
         },
         {
           "text": "Kalbinde",
-          "startMs": 35455,
-          "endMs": 36249,
+          "startMs": 35228,
+          "endMs": 36022,
           "speaker": "narrator"
         },
         {
           "text": "hâlâ",
-          "startMs": 36249,
-          "endMs": 36735,
+          "startMs": 36022,
+          "endMs": 36508,
           "speaker": "narrator"
         },
         {
           "text": "ezanın",
-          "startMs": 36735,
-          "endMs": 37191,
+          "startMs": 36508,
+          "endMs": 36964,
           "speaker": "narrator"
         },
         {
           "text": "yankısı",
-          "startMs": 37191,
-          "endMs": 37779,
+          "startMs": 36964,
+          "endMs": 37552,
           "speaker": "narrator"
         },
         {
           "text": "varmış",
-          "startMs": 37779,
-          "endMs": 38367,
+          "startMs": 37552,
+          "endMs": 38140,
           "speaker": "narrator"
         },
         {
           "text": "Sanki",
-          "startMs": 40667,
-          "endMs": 41270,
+          "startMs": 40440,
+          "endMs": 41043,
           "speaker": "narrator"
         },
         {
           "text": "bahçedeki",
-          "startMs": 41285,
-          "endMs": 42006,
+          "startMs": 41058,
+          "endMs": 41779,
           "speaker": "narrator"
         },
         {
           "text": "ağaçlar",
-          "startMs": 42006,
-          "endMs": 42535,
+          "startMs": 41779,
+          "endMs": 42308,
           "speaker": "narrator"
         },
         {
           "text": "da",
-          "startMs": 42535,
-          "endMs": 42653,
+          "startMs": 42308,
+          "endMs": 42426,
           "speaker": "narrator"
         },
         {
           "text": "dinleyip",
-          "startMs": 42653,
-          "endMs": 43138,
+          "startMs": 42426,
+          "endMs": 42911,
           "speaker": "narrator"
         },
         {
           "text": "yapraklarıyla",
-          "startMs": 43167,
-          "endMs": 44108,
+          "startMs": 42940,
+          "endMs": 43881,
           "speaker": "narrator"
         }
       ],
@@ -458,21 +469,21 @@
     {
       "speaker": "elif",
       "text": "âmin.",
-      "startMs": 46053,
-      "endMs": 47896,
+      "startMs": 45826,
+      "endMs": 47668,
       "sentences": [
         {
           "text": "âmin.",
-          "startMs": 46053,
-          "endMs": 47896,
+          "startMs": 45826,
+          "endMs": 47668,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "âmin",
-          "startMs": 46159,
-          "endMs": 46652,
+          "startMs": 45932,
+          "endMs": 46424,
           "speaker": "elif"
         }
       ],
@@ -482,7 +493,7 @@
         "rate": "-8%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.09
+        "childSemitones": 6.73
       },
       "emotion": null,
       "kind": "dialogue"
@@ -490,21 +501,21 @@
     {
       "speaker": "narrator",
       "text": "Demiş.",
-      "startMs": 48446,
-      "endMs": 50462,
+      "startMs": 48218,
+      "endMs": 50234,
       "sentences": [
         {
           "text": "Demiş.",
-          "startMs": 48446,
-          "endMs": 50462,
+          "startMs": 48218,
+          "endMs": 50234,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Demiş",
-          "startMs": 48554,
-          "endMs": 49275,
+          "startMs": 48326,
+          "endMs": 49047,
           "speaker": "narrator"
         }
       ],
@@ -518,5 +529,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

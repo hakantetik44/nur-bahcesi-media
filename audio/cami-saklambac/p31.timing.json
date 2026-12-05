@@ -1,11 +1,22 @@
 {
   "pageNumber": 31,
-  "durationMs": 54144,
+  "durationMs": 54048,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 2050
+      },
+      {
+        "id": "footsteps",
+        "atMs": 37431
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -260,60 +271,60 @@
       "speaker": "yusuf",
       "text": "Biz örnek mi olduk, babacığım?",
       "startMs": 29726,
-      "endMs": 35506,
+      "endMs": 35302,
       "sentences": [
         {
           "text": "Biz örnek mi olduk,",
           "startMs": 29726,
-          "endMs": 32750,
+          "endMs": 32648,
           "kind": "dialogue"
         },
         {
           "text": "babacığım?",
-          "startMs": 33170,
-          "endMs": 35426,
+          "startMs": 33068,
+          "endMs": 35222,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Biz",
-          "startMs": 29834,
-          "endMs": 30334,
+          "startMs": 29830,
+          "endMs": 30313,
           "speaker": "yusuf"
         },
         {
           "text": "örnek",
-          "startMs": 30452,
-          "endMs": 30805,
+          "startMs": 30428,
+          "endMs": 30769,
           "speaker": "yusuf"
         },
         {
           "text": "mi",
-          "startMs": 30849,
-          "endMs": 30967,
+          "startMs": 30811,
+          "endMs": 30925,
           "speaker": "yusuf"
         },
         {
           "text": "olduk",
-          "startMs": 30967,
-          "endMs": 31437,
+          "startMs": 30925,
+          "endMs": 31379,
           "speaker": "yusuf"
         },
         {
           "text": "babacığım",
-          "startMs": 33278,
-          "endMs": 34175,
+          "startMs": 33171,
+          "endMs": 34028,
           "speaker": "yusuf"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-2%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 0.0
+        "childSemitones": 15.3
       },
       "emotion": null,
       "kind": "dialogue"
@@ -321,93 +332,93 @@
     {
       "speaker": "baba",
       "text": "İyi örnek sessizce yürür, bağırmaz. Siz bugün o bahçede sessizce yürüdünüz.",
-      "startMs": 36056,
-      "endMs": 47496,
+      "startMs": 35852,
+      "endMs": 47292,
       "sentences": [
         {
           "text": "İyi örnek sessizce yürür,",
-          "startMs": 36056,
-          "endMs": 39320,
+          "startMs": 35852,
+          "endMs": 39116,
           "kind": "dialogue"
         },
         {
           "text": "bağırmaz.",
-          "startMs": 39740,
-          "endMs": 42188,
+          "startMs": 39536,
+          "endMs": 41984,
           "kind": "dialogue"
         },
         {
           "text": "Siz bugün o bahçede sessizce yürüdünüz.",
-          "startMs": 43008,
-          "endMs": 47496,
+          "startMs": 42804,
+          "endMs": 47292,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "İyi",
-          "startMs": 36164,
-          "endMs": 36473,
+          "startMs": 35960,
+          "endMs": 36269,
           "speaker": "baba"
         },
         {
           "text": "örnek",
-          "startMs": 36547,
-          "endMs": 36958,
+          "startMs": 36343,
+          "endMs": 36754,
           "speaker": "baba"
         },
         {
           "text": "sessizce",
-          "startMs": 36958,
-          "endMs": 37635,
+          "startMs": 36754,
+          "endMs": 37431,
           "speaker": "baba"
         },
         {
           "text": "yürür",
-          "startMs": 37635,
-          "endMs": 37988,
+          "startMs": 37431,
+          "endMs": 37784,
           "speaker": "baba"
         },
         {
           "text": "bağırmaz",
-          "startMs": 39848,
-          "endMs": 40922,
+          "startMs": 39644,
+          "endMs": 40718,
           "speaker": "baba"
         },
         {
           "text": "Siz",
-          "startMs": 43116,
-          "endMs": 43484,
+          "startMs": 42912,
+          "endMs": 43280,
           "speaker": "baba"
         },
         {
           "text": "bugün",
-          "startMs": 43602,
-          "endMs": 44043,
+          "startMs": 43398,
+          "endMs": 43839,
           "speaker": "baba"
         },
         {
           "text": "o",
-          "startMs": 44058,
-          "endMs": 44234,
+          "startMs": 43854,
+          "endMs": 44030,
           "speaker": "baba"
         },
         {
           "text": "bahçede",
-          "startMs": 44234,
-          "endMs": 44793,
+          "startMs": 44030,
+          "endMs": 44589,
           "speaker": "baba"
         },
         {
           "text": "sessizce",
-          "startMs": 44793,
-          "endMs": 45455,
+          "startMs": 44589,
+          "endMs": 45251,
           "speaker": "baba"
         },
         {
           "text": "yürüdünüz",
-          "startMs": 45455,
-          "endMs": 46160,
+          "startMs": 45251,
+          "endMs": 45956,
           "speaker": "baba"
         }
       ],
@@ -424,51 +435,51 @@
     {
       "speaker": "elif",
       "text": "O zaman yarın yine… usulünce.",
-      "startMs": 48046,
-      "endMs": 54094,
+      "startMs": 47842,
+      "endMs": 53889,
       "sentences": [
         {
           "text": "O zaman yarın yine…",
-          "startMs": 48046,
-          "endMs": 50733,
+          "startMs": 47842,
+          "endMs": 50525,
           "kind": "dialogue"
         },
         {
           "text": "usulünce.",
-          "startMs": 52033,
-          "endMs": 54094,
+          "startMs": 51825,
+          "endMs": 53889,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "O",
-          "startMs": 48152,
-          "endMs": 48210,
+          "startMs": 47948,
+          "endMs": 48006,
           "speaker": "elif"
         },
         {
           "text": "zaman",
-          "startMs": 48283,
-          "endMs": 48701,
+          "startMs": 48078,
+          "endMs": 48496,
           "speaker": "elif"
         },
         {
           "text": "yarın",
-          "startMs": 48716,
-          "endMs": 49091,
+          "startMs": 48511,
+          "endMs": 48885,
           "speaker": "elif"
         },
         {
           "text": "yine",
-          "startMs": 49091,
-          "endMs": 49524,
+          "startMs": 48885,
+          "endMs": 49318,
           "speaker": "elif"
         },
         {
           "text": "usulünce",
-          "startMs": 52138,
-          "endMs": 52900,
+          "startMs": 51931,
+          "endMs": 52693,
           "speaker": "elif"
         }
       ],
@@ -478,10 +489,11 @@
         "rate": "-8%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.09
+        "childSemitones": 6.73
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

@@ -1,11 +1,18 @@
 {
   "pageNumber": 7,
-  "durationMs": 64752,
+  "durationMs": 64632,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "horse_neigh",
+        "atMs": 29978
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -188,12 +195,12 @@
       "speaker": "omer",
       "text": "Ben ebe olmam!",
       "startMs": 17866,
-      "endMs": 20448,
+      "endMs": 20454,
       "sentences": [
         {
           "text": "Ben ebe olmam!",
           "startMs": 17866,
-          "endMs": 20448,
+          "endMs": 20454,
           "kind": "dialogue"
         }
       ],
@@ -201,29 +208,29 @@
         {
           "text": "Ben",
           "startMs": 17970,
-          "endMs": 18351,
+          "endMs": 18352,
           "speaker": "omer"
         },
         {
           "text": "ebe",
-          "startMs": 18450,
-          "endMs": 18648,
+          "startMs": 18451,
+          "endMs": 18650,
           "speaker": "omer"
         },
         {
           "text": "olmam",
-          "startMs": 18648,
-          "endMs": 19185,
+          "startMs": 18650,
+          "endMs": 19188,
           "speaker": "omer"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-4%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 15.61
+        "childSemitones": 15.66
       },
       "emotion": null,
       "kind": "dialogue"
@@ -231,33 +238,33 @@
     {
       "speaker": "ayse",
       "text": "Ben de olmam!",
-      "startMs": 20998,
-      "endMs": 23253,
+      "startMs": 21004,
+      "endMs": 23258,
       "sentences": [
         {
           "text": "Ben de olmam!",
-          "startMs": 20998,
-          "endMs": 23253,
+          "startMs": 21004,
+          "endMs": 23258,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 21104,
-          "endMs": 21406,
+          "startMs": 21110,
+          "endMs": 21412,
           "speaker": "ayse"
         },
         {
           "text": "de",
-          "startMs": 21406,
-          "endMs": 21522,
+          "startMs": 21412,
+          "endMs": 21527,
           "speaker": "ayse"
         },
         {
           "text": "olmam",
-          "startMs": 21536,
-          "endMs": 22026,
+          "startMs": 21542,
+          "endMs": 22031,
           "speaker": "ayse"
         }
       ],
@@ -267,7 +274,7 @@
         "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 7.27
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -275,111 +282,111 @@
     {
       "speaker": "narrator",
       "text": "Az kalsın tartışma çıkacakmış. Elif'in kaşları çatılmış. Böyle güzel bir günde kavga mı olurmuş?",
-      "startMs": 23803,
-      "endMs": 37259,
+      "startMs": 23808,
+      "endMs": 37264,
       "sentences": [
         {
           "text": "Az kalsın tartışma çıkacakmış.",
-          "startMs": 23803,
-          "endMs": 27883,
+          "startMs": 23808,
+          "endMs": 27888,
           "kind": "narration"
         },
         {
           "text": "Elif'in kaşları çatılmış.",
-          "startMs": 28703,
-          "endMs": 32039,
+          "startMs": 28708,
+          "endMs": 32044,
           "kind": "narration"
         },
         {
           "text": "Böyle güzel bir günde kavga mı olurmuş?",
-          "startMs": 32859,
-          "endMs": 37179,
+          "startMs": 32864,
+          "endMs": 37184,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Az",
-          "startMs": 23911,
-          "endMs": 24220,
+          "startMs": 23916,
+          "endMs": 24225,
           "speaker": "narrator"
         },
         {
           "text": "kalsın",
-          "startMs": 24500,
-          "endMs": 24970,
+          "startMs": 24505,
+          "endMs": 24975,
           "speaker": "narrator"
         },
         {
           "text": "tartışma",
-          "startMs": 24985,
-          "endMs": 25602,
+          "startMs": 24990,
+          "endMs": 25607,
           "speaker": "narrator"
         },
         {
           "text": "çıkacakmış",
-          "startMs": 25603,
-          "endMs": 26529,
+          "startMs": 25608,
+          "endMs": 26534,
           "speaker": "narrator"
         },
         {
           "text": "Elif'in",
-          "startMs": 28811,
-          "endMs": 29414,
+          "startMs": 28816,
+          "endMs": 29419,
           "speaker": "narrator"
         },
         {
           "text": "kaşları",
-          "startMs": 29429,
-          "endMs": 29973,
+          "startMs": 29434,
+          "endMs": 29978,
           "speaker": "narrator"
         },
         {
           "text": "çatılmış",
-          "startMs": 29973,
-          "endMs": 30679,
+          "startMs": 29978,
+          "endMs": 30684,
           "speaker": "narrator"
         },
         {
           "text": "Böyle",
-          "startMs": 32967,
-          "endMs": 33600,
+          "startMs": 32972,
+          "endMs": 33605,
           "speaker": "narrator"
         },
         {
           "text": "güzel",
-          "startMs": 33614,
-          "endMs": 34100,
+          "startMs": 33619,
+          "endMs": 34105,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 34100,
-          "endMs": 34291,
+          "startMs": 34105,
+          "endMs": 34296,
           "speaker": "narrator"
         },
         {
           "text": "günde",
-          "startMs": 34291,
-          "endMs": 34644,
+          "startMs": 34296,
+          "endMs": 34649,
           "speaker": "narrator"
         },
         {
           "text": "kavga",
-          "startMs": 34644,
-          "endMs": 35114,
+          "startMs": 34649,
+          "endMs": 35119,
           "speaker": "narrator"
         },
         {
           "text": "mı",
-          "startMs": 35114,
-          "endMs": 35247,
+          "startMs": 35119,
+          "endMs": 35252,
           "speaker": "narrator"
         },
         {
           "text": "olurmuş",
-          "startMs": 35247,
-          "endMs": 35820,
+          "startMs": 35252,
+          "endMs": 35825,
           "speaker": "narrator"
         }
       ],
@@ -396,61 +403,61 @@
     {
       "speaker": "yusuf",
       "text": "Sırayla ebe olalım. Adil olsun.",
-      "startMs": 37809,
-      "endMs": 44125,
+      "startMs": 37814,
+      "endMs": 43909,
       "sentences": [
         {
           "text": "Sırayla ebe olalım.",
-          "startMs": 37809,
-          "endMs": 40713,
+          "startMs": 37814,
+          "endMs": 40607,
           "kind": "dialogue"
         },
         {
           "text": "Adil olsun.",
-          "startMs": 41533,
-          "endMs": 44125,
+          "startMs": 41427,
+          "endMs": 43909,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Sırayla",
-          "startMs": 37917,
-          "endMs": 38579,
+          "startMs": 37918,
+          "endMs": 38555,
           "speaker": "yusuf"
         },
         {
           "text": "ebe",
-          "startMs": 38579,
-          "endMs": 38858,
+          "startMs": 38555,
+          "endMs": 38823,
           "speaker": "yusuf"
         },
         {
           "text": "olalım",
-          "startMs": 38859,
-          "endMs": 39388,
+          "startMs": 38824,
+          "endMs": 39333,
           "speaker": "yusuf"
         },
         {
           "text": "Adil",
-          "startMs": 41641,
-          "endMs": 42303,
+          "startMs": 41530,
+          "endMs": 42164,
           "speaker": "yusuf"
         },
         {
           "text": "olsun",
-          "startMs": 42303,
-          "endMs": 42832,
+          "startMs": 42164,
+          "endMs": 42671,
           "speaker": "yusuf"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-2%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 0.0
+        "childSemitones": 15.3
       },
       "emotion": null,
       "kind": "dialogue"
@@ -458,81 +465,81 @@
     {
       "speaker": "dede",
       "text": "Allah adaleti ve iyiliği emreder. Bu bahçede de öyle olsun.",
-      "startMs": 44675,
-      "endMs": 53595,
+      "startMs": 44459,
+      "endMs": 53379,
       "sentences": [
         {
           "text": "Allah adaleti ve iyiliği emreder.",
-          "startMs": 44675,
-          "endMs": 49043,
+          "startMs": 44459,
+          "endMs": 48827,
           "kind": "dialogue"
         },
         {
           "text": "Bu bahçede de öyle olsun.",
-          "startMs": 49923,
-          "endMs": 53595,
+          "startMs": 49707,
+          "endMs": 53379,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Allah",
-          "startMs": 44789,
-          "endMs": 45494,
+          "startMs": 44573,
+          "endMs": 45278,
           "speaker": "dede"
         },
         {
           "text": "adaleti",
-          "startMs": 45494,
-          "endMs": 46199,
+          "startMs": 45278,
+          "endMs": 45983,
           "speaker": "dede"
         },
         {
           "text": "ve",
-          "startMs": 46199,
-          "endMs": 46359,
+          "startMs": 45983,
+          "endMs": 46143,
           "speaker": "dede"
         },
         {
           "text": "iyiliği",
-          "startMs": 46359,
-          "endMs": 46856,
+          "startMs": 46143,
+          "endMs": 46640,
           "speaker": "dede"
         },
         {
           "text": "emreder",
-          "startMs": 46856,
-          "endMs": 47545,
+          "startMs": 46640,
+          "endMs": 47329,
           "speaker": "dede"
         },
         {
           "text": "Bu",
-          "startMs": 50033,
-          "endMs": 50293,
+          "startMs": 49817,
+          "endMs": 50077,
           "speaker": "dede"
         },
         {
           "text": "bahçede",
-          "startMs": 50552,
-          "endMs": 51177,
+          "startMs": 50336,
+          "endMs": 50961,
           "speaker": "dede"
         },
         {
           "text": "de",
-          "startMs": 51177,
-          "endMs": 51314,
+          "startMs": 50961,
+          "endMs": 51098,
           "speaker": "dede"
         },
         {
           "text": "öyle",
-          "startMs": 51314,
-          "endMs": 51665,
+          "startMs": 51098,
+          "endMs": 51449,
           "speaker": "dede"
         },
         {
           "text": "olsun",
-          "startMs": 51665,
-          "endMs": 52213,
+          "startMs": 51449,
+          "endMs": 51997,
           "speaker": "dede"
         }
       ],
@@ -549,93 +556,93 @@
     {
       "speaker": "narrator",
       "text": "Herkes rahatlamış. İlk ebe Ömer olmuş, çünkü en son o gelmiş.",
-      "startMs": 54145,
-      "endMs": 64697,
+      "startMs": 53929,
+      "endMs": 64481,
       "sentences": [
         {
           "text": "Herkes rahatlamış.",
-          "startMs": 54145,
-          "endMs": 57193,
+          "startMs": 53929,
+          "endMs": 56977,
           "kind": "narration"
         },
         {
           "text": "İlk ebe Ömer olmuş,",
-          "startMs": 58013,
-          "endMs": 61085,
+          "startMs": 57797,
+          "endMs": 60869,
           "kind": "narration"
         },
         {
           "text": "çünkü en son o gelmiş.",
-          "startMs": 61505,
-          "endMs": 64697,
+          "startMs": 61289,
+          "endMs": 64481,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Herkes",
-          "startMs": 54253,
-          "endMs": 55018,
+          "startMs": 54037,
+          "endMs": 54802,
           "speaker": "narrator"
         },
         {
           "text": "rahatlamış",
-          "startMs": 55033,
-          "endMs": 55842,
+          "startMs": 54817,
+          "endMs": 55626,
           "speaker": "narrator"
         },
         {
           "text": "İlk",
-          "startMs": 58121,
-          "endMs": 58386,
+          "startMs": 57905,
+          "endMs": 58170,
           "speaker": "narrator"
         },
         {
           "text": "ebe",
-          "startMs": 58592,
-          "endMs": 58842,
+          "startMs": 58376,
+          "endMs": 58626,
           "speaker": "narrator"
         },
         {
           "text": "Ömer",
-          "startMs": 58842,
-          "endMs": 59210,
+          "startMs": 58626,
+          "endMs": 58994,
           "speaker": "narrator"
         },
         {
           "text": "olmuş",
-          "startMs": 59210,
-          "endMs": 59724,
+          "startMs": 58994,
+          "endMs": 59508,
           "speaker": "narrator"
         },
         {
           "text": "çünkü",
-          "startMs": 61613,
-          "endMs": 62069,
+          "startMs": 61397,
+          "endMs": 61853,
           "speaker": "narrator"
         },
         {
           "text": "en",
-          "startMs": 62069,
-          "endMs": 62334,
+          "startMs": 61853,
+          "endMs": 62118,
           "speaker": "narrator"
         },
         {
           "text": "son",
-          "startMs": 62334,
-          "endMs": 62672,
+          "startMs": 62118,
+          "endMs": 62456,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 62672,
-          "endMs": 62775,
+          "startMs": 62456,
+          "endMs": 62559,
           "speaker": "narrator"
         },
         {
           "text": "gelmiş",
-          "startMs": 62775,
-          "endMs": 63393,
+          "startMs": 62559,
+          "endMs": 63177,
           "speaker": "narrator"
         }
       ],
@@ -649,5 +656,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

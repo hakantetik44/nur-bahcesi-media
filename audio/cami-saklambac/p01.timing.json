@@ -1,11 +1,34 @@
 {
   "pageNumber": 1,
-  "durationMs": 63768,
+  "durationMs": 63792,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "horse_neigh",
+        "atMs": 10395
+      },
+      {
+        "id": "door_knock",
+        "atMs": 30520
+      },
+      {
+        "id": "footsteps",
+        "atMs": 32917
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 40296
+      },
+      {
+        "id": "page_turn",
+        "atMs": 54679
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -502,18 +525,18 @@
       "speaker": "elif",
       "text": "Saklambaç! Ama çiçekleri ezmeden.",
       "startMs": 57916,
-      "endMs": 63718,
+      "endMs": 63723,
       "sentences": [
         {
           "text": "Saklambaç!",
           "startMs": 57916,
-          "endMs": 60097,
+          "endMs": 60099,
           "kind": "dialogue"
         },
         {
           "text": "Ama çiçekleri ezmeden.",
-          "startMs": 60817,
-          "endMs": 63718,
+          "startMs": 60819,
+          "endMs": 63723,
           "kind": "dialogue"
         }
       ],
@@ -521,25 +544,25 @@
         {
           "text": "Saklambaç",
           "startMs": 58022,
-          "endMs": 58855,
+          "endMs": 58856,
           "speaker": "elif"
         },
         {
           "text": "Ama",
-          "startMs": 60923,
-          "endMs": 61140,
+          "startMs": 60925,
+          "endMs": 61143,
           "speaker": "elif"
         },
         {
           "text": "çiçekleri",
-          "startMs": 61140,
-          "endMs": 61776,
+          "startMs": 61143,
+          "endMs": 61779,
           "speaker": "elif"
         },
         {
           "text": "ezmeden",
-          "startMs": 61776,
-          "endMs": 62556,
+          "startMs": 61779,
+          "endMs": 62560,
           "speaker": "elif"
         }
       ],
@@ -549,10 +572,11 @@
         "rate": "-8%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.09
+        "childSemitones": 6.73
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

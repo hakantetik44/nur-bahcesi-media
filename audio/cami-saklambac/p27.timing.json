@@ -1,11 +1,26 @@
 {
   "pageNumber": 27,
-  "durationMs": 51528,
+  "durationMs": 51480,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 3138
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 21678
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 27227
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -369,18 +384,18 @@
       "speaker": "elif",
       "text": "Biz sadece sözümüzü tuttuk, teyzeciğim.",
       "startMs": 41528,
-      "endMs": 47296,
+      "endMs": 47297,
       "sentences": [
         {
           "text": "Biz sadece sözümüzü tuttuk,",
           "startMs": 41528,
-          "endMs": 44815,
+          "endMs": 44813,
           "kind": "dialogue"
         },
         {
           "text": "teyzeciğim.",
-          "startMs": 45235,
-          "endMs": 47296,
+          "startMs": 45233,
+          "endMs": 47297,
           "kind": "dialogue"
         }
       ],
@@ -400,19 +415,19 @@
         {
           "text": "sözümüzü",
           "startMs": 42504,
-          "endMs": 43099,
+          "endMs": 43098,
           "speaker": "elif"
         },
         {
           "text": "tuttuk",
-          "startMs": 43099,
-          "endMs": 43562,
+          "startMs": 43098,
+          "endMs": 43560,
           "speaker": "elif"
         },
         {
           "text": "teyzeciğim",
-          "startMs": 45340,
-          "endMs": 46087,
+          "startMs": 45339,
+          "endMs": 46086,
           "speaker": "elif"
         }
       ],
@@ -422,7 +437,7 @@
         "rate": "-8%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.09
+        "childSemitones": 6.73
       },
       "emotion": null,
       "kind": "dialogue"
@@ -430,64 +445,65 @@
     {
       "speaker": "yusuf",
       "text": "Sözü tutmak da bir oyun kuralı.",
-      "startMs": 47846,
-      "endMs": 51470,
+      "startMs": 47847,
+      "endMs": 51364,
       "sentences": [
         {
           "text": "Sözü tutmak da bir oyun kuralı.",
-          "startMs": 47846,
-          "endMs": 51470,
+          "startMs": 47847,
+          "endMs": 51364,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Sözü",
-          "startMs": 47954,
-          "endMs": 48410,
+          "startMs": 47952,
+          "endMs": 48394,
           "speaker": "yusuf"
         },
         {
           "text": "tutmak",
-          "startMs": 48425,
-          "endMs": 48925,
+          "startMs": 48409,
+          "endMs": 48894,
           "speaker": "yusuf"
         },
         {
           "text": "da",
-          "startMs": 48925,
-          "endMs": 49072,
+          "startMs": 48894,
+          "endMs": 49037,
           "speaker": "yusuf"
         },
         {
           "text": "bir",
-          "startMs": 49072,
-          "endMs": 49263,
+          "startMs": 49037,
+          "endMs": 49222,
           "speaker": "yusuf"
         },
         {
           "text": "oyun",
-          "startMs": 49263,
-          "endMs": 49543,
+          "startMs": 49222,
+          "endMs": 49494,
           "speaker": "yusuf"
         },
         {
           "text": "kuralı",
-          "startMs": 49543,
-          "endMs": 50101,
+          "startMs": 49494,
+          "endMs": 50035,
           "speaker": "yusuf"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-2%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 0.0
+        "childSemitones": 15.3
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

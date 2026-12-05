@@ -2,10 +2,25 @@
   "pageNumber": 14,
   "durationMs": 55992,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "children_laugh",
+        "atMs": 4123
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 9840
+      },
+      {
+        "id": "water_pour",
+        "atMs": 45252
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -417,18 +432,18 @@
       "speaker": "elif",
       "text": "Kokuyu duydum, dedeciğim!",
       "startMs": 45146,
-      "endMs": 49808,
+      "endMs": 49804,
       "sentences": [
         {
           "text": "Kokuyu duydum,",
           "startMs": 45146,
-          "endMs": 47447,
+          "endMs": 47448,
           "kind": "dialogue"
         },
         {
           "text": "dedeciğim!",
-          "startMs": 47867,
-          "endMs": 49808,
+          "startMs": 47868,
+          "endMs": 49804,
           "kind": "dialogue"
         }
       ],
@@ -442,13 +457,13 @@
         {
           "text": "duydum",
           "startMs": 45698,
-          "endMs": 46216,
+          "endMs": 46217,
           "speaker": "elif"
         },
         {
           "text": "dedeciğim",
-          "startMs": 47972,
-          "endMs": 48603,
+          "startMs": 47973,
+          "endMs": 48602,
           "speaker": "elif"
         }
       ],
@@ -458,7 +473,7 @@
         "rate": "-8%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.09
+        "childSemitones": 6.73
       },
       "emotion": null,
       "kind": "dialogue"
@@ -466,39 +481,39 @@
     {
       "speaker": "dede",
       "text": "Kalbinle duymuşsundur, kuzum.",
-      "startMs": 50358,
-      "endMs": 55938,
+      "startMs": 50354,
+      "endMs": 55934,
       "sentences": [
         {
           "text": "Kalbinle duymuşsundur,",
-          "startMs": 50358,
-          "endMs": 53550,
+          "startMs": 50354,
+          "endMs": 53546,
           "kind": "dialogue"
         },
         {
           "text": "kuzum.",
-          "startMs": 53970,
-          "endMs": 55938,
+          "startMs": 53966,
+          "endMs": 55934,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Kalbinle",
-          "startMs": 50468,
-          "endMs": 51231,
+          "startMs": 50464,
+          "endMs": 51227,
           "speaker": "dede"
         },
         {
           "text": "duymuşsundur",
-          "startMs": 51231,
-          "endMs": 52145,
+          "startMs": 51227,
+          "endMs": 52141,
           "speaker": "dede"
         },
         {
           "text": "kuzum",
-          "startMs": 54080,
-          "endMs": 54751,
+          "startMs": 54076,
+          "endMs": 54747,
           "speaker": "dede"
         }
       ],
@@ -512,5 +527,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

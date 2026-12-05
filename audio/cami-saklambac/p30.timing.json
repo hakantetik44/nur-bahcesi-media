@@ -1,11 +1,26 @@
 {
   "pageNumber": 30,
-  "durationMs": 50592,
+  "durationMs": 50472,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "children_laugh",
+        "atMs": 2050
+      },
+      {
+        "id": "page_turn",
+        "atMs": 3188
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 8334
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -260,60 +275,60 @@
       "speaker": "yusuf",
       "text": "Yani biz büyüdük mü, Anneciğim?",
       "startMs": 25556,
-      "endMs": 31384,
+      "endMs": 31183,
       "sentences": [
         {
           "text": "Yani biz büyüdük mü,",
           "startMs": 25556,
-          "endMs": 28580,
+          "endMs": 28478,
           "kind": "dialogue"
         },
         {
           "text": "Anneciğim?",
-          "startMs": 29000,
-          "endMs": 31304,
+          "startMs": 28898,
+          "endMs": 31103,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Yani",
-          "startMs": 25664,
-          "endMs": 26341,
+          "startMs": 25660,
+          "endMs": 26315,
           "speaker": "yusuf"
         },
         {
           "text": "biz",
-          "startMs": 26341,
-          "endMs": 26591,
+          "startMs": 26315,
+          "endMs": 26556,
           "speaker": "yusuf"
         },
         {
           "text": "büyüdük",
-          "startMs": 26591,
-          "endMs": 27061,
+          "startMs": 26556,
+          "endMs": 27010,
           "speaker": "yusuf"
         },
         {
           "text": "mü",
-          "startMs": 27076,
-          "endMs": 27326,
+          "startMs": 27025,
+          "endMs": 27266,
           "speaker": "yusuf"
         },
         {
           "text": "Anneciğim",
-          "startMs": 29108,
-          "endMs": 30005,
+          "startMs": 29001,
+          "endMs": 29860,
           "speaker": "yusuf"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-2%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 0.0
+        "childSemitones": 15.3
       },
       "emotion": null,
       "kind": "dialogue"
@@ -321,27 +336,27 @@
     {
       "speaker": "anne",
       "text": "Kalbiniz büyüdü.",
-      "startMs": 31934,
-      "endMs": 34454,
+      "startMs": 31733,
+      "endMs": 34253,
       "sentences": [
         {
           "text": "Kalbiniz büyüdü.",
-          "startMs": 31934,
-          "endMs": 34454,
+          "startMs": 31733,
+          "endMs": 34253,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Kalbiniz",
-          "startMs": 32042,
-          "endMs": 32733,
+          "startMs": 31841,
+          "endMs": 32532,
           "speaker": "anne"
         },
         {
           "text": "büyüdü",
-          "startMs": 32734,
-          "endMs": 33234,
+          "startMs": 32533,
+          "endMs": 33033,
           "speaker": "anne"
         }
       ],
@@ -358,123 +373,123 @@
     {
       "speaker": "narrator",
       "text": "Elif yaprağı avucunun içinde sıkıca tutmuş. Kalbinin büyüdüğünü hayal etmiş. Kocaman, gül kokulu bir kalp.",
-      "startMs": 35004,
-      "endMs": 50528,
+      "startMs": 34803,
+      "endMs": 50327,
       "sentences": [
         {
           "text": "Elif yaprağı avucunun içinde sıkıca tutmuş.",
-          "startMs": 35004,
-          "endMs": 39660,
+          "startMs": 34803,
+          "endMs": 39459,
           "kind": "narration"
         },
         {
           "text": "Kalbinin büyüdüğünü hayal etmiş.",
-          "startMs": 40480,
-          "endMs": 44224,
+          "startMs": 40279,
+          "endMs": 44023,
           "kind": "narration"
         },
         {
           "text": "Kocaman,",
-          "startMs": 45044,
-          "endMs": 47108,
+          "startMs": 44843,
+          "endMs": 46907,
           "kind": "narration"
         },
         {
           "text": "gül kokulu bir kalp.",
-          "startMs": 47528,
-          "endMs": 50528,
+          "startMs": 47327,
+          "endMs": 50327,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Elif",
-          "startMs": 35112,
-          "endMs": 35715,
+          "startMs": 34911,
+          "endMs": 35514,
           "speaker": "narrator"
         },
         {
           "text": "yaprağı",
-          "startMs": 35715,
-          "endMs": 36186,
+          "startMs": 35514,
+          "endMs": 35985,
           "speaker": "narrator"
         },
         {
           "text": "avucunun",
-          "startMs": 36186,
-          "endMs": 36833,
+          "startMs": 35985,
+          "endMs": 36632,
           "speaker": "narrator"
         },
         {
           "text": "içinde",
-          "startMs": 36833,
-          "endMs": 37215,
+          "startMs": 36632,
+          "endMs": 37014,
           "speaker": "narrator"
         },
         {
           "text": "sıkıca",
-          "startMs": 37215,
-          "endMs": 37671,
+          "startMs": 37014,
+          "endMs": 37470,
           "speaker": "narrator"
         },
         {
           "text": "tutmuş",
-          "startMs": 37671,
-          "endMs": 38259,
+          "startMs": 37470,
+          "endMs": 38058,
           "speaker": "narrator"
         },
         {
           "text": "Kalbinin",
-          "startMs": 40588,
-          "endMs": 41427,
+          "startMs": 40387,
+          "endMs": 41226,
           "speaker": "narrator"
         },
         {
           "text": "büyüdüğünü",
-          "startMs": 41427,
-          "endMs": 41956,
+          "startMs": 41226,
+          "endMs": 41755,
           "speaker": "narrator"
         },
         {
           "text": "hayal",
-          "startMs": 41956,
-          "endMs": 42368,
+          "startMs": 41755,
+          "endMs": 42167,
           "speaker": "narrator"
         },
         {
           "text": "etmiş",
-          "startMs": 42368,
-          "endMs": 42882,
+          "startMs": 42167,
+          "endMs": 42681,
           "speaker": "narrator"
         },
         {
           "text": "Kocaman",
-          "startMs": 45152,
-          "endMs": 45917,
+          "startMs": 44951,
+          "endMs": 45716,
           "speaker": "narrator"
         },
         {
           "text": "gül",
-          "startMs": 47636,
-          "endMs": 47886,
+          "startMs": 47435,
+          "endMs": 47685,
           "speaker": "narrator"
         },
         {
           "text": "kokulu",
-          "startMs": 48136,
-          "endMs": 48636,
+          "startMs": 47935,
+          "endMs": 48435,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 48636,
-          "endMs": 48842,
+          "startMs": 48435,
+          "endMs": 48641,
           "speaker": "narrator"
         },
         {
           "text": "kalp",
-          "startMs": 48842,
-          "endMs": 49239,
+          "startMs": 48641,
+          "endMs": 49038,
           "speaker": "narrator"
         }
       ],
@@ -488,5 +503,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

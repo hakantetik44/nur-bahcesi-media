@@ -1,11 +1,30 @@
 {
   "pageNumber": 33,
-  "durationMs": 40008,
+  "durationMs": 39960,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "footsteps",
+        "atMs": 1123
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 2388
+      },
+      {
+        "id": "door_knock",
+        "atMs": 6317
+      },
+      {
+        "id": "page_turn",
+        "atMs": 16414
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -308,12 +327,12 @@
       "speaker": "elif",
       "text": "Cami kapısındaki gibi oldu.",
       "startMs": 33158,
-      "endMs": 36445,
+      "endMs": 36443,
       "sentences": [
         {
           "text": "Cami kapısındaki gibi oldu.",
           "startMs": 33158,
-          "endMs": 36445,
+          "endMs": 36443,
           "kind": "dialogue"
         }
       ],
@@ -327,19 +346,19 @@
         {
           "text": "kapısındaki",
           "startMs": 33685,
-          "endMs": 34453,
+          "endMs": 34452,
           "speaker": "elif"
         },
         {
           "text": "gibi",
-          "startMs": 34453,
-          "endMs": 34729,
+          "startMs": 34452,
+          "endMs": 34728,
           "speaker": "elif"
         },
         {
           "text": "oldu",
-          "startMs": 34729,
-          "endMs": 35192,
+          "startMs": 34728,
+          "endMs": 35190,
           "speaker": "elif"
         }
       ],
@@ -349,7 +368,7 @@
         "rate": "-8%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.09
+        "childSemitones": 6.73
       },
       "emotion": null,
       "kind": "dialogue"
@@ -357,46 +376,47 @@
     {
       "speaker": "yusuf",
       "text": "Rahmet kapısı gibi.",
-      "startMs": 36995,
-      "endMs": 39959,
+      "startMs": 36993,
+      "endMs": 39846,
       "sentences": [
         {
           "text": "Rahmet kapısı gibi.",
-          "startMs": 36995,
-          "endMs": 39899,
+          "startMs": 36993,
+          "endMs": 39786,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Rahmet",
-          "startMs": 37103,
-          "endMs": 37736,
+          "startMs": 37097,
+          "endMs": 37706,
           "speaker": "yusuf"
         },
         {
           "text": "kapısı",
-          "startMs": 37750,
-          "endMs": 38192,
+          "startMs": 37719,
+          "endMs": 38144,
           "speaker": "yusuf"
         },
         {
           "text": "gibi",
-          "startMs": 38192,
-          "endMs": 38544,
+          "startMs": 38144,
+          "endMs": 38483,
           "speaker": "yusuf"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-2%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 0.0
+        "childSemitones": 15.3
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

@@ -1,11 +1,26 @@
 {
   "pageNumber": 17,
-  "durationMs": 48840,
+  "durationMs": 48864,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 108
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 25704
+      },
+      {
+        "id": "footsteps",
+        "atMs": 36290
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -175,48 +190,48 @@
       "speaker": "omer",
       "text": "Pardon amca, buyurun.",
       "startMs": 19046,
-      "endMs": 23951,
+      "endMs": 23957,
       "sentences": [
         {
           "text": "Pardon amca,",
           "startMs": 19046,
-          "endMs": 21507,
+          "endMs": 21506,
           "kind": "dialogue"
         },
         {
           "text": "buyurun.",
-          "startMs": 21927,
-          "endMs": 23951,
+          "startMs": 21926,
+          "endMs": 23957,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Pardon",
-          "startMs": 19150,
+          "startMs": 19149,
           "endMs": 19784,
           "speaker": "omer"
         },
         {
           "text": "amca",
           "startMs": 19784,
-          "endMs": 20249,
+          "endMs": 20248,
           "speaker": "omer"
         },
         {
           "text": "buyurun",
           "startMs": 22029,
-          "endMs": 22768,
+          "endMs": 22770,
           "speaker": "omer"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-4%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 15.61
+        "childSemitones": 15.66
       },
       "emotion": null,
       "kind": "dialogue"
@@ -224,195 +239,195 @@
     {
       "speaker": "narrator",
       "text": "Yaşlı adam gülümseyip Ömer'in başını okşamış. Elif bunu görünce içi sıcacık olmuş. Sonra eğilip ayakkabılarını çıkarmış, topuklarını yan yana getirmiş. Bu sefer ilk denemedeki kadar uğraşmamış.",
-      "startMs": 24501,
-      "endMs": 48789,
+      "startMs": 24507,
+      "endMs": 48795,
       "sentences": [
         {
           "text": "Yaşlı adam gülümseyip Ömer'in başını okşamış.",
-          "startMs": 24501,
-          "endMs": 29277,
+          "startMs": 24507,
+          "endMs": 29283,
           "kind": "narration"
         },
         {
           "text": "Elif bunu görünce içi sıcacık olmuş.",
-          "startMs": 30097,
-          "endMs": 34297,
+          "startMs": 30103,
+          "endMs": 34303,
           "kind": "narration"
         },
         {
           "text": "Sonra eğilip ayakkabılarını çıkarmış,",
-          "startMs": 35117,
-          "endMs": 39389,
+          "startMs": 35123,
+          "endMs": 39395,
           "kind": "narration"
         },
         {
           "text": "topuklarını yan yana getirmiş.",
-          "startMs": 39809,
-          "endMs": 43361,
+          "startMs": 39815,
+          "endMs": 43367,
           "kind": "narration"
         },
         {
           "text": "Bu sefer ilk denemedeki kadar uğraşmamış.",
-          "startMs": 44181,
-          "endMs": 48789,
+          "startMs": 44187,
+          "endMs": 48795,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Yaşlı",
-          "startMs": 24609,
-          "endMs": 25300,
+          "startMs": 24615,
+          "endMs": 25306,
           "speaker": "narrator"
         },
         {
           "text": "adam",
-          "startMs": 25301,
-          "endMs": 25698,
+          "startMs": 25307,
+          "endMs": 25704,
           "speaker": "narrator"
         },
         {
           "text": "gülümseyip",
-          "startMs": 25698,
-          "endMs": 26374,
+          "startMs": 25704,
+          "endMs": 26380,
           "speaker": "narrator"
         },
         {
           "text": "Ömer'in",
-          "startMs": 26389,
-          "endMs": 26801,
+          "startMs": 26395,
+          "endMs": 26807,
           "speaker": "narrator"
         },
         {
           "text": "başını",
-          "startMs": 26801,
-          "endMs": 27227,
+          "startMs": 26807,
+          "endMs": 27233,
           "speaker": "narrator"
         },
         {
           "text": "okşamış",
-          "startMs": 27227,
-          "endMs": 27918,
+          "startMs": 27233,
+          "endMs": 27924,
           "speaker": "narrator"
         },
         {
           "text": "Elif",
-          "startMs": 30205,
-          "endMs": 30779,
+          "startMs": 30211,
+          "endMs": 30785,
           "speaker": "narrator"
         },
         {
           "text": "bunu",
-          "startMs": 30779,
-          "endMs": 31073,
+          "startMs": 30785,
+          "endMs": 31079,
           "speaker": "narrator"
         },
         {
           "text": "görünce",
-          "startMs": 31073,
-          "endMs": 31573,
+          "startMs": 31079,
+          "endMs": 31579,
           "speaker": "narrator"
         },
         {
           "text": "içi",
-          "startMs": 31573,
-          "endMs": 31867,
+          "startMs": 31579,
+          "endMs": 31873,
           "speaker": "narrator"
         },
         {
           "text": "sıcacık",
-          "startMs": 31867,
-          "endMs": 32411,
+          "startMs": 31873,
+          "endMs": 32417,
           "speaker": "narrator"
         },
         {
           "text": "olmuş",
-          "startMs": 32411,
-          "endMs": 32911,
+          "startMs": 32417,
+          "endMs": 32917,
           "speaker": "narrator"
         },
         {
           "text": "Sonra",
-          "startMs": 35225,
-          "endMs": 35828,
+          "startMs": 35231,
+          "endMs": 35834,
           "speaker": "narrator"
         },
         {
           "text": "eğilip",
-          "startMs": 35843,
-          "endMs": 36284,
+          "startMs": 35849,
+          "endMs": 36290,
           "speaker": "narrator"
         },
         {
           "text": "ayakkabılarını",
-          "startMs": 36284,
-          "endMs": 37166,
+          "startMs": 36290,
+          "endMs": 37172,
           "speaker": "narrator"
         },
         {
           "text": "çıkarmış",
-          "startMs": 37167,
-          "endMs": 37961,
+          "startMs": 37173,
+          "endMs": 37967,
           "speaker": "narrator"
         },
         {
           "text": "topuklarını",
-          "startMs": 39917,
-          "endMs": 40756,
+          "startMs": 39923,
+          "endMs": 40762,
           "speaker": "narrator"
         },
         {
           "text": "yan",
-          "startMs": 40756,
-          "endMs": 41035,
+          "startMs": 40762,
+          "endMs": 41041,
           "speaker": "narrator"
         },
         {
           "text": "yana",
-          "startMs": 41035,
-          "endMs": 41329,
+          "startMs": 41041,
+          "endMs": 41335,
           "speaker": "narrator"
         },
         {
           "text": "getirmiş",
-          "startMs": 41329,
-          "endMs": 42020,
+          "startMs": 41335,
+          "endMs": 42026,
           "speaker": "narrator"
         },
         {
           "text": "Bu",
-          "startMs": 44289,
-          "endMs": 44539,
+          "startMs": 44295,
+          "endMs": 44545,
           "speaker": "narrator"
         },
         {
           "text": "sefer",
-          "startMs": 44657,
-          "endMs": 45201,
+          "startMs": 44663,
+          "endMs": 45207,
           "speaker": "narrator"
         },
         {
           "text": "ilk",
-          "startMs": 45275,
-          "endMs": 45510,
+          "startMs": 45281,
+          "endMs": 45516,
           "speaker": "narrator"
         },
         {
           "text": "denemedeki",
-          "startMs": 45525,
-          "endMs": 46186,
+          "startMs": 45531,
+          "endMs": 46192,
           "speaker": "narrator"
         },
         {
           "text": "kadar",
-          "startMs": 46186,
-          "endMs": 46554,
+          "startMs": 46192,
+          "endMs": 46560,
           "speaker": "narrator"
         },
         {
           "text": "uğraşmamış",
-          "startMs": 46554,
-          "endMs": 47407,
+          "startMs": 46560,
+          "endMs": 47413,
           "speaker": "narrator"
         }
       ],
@@ -426,5 +441,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

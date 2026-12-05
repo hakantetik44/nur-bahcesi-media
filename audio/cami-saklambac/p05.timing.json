@@ -1,11 +1,30 @@
 {
   "pageNumber": 5,
-  "durationMs": 73704,
+  "durationMs": 73536,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_song",
+        "atMs": 9960
+      },
+      {
+        "id": "door_knock",
+        "atMs": 14264
+      },
+      {
+        "id": "page_turn",
+        "atMs": 16500
+      },
+      {
+        "id": "footsteps",
+        "atMs": 48003
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -85,7 +104,7 @@
       "speaker": "elif",
       "text": "Mescide girerken söylenen güzel bir dua varmış. Kapıyı açan bir anahtar gibiymiş.",
       "startMs": 8602,
-      "endMs": 17685,
+      "endMs": 17681,
       "sentences": [
         {
           "text": "Mescide girerken söylenen güzel bir dua varmış.",
@@ -96,7 +115,7 @@
         {
           "text": "Kapıyı açan bir anahtar gibiymiş.",
           "startMs": 14158,
-          "endMs": 17685,
+          "endMs": 17681,
           "kind": "dialogue"
         }
       ],
@@ -145,32 +164,32 @@
         },
         {
           "text": "Kapıyı",
-          "startMs": 14265,
+          "startMs": 14264,
           "endMs": 14699,
           "speaker": "elif"
         },
         {
           "text": "açan",
           "startMs": 14700,
-          "endMs": 15092,
+          "endMs": 15091,
           "speaker": "elif"
         },
         {
           "text": "bir",
-          "startMs": 15092,
-          "endMs": 15294,
+          "startMs": 15091,
+          "endMs": 15293,
           "speaker": "elif"
         },
         {
           "text": "anahtar",
-          "startMs": 15294,
-          "endMs": 15889,
+          "startMs": 15293,
+          "endMs": 15887,
           "speaker": "elif"
         },
         {
           "text": "gibiymiş",
-          "startMs": 15889,
-          "endMs": 16513,
+          "startMs": 15887,
+          "endMs": 16511,
           "speaker": "elif"
         }
       ],
@@ -180,7 +199,7 @@
         "rate": "-8%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.09
+        "childSemitones": 6.73
       },
       "emotion": null,
       "kind": "dialogue"
@@ -188,39 +207,39 @@
     {
       "speaker": "dede",
       "text": "Allahümme-ftah lî ebvâbe rahmetik.",
-      "startMs": 18235,
-      "endMs": 22459,
+      "startMs": 18231,
+      "endMs": 22455,
       "sentences": [
         {
           "text": "Allahümme-ftah lî ebvâbe rahmetik.",
-          "startMs": 18235,
-          "endMs": 22459,
+          "startMs": 18231,
+          "endMs": 22455,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Allahümme-ftah",
-          "startMs": 18345,
-          "endMs": 19595,
+          "startMs": 18341,
+          "endMs": 19591,
           "speaker": "dede"
         },
         {
           "text": "lî",
-          "startMs": 19595,
-          "endMs": 19778,
+          "startMs": 19591,
+          "endMs": 19774,
           "speaker": "dede"
         },
         {
           "text": "ebvâbe",
-          "startMs": 19778,
-          "endMs": 20358,
+          "startMs": 19774,
+          "endMs": 20354,
           "speaker": "dede"
         },
         {
           "text": "rahmetik",
-          "startMs": 20358,
-          "endMs": 21044,
+          "startMs": 20354,
+          "endMs": 21040,
           "speaker": "dede"
         }
       ],
@@ -237,51 +256,51 @@
     {
       "speaker": "elif",
       "text": "Allah’ım, bana rahmetinin kapılarını aç.",
-      "startMs": 23009,
-      "endMs": 28799,
+      "startMs": 23005,
+      "endMs": 28809,
       "sentences": [
         {
           "text": "Allah’ım,",
-          "startMs": 23009,
-          "endMs": 24912,
+          "startMs": 23005,
+          "endMs": 24925,
           "kind": "dialogue"
         },
         {
           "text": "bana rahmetinin kapılarını aç.",
-          "startMs": 25392,
-          "endMs": 28799,
+          "startMs": 25405,
+          "endMs": 28809,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Allah’ım",
-          "startMs": 23113,
-          "endMs": 23726,
+          "startMs": 23110,
+          "endMs": 23728,
           "speaker": "elif"
         },
         {
           "text": "bana",
-          "startMs": 25498,
-          "endMs": 25803,
+          "startMs": 25511,
+          "endMs": 25816,
           "speaker": "elif"
         },
         {
           "text": "rahmetinin",
-          "startMs": 25803,
-          "endMs": 26456,
+          "startMs": 25816,
+          "endMs": 26468,
           "speaker": "elif"
         },
         {
           "text": "kapılarını",
-          "startMs": 26456,
-          "endMs": 27108,
+          "startMs": 26468,
+          "endMs": 27120,
           "speaker": "elif"
         },
         {
           "text": "aç",
-          "startMs": 27108,
-          "endMs": 27383,
+          "startMs": 27120,
+          "endMs": 27395,
           "speaker": "elif"
         }
       ],
@@ -291,7 +310,7 @@
         "rate": "-8%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.09
+        "childSemitones": 6.73
       },
       "emotion": null,
       "kind": "dialogue"
@@ -299,79 +318,79 @@
     {
       "speaker": "yusuf",
       "text": "Ben de. Yavaşça… Allahümme-ftah lî ebvâbe rahmetik.",
-      "startMs": 29349,
-      "endMs": 40457,
+      "startMs": 29359,
+      "endMs": 40149,
       "sentences": [
         {
           "text": "Ben de.",
-          "startMs": 29349,
-          "endMs": 31293,
+          "startMs": 29359,
+          "endMs": 31215,
           "kind": "dialogue"
         },
         {
           "text": "Yavaşça…",
-          "startMs": 32333,
-          "endMs": 34637,
+          "startMs": 32255,
+          "endMs": 34435,
           "kind": "dialogue"
         },
         {
           "text": "Allahümme-ftah lî ebvâbe rahmetik.",
-          "startMs": 36157,
-          "endMs": 40237,
+          "startMs": 35955,
+          "endMs": 39929,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 29457,
-          "endMs": 29869,
+          "startMs": 29462,
+          "endMs": 29855,
           "speaker": "yusuf"
         },
         {
           "text": "de",
-          "startMs": 29972,
-          "endMs": 30134,
+          "startMs": 29954,
+          "endMs": 30108,
           "speaker": "yusuf"
         },
         {
           "text": "Yavaşça",
-          "startMs": 32442,
-          "endMs": 33365,
+          "startMs": 32358,
+          "endMs": 33230,
           "speaker": "yusuf"
         },
         {
           "text": "Allahümme-ftah",
-          "startMs": 36265,
-          "endMs": 37471,
+          "startMs": 36060,
+          "endMs": 37235,
           "speaker": "yusuf"
         },
         {
           "text": "lî",
-          "startMs": 37471,
-          "endMs": 37648,
+          "startMs": 37235,
+          "endMs": 37407,
           "speaker": "yusuf"
         },
         {
           "text": "ebvâbe",
-          "startMs": 37648,
-          "endMs": 38206,
+          "startMs": 37407,
+          "endMs": 37951,
           "speaker": "yusuf"
         },
         {
           "text": "rahmetik",
-          "startMs": 38207,
-          "endMs": 38868,
+          "startMs": 37952,
+          "endMs": 38596,
           "speaker": "yusuf"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-2%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 0.0
+        "childSemitones": 15.3
       },
       "emotion": "whisper",
       "kind": "dialogue"
@@ -379,153 +398,153 @@
     {
       "speaker": "narrator",
       "text": "Ayşe'yle Ömer de dudaklarını kıpırdatmış. Elif sağ ayağını içeri atmış. Kapı artık sadece tahtadan bir kapı değilmiş. Bir davetmiş sanki.",
-      "startMs": 41007,
-      "endMs": 59835,
+      "startMs": 40699,
+      "endMs": 59527,
       "sentences": [
         {
           "text": "Ayşe'yle Ömer de dudaklarını kıpırdatmış.",
-          "startMs": 41007,
-          "endMs": 45615,
+          "startMs": 40699,
+          "endMs": 45307,
           "kind": "narration"
         },
         {
           "text": "Elif sağ ayağını içeri atmış.",
-          "startMs": 46435,
-          "endMs": 50227,
+          "startMs": 46127,
+          "endMs": 49919,
           "kind": "narration"
         },
         {
           "text": "Kapı artık sadece tahtadan bir kapı değilmiş.",
-          "startMs": 51047,
-          "endMs": 55775,
+          "startMs": 50739,
+          "endMs": 55467,
           "kind": "narration"
         },
         {
           "text": "Bir davetmiş sanki.",
-          "startMs": 56595,
-          "endMs": 59835,
+          "startMs": 56287,
+          "endMs": 59527,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Ayşe'yle",
-          "startMs": 41115,
-          "endMs": 41983,
+          "startMs": 40807,
+          "endMs": 41675,
           "speaker": "narrator"
         },
         {
           "text": "Ömer",
-          "startMs": 41983,
-          "endMs": 42439,
+          "startMs": 41675,
+          "endMs": 42131,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 42439,
-          "endMs": 42556,
+          "startMs": 42131,
+          "endMs": 42248,
           "speaker": "narrator"
         },
         {
           "text": "dudaklarını",
-          "startMs": 42557,
-          "endMs": 43277,
+          "startMs": 42249,
+          "endMs": 42969,
           "speaker": "narrator"
         },
         {
           "text": "kıpırdatmış",
-          "startMs": 43277,
-          "endMs": 44262,
+          "startMs": 42969,
+          "endMs": 43954,
           "speaker": "narrator"
         },
         {
           "text": "Elif",
-          "startMs": 46543,
-          "endMs": 47132,
+          "startMs": 46235,
+          "endMs": 46824,
           "speaker": "narrator"
         },
         {
           "text": "sağ",
-          "startMs": 47132,
-          "endMs": 47411,
+          "startMs": 46824,
+          "endMs": 47103,
           "speaker": "narrator"
         },
         {
           "text": "ayağını",
-          "startMs": 47411,
-          "endMs": 47896,
+          "startMs": 47103,
+          "endMs": 47588,
           "speaker": "narrator"
         },
         {
           "text": "içeri",
-          "startMs": 47896,
-          "endMs": 48323,
+          "startMs": 47588,
+          "endMs": 48015,
           "speaker": "narrator"
         },
         {
           "text": "atmış",
-          "startMs": 48323,
-          "endMs": 48882,
+          "startMs": 48015,
+          "endMs": 48574,
           "speaker": "narrator"
         },
         {
           "text": "Kapı",
-          "startMs": 51155,
-          "endMs": 51494,
+          "startMs": 50847,
+          "endMs": 51186,
           "speaker": "narrator"
         },
         {
           "text": "artık",
-          "startMs": 51523,
-          "endMs": 51994,
+          "startMs": 51215,
+          "endMs": 51686,
           "speaker": "narrator"
         },
         {
           "text": "sadece",
-          "startMs": 51994,
-          "endMs": 52611,
+          "startMs": 51686,
+          "endMs": 52303,
           "speaker": "narrator"
         },
         {
           "text": "tahtadan",
-          "startMs": 52611,
-          "endMs": 53258,
+          "startMs": 52303,
+          "endMs": 52950,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 53273,
-          "endMs": 53449,
+          "startMs": 52965,
+          "endMs": 53141,
           "speaker": "narrator"
         },
         {
           "text": "kapı",
-          "startMs": 53449,
-          "endMs": 53773,
+          "startMs": 53141,
+          "endMs": 53465,
           "speaker": "narrator"
         },
         {
           "text": "değilmiş",
-          "startMs": 53773,
-          "endMs": 54449,
+          "startMs": 53465,
+          "endMs": 54141,
           "speaker": "narrator"
         },
         {
           "text": "Bir",
-          "startMs": 56703,
-          "endMs": 57115,
+          "startMs": 56395,
+          "endMs": 56807,
           "speaker": "narrator"
         },
         {
           "text": "davetmiş",
-          "startMs": 57336,
-          "endMs": 57968,
+          "startMs": 57028,
+          "endMs": 57660,
           "speaker": "narrator"
         },
         {
           "text": "sanki",
-          "startMs": 57968,
-          "endMs": 58527,
+          "startMs": 57660,
+          "endMs": 58219,
           "speaker": "narrator"
         }
       ],
@@ -542,39 +561,39 @@
     {
       "speaker": "narrator",
       "text": "Allahümme-ftah lî ebvâbe rahmetik.",
-      "startMs": 61035,
-      "endMs": 65355,
+      "startMs": 60727,
+      "endMs": 65047,
       "sentences": [
         {
           "text": "Allahümme-ftah lî ebvâbe rahmetik.",
-          "startMs": 61035,
-          "endMs": 65355,
+          "startMs": 60727,
+          "endMs": 65047,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Allahümme-ftah",
-          "startMs": 61147,
-          "endMs": 62428,
+          "startMs": 60839,
+          "endMs": 62120,
           "speaker": "narrator"
         },
         {
           "text": "lî",
-          "startMs": 62428,
-          "endMs": 62616,
+          "startMs": 62120,
+          "endMs": 62308,
           "speaker": "narrator"
         },
         {
           "text": "ebvâbe",
-          "startMs": 62616,
-          "endMs": 63210,
+          "startMs": 62308,
+          "endMs": 62902,
           "speaker": "narrator"
         },
         {
           "text": "rahmetik",
-          "startMs": 63210,
-          "endMs": 63913,
+          "startMs": 62902,
+          "endMs": 63605,
           "speaker": "narrator"
         }
       ],
@@ -591,51 +610,51 @@
     {
       "speaker": "narrator",
       "text": "Allah’ım! Bana rahmetinin kapılarını aç.",
-      "startMs": 66555,
-      "endMs": 73647,
+      "startMs": 66247,
+      "endMs": 73339,
       "sentences": [
         {
           "text": "Allah’ım!",
-          "startMs": 66555,
-          "endMs": 68955,
+          "startMs": 66247,
+          "endMs": 68647,
           "kind": "narration"
         },
         {
           "text": "Bana rahmetinin kapılarını aç.",
-          "startMs": 69735,
-          "endMs": 73647,
+          "startMs": 69427,
+          "endMs": 73339,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Allah’ım",
-          "startMs": 66670,
-          "endMs": 67575,
+          "startMs": 66362,
+          "endMs": 67267,
           "speaker": "narrator"
         },
         {
           "text": "Bana",
-          "startMs": 69847,
-          "endMs": 70331,
+          "startMs": 69539,
+          "endMs": 70023,
           "speaker": "narrator"
         },
         {
           "text": "rahmetinin",
-          "startMs": 70472,
-          "endMs": 71128,
+          "startMs": 70164,
+          "endMs": 70820,
           "speaker": "narrator"
         },
         {
           "text": "kapılarını",
-          "startMs": 71128,
-          "endMs": 71878,
+          "startMs": 70820,
+          "endMs": 71570,
           "speaker": "narrator"
         },
         {
           "text": "aç",
-          "startMs": 71878,
-          "endMs": 72175,
+          "startMs": 71570,
+          "endMs": 71867,
           "speaker": "narrator"
         }
       ],
@@ -649,5 +668,6 @@
       "emotion": null,
       "kind": "dua_meaning"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

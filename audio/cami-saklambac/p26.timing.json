@@ -1,11 +1,34 @@
 {
   "pageNumber": 26,
-  "durationMs": 47352,
+  "durationMs": 47208,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 5294
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 6194
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 13828
+      },
+      {
+        "id": "footsteps",
+        "atMs": 26978
+      },
+      {
+        "id": "page_turn",
+        "atMs": 44943
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -308,54 +331,54 @@
       "speaker": "yusuf",
       "text": "Çiçek de emanet. Ezmem.",
       "startMs": 33670,
-      "endMs": 39290,
+      "endMs": 39082,
       "sentences": [
         {
           "text": "Çiçek de emanet.",
           "startMs": 33670,
-          "endMs": 36358,
+          "endMs": 36255,
           "kind": "dialogue"
         },
         {
           "text": "Ezmem.",
-          "startMs": 37178,
-          "endMs": 39290,
+          "startMs": 37075,
+          "endMs": 39082,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Çiçek",
-          "startMs": 33778,
-          "endMs": 34234,
+          "startMs": 33774,
+          "endMs": 34212,
           "speaker": "yusuf"
         },
         {
           "text": "de",
-          "startMs": 34249,
-          "endMs": 34411,
+          "startMs": 34227,
+          "endMs": 34383,
           "speaker": "yusuf"
         },
         {
           "text": "emanet",
-          "startMs": 34411,
-          "endMs": 35014,
+          "startMs": 34383,
+          "endMs": 34962,
           "speaker": "yusuf"
         },
         {
           "text": "Ezmem",
-          "startMs": 37286,
-          "endMs": 38051,
+          "startMs": 37178,
+          "endMs": 37905,
           "speaker": "yusuf"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-2%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 0.0
+        "childSemitones": 15.3
       },
       "emotion": null,
       "kind": "dialogue"
@@ -363,75 +386,75 @@
     {
       "speaker": "elif",
       "text": "Seni çiçeği korurken buldum. Bu daha güzel bir saklambaç.",
-      "startMs": 39840,
-      "endMs": 47286,
+      "startMs": 39632,
+      "endMs": 47074,
       "sentences": [
         {
           "text": "Seni çiçeği korurken buldum.",
-          "startMs": 39840,
-          "endMs": 43153,
+          "startMs": 39632,
+          "endMs": 42943,
           "kind": "dialogue"
         },
         {
           "text": "Bu daha güzel bir saklambaç.",
-          "startMs": 43973,
-          "endMs": 47286,
+          "startMs": 43763,
+          "endMs": 47074,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Seni",
-          "startMs": 39946,
-          "endMs": 40281,
+          "startMs": 39738,
+          "endMs": 40072,
           "speaker": "elif"
         },
         {
           "text": "çiçeği",
-          "startMs": 40281,
-          "endMs": 40729,
+          "startMs": 40072,
+          "endMs": 40521,
           "speaker": "elif"
         },
         {
           "text": "korurken",
-          "startMs": 40729,
-          "endMs": 41339,
+          "startMs": 40521,
+          "endMs": 41130,
           "speaker": "elif"
         },
         {
           "text": "buldum",
-          "startMs": 41339,
-          "endMs": 41817,
+          "startMs": 41130,
+          "endMs": 41608,
           "speaker": "elif"
         },
         {
           "text": "Bu",
-          "startMs": 44079,
-          "endMs": 44268,
+          "startMs": 43869,
+          "endMs": 44058,
           "speaker": "elif"
         },
         {
           "text": "daha",
-          "startMs": 44269,
-          "endMs": 44587,
+          "startMs": 44059,
+          "endMs": 44377,
           "speaker": "elif"
         },
         {
           "text": "güzel",
-          "startMs": 44587,
-          "endMs": 45022,
+          "startMs": 44377,
+          "endMs": 44811,
           "speaker": "elif"
         },
         {
           "text": "bir",
-          "startMs": 45022,
-          "endMs": 45153,
+          "startMs": 44811,
+          "endMs": 44943,
           "speaker": "elif"
         },
         {
           "text": "saklambaç",
-          "startMs": 45153,
-          "endMs": 45980,
+          "startMs": 44943,
+          "endMs": 45768,
           "speaker": "elif"
         }
       ],
@@ -441,10 +464,11 @@
         "rate": "-8%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.09
+        "childSemitones": 6.73
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

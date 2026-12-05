@@ -2,10 +2,25 @@
   "pageNumber": 15,
   "durationMs": 62640,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_song",
+        "atMs": 13821
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 31606
+      },
+      {
+        "id": "water_pour",
+        "atMs": 36035
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -212,12 +227,12 @@
       "speaker": "elif",
       "text": "SübhânAllah.",
       "startMs": 25304,
-      "endMs": 27579,
+      "endMs": 27580,
       "sentences": [
         {
           "text": "SübhânAllah.",
           "startMs": 25304,
-          "endMs": 27579,
+          "endMs": 27580,
           "kind": "dialogue"
         }
       ],
@@ -225,7 +240,7 @@
         {
           "text": "SübhânAllah",
           "startMs": 25410,
-          "endMs": 26373,
+          "endMs": 26374,
           "speaker": "elif"
         }
       ],
@@ -235,7 +250,7 @@
         "rate": "-8%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.09
+        "childSemitones": 6.73
       },
       "emotion": null,
       "kind": "dialogue"
@@ -243,147 +258,147 @@
     {
       "speaker": "narrator",
       "text": "Tam o sırada çınarın dalına mavi tüylü küçük bir kuş konmuş. Elif ona Mavi derdi. Kuş başını yana eğip ötmüş.",
-      "startMs": 28129,
-      "endMs": 42201,
+      "startMs": 28130,
+      "endMs": 42202,
       "sentences": [
         {
           "text": "Tam o sırada çınarın dalına mavi tüylü küçük bir kuş konmuş.",
-          "startMs": 28129,
-          "endMs": 33841,
+          "startMs": 28130,
+          "endMs": 33842,
           "kind": "narration"
         },
         {
           "text": "Elif ona Mavi derdi.",
-          "startMs": 34661,
-          "endMs": 37853,
+          "startMs": 34662,
+          "endMs": 37854,
           "kind": "narration"
         },
         {
           "text": "Kuş başını yana eğip ötmüş.",
-          "startMs": 38673,
-          "endMs": 42201,
+          "startMs": 38674,
+          "endMs": 42202,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Tam",
-          "startMs": 28237,
-          "endMs": 28443,
+          "startMs": 28238,
+          "endMs": 28444,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 28723,
-          "endMs": 28840,
+          "startMs": 28724,
+          "endMs": 28841,
           "speaker": "narrator"
         },
         {
           "text": "sırada",
-          "startMs": 28870,
-          "endMs": 29311,
+          "startMs": 28871,
+          "endMs": 29312,
           "speaker": "narrator"
         },
         {
           "text": "çınarın",
-          "startMs": 29311,
-          "endMs": 29811,
+          "startMs": 29312,
+          "endMs": 29812,
           "speaker": "narrator"
         },
         {
           "text": "dalına",
-          "startMs": 29811,
-          "endMs": 30223,
+          "startMs": 29812,
+          "endMs": 30224,
           "speaker": "narrator"
         },
         {
           "text": "mavi",
-          "startMs": 30223,
-          "endMs": 30634,
+          "startMs": 30224,
+          "endMs": 30635,
           "speaker": "narrator"
         },
         {
           "text": "tüylü",
-          "startMs": 30634,
-          "endMs": 30958,
+          "startMs": 30635,
+          "endMs": 30959,
           "speaker": "narrator"
         },
         {
           "text": "küçük",
-          "startMs": 30958,
-          "endMs": 31370,
+          "startMs": 30959,
+          "endMs": 31371,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 31370,
-          "endMs": 31605,
+          "startMs": 31371,
+          "endMs": 31606,
           "speaker": "narrator"
         },
         {
           "text": "kuş",
-          "startMs": 31605,
-          "endMs": 31899,
+          "startMs": 31606,
+          "endMs": 31900,
           "speaker": "narrator"
         },
         {
           "text": "konmuş",
-          "startMs": 31899,
-          "endMs": 32428,
+          "startMs": 31900,
+          "endMs": 32429,
           "speaker": "narrator"
         },
         {
           "text": "Elif",
-          "startMs": 34769,
-          "endMs": 35372,
+          "startMs": 34770,
+          "endMs": 35373,
           "speaker": "narrator"
         },
         {
           "text": "ona",
-          "startMs": 35372,
-          "endMs": 35622,
+          "startMs": 35373,
+          "endMs": 35623,
           "speaker": "narrator"
         },
         {
           "text": "Mavi",
-          "startMs": 35622,
-          "endMs": 36034,
+          "startMs": 35623,
+          "endMs": 36035,
           "speaker": "narrator"
         },
         {
           "text": "derdi",
-          "startMs": 36034,
-          "endMs": 36519,
+          "startMs": 36035,
+          "endMs": 36520,
           "speaker": "narrator"
         },
         {
           "text": "Kuş",
-          "startMs": 38781,
-          "endMs": 39061,
+          "startMs": 38782,
+          "endMs": 39062,
           "speaker": "narrator"
         },
         {
           "text": "başını",
-          "startMs": 39223,
-          "endMs": 39678,
+          "startMs": 39224,
+          "endMs": 39679,
           "speaker": "narrator"
         },
         {
           "text": "yana",
-          "startMs": 39678,
-          "endMs": 39987,
+          "startMs": 39679,
+          "endMs": 39988,
           "speaker": "narrator"
         },
         {
           "text": "eğip",
-          "startMs": 39987,
-          "endMs": 40311,
+          "startMs": 39988,
+          "endMs": 40312,
           "speaker": "narrator"
         },
         {
           "text": "ötmüş",
-          "startMs": 40325,
-          "endMs": 40855,
+          "startMs": 40326,
+          "endMs": 40856,
           "speaker": "narrator"
         }
       ],
@@ -400,21 +415,21 @@
     {
       "speaker": "kus",
       "text": "Cik-cik.",
-      "startMs": 42751,
-      "endMs": 44743,
+      "startMs": 42752,
+      "endMs": 44744,
       "sentences": [
         {
           "text": "Cik-cik.",
-          "startMs": 42751,
-          "endMs": 44743,
+          "startMs": 42752,
+          "endMs": 44744,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Cik-cik",
-          "startMs": 42859,
-          "endMs": 43462,
+          "startMs": 42860,
+          "endMs": 43463,
           "speaker": "kus"
         }
       ],
@@ -431,63 +446,63 @@
     {
       "speaker": "narrator",
       "text": "Elif kıkırdamış: Mavi de tesbih ediyormuş galiba!",
-      "startMs": 45293,
-      "endMs": 52821,
+      "startMs": 45294,
+      "endMs": 52822,
       "sentences": [
         {
           "text": "Elif kıkırdamış:",
-          "startMs": 45293,
-          "endMs": 48269,
+          "startMs": 45294,
+          "endMs": 48270,
           "kind": "narration"
         },
         {
           "text": "Mavi de tesbih ediyormuş galiba!",
-          "startMs": 48789,
-          "endMs": 52821,
+          "startMs": 48790,
+          "endMs": 52822,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Elif",
-          "startMs": 45401,
-          "endMs": 45945,
+          "startMs": 45402,
+          "endMs": 45946,
           "speaker": "narrator"
         },
         {
           "text": "kıkırdamış",
-          "startMs": 45945,
-          "endMs": 46828,
+          "startMs": 45946,
+          "endMs": 46829,
           "speaker": "narrator"
         },
         {
           "text": "Mavi",
-          "startMs": 48897,
-          "endMs": 49559,
+          "startMs": 48898,
+          "endMs": 49560,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 49559,
-          "endMs": 49721,
+          "startMs": 49560,
+          "endMs": 49722,
           "speaker": "narrator"
         },
         {
           "text": "tesbih",
-          "startMs": 49736,
-          "endMs": 50265,
+          "startMs": 49737,
+          "endMs": 50266,
           "speaker": "narrator"
         },
         {
           "text": "ediyormuş",
-          "startMs": 50265,
-          "endMs": 50897,
+          "startMs": 50266,
+          "endMs": 50898,
           "speaker": "narrator"
         },
         {
           "text": "galiba",
-          "startMs": 50897,
-          "endMs": 51471,
+          "startMs": 50898,
+          "endMs": 51472,
           "speaker": "narrator"
         }
       ],
@@ -504,21 +519,21 @@
     {
       "speaker": "narrator",
       "text": "SübhânAllah.",
-      "startMs": 54021,
-      "endMs": 56541,
+      "startMs": 54022,
+      "endMs": 56542,
       "sentences": [
         {
           "text": "SübhânAllah.",
-          "startMs": 54021,
-          "endMs": 56541,
+          "startMs": 54022,
+          "endMs": 56542,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "SübhânAllah",
-          "startMs": 54133,
-          "endMs": 55305,
+          "startMs": 54134,
+          "endMs": 55306,
           "speaker": "narrator"
         }
       ],
@@ -535,45 +550,45 @@
     {
       "speaker": "narrator",
       "text": "Allah her türlü eksiklikten uzaktır.",
-      "startMs": 57741,
-      "endMs": 62577,
+      "startMs": 57742,
+      "endMs": 62578,
       "sentences": [
         {
           "text": "Allah her türlü eksiklikten uzaktır.",
-          "startMs": 57741,
-          "endMs": 62517,
+          "startMs": 57742,
+          "endMs": 62518,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Allah",
-          "startMs": 57856,
-          "endMs": 58629,
+          "startMs": 57857,
+          "endMs": 58630,
           "speaker": "narrator"
         },
         {
           "text": "her",
-          "startMs": 58629,
-          "endMs": 58925,
+          "startMs": 58630,
+          "endMs": 58926,
           "speaker": "narrator"
         },
         {
           "text": "türlü",
-          "startMs": 58925,
-          "endMs": 59304,
+          "startMs": 58926,
+          "endMs": 59305,
           "speaker": "narrator"
         },
         {
           "text": "eksiklikten",
-          "startMs": 59304,
-          "endMs": 60208,
+          "startMs": 59305,
+          "endMs": 60209,
           "speaker": "narrator"
         },
         {
           "text": "uzaktır",
-          "startMs": 60208,
-          "endMs": 60981,
+          "startMs": 60209,
+          "endMs": 60982,
           "speaker": "narrator"
         }
       ],
@@ -587,5 +602,6 @@
       "emotion": null,
       "kind": "dua_meaning"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

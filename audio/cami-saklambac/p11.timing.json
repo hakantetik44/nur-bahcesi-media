@@ -1,11 +1,30 @@
 {
   "pageNumber": 11,
-  "durationMs": 72984,
+  "durationMs": 73008,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "page_turn",
+        "atMs": 5248
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 40120
+      },
+      {
+        "id": "water_pour",
+        "atMs": 47219
+      },
+      {
+        "id": "fire_crackle",
+        "atMs": 51206
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -109,20 +128,20 @@
       "speaker": "elif",
       "text": "Buldum!",
       "startMs": 11910,
-      "endMs": 13782,
+      "endMs": 13772,
       "sentences": [
         {
           "text": "Buldum!",
           "startMs": 11910,
-          "endMs": 13782,
+          "endMs": 13772,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Buldum",
-          "startMs": 12017,
-          "endMs": 12554,
+          "startMs": 12016,
+          "endMs": 12550,
           "speaker": "elif"
         }
       ],
@@ -132,7 +151,7 @@
         "rate": "-8%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.09
+        "childSemitones": 6.73
       },
       "emotion": null,
       "kind": "dialogue"
@@ -140,75 +159,75 @@
     {
       "speaker": "narrator",
       "text": "Bağırmamış. Ömer durmuş, Ayşe durmuş, Yusuf durmuş.",
-      "startMs": 14332,
-      "endMs": 26456,
+      "startMs": 14322,
+      "endMs": 26446,
       "sentences": [
         {
           "text": "Bağırmamış.",
-          "startMs": 14332,
-          "endMs": 16924,
+          "startMs": 14322,
+          "endMs": 16914,
           "kind": "narration"
         },
         {
           "text": "Ömer durmuş,",
-          "startMs": 17744,
-          "endMs": 20456,
+          "startMs": 17734,
+          "endMs": 20446,
           "kind": "narration"
         },
         {
           "text": "Ayşe durmuş,",
-          "startMs": 20876,
-          "endMs": 23492,
+          "startMs": 20866,
+          "endMs": 23482,
           "kind": "narration"
         },
         {
           "text": "Yusuf durmuş.",
-          "startMs": 23912,
-          "endMs": 26456,
+          "startMs": 23902,
+          "endMs": 26446,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Bağırmamış",
-          "startMs": 14440,
-          "endMs": 15602,
+          "startMs": 14430,
+          "endMs": 15592,
           "speaker": "narrator"
         },
         {
           "text": "Ömer",
-          "startMs": 17852,
-          "endMs": 18529,
+          "startMs": 17842,
+          "endMs": 18519,
           "speaker": "narrator"
         },
         {
           "text": "durmuş",
-          "startMs": 18529,
-          "endMs": 19102,
+          "startMs": 18519,
+          "endMs": 19092,
           "speaker": "narrator"
         },
         {
           "text": "Ayşe",
-          "startMs": 20984,
-          "endMs": 21514,
+          "startMs": 20974,
+          "endMs": 21504,
           "speaker": "narrator"
         },
         {
           "text": "durmuş",
-          "startMs": 21514,
-          "endMs": 22102,
+          "startMs": 21504,
+          "endMs": 22092,
           "speaker": "narrator"
         },
         {
           "text": "Yusuf",
-          "startMs": 24020,
-          "endMs": 24594,
+          "startMs": 24010,
+          "endMs": 24584,
           "speaker": "narrator"
         },
         {
           "text": "durmuş",
-          "startMs": 24594,
-          "endMs": 25153,
+          "startMs": 24584,
+          "endMs": 25143,
           "speaker": "narrator"
         }
       ],
@@ -225,159 +244,159 @@
     {
       "speaker": "narrator",
       "text": "Dedesi bankından kalkıp yanlarına gelmiş, fısıltıyla anlatmış: Ezandan sonra kılınacak namazın her rekâtında Fatiha okunurmuş. Fatiha da Allah'a hamd ederek başlarmış.",
-      "startMs": 26696,
-      "endMs": 50552,
+      "startMs": 26686,
+      "endMs": 50542,
       "sentences": [
         {
           "text": "Dedesi bankından kalkıp yanlarına gelmiş,",
-          "startMs": 26696,
-          "endMs": 31832,
+          "startMs": 26686,
+          "endMs": 31822,
           "kind": "narration"
         },
         {
           "text": "fısıltıyla anlatmış:",
-          "startMs": 32472,
-          "endMs": 35928,
+          "startMs": 32462,
+          "endMs": 35918,
           "kind": "narration"
         },
         {
           "text": "Ezandan sonra kılınacak namazın her rekâtında Fatiha okunurmuş.",
-          "startMs": 36668,
-          "endMs": 44036,
+          "startMs": 36658,
+          "endMs": 44026,
           "kind": "narration"
         },
         {
           "text": "Fatiha da Allah'a hamd ederek başlarmış.",
-          "startMs": 45136,
-          "endMs": 50272,
+          "startMs": 45126,
+          "endMs": 50262,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Dedesi",
-          "startMs": 26810,
-          "endMs": 27675,
+          "startMs": 26800,
+          "endMs": 27665,
           "speaker": "narrator"
         },
         {
           "text": "bankından",
-          "startMs": 27675,
-          "endMs": 28444,
+          "startMs": 27665,
+          "endMs": 28434,
           "speaker": "narrator"
         },
         {
           "text": "kalkıp",
-          "startMs": 28444,
-          "endMs": 28957,
+          "startMs": 28434,
+          "endMs": 28947,
           "speaker": "narrator"
         },
         {
           "text": "yanlarına",
-          "startMs": 29005,
-          "endMs": 29646,
+          "startMs": 28995,
+          "endMs": 29636,
           "speaker": "narrator"
         },
         {
           "text": "gelmiş",
-          "startMs": 29646,
-          "endMs": 30335,
+          "startMs": 29636,
+          "endMs": 30325,
           "speaker": "narrator"
         },
         {
           "text": "fısıltıyla",
-          "startMs": 32586,
-          "endMs": 33499,
+          "startMs": 32576,
+          "endMs": 33489,
           "speaker": "narrator"
         },
         {
           "text": "anlatmış",
-          "startMs": 33499,
-          "endMs": 34396,
+          "startMs": 33489,
+          "endMs": 34386,
           "speaker": "narrator"
         },
         {
           "text": "Ezandan",
-          "startMs": 36785,
-          "endMs": 37900,
+          "startMs": 36775,
+          "endMs": 37890,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 37900,
-          "endMs": 38407,
+          "startMs": 37890,
+          "endMs": 38397,
           "speaker": "narrator"
         },
         {
           "text": "kılınacak",
-          "startMs": 38407,
-          "endMs": 39167,
+          "startMs": 38397,
+          "endMs": 39157,
           "speaker": "narrator"
         },
         {
           "text": "namazın",
-          "startMs": 39167,
-          "endMs": 39792,
+          "startMs": 39157,
+          "endMs": 39782,
           "speaker": "narrator"
         },
         {
           "text": "her",
-          "startMs": 39792,
-          "endMs": 40130,
+          "startMs": 39782,
+          "endMs": 40120,
           "speaker": "narrator"
         },
         {
           "text": "rekâtında",
-          "startMs": 40130,
-          "endMs": 40957,
+          "startMs": 40120,
+          "endMs": 40947,
           "speaker": "narrator"
         },
         {
           "text": "Fatiha",
-          "startMs": 40957,
-          "endMs": 41582,
+          "startMs": 40947,
+          "endMs": 41572,
           "speaker": "narrator"
         },
         {
           "text": "okunurmuş",
-          "startMs": 41582,
-          "endMs": 42444,
+          "startMs": 41572,
+          "endMs": 42434,
           "speaker": "narrator"
         },
         {
           "text": "Fatiha",
-          "startMs": 45253,
-          "endMs": 46098,
+          "startMs": 45243,
+          "endMs": 46088,
           "speaker": "narrator"
         },
         {
           "text": "da",
-          "startMs": 46098,
-          "endMs": 46267,
+          "startMs": 46088,
+          "endMs": 46257,
           "speaker": "narrator"
         },
         {
           "text": "Allah'a",
-          "startMs": 46283,
-          "endMs": 46875,
+          "startMs": 46273,
+          "endMs": 46865,
           "speaker": "narrator"
         },
         {
           "text": "hamd",
-          "startMs": 46875,
-          "endMs": 47229,
+          "startMs": 46865,
+          "endMs": 47219,
           "speaker": "narrator"
         },
         {
           "text": "ederek",
-          "startMs": 47229,
-          "endMs": 47685,
+          "startMs": 47219,
+          "endMs": 47675,
           "speaker": "narrator"
         },
         {
           "text": "başlarmış",
-          "startMs": 47702,
-          "endMs": 48682,
+          "startMs": 47692,
+          "endMs": 48672,
           "speaker": "narrator"
         }
       ],
@@ -394,45 +413,45 @@
     {
       "speaker": "dede",
       "text": "Âlemlerin Rabbi Allah’a hamd olsun.",
-      "startMs": 51102,
-      "endMs": 55722,
+      "startMs": 51092,
+      "endMs": 55712,
       "sentences": [
         {
           "text": "Âlemlerin Rabbi Allah’a hamd olsun.",
-          "startMs": 51102,
-          "endMs": 55662,
+          "startMs": 51092,
+          "endMs": 55652,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Âlemlerin",
-          "startMs": 51216,
-          "endMs": 52305,
+          "startMs": 51206,
+          "endMs": 52295,
           "speaker": "dede"
         },
         {
           "text": "Rabbi",
-          "startMs": 52305,
-          "endMs": 52738,
+          "startMs": 52295,
+          "endMs": 52728,
           "speaker": "dede"
         },
         {
           "text": "Allah’a",
-          "startMs": 52738,
-          "endMs": 53267,
+          "startMs": 52728,
+          "endMs": 53257,
           "speaker": "dede"
         },
         {
           "text": "hamd",
-          "startMs": 53267,
-          "endMs": 53619,
+          "startMs": 53257,
+          "endMs": 53609,
           "speaker": "dede"
         },
         {
           "text": "olsun",
-          "startMs": 53619,
-          "endMs": 54196,
+          "startMs": 53609,
+          "endMs": 54186,
           "speaker": "dede"
         }
       ],
@@ -449,51 +468,51 @@
     {
       "speaker": "elif",
       "text": "Bizi doğru yola ilet… Âmin.",
-      "startMs": 56272,
-      "endMs": 62248,
+      "startMs": 56262,
+      "endMs": 62231,
       "sentences": [
         {
           "text": "Bizi doğru yola ilet…",
-          "startMs": 56272,
-          "endMs": 59105,
+          "startMs": 56262,
+          "endMs": 59089,
           "kind": "dialogue"
         },
         {
           "text": "Âmin.",
-          "startMs": 60405,
-          "endMs": 62248,
+          "startMs": 60389,
+          "endMs": 62231,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Bizi",
-          "startMs": 56378,
-          "endMs": 56740,
+          "startMs": 56368,
+          "endMs": 56729,
           "speaker": "elif"
         },
         {
           "text": "doğru",
-          "startMs": 56740,
-          "endMs": 57159,
+          "startMs": 56729,
+          "endMs": 57147,
           "speaker": "elif"
         },
         {
           "text": "yola",
-          "startMs": 57159,
-          "endMs": 57478,
+          "startMs": 57147,
+          "endMs": 57465,
           "speaker": "elif"
         },
         {
           "text": "ilet",
-          "startMs": 57478,
-          "endMs": 57854,
+          "startMs": 57465,
+          "endMs": 57840,
           "speaker": "elif"
         },
         {
           "text": "Âmin",
-          "startMs": 60511,
-          "endMs": 61004,
+          "startMs": 60495,
+          "endMs": 60987,
           "speaker": "elif"
         }
       ],
@@ -503,7 +522,7 @@
         "rate": "-8%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.09
+        "childSemitones": 6.73
       },
       "emotion": null,
       "kind": "dialogue"
@@ -511,69 +530,69 @@
     {
       "speaker": "narrator",
       "text": "Âlemlerin Rabbi Allah’a hamd olsun. (Fatiha’nın ikinci âyeti)",
-      "startMs": 63448,
-      "endMs": 72932,
+      "startMs": 63431,
+      "endMs": 72915,
       "sentences": [
         {
           "text": "Âlemlerin Rabbi Allah’a hamd olsun.",
-          "startMs": 63448,
-          "endMs": 68128,
+          "startMs": 63431,
+          "endMs": 68111,
           "kind": "narration"
         },
         {
           "text": "(Fatiha’nın ikinci âyeti)",
-          "startMs": 69008,
-          "endMs": 72872,
+          "startMs": 68991,
+          "endMs": 72855,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Âlemlerin",
-          "startMs": 63563,
-          "endMs": 64682,
+          "startMs": 63546,
+          "endMs": 64665,
           "speaker": "narrator"
         },
         {
           "text": "Rabbi",
-          "startMs": 64682,
-          "endMs": 65126,
+          "startMs": 64665,
+          "endMs": 65109,
           "speaker": "narrator"
         },
         {
           "text": "Allah’a",
-          "startMs": 65126,
-          "endMs": 65669,
+          "startMs": 65109,
+          "endMs": 65652,
           "speaker": "narrator"
         },
         {
           "text": "hamd",
-          "startMs": 65669,
-          "endMs": 66030,
+          "startMs": 65652,
+          "endMs": 66013,
           "speaker": "narrator"
         },
         {
           "text": "olsun",
-          "startMs": 66030,
-          "endMs": 66623,
+          "startMs": 66013,
+          "endMs": 66606,
           "speaker": "narrator"
         },
         {
           "text": "Fatiha’nın",
-          "startMs": 69123,
-          "endMs": 70225,
+          "startMs": 69106,
+          "endMs": 70208,
           "speaker": "narrator"
         },
         {
           "text": "ikinci",
-          "startMs": 70308,
-          "endMs": 70768,
+          "startMs": 70291,
+          "endMs": 70751,
           "speaker": "narrator"
         },
         {
           "text": "âyeti",
-          "startMs": 70768,
-          "endMs": 71360,
+          "startMs": 70751,
+          "endMs": 71343,
           "speaker": "narrator"
         }
       ],
@@ -587,5 +606,6 @@
       "emotion": null,
       "kind": "dua_meaning"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

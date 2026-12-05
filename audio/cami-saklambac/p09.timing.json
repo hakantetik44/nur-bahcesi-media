@@ -1,11 +1,30 @@
 {
   "pageNumber": 9,
-  "durationMs": 72264,
+  "durationMs": 72288,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "water_pour",
+        "atMs": 36808
+      },
+      {
+        "id": "footsteps",
+        "atMs": 39407
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 41189
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 57821
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -320,12 +339,12 @@
       "speaker": "omer",
       "text": "Peki Elif nerede?",
       "startMs": 43646,
-      "endMs": 46308,
+      "endMs": 46314,
       "sentences": [
         {
           "text": "Peki Elif nerede?",
           "startMs": 43646,
-          "endMs": 46228,
+          "endMs": 46234,
           "kind": "dialogue"
         }
       ],
@@ -333,29 +352,29 @@
         {
           "text": "Peki",
           "startMs": 43750,
-          "endMs": 44103,
+          "endMs": 44104,
           "speaker": "omer"
         },
         {
           "text": "Elif",
-          "startMs": 44131,
-          "endMs": 44470,
+          "startMs": 44132,
+          "endMs": 44472,
           "speaker": "omer"
         },
         {
           "text": "nerede",
-          "startMs": 44470,
-          "endMs": 44979,
+          "startMs": 44472,
+          "endMs": 44982,
           "speaker": "omer"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-4%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 15.61
+        "childSemitones": 15.66
       },
       "emotion": null,
       "kind": "dialogue"
@@ -363,129 +382,129 @@
     {
       "speaker": "narrator",
       "text": "Tam o sırada bir arı vızıldayarak Elif'in burnunun ucuna konmuş! Elif nefesini tutmuş, burnu kaşınmış, kaşınmış…",
-      "startMs": 46858,
-      "endMs": 62850,
+      "startMs": 46864,
+      "endMs": 62856,
       "sentences": [
         {
           "text": "Tam o sırada bir arı vızıldayarak Elif'in burnunun ucuna konmuş!",
-          "startMs": 46858,
-          "endMs": 52690,
+          "startMs": 46864,
+          "endMs": 52696,
           "kind": "narration"
         },
         {
           "text": "Elif nefesini tutmuş,",
-          "startMs": 53410,
-          "endMs": 56698,
+          "startMs": 53416,
+          "endMs": 56704,
           "kind": "narration"
         },
         {
           "text": "burnu kaşınmış,",
-          "startMs": 57118,
-          "endMs": 59926,
+          "startMs": 57124,
+          "endMs": 59932,
           "kind": "narration"
         },
         {
           "text": "kaşınmış…",
-          "startMs": 60346,
-          "endMs": 62650,
+          "startMs": 60352,
+          "endMs": 62656,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Tam",
-          "startMs": 46966,
-          "endMs": 47172,
+          "startMs": 46972,
+          "endMs": 47178,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 47452,
-          "endMs": 47584,
+          "startMs": 47458,
+          "endMs": 47590,
           "speaker": "narrator"
         },
         {
           "text": "sırada",
-          "startMs": 47643,
-          "endMs": 48099,
+          "startMs": 47649,
+          "endMs": 48105,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 48128,
-          "endMs": 48334,
+          "startMs": 48134,
+          "endMs": 48340,
           "speaker": "narrator"
         },
         {
           "text": "arı",
-          "startMs": 48334,
-          "endMs": 48555,
+          "startMs": 48340,
+          "endMs": 48561,
           "speaker": "narrator"
         },
         {
           "text": "vızıldayarak",
-          "startMs": 48555,
-          "endMs": 49378,
+          "startMs": 48561,
+          "endMs": 49384,
           "speaker": "narrator"
         },
         {
           "text": "Elif'in",
-          "startMs": 49408,
-          "endMs": 49849,
+          "startMs": 49414,
+          "endMs": 49855,
           "speaker": "narrator"
         },
         {
           "text": "burnunun",
-          "startMs": 49849,
-          "endMs": 50363,
+          "startMs": 49855,
+          "endMs": 50369,
           "speaker": "narrator"
         },
         {
           "text": "ucuna",
-          "startMs": 50363,
-          "endMs": 50716,
+          "startMs": 50369,
+          "endMs": 50722,
           "speaker": "narrator"
         },
         {
           "text": "konmuş",
-          "startMs": 50716,
-          "endMs": 51305,
+          "startMs": 50722,
+          "endMs": 51311,
           "speaker": "narrator"
         },
         {
           "text": "Elif",
-          "startMs": 53518,
-          "endMs": 54107,
+          "startMs": 53524,
+          "endMs": 54113,
           "speaker": "narrator"
         },
         {
           "text": "nefesini",
-          "startMs": 54107,
-          "endMs": 54709,
+          "startMs": 54113,
+          "endMs": 54715,
           "speaker": "narrator"
         },
         {
           "text": "tutmuş",
-          "startMs": 54710,
-          "endMs": 55298,
+          "startMs": 54716,
+          "endMs": 55304,
           "speaker": "narrator"
         },
         {
           "text": "burnu",
-          "startMs": 57226,
-          "endMs": 57815,
+          "startMs": 57232,
+          "endMs": 57821,
           "speaker": "narrator"
         },
         {
           "text": "kaşınmış",
-          "startMs": 57815,
-          "endMs": 58579,
+          "startMs": 57821,
+          "endMs": 58585,
           "speaker": "narrator"
         },
         {
           "text": "kaşınmış",
-          "startMs": 60458,
-          "endMs": 61302,
+          "startMs": 60464,
+          "endMs": 61308,
           "speaker": "narrator"
         }
       ],
@@ -502,21 +521,21 @@
     {
       "speaker": "elif",
       "text": "Hapşırmayacağım,.",
-      "startMs": 63400,
-      "endMs": 65889,
+      "startMs": 63406,
+      "endMs": 65903,
       "sentences": [
         {
           "text": "Hapşırmayacağım,.",
-          "startMs": 63400,
-          "endMs": 65889,
+          "startMs": 63406,
+          "endMs": 65903,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Hapşırmayacağım",
-          "startMs": 63506,
-          "endMs": 64628,
+          "startMs": 63512,
+          "endMs": 64638,
           "speaker": "elif"
         }
       ],
@@ -526,7 +545,7 @@
         "rate": "-8%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.09
+        "childSemitones": 6.73
       },
       "emotion": null,
       "kind": "dialogue"
@@ -534,39 +553,39 @@
     {
       "speaker": "narrator",
       "text": "Düşünmüş, \"hapşırırsam bulunurum!",
-      "startMs": 66439,
-      "endMs": 72211,
+      "startMs": 66453,
+      "endMs": 72225,
       "sentences": [
         {
           "text": "Düşünmüş,",
-          "startMs": 66439,
-          "endMs": 68647,
+          "startMs": 66453,
+          "endMs": 68661,
           "kind": "narration"
         },
         {
           "text": "\"hapşırırsam bulunurum!",
-          "startMs": 69067,
-          "endMs": 72211,
+          "startMs": 69081,
+          "endMs": 72225,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Düşünmüş",
-          "startMs": 66547,
-          "endMs": 67518,
+          "startMs": 66561,
+          "endMs": 67532,
           "speaker": "narrator"
         },
         {
           "text": "hapşırırsam",
-          "startMs": 69175,
-          "endMs": 70308,
+          "startMs": 69189,
+          "endMs": 70322,
           "speaker": "narrator"
         },
         {
           "text": "bulunurum",
-          "startMs": 70308,
-          "endMs": 70896,
+          "startMs": 70322,
+          "endMs": 70910,
           "speaker": "narrator"
         }
       ],
@@ -580,5 +599,6 @@
       "emotion": null,
       "kind": "tag"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

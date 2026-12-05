@@ -1,11 +1,18 @@
 {
   "pageNumber": 24,
-  "durationMs": 59784,
+  "durationMs": 59760,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "page_turn",
+        "atMs": 16089
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -182,30 +189,30 @@
       "speaker": "omer",
       "text": "Saklambaç… ama yavaş. Ezan gibi, dalga dalga.",
       "startMs": 15986,
-      "endMs": 27771,
+      "endMs": 27773,
       "sentences": [
         {
           "text": "Saklambaç…",
           "startMs": 15986,
-          "endMs": 18302,
+          "endMs": 18300,
           "kind": "dialogue"
         },
         {
           "text": "ama yavaş.",
-          "startMs": 19602,
-          "endMs": 21823,
+          "startMs": 19600,
+          "endMs": 21828,
           "kind": "dialogue"
         },
         {
           "text": "Ezan gibi,",
-          "startMs": 22643,
-          "endMs": 24915,
+          "startMs": 22648,
+          "endMs": 24919,
           "kind": "dialogue"
         },
         {
           "text": "dalga dalga.",
-          "startMs": 25335,
-          "endMs": 27771,
+          "startMs": 25339,
+          "endMs": 27773,
           "kind": "dialogue"
         }
       ],
@@ -213,53 +220,53 @@
         {
           "text": "Saklambaç",
           "startMs": 16089,
-          "endMs": 17017,
+          "endMs": 17016,
           "speaker": "omer"
         },
         {
           "text": "ama",
-          "startMs": 19705,
-          "endMs": 20084,
+          "startMs": 19703,
+          "endMs": 20083,
           "speaker": "omer"
         },
         {
           "text": "yavaş",
-          "startMs": 20084,
-          "endMs": 20589,
+          "startMs": 20083,
+          "endMs": 20591,
           "speaker": "omer"
         },
         {
           "text": "Ezan",
-          "startMs": 22746,
-          "endMs": 23379,
+          "startMs": 22751,
+          "endMs": 23384,
           "speaker": "omer"
         },
         {
           "text": "gibi",
-          "startMs": 23394,
-          "endMs": 23703,
+          "startMs": 23398,
+          "endMs": 23707,
           "speaker": "omer"
         },
         {
           "text": "dalga",
-          "startMs": 25438,
-          "endMs": 26045,
+          "startMs": 25442,
+          "endMs": 26048,
           "speaker": "omer"
         },
         {
           "text": "dalga",
-          "startMs": 26058,
-          "endMs": 26523,
+          "startMs": 26061,
+          "endMs": 26526,
           "speaker": "omer"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-4%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 15.61
+        "childSemitones": 15.66
       },
       "emotion": null,
       "kind": "dialogue"
@@ -267,81 +274,81 @@
     {
       "speaker": "narrator",
       "text": "Ayşe de kendi kuralını eklemiş: Bulan kişi bağırmayacak, sadece.",
-      "startMs": 28321,
-      "endMs": 38717,
+      "startMs": 28323,
+      "endMs": 38719,
       "sentences": [
         {
           "text": "Ayşe de kendi kuralını eklemiş:",
-          "startMs": 28321,
-          "endMs": 32209,
+          "startMs": 28323,
+          "endMs": 32211,
           "kind": "narration"
         },
         {
           "text": "Bulan kişi bağırmayacak,",
-          "startMs": 32729,
-          "endMs": 36161,
+          "startMs": 32731,
+          "endMs": 36163,
           "kind": "narration"
         },
         {
           "text": "sadece.",
-          "startMs": 36581,
-          "endMs": 38717,
+          "startMs": 36583,
+          "endMs": 38719,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Ayşe",
-          "startMs": 28429,
-          "endMs": 28988,
+          "startMs": 28431,
+          "endMs": 28990,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 28988,
-          "endMs": 29135,
+          "startMs": 28990,
+          "endMs": 29137,
           "speaker": "narrator"
         },
         {
           "text": "kendi",
-          "startMs": 29135,
-          "endMs": 29518,
+          "startMs": 29137,
+          "endMs": 29520,
           "speaker": "narrator"
         },
         {
           "text": "kuralını",
-          "startMs": 29518,
-          "endMs": 30120,
+          "startMs": 29520,
+          "endMs": 30122,
           "speaker": "narrator"
         },
         {
           "text": "eklemiş",
-          "startMs": 30121,
-          "endMs": 30768,
+          "startMs": 30123,
+          "endMs": 30770,
           "speaker": "narrator"
         },
         {
           "text": "Bulan",
-          "startMs": 32837,
-          "endMs": 33484,
+          "startMs": 32839,
+          "endMs": 33486,
           "speaker": "narrator"
         },
         {
           "text": "kişi",
-          "startMs": 33484,
-          "endMs": 33823,
+          "startMs": 33486,
+          "endMs": 33825,
           "speaker": "narrator"
         },
         {
           "text": "bağırmayacak",
-          "startMs": 33823,
-          "endMs": 34779,
+          "startMs": 33825,
+          "endMs": 34781,
           "speaker": "narrator"
         },
         {
           "text": "sadece",
-          "startMs": 36689,
-          "endMs": 37557,
+          "startMs": 36691,
+          "endMs": 37559,
           "speaker": "narrator"
         }
       ],
@@ -358,20 +365,20 @@
     {
       "speaker": "elif",
       "text": "Buldum.",
-      "startMs": 39267,
-      "endMs": 41165,
+      "startMs": 39269,
+      "endMs": 41163,
       "sentences": [
         {
           "text": "Buldum.",
-          "startMs": 39267,
-          "endMs": 41165,
+          "startMs": 39269,
+          "endMs": 41163,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Buldum",
-          "startMs": 39372,
+          "startMs": 39374,
           "endMs": 39933,
           "speaker": "elif"
         }
@@ -382,7 +389,7 @@
         "rate": "-8%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.09
+        "childSemitones": 6.73
       },
       "emotion": null,
       "kind": "dialogue"
@@ -390,21 +397,21 @@
     {
       "speaker": "narrator",
       "text": "Fısıldayacakmış.",
-      "startMs": 41715,
-      "endMs": 44499,
+      "startMs": 41713,
+      "endMs": 44497,
       "sentences": [
         {
           "text": "Fısıldayacakmış.",
-          "startMs": 41715,
-          "endMs": 44499,
+          "startMs": 41713,
+          "endMs": 44497,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Fısıldayacakmış",
-          "startMs": 41823,
-          "endMs": 43162,
+          "startMs": 41821,
+          "endMs": 43160,
           "speaker": "narrator"
         }
       ],
@@ -421,31 +428,31 @@
     {
       "speaker": "yusuf",
       "text": "Anlaştık.",
-      "startMs": 45049,
-      "endMs": 47353,
+      "startMs": 45047,
+      "endMs": 47252,
       "sentences": [
         {
           "text": "Anlaştık.",
-          "startMs": 45049,
-          "endMs": 47353,
+          "startMs": 45047,
+          "endMs": 47252,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Anlaştık",
-          "startMs": 45157,
-          "endMs": 46025,
+          "startMs": 45150,
+          "endMs": 45981,
           "speaker": "yusuf"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-2%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 0.0
+        "childSemitones": 15.3
       },
       "emotion": null,
       "kind": "dialogue"
@@ -453,93 +460,93 @@
     {
       "speaker": "narrator",
       "text": "Elif bu kurallara bayılmış. Fısıltıyla oynanan saklambaç, sanki gizli bir oyunmuş!",
-      "startMs": 47903,
-      "endMs": 59727,
+      "startMs": 47802,
+      "endMs": 59626,
       "sentences": [
         {
           "text": "Elif bu kurallara bayılmış.",
-          "startMs": 47903,
-          "endMs": 51407,
+          "startMs": 47802,
+          "endMs": 51306,
           "kind": "narration"
         },
         {
           "text": "Fısıltıyla oynanan saklambaç,",
-          "startMs": 52227,
-          "endMs": 56019,
+          "startMs": 52126,
+          "endMs": 55918,
           "kind": "narration"
         },
         {
           "text": "sanki gizli bir oyunmuş!",
-          "startMs": 56439,
-          "endMs": 59727,
+          "startMs": 56338,
+          "endMs": 59626,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Elif",
-          "startMs": 48011,
-          "endMs": 48585,
+          "startMs": 47910,
+          "endMs": 48484,
           "speaker": "narrator"
         },
         {
           "text": "bu",
-          "startMs": 48585,
-          "endMs": 48761,
+          "startMs": 48484,
+          "endMs": 48660,
           "speaker": "narrator"
         },
         {
           "text": "kurallara",
-          "startMs": 48761,
-          "endMs": 49364,
+          "startMs": 48660,
+          "endMs": 49263,
           "speaker": "narrator"
         },
         {
           "text": "bayılmış",
-          "startMs": 49364,
-          "endMs": 50055,
+          "startMs": 49263,
+          "endMs": 49954,
           "speaker": "narrator"
         },
         {
           "text": "Fısıltıyla",
-          "startMs": 52335,
-          "endMs": 53174,
+          "startMs": 52234,
+          "endMs": 53073,
           "speaker": "narrator"
         },
         {
           "text": "oynanan",
-          "startMs": 53174,
-          "endMs": 53732,
+          "startMs": 53073,
+          "endMs": 53631,
           "speaker": "narrator"
         },
         {
           "text": "saklambaç",
-          "startMs": 53732,
-          "endMs": 54571,
+          "startMs": 53631,
+          "endMs": 54470,
           "speaker": "narrator"
         },
         {
           "text": "sanki",
-          "startMs": 56547,
-          "endMs": 57150,
+          "startMs": 56446,
+          "endMs": 57049,
           "speaker": "narrator"
         },
         {
           "text": "gizli",
-          "startMs": 57150,
-          "endMs": 57577,
+          "startMs": 57049,
+          "endMs": 57476,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 57577,
-          "endMs": 57724,
+          "startMs": 57476,
+          "endMs": 57623,
           "speaker": "narrator"
         },
         {
           "text": "oyunmuş",
-          "startMs": 57724,
-          "endMs": 58327,
+          "startMs": 57623,
+          "endMs": 58226,
           "speaker": "narrator"
         }
       ],
@@ -553,5 +560,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

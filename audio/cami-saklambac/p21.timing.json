@@ -1,11 +1,22 @@
 {
   "pageNumber": 21,
-  "durationMs": 49608,
+  "durationMs": 49488,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "water_pour",
+        "atMs": 2358
+      },
+      {
+        "id": "footsteps",
+        "atMs": 35091
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -314,18 +325,18 @@
       "speaker": "elif",
       "text": "Saklanmadım. Ellerimi yıkadım ve ezanı düşündüm.",
       "startMs": 34986,
-      "endMs": 41770,
+      "endMs": 41774,
       "sentences": [
         {
           "text": "Saklanmadım.",
           "startMs": 34986,
-          "endMs": 37235,
+          "endMs": 37236,
           "kind": "dialogue"
         },
         {
           "text": "Ellerimi yıkadım ve ezanı düşündüm.",
-          "startMs": 38055,
-          "endMs": 41770,
+          "startMs": 38056,
+          "endMs": 41774,
           "kind": "dialogue"
         }
       ],
@@ -333,37 +344,37 @@
         {
           "text": "Saklanmadım",
           "startMs": 35091,
-          "endMs": 35996,
+          "endMs": 35997,
           "speaker": "elif"
         },
         {
           "text": "Ellerimi",
-          "startMs": 38161,
-          "endMs": 38698,
+          "startMs": 38163,
+          "endMs": 38699,
           "speaker": "elif"
         },
         {
           "text": "yıkadım",
-          "startMs": 38698,
-          "endMs": 39177,
+          "startMs": 38699,
+          "endMs": 39179,
           "speaker": "elif"
         },
         {
           "text": "ve",
-          "startMs": 39191,
-          "endMs": 39380,
+          "startMs": 39193,
+          "endMs": 39382,
           "speaker": "elif"
         },
         {
           "text": "ezanı",
-          "startMs": 39380,
-          "endMs": 39858,
+          "startMs": 39382,
+          "endMs": 39861,
           "speaker": "elif"
         },
         {
           "text": "düşündüm",
-          "startMs": 39858,
-          "endMs": 40496,
+          "startMs": 39861,
+          "endMs": 40499,
           "speaker": "elif"
         }
       ],
@@ -373,7 +384,7 @@
         "rate": "-8%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.09
+        "childSemitones": 6.73
       },
       "emotion": null,
       "kind": "dialogue"
@@ -381,82 +392,83 @@
     {
       "speaker": "yusuf",
       "text": "Bu da bir oyun hamlesi sayılır. Güzel olanından.",
-      "startMs": 42320,
-      "endMs": 49548,
+      "startMs": 42324,
+      "endMs": 49341,
       "sentences": [
         {
           "text": "Bu da bir oyun hamlesi sayılır.",
-          "startMs": 42320,
-          "endMs": 46040,
+          "startMs": 42324,
+          "endMs": 45936,
           "kind": "dialogue"
         },
         {
           "text": "Güzel olanından.",
-          "startMs": 46860,
-          "endMs": 49548,
+          "startMs": 46756,
+          "endMs": 49341,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Bu",
-          "startMs": 42428,
-          "endMs": 42708,
+          "startMs": 42429,
+          "endMs": 42701,
           "speaker": "yusuf"
         },
         {
           "text": "da",
-          "startMs": 42752,
-          "endMs": 42899,
+          "startMs": 42743,
+          "endMs": 42886,
           "speaker": "yusuf"
         },
         {
           "text": "bir",
-          "startMs": 43061,
-          "endMs": 43252,
+          "startMs": 43043,
+          "endMs": 43229,
           "speaker": "yusuf"
         },
         {
           "text": "oyun",
-          "startMs": 43252,
-          "endMs": 43531,
+          "startMs": 43229,
+          "endMs": 43500,
           "speaker": "yusuf"
         },
         {
           "text": "hamlesi",
-          "startMs": 43531,
-          "endMs": 44061,
+          "startMs": 43500,
+          "endMs": 44014,
           "speaker": "yusuf"
         },
         {
           "text": "sayılır",
-          "startMs": 44061,
-          "endMs": 44664,
+          "startMs": 44014,
+          "endMs": 44600,
           "speaker": "yusuf"
         },
         {
           "text": "Güzel",
-          "startMs": 46968,
-          "endMs": 47542,
+          "startMs": 46860,
+          "endMs": 47412,
           "speaker": "yusuf"
         },
         {
           "text": "olanından",
-          "startMs": 47542,
-          "endMs": 48248,
+          "startMs": 47412,
+          "endMs": 48091,
           "speaker": "yusuf"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-2%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 0.0
+        "childSemitones": 15.3
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }
