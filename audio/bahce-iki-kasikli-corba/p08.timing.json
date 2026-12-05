@@ -2,7 +2,18 @@
   "pageNumber": 8,
   "durationMs": 19464,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "children_laugh",
+        "atMs": 711
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 12618
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -164,5 +175,7 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

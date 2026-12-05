@@ -2,7 +2,18 @@
   "pageNumber": 14,
   "durationMs": 15456,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "footsteps",
+        "atMs": 2388
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 3288
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -140,5 +151,7 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }
