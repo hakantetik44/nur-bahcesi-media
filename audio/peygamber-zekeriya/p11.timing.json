@@ -2,10 +2,29 @@
   "pageNumber": 11,
   "durationMs": 104112,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_song",
+        "atMs": 14373
+      },
+      {
+        "id": "footsteps",
+        "atMs": 30668
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 63426
+      },
+      {
+        "id": "door_knock",
+        "atMs": 69606
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -836,5 +855,6 @@
       "emotion": null,
       "kind": "dua_meaning"
     }
-  ]
+  ],
+  "sfxMixed": true
 }
