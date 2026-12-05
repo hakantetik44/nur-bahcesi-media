@@ -2,10 +2,25 @@
   "pageNumber": 24,
   "durationMs": 113664,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 13208
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 22732
+      },
+      {
+        "id": "bird_song",
+        "atMs": 105657
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -900,5 +915,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

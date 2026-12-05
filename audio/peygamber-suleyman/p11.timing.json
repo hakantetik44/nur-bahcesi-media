@@ -2,10 +2,33 @@
   "pageNumber": 11,
   "durationMs": 138456,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 22079
+      },
+      {
+        "id": "water_pour",
+        "atMs": 24872
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 87140
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 114525
+      },
+      {
+        "id": "footsteps",
+        "atMs": 123128
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -1087,5 +1110,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }
