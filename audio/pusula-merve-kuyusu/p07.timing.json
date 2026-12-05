@@ -2,10 +2,25 @@
   "pageNumber": 7,
   "durationMs": 100632,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "page_turn",
+        "atMs": 8890
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 36510
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 85325
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -792,5 +807,6 @@
       "emotion": "question",
       "kind": "tag"
     }
-  ]
+  ],
+  "sfxMixed": true
 }
