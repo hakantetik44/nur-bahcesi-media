@@ -2,7 +2,18 @@
   "pageNumber": 1,
   "durationMs": 15600,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_chirp",
+        "atMs": 1400
+      },
+      {
+        "id": "water_pour",
+        "atMs": 7684
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -116,5 +127,7 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }
