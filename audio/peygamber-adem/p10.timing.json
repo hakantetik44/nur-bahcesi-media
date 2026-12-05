@@ -2,10 +2,25 @@
   "pageNumber": 10,
   "durationMs": 119328,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "fire_crackle",
+        "atMs": 26167
+      },
+      {
+        "id": "footsteps",
+        "atMs": 77288
+      },
+      {
+        "id": "bird_song",
+        "atMs": 112271
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -900,5 +915,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

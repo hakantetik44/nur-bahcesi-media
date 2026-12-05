@@ -2,10 +2,29 @@
   "pageNumber": 12,
   "durationMs": 104568,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_chirp",
+        "atMs": 3600
+      },
+      {
+        "id": "bird_song",
+        "atMs": 19998
+      },
+      {
+        "id": "water_pour",
+        "atMs": 53779
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 72624
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -852,5 +871,6 @@
       "emotion": "whisper",
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }
