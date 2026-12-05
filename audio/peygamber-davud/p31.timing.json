@@ -2,10 +2,29 @@
   "pageNumber": 31,
   "durationMs": 101184,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "kitchen_clink",
+        "atMs": 4896
+      },
+      {
+        "id": "footsteps",
+        "atMs": 17483
+      },
+      {
+        "id": "door_knock",
+        "atMs": 29809
+      },
+      {
+        "id": "page_turn",
+        "atMs": 30709
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -870,5 +889,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }
