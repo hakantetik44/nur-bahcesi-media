@@ -2,10 +2,25 @@
   "pageNumber": 24,
   "durationMs": 58824,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_song",
+        "atMs": 24619
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 31052
+      },
+      {
+        "id": "footsteps",
+        "atMs": 56492
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -468,5 +483,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }
