@@ -2,164 +2,168 @@
   "pageNumber": 27,
   "durationMs": 15624,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "footsteps",
+        "atMs": 1200
+      },
+      {
+        "id": "water_pour",
+        "atMs": 2409
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
+  "sourceSig": "nisandereyedogruyuruducebindetasyoktutaspencereninonundeısıktutuyordubugunellerimleoynarım||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nisan dereye doğru yürüdü. Cebinde taş yoktu; taş pencerenin önünde ışık tutuyordu.",
-      "startMs": 0,
-      "endMs": 12048,
+      "startMs": 300,
+      "endMs": 4871,
       "sentences": [
         {
           "text": "Nisan dereye doğru yürüdü.",
-          "startMs": 0,
-          "endMs": 3528,
-          "kind": "narration"
+          "startMs": 300,
+          "endMs": 1611
         },
         {
-          "text": "Cebinde taş yoktu;",
-          "startMs": 4348,
-          "endMs": 7300,
-          "kind": "narration"
-        },
-        {
-          "text": "taş pencerenin önünde ışık tutuyordu.",
-          "startMs": 7800,
-          "endMs": 12048,
-          "kind": "narration"
+          "text": "Cebinde taş yoktu; taş pencerenin önünde ışık tutuyordu.",
+          "startMs": 1911,
+          "endMs": 4871
         }
       ],
       "words": [
         {
           "text": "Nisan",
-          "startMs": 108,
-          "endMs": 991,
+          "startMs": 300,
+          "endMs": 609,
           "speaker": "narrator"
         },
         {
           "text": "dereye",
-          "startMs": 1005,
-          "endMs": 1373,
+          "startMs": 609,
+          "endMs": 980,
           "speaker": "narrator"
         },
         {
           "text": "doğru",
-          "startMs": 1373,
-          "endMs": 1726,
+          "startMs": 980,
+          "endMs": 1200,
           "speaker": "narrator"
         },
         {
-          "text": "yürüdü",
-          "startMs": 1726,
-          "endMs": 2138,
+          "text": "yürüdü.",
+          "startMs": 1200,
+          "endMs": 1580,
           "speaker": "narrator"
         },
         {
           "text": "Cebinde",
-          "startMs": 4456,
-          "endMs": 5045,
+          "startMs": 1911,
+          "endMs": 2431,
           "speaker": "narrator"
         },
         {
           "text": "taş",
-          "startMs": 5045,
-          "endMs": 5397,
+          "startMs": 2431,
+          "endMs": 2651,
           "speaker": "narrator"
         },
         {
-          "text": "yoktu",
-          "startMs": 5398,
-          "endMs": 5853,
+          "text": "yoktu;",
+          "startMs": 2651,
+          "endMs": 2971,
           "speaker": "narrator"
         },
         {
           "text": "taş",
-          "startMs": 7908,
-          "endMs": 8188,
+          "startMs": 3191,
+          "endMs": 3471,
           "speaker": "narrator"
         },
         {
           "text": "pencerenin",
-          "startMs": 8394,
-          "endMs": 9129,
+          "startMs": 3471,
+          "endMs": 3851,
           "speaker": "narrator"
         },
         {
           "text": "önünde",
-          "startMs": 9129,
-          "endMs": 9555,
+          "startMs": 3851,
+          "endMs": 4111,
           "speaker": "narrator"
         },
         {
           "text": "ışık",
-          "startMs": 9555,
-          "endMs": 9908,
+          "startMs": 4111,
+          "endMs": 4371,
           "speaker": "narrator"
         },
         {
-          "text": "tutuyordu",
-          "startMs": 9908,
-          "endMs": 10629,
+          "text": "tutuyordu.",
+          "startMs": 4371,
+          "endMs": 4771,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "nisan",
+      "voiceRef": "tr-TR-EmelNeural",
       "text": "Bugün ellerimle oynarım.",
       "startMs": 12598,
-      "endMs": 15568,
+      "endMs": 15573,
       "sentences": [
         {
           "text": "Bugün ellerimle oynarım.",
           "startMs": 12598,
-          "endMs": 15568,
+          "endMs": 15573,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Bugün",
-          "startMs": 12704,
-          "endMs": 13094,
+          "startMs": 8991,
+          "endMs": 9611,
           "speaker": "nisan"
         },
         {
           "text": "ellerimle",
-          "startMs": 13109,
-          "endMs": 13744,
+          "startMs": 13110,
+          "endMs": 13746,
           "speaker": "nisan"
         },
         {
           "text": "oynarım",
-          "startMs": 13744,
-          "endMs": 14278,
+          "startMs": 13746,
+          "endMs": 14281,
           "speaker": "nisan"
         }
       ],
-      "voiceRef": "tr-TR-EmelNeural",
       "role": "girl_child",
       "voiceSettings": {
-        "rate": "-7%",
+        "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 7.57
+        "childSemitones": 6.15
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

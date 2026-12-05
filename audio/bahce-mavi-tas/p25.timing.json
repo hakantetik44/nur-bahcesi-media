@@ -2,170 +2,170 @@
   "pageNumber": 25,
   "durationMs": 15336,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 1400
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
+  "sourceSig": "nisankapıyayoneldisonrageridonupkavanozabaktıtasınmaviyuzusakindibengelenekadarbekle||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nisan kapıya yöneldi, sonra geri dönüp kavanoza baktı. Taşın mavi yüzü sakindi.",
-      "startMs": 0,
-      "endMs": 11800,
+      "startMs": 300,
+      "endMs": 6079,
       "sentences": [
         {
-          "text": "Nisan kapıya yöneldi,",
-          "startMs": 0,
-          "endMs": 3336,
-          "kind": "narration"
-        },
-        {
-          "text": "sonra geri dönüp kavanoza baktı.",
-          "startMs": 3756,
-          "endMs": 7572,
-          "kind": "narration"
+          "text": "Nisan kapıya yöneldi, sonra geri dönüp kavanoza baktı.",
+          "startMs": 300,
+          "endMs": 3854
         },
         {
           "text": "Taşın mavi yüzü sakindi.",
-          "startMs": 8392,
-          "endMs": 11800,
-          "kind": "narration"
+          "startMs": 4154,
+          "endMs": 6079
         }
       ],
       "words": [
         {
           "text": "Nisan",
-          "startMs": 108,
-          "endMs": 917,
+          "startMs": 300,
+          "endMs": 1400,
           "speaker": "narrator"
         },
         {
           "text": "kapıya",
-          "startMs": 917,
-          "endMs": 1388,
+          "startMs": 1400,
+          "endMs": 1720,
           "speaker": "narrator"
         },
         {
-          "text": "yöneldi",
-          "startMs": 1388,
-          "endMs": 1976,
+          "text": "yöneldi,",
+          "startMs": 1720,
+          "endMs": 2120,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 3864,
-          "endMs": 4467,
+          "startMs": 2420,
+          "endMs": 2580,
           "speaker": "narrator"
         },
         {
           "text": "geri",
-          "startMs": 4482,
-          "endMs": 4791,
+          "startMs": 2580,
+          "endMs": 2780,
           "speaker": "narrator"
         },
         {
           "text": "dönüp",
-          "startMs": 4791,
-          "endMs": 5114,
+          "startMs": 2780,
+          "endMs": 3020,
           "speaker": "narrator"
         },
         {
           "text": "kavanoza",
-          "startMs": 5129,
-          "endMs": 5688,
+          "startMs": 3020,
+          "endMs": 3380,
           "speaker": "narrator"
         },
         {
-          "text": "baktı",
-          "startMs": 5688,
-          "endMs": 6158,
+          "text": "baktı.",
+          "startMs": 3380,
+          "endMs": 3680,
           "speaker": "narrator"
         },
         {
           "text": "Taşın",
-          "startMs": 8500,
-          "endMs": 8986,
+          "startMs": 4154,
+          "endMs": 4954,
           "speaker": "narrator"
         },
         {
           "text": "mavi",
-          "startMs": 8986,
-          "endMs": 9427,
+          "startMs": 4954,
+          "endMs": 5234,
           "speaker": "narrator"
         },
         {
           "text": "yüzü",
-          "startMs": 9427,
-          "endMs": 9706,
+          "startMs": 5234,
+          "endMs": 5474,
           "speaker": "narrator"
         },
         {
-          "text": "sakindi",
-          "startMs": 9706,
-          "endMs": 10441,
+          "text": "sakindi.",
+          "startMs": 5474,
+          "endMs": 5854,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "nisan",
+      "voiceRef": "tr-TR-EmelNeural",
       "text": "Ben gelene kadar bekle.",
       "startMs": 12350,
-      "endMs": 15269,
+      "endMs": 15274,
       "sentences": [
         {
           "text": "Ben gelene kadar bekle.",
           "startMs": 12350,
-          "endMs": 15269,
+          "endMs": 15274,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 12456,
-          "endMs": 12731,
+          "startMs": 10599,
+          "endMs": 11059,
           "speaker": "nisan"
         },
         {
           "text": "gelene",
-          "startMs": 12744,
-          "endMs": 13148,
+          "startMs": 11059,
+          "endMs": 11419,
           "speaker": "nisan"
         },
         {
           "text": "kadar",
-          "startMs": 13148,
-          "endMs": 13581,
+          "startMs": 13150,
+          "endMs": 13583,
           "speaker": "nisan"
         },
         {
           "text": "bekle",
-          "startMs": 13581,
-          "endMs": 14058,
+          "startMs": 13583,
+          "endMs": 14061,
           "speaker": "nisan"
         }
       ],
-      "voiceRef": "tr-TR-EmelNeural",
       "role": "girl_child",
       "voiceSettings": {
-        "rate": "-7%",
+        "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 7.57
+        "childSemitones": 6.15
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

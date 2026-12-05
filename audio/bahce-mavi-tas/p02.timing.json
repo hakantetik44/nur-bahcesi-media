@@ -2,194 +2,204 @@
   "pageNumber": 2,
   "durationMs": 14976,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 4643
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 6123
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
+  "sourceSig": "evedonuncetasıpencereninonundekikucukkavanozakoydugunesvuruncatasınustundeincebirısıkgezdiburadadahadamavioldu||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Eve dönünce taşı pencerenin önündeki küçük kavanoza koydu. Güneş vurunca taşın üstünde ince bir ışık gezdi.",
-      "startMs": 0,
-      "endMs": 11188,
+      "startMs": 300,
+      "endMs": 6524,
       "sentences": [
         {
           "text": "Eve dönünce taşı pencerenin önündeki küçük kavanoza koydu.",
-          "startMs": 0,
-          "endMs": 5520,
-          "kind": "narration"
+          "startMs": 300,
+          "endMs": 4003
         },
         {
           "text": "Güneş vurunca taşın üstünde ince bir ışık gezdi.",
-          "startMs": 6340,
-          "endMs": 11188,
-          "kind": "narration"
+          "startMs": 4303,
+          "endMs": 6524
         }
       ],
       "words": [
         {
           "text": "Eve",
-          "startMs": 108,
-          "endMs": 432,
+          "startMs": 300,
+          "endMs": 1380,
           "speaker": "narrator"
         },
         {
           "text": "dönünce",
-          "startMs": 579,
-          "endMs": 1049,
+          "startMs": 1380,
+          "endMs": 1780,
           "speaker": "narrator"
         },
         {
           "text": "taşı",
-          "startMs": 1050,
-          "endMs": 1402,
+          "startMs": 1780,
+          "endMs": 2140,
           "speaker": "narrator"
         },
         {
           "text": "pencerenin",
-          "startMs": 1402,
-          "endMs": 2108,
+          "startMs": 2140,
+          "endMs": 2520,
           "speaker": "narrator"
         },
         {
           "text": "önündeki",
-          "startMs": 2108,
-          "endMs": 2652,
+          "startMs": 2520,
+          "endMs": 2880,
           "speaker": "narrator"
         },
         {
           "text": "küçük",
-          "startMs": 2652,
-          "endMs": 3049,
+          "startMs": 2880,
+          "endMs": 3120,
           "speaker": "narrator"
         },
         {
           "text": "kavanoza",
-          "startMs": 3050,
-          "endMs": 3652,
+          "startMs": 3120,
+          "endMs": 3520,
           "speaker": "narrator"
         },
         {
-          "text": "koydu",
-          "startMs": 3652,
-          "endMs": 4108,
+          "text": "koydu.",
+          "startMs": 3520,
+          "endMs": 3800,
           "speaker": "narrator"
         },
         {
           "text": "Güneş",
-          "startMs": 6448,
-          "endMs": 7110,
+          "startMs": 4303,
+          "endMs": 4643,
           "speaker": "narrator"
         },
         {
           "text": "vurunca",
-          "startMs": 7110,
-          "endMs": 7537,
+          "startMs": 4643,
+          "endMs": 4943,
           "speaker": "narrator"
         },
         {
           "text": "taşın",
-          "startMs": 7537,
-          "endMs": 7948,
+          "startMs": 4943,
+          "endMs": 5223,
           "speaker": "narrator"
         },
         {
           "text": "üstünde",
-          "startMs": 7948,
-          "endMs": 8463,
+          "startMs": 5223,
+          "endMs": 5503,
           "speaker": "narrator"
         },
         {
           "text": "ince",
-          "startMs": 8463,
-          "endMs": 8845,
+          "startMs": 5503,
+          "endMs": 5723,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 8845,
-          "endMs": 9022,
+          "startMs": 5723,
+          "endMs": 5823,
           "speaker": "narrator"
         },
         {
           "text": "ışık",
-          "startMs": 9022,
-          "endMs": 9316,
+          "startMs": 5823,
+          "endMs": 6063,
           "speaker": "narrator"
         },
         {
-          "text": "gezdi",
-          "startMs": 9316,
-          "endMs": 9816,
+          "text": "gezdi.",
+          "startMs": 6063,
+          "endMs": 6363,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "nisan",
+      "voiceRef": "tr-TR-EmelNeural",
       "text": "Burada daha da mavi oldu.",
       "startMs": 11738,
-      "endMs": 14925,
+      "endMs": 14927,
       "sentences": [
         {
           "text": "Burada daha da mavi oldu.",
           "startMs": 11738,
-          "endMs": 14925,
+          "endMs": 14927,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Burada",
-          "startMs": 11844,
-          "endMs": 12336,
+          "startMs": 11684,
+          "endMs": 12084,
           "speaker": "nisan"
         },
         {
           "text": "daha",
           "startMs": 12336,
-          "endMs": 12683,
+          "endMs": 12684,
           "speaker": "nisan"
         },
         {
           "text": "da",
-          "startMs": 12683,
+          "startMs": 12684,
           "endMs": 12843,
           "speaker": "nisan"
         },
         {
           "text": "mavi",
           "startMs": 12843,
-          "endMs": 13262,
+          "endMs": 13263,
           "speaker": "nisan"
         },
         {
           "text": "oldu",
-          "startMs": 13263,
-          "endMs": 13696,
+          "startMs": 13264,
+          "endMs": 13698,
           "speaker": "nisan"
         }
       ],
-      "voiceRef": "tr-TR-EmelNeural",
       "role": "girl_child",
       "voiceSettings": {
-        "rate": "-7%",
+        "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 7.57
+        "childSemitones": 6.15
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

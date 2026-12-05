@@ -2,119 +2,120 @@
   "pageNumber": 6,
   "durationMs": 13320,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": []
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
+  "sourceSig": "nisanınelihemencebinegittitasınkosesiparmaklarınadeginceyuzuciddilestibenimtasımsertama||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nisan’ın eli hemen cebine gitti. Taşın köşesi parmaklarına değince yüzü ciddileşti.",
-      "startMs": 0,
-      "endMs": 9820,
+      "startMs": 300,
+      "endMs": 6077,
       "sentences": [
         {
           "text": "Nisan’ın eli hemen cebine gitti.",
-          "startMs": 0,
-          "endMs": 4008,
-          "kind": "narration"
+          "startMs": 300,
+          "endMs": 2668
         },
         {
           "text": "Taşın köşesi parmaklarına değince yüzü ciddileşti.",
-          "startMs": 4828,
-          "endMs": 9820,
-          "kind": "narration"
+          "startMs": 2968,
+          "endMs": 6077
         }
       ],
       "words": [
         {
           "text": "Nisan’ın",
-          "startMs": 108,
-          "endMs": 1035,
+          "startMs": 300,
+          "endMs": 1540,
           "speaker": "narrator"
         },
         {
           "text": "eli",
-          "startMs": 1050,
-          "endMs": 1300,
+          "startMs": 1540,
+          "endMs": 1680,
           "speaker": "narrator"
         },
         {
           "text": "hemen",
-          "startMs": 1300,
-          "endMs": 1770,
+          "startMs": 1680,
+          "endMs": 1940,
           "speaker": "narrator"
         },
         {
           "text": "cebine",
-          "startMs": 1770,
-          "endMs": 2182,
+          "startMs": 1940,
+          "endMs": 2220,
           "speaker": "narrator"
         },
         {
-          "text": "gitti",
-          "startMs": 2182,
-          "endMs": 2652,
+          "text": "gitti.",
+          "startMs": 2220,
+          "endMs": 2460,
           "speaker": "narrator"
         },
         {
           "text": "Taşın",
-          "startMs": 4936,
-          "endMs": 5436,
+          "startMs": 2968,
+          "endMs": 4028,
           "speaker": "narrator"
         },
         {
           "text": "köşesi",
-          "startMs": 5436,
-          "endMs": 5995,
+          "startMs": 4028,
+          "endMs": 4348,
           "speaker": "narrator"
         },
         {
           "text": "parmaklarına",
-          "startMs": 5995,
-          "endMs": 6833,
+          "startMs": 4348,
+          "endMs": 4888,
           "speaker": "narrator"
         },
         {
           "text": "değince",
-          "startMs": 6833,
-          "endMs": 7319,
+          "startMs": 4888,
+          "endMs": 5188,
           "speaker": "narrator"
         },
         {
           "text": "yüzü",
-          "startMs": 7319,
-          "endMs": 7598,
+          "startMs": 5188,
+          "endMs": 5428,
           "speaker": "narrator"
         },
         {
-          "text": "ciddileşti",
-          "startMs": 7598,
-          "endMs": 8451,
+          "text": "ciddileşti.",
+          "startMs": 5428,
+          "endMs": 5948,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "nisan",
+      "voiceRef": "tr-TR-EmelNeural",
       "text": "Benim taşım sert ama.",
       "startMs": 10370,
-      "endMs": 13248,
+      "endMs": 13251,
       "sentences": [
         {
           "text": "Benim taşım sert ama.",
           "startMs": 10370,
-          "endMs": 13248,
+          "endMs": 13251,
           "kind": "dialogue"
         }
       ],
@@ -127,33 +128,33 @@
         },
         {
           "text": "taşım",
-          "startMs": 10853,
-          "endMs": 11243,
+          "startMs": 11217,
+          "endMs": 11637,
           "speaker": "nisan"
         },
         {
           "text": "sert",
-          "startMs": 11243,
-          "endMs": 11633,
+          "startMs": 11244,
+          "endMs": 11634,
           "speaker": "nisan"
         },
         {
           "text": "ama",
-          "startMs": 11691,
-          "endMs": 12009,
+          "startMs": 11692,
+          "endMs": 12010,
           "speaker": "nisan"
         }
       ],
-      "voiceRef": "tr-TR-EmelNeural",
       "role": "girl_child",
       "voiceSettings": {
-        "rate": "-7%",
+        "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 7.57
+        "childSemitones": 6.15
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

@@ -2,158 +2,158 @@
   "pageNumber": 13,
   "durationMs": 13536,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": []
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
+  "sourceSig": "pencereninonunegidincekavanozboskaldınisanboslugabakıncatasınyerinidusundutasıyinekoyacagım||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Pencerenin önüne gidince kavanoz boş kaldı. Nisan boşluğa bakınca taşın yerini düşündü.",
-      "startMs": 0,
-      "endMs": 10108,
+      "startMs": 300,
+      "endMs": 5932,
       "sentences": [
         {
           "text": "Pencerenin önüne gidince kavanoz boş kaldı.",
-          "startMs": 0,
-          "endMs": 4584,
-          "kind": "narration"
+          "startMs": 300,
+          "endMs": 2966
         },
         {
           "text": "Nisan boşluğa bakınca taşın yerini düşündü.",
-          "startMs": 5404,
-          "endMs": 10108,
-          "kind": "narration"
+          "startMs": 3266,
+          "endMs": 5932
         }
       ],
       "words": [
         {
           "text": "Pencerenin",
-          "startMs": 108,
-          "endMs": 1079,
+          "startMs": 300,
+          "endMs": 1380,
           "speaker": "narrator"
         },
         {
           "text": "önüne",
-          "startMs": 1079,
-          "endMs": 1461,
+          "startMs": 1380,
+          "endMs": 1640,
           "speaker": "narrator"
         },
         {
           "text": "gidince",
-          "startMs": 1461,
-          "endMs": 1932,
+          "startMs": 1640,
+          "endMs": 1940,
           "speaker": "narrator"
         },
         {
           "text": "kavanoz",
-          "startMs": 1932,
-          "endMs": 2476,
+          "startMs": 1940,
+          "endMs": 2380,
           "speaker": "narrator"
         },
         {
           "text": "boş",
-          "startMs": 2476,
-          "endMs": 2755,
+          "startMs": 2380,
+          "endMs": 2540,
           "speaker": "narrator"
         },
         {
-          "text": "kaldı",
-          "startMs": 2755,
-          "endMs": 3197,
+          "text": "kaldı.",
+          "startMs": 2540,
+          "endMs": 2860,
           "speaker": "narrator"
         },
         {
           "text": "Nisan",
-          "startMs": 5512,
-          "endMs": 6365,
+          "startMs": 3266,
+          "endMs": 4106,
           "speaker": "narrator"
         },
         {
           "text": "boşluğa",
-          "startMs": 6365,
-          "endMs": 6880,
+          "startMs": 4106,
+          "endMs": 4486,
           "speaker": "narrator"
         },
         {
           "text": "bakınca",
-          "startMs": 6880,
-          "endMs": 7365,
+          "startMs": 4486,
+          "endMs": 4866,
           "speaker": "narrator"
         },
         {
           "text": "taşın",
-          "startMs": 7365,
-          "endMs": 7748,
+          "startMs": 4866,
+          "endMs": 5246,
           "speaker": "narrator"
         },
         {
           "text": "yerini",
-          "startMs": 7748,
-          "endMs": 8115,
+          "startMs": 5246,
+          "endMs": 5486,
           "speaker": "narrator"
         },
         {
-          "text": "düşündü",
-          "startMs": 8115,
-          "endMs": 8733,
+          "text": "düşündü.",
+          "startMs": 5486,
+          "endMs": 5846,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "nisan",
+      "voiceRef": "tr-TR-EmelNeural",
       "text": "Taşı yine koyacağım.",
-      "startMs": 10658,
-      "endMs": 13486,
+      "startMs": 6352,
+      "endMs": 11984,
       "sentences": [
         {
           "text": "Taşı yine koyacağım.",
-          "startMs": 10658,
-          "endMs": 13486,
-          "kind": "dialogue"
+          "startMs": 6352,
+          "endMs": 11984
         }
       ],
       "words": [
         {
           "text": "Taşı",
-          "startMs": 10764,
-          "endMs": 11111,
+          "startMs": 10371,
+          "endMs": 10952,
           "speaker": "nisan"
         },
         {
           "text": "yine",
-          "startMs": 11111,
-          "endMs": 11444,
+          "startMs": 10952,
+          "endMs": 11152,
           "speaker": "nisan"
         },
         {
-          "text": "koyacağım",
-          "startMs": 11444,
-          "endMs": 12180,
+          "text": "koyacağım.",
+          "startMs": 11152,
+          "endMs": 11712,
           "speaker": "nisan"
         }
       ],
-      "voiceRef": "tr-TR-EmelNeural",
       "role": "girl_child",
       "voiceSettings": {
-        "rate": "-7%",
+        "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 7.57
+        "childSemitones": 6.15
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

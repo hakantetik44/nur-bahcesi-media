@@ -2,107 +2,117 @@
   "pageNumber": 17,
   "durationMs": 14664,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 300
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 3359
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
+  "sourceSig": "kapıyınazikcecaldıkomsuteyzegulumseyerekkapıyagelditasımburadakalmısalabilirmiyim||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Kapıyı nazikçe çaldı. Komşu teyze gülümseyerek kapıya geldi.",
-      "startMs": 0,
-      "endMs": 8188,
+      "startMs": 300,
+      "endMs": 4596,
       "sentences": [
         {
           "text": "Kapıyı nazikçe çaldı.",
-          "startMs": 0,
-          "endMs": 3144,
-          "kind": "narration"
+          "startMs": 300,
+          "endMs": 1779
         },
         {
           "text": "Komşu teyze gülümseyerek kapıya geldi.",
-          "startMs": 3964,
-          "endMs": 8188,
-          "kind": "narration"
+          "startMs": 2079,
+          "endMs": 4596
         }
       ],
       "words": [
         {
           "text": "Kapıyı",
-          "startMs": 108,
-          "endMs": 623,
+          "startMs": 300,
+          "endMs": 920,
           "speaker": "narrator"
         },
         {
           "text": "nazikçe",
-          "startMs": 623,
-          "endMs": 1211,
+          "startMs": 920,
+          "endMs": 1340,
           "speaker": "narrator"
         },
         {
-          "text": "çaldı",
-          "startMs": 1211,
-          "endMs": 1741,
+          "text": "çaldı.",
+          "startMs": 1340,
+          "endMs": 1680,
           "speaker": "narrator"
         },
         {
           "text": "Komşu",
-          "startMs": 4072,
-          "endMs": 4675,
+          "startMs": 2079,
+          "endMs": 3119,
           "speaker": "narrator"
         },
         {
           "text": "teyze",
-          "startMs": 4690,
-          "endMs": 5116,
+          "startMs": 3119,
+          "endMs": 3359,
           "speaker": "narrator"
         },
         {
           "text": "gülümseyerek",
-          "startMs": 5116,
-          "endMs": 5911,
+          "startMs": 3359,
+          "endMs": 3859,
           "speaker": "narrator"
         },
         {
           "text": "kapıya",
-          "startMs": 5911,
-          "endMs": 6337,
+          "startMs": 3859,
+          "endMs": 4179,
           "speaker": "narrator"
         },
         {
-          "text": "geldi",
-          "startMs": 6337,
-          "endMs": 6837,
+          "text": "geldi.",
+          "startMs": 4179,
+          "endMs": 4439,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "nisan",
+      "voiceRef": "tr-TR-EmelNeural",
       "text": "Taşım burada kalmış. Alabilir miyim?",
       "startMs": 8738,
-      "endMs": 14600,
+      "endMs": 14595,
       "sentences": [
         {
           "text": "Taşım burada kalmış.",
           "startMs": 8738,
-          "endMs": 11399,
+          "endMs": 11396,
           "kind": "dialogue"
         },
         {
           "text": "Alabilir miyim?",
-          "startMs": 12219,
-          "endMs": 14520,
+          "startMs": 12216,
+          "endMs": 14515,
           "kind": "dialogue"
         }
       ],
@@ -110,44 +120,44 @@
         {
           "text": "Taşım",
           "startMs": 8844,
-          "endMs": 9220,
+          "endMs": 9219,
           "speaker": "nisan"
         },
         {
           "text": "burada",
-          "startMs": 9220,
-          "endMs": 9623,
+          "startMs": 9219,
+          "endMs": 9622,
           "speaker": "nisan"
         },
         {
           "text": "kalmış",
-          "startMs": 9623,
-          "endMs": 10215,
+          "startMs": 9622,
+          "endMs": 10213,
           "speaker": "nisan"
         },
         {
           "text": "Alabilir",
-          "startMs": 12325,
-          "endMs": 12915,
+          "startMs": 12322,
+          "endMs": 12911,
           "speaker": "nisan"
         },
         {
           "text": "miyim",
-          "startMs": 12915,
-          "endMs": 13332,
+          "startMs": 12911,
+          "endMs": 13328,
           "speaker": "nisan"
         }
       ],
-      "voiceRef": "tr-TR-EmelNeural",
       "role": "girl_child",
       "voiceSettings": {
-        "rate": "-7%",
+        "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 7.57
+        "childSemitones": 6.15
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

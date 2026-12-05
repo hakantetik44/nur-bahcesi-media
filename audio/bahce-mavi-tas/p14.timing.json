@@ -2,143 +2,137 @@
   "pageNumber": 14,
   "durationMs": 18408,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 5968
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
+  "sourceSig": "fakattascebindegorunmedinisaneteginincebiniminderinaltınıkapınınyanınıkontrolettimavitasımnereyegitti||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Fakat taş cebinde görünmedi. Nisan eteğinin cebini, minderin altını, kapının yanını kontrol etti.",
-      "startMs": 0,
-      "endMs": 14692,
+      "startMs": 300,
+      "endMs": 7264,
       "sentences": [
         {
           "text": "Fakat taş cebinde görünmedi.",
-          "startMs": 0,
-          "endMs": 3600,
-          "kind": "narration"
+          "startMs": 300,
+          "endMs": 2668
         },
         {
-          "text": "Nisan eteğinin cebini,",
-          "startMs": 4420,
-          "endMs": 7612,
-          "kind": "narration"
-        },
-        {
-          "text": "minderin altını,",
-          "startMs": 8032,
-          "endMs": 10792,
-          "kind": "narration"
-        },
-        {
-          "text": "kapının yanını kontrol etti.",
-          "startMs": 11212,
-          "endMs": 14692,
-          "kind": "narration"
+          "text": "Nisan eteğinin cebini, minderin altını, kapının yanını kontrol etti.",
+          "startMs": 2968,
+          "endMs": 7264
         }
       ],
       "words": [
         {
           "text": "Fakat",
-          "startMs": 108,
-          "endMs": 799,
+          "startMs": 300,
+          "endMs": 1500,
           "speaker": "narrator"
         },
         {
           "text": "taş",
-          "startMs": 829,
-          "endMs": 1079,
+          "startMs": 1500,
+          "endMs": 1720,
           "speaker": "narrator"
         },
         {
           "text": "cebinde",
-          "startMs": 1079,
-          "endMs": 1564,
+          "startMs": 1720,
+          "endMs": 2020,
           "speaker": "narrator"
         },
         {
-          "text": "görünmedi",
-          "startMs": 1564,
-          "endMs": 2241,
+          "text": "görünmedi.",
+          "startMs": 2020,
+          "endMs": 2420,
           "speaker": "narrator"
         },
         {
           "text": "Nisan",
-          "startMs": 4528,
-          "endMs": 5308,
+          "startMs": 3567,
+          "endMs": 4148,
           "speaker": "narrator"
         },
         {
           "text": "eteğinin",
-          "startMs": 5308,
-          "endMs": 5778,
+          "startMs": 4148,
+          "endMs": 4488,
           "speaker": "narrator"
         },
         {
-          "text": "cebini",
-          "startMs": 5793,
-          "endMs": 6293,
+          "text": "cebini,",
+          "startMs": 4488,
+          "endMs": 4868,
           "speaker": "narrator"
         },
         {
           "text": "minderin",
-          "startMs": 8140,
-          "endMs": 8846,
+          "startMs": 5028,
+          "endMs": 5408,
           "speaker": "narrator"
         },
         {
-          "text": "altını",
-          "startMs": 8846,
-          "endMs": 9405,
+          "text": "altını,",
+          "startMs": 5408,
+          "endMs": 5708,
           "speaker": "narrator"
         },
         {
           "text": "kapının",
-          "startMs": 11320,
-          "endMs": 11894,
+          "startMs": 5968,
+          "endMs": 6228,
           "speaker": "narrator"
         },
         {
           "text": "yanını",
-          "startMs": 11894,
-          "endMs": 12335,
+          "startMs": 6228,
+          "endMs": 6508,
           "speaker": "narrator"
         },
         {
           "text": "kontrol",
-          "startMs": 12335,
-          "endMs": 12953,
+          "startMs": 6508,
+          "endMs": 6888,
           "speaker": "narrator"
         },
         {
-          "text": "etti",
-          "startMs": 12953,
-          "endMs": 13350,
+          "text": "etti.",
+          "startMs": 6888,
+          "endMs": 7068,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "nisan",
+      "voiceRef": "tr-TR-EmelNeural",
       "text": "Mavi taşım nereye gitti?",
       "startMs": 15242,
-      "endMs": 18342,
+      "endMs": 18340,
       "sentences": [
         {
           "text": "Mavi taşım nereye gitti?",
           "startMs": 15242,
-          "endMs": 18262,
+          "endMs": 18260,
           "kind": "dialogue"
         }
       ],
@@ -158,26 +152,26 @@
         {
           "text": "nereye",
           "startMs": 16143,
-          "endMs": 16577,
+          "endMs": 16576,
           "speaker": "nisan"
         },
         {
           "text": "gitti",
-          "startMs": 16577,
-          "endMs": 17025,
+          "startMs": 16576,
+          "endMs": 17024,
           "speaker": "nisan"
         }
       ],
-      "voiceRef": "tr-TR-EmelNeural",
       "role": "girl_child",
       "voiceSettings": {
-        "rate": "-7%",
+        "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 7.57
+        "childSemitones": 6.15
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

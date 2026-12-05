@@ -1,207 +1,201 @@
 {
   "pageNumber": 1,
-  "durationMs": 19152,
+  "durationMs": 19128,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "water_pour",
+        "atMs": 1540
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
+  "sourceSig": "nisanderekenarındabuldugupuruzsuzmavitasıcebindeeviripcevirditasavucundaserinveagırdıbutasbugunbenimdenizimolacak||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nisan, dere kenarında bulduğu pürüzsüz mavi taşı cebinde evirip çevirdi. Taş, avucunda serin ve ağırdı.",
-      "startMs": 0,
-      "endMs": 14908,
+      "startMs": 300,
+      "endMs": 6819,
       "sentences": [
         {
-          "text": "Nisan,",
-          "startMs": 0,
-          "endMs": 2112,
-          "kind": "narration"
+          "text": "Nisan, dere kenarında bulduğu pürüzsüz mavi taşı cebinde evirip çevirdi.",
+          "startMs": 300,
+          "endMs": 4299
         },
         {
-          "text": "dere kenarında bulduğu pürüzsüz mavi taşı cebinde evirip çevirdi.",
-          "startMs": 2532,
-          "endMs": 8316,
-          "kind": "narration"
-        },
-        {
-          "text": "Taş,",
-          "startMs": 9136,
-          "endMs": 11008,
-          "kind": "narration"
-        },
-        {
-          "text": "avucunda serin ve ağırdı.",
-          "startMs": 11428,
-          "endMs": 14908,
-          "kind": "narration"
+          "text": "Taş, avucunda serin ve ağırdı.",
+          "startMs": 4599,
+          "endMs": 6819
         }
       ],
       "words": [
         {
-          "text": "Nisan",
-          "startMs": 108,
-          "endMs": 917,
+          "text": "Nisan,",
+          "startMs": 300,
+          "endMs": 1360,
           "speaker": "narrator"
         },
         {
           "text": "dere",
-          "startMs": 2640,
-          "endMs": 3037,
+          "startMs": 1540,
+          "endMs": 1640,
           "speaker": "narrator"
         },
         {
           "text": "kenarında",
-          "startMs": 3229,
-          "endMs": 3831,
+          "startMs": 1640,
+          "endMs": 2060,
           "speaker": "narrator"
         },
         {
           "text": "bulduğu",
-          "startMs": 3832,
-          "endMs": 4258,
+          "startMs": 2060,
+          "endMs": 2380,
           "speaker": "narrator"
         },
         {
           "text": "pürüzsüz",
-          "startMs": 4258,
-          "endMs": 4802,
+          "startMs": 2380,
+          "endMs": 2740,
           "speaker": "narrator"
         },
         {
           "text": "mavi",
-          "startMs": 4802,
-          "endMs": 5170,
+          "startMs": 2740,
+          "endMs": 3000,
           "speaker": "narrator"
         },
         {
           "text": "taşı",
-          "startMs": 5170,
-          "endMs": 5508,
+          "startMs": 3000,
+          "endMs": 3220,
           "speaker": "narrator"
         },
         {
           "text": "cebinde",
-          "startMs": 5508,
-          "endMs": 5964,
+          "startMs": 3220,
+          "endMs": 3520,
           "speaker": "narrator"
         },
         {
           "text": "evirip",
-          "startMs": 5964,
-          "endMs": 6361,
+          "startMs": 3520,
+          "endMs": 3800,
           "speaker": "narrator"
         },
         {
-          "text": "çevirdi",
-          "startMs": 6390,
-          "endMs": 6949,
+          "text": "çevirdi.",
+          "startMs": 3800,
+          "endMs": 4120,
           "speaker": "narrator"
         },
         {
-          "text": "Taş",
-          "startMs": 9244,
-          "endMs": 9656,
+          "text": "Taş,",
+          "startMs": 4599,
+          "endMs": 5519,
           "speaker": "narrator"
         },
         {
           "text": "avucunda",
-          "startMs": 11536,
-          "endMs": 12345,
+          "startMs": 5519,
+          "endMs": 5979,
           "speaker": "narrator"
         },
         {
           "text": "serin",
-          "startMs": 12345,
-          "endMs": 12772,
+          "startMs": 5979,
+          "endMs": 6279,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 12772,
-          "endMs": 12919,
+          "startMs": 6279,
+          "endMs": 6379,
           "speaker": "narrator"
         },
         {
-          "text": "ağırdı",
-          "startMs": 12919,
-          "endMs": 13522,
+          "text": "ağırdı.",
+          "startMs": 6379,
+          "endMs": 6699,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "nisan",
+      "voiceRef": "tr-TR-EmelNeural",
       "text": "Bu taş bugün benim denizim olacak.",
       "startMs": 15458,
-      "endMs": 19080,
+      "endMs": 19075,
       "sentences": [
         {
           "text": "Bu taş bugün benim denizim olacak.",
           "startMs": 15458,
-          "endMs": 19080,
+          "endMs": 19075,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Bu",
-          "startMs": 15565,
+          "startMs": 15564,
           "endMs": 15739,
           "speaker": "nisan"
         },
         {
           "text": "taş",
           "startMs": 15739,
-          "endMs": 16073,
+          "endMs": 16072,
           "speaker": "nisan"
         },
         {
           "text": "bugün",
-          "startMs": 16073,
-          "endMs": 16464,
+          "startMs": 16072,
+          "endMs": 16463,
           "speaker": "nisan"
         },
         {
           "text": "benim",
-          "startMs": 16464,
-          "endMs": 16812,
+          "startMs": 16463,
+          "endMs": 16810,
           "speaker": "nisan"
         },
         {
           "text": "denizim",
-          "startMs": 16812,
-          "endMs": 17291,
+          "startMs": 16810,
+          "endMs": 17288,
           "speaker": "nisan"
         },
         {
           "text": "olacak",
-          "startMs": 17291,
-          "endMs": 17784,
+          "startMs": 17288,
+          "endMs": 17781,
           "speaker": "nisan"
         }
       ],
-      "voiceRef": "tr-TR-EmelNeural",
       "role": "girl_child",
       "voiceSettings": {
-        "rate": "-7%",
+        "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 7.57
+        "childSemitones": 6.15
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

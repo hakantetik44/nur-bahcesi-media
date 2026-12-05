@@ -2,182 +2,190 @@
   "pageNumber": 19,
   "durationMs": 16608,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "water_pour",
+        "atMs": 3265
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 5665
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 6800
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
+  "sourceSig": "nisanevedonerkentasısıkmadantuttudereyikavanozuvecilekkokusunuaynıtastahatırladıyarındereyedegotururum||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nisan eve dönerken taşı sıkmadan tuttu. Dereyi, kavanozu ve çilek kokusunu aynı taşta hatırladı.",
-      "startMs": 0,
-      "endMs": 12976,
+      "startMs": 300,
+      "endMs": 6228,
       "sentences": [
         {
           "text": "Nisan eve dönerken taşı sıkmadan tuttu.",
-          "startMs": 0,
-          "endMs": 4752,
-          "kind": "narration"
+          "startMs": 300,
+          "endMs": 2965
         },
         {
-          "text": "Dereyi,",
-          "startMs": 5572,
-          "endMs": 7684,
-          "kind": "narration"
-        },
-        {
-          "text": "kavanozu ve çilek kokusunu aynı taşta hatırladı.",
-          "startMs": 8104,
-          "endMs": 12976,
-          "kind": "narration"
+          "text": "Dereyi, kavanozu ve çilek kokusunu aynı taşta hatırladı.",
+          "startMs": 3265,
+          "endMs": 6228
         }
       ],
       "words": [
         {
           "text": "Nisan",
-          "startMs": 108,
-          "endMs": 961,
+          "startMs": 300,
+          "endMs": 1340,
           "speaker": "narrator"
         },
         {
           "text": "eve",
-          "startMs": 961,
-          "endMs": 1211,
+          "startMs": 1340,
+          "endMs": 1520,
           "speaker": "narrator"
         },
         {
           "text": "dönerken",
-          "startMs": 1211,
-          "endMs": 1873,
+          "startMs": 1520,
+          "endMs": 1960,
           "speaker": "narrator"
         },
         {
           "text": "taşı",
-          "startMs": 1888,
-          "endMs": 2197,
+          "startMs": 1960,
+          "endMs": 2240,
           "speaker": "narrator"
         },
         {
           "text": "sıkmadan",
-          "startMs": 2197,
-          "endMs": 2873,
+          "startMs": 2240,
+          "endMs": 2540,
           "speaker": "narrator"
         },
         {
-          "text": "tuttu",
-          "startMs": 2888,
-          "endMs": 3358,
+          "text": "tuttu.",
+          "startMs": 2540,
+          "endMs": 2840,
           "speaker": "narrator"
         },
         {
-          "text": "Dereyi",
-          "startMs": 5680,
-          "endMs": 6371,
+          "text": "Dereyi,",
+          "startMs": 3265,
+          "endMs": 4045,
           "speaker": "narrator"
         },
         {
           "text": "kavanozu",
-          "startMs": 8212,
-          "endMs": 8992,
+          "startMs": 4105,
+          "endMs": 4465,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 8992,
-          "endMs": 9124,
+          "startMs": 4465,
+          "endMs": 4605,
           "speaker": "narrator"
         },
         {
           "text": "çilek",
-          "startMs": 9124,
-          "endMs": 9492,
+          "startMs": 4605,
+          "endMs": 4785,
           "speaker": "narrator"
         },
         {
           "text": "kokusunu",
-          "startMs": 9492,
-          "endMs": 10109,
+          "startMs": 4785,
+          "endMs": 5185,
           "speaker": "narrator"
         },
         {
           "text": "aynı",
-          "startMs": 10109,
-          "endMs": 10492,
+          "startMs": 5185,
+          "endMs": 5405,
           "speaker": "narrator"
         },
         {
           "text": "taşta",
-          "startMs": 10492,
-          "endMs": 10904,
+          "startMs": 5405,
+          "endMs": 5665,
           "speaker": "narrator"
         },
         {
-          "text": "hatırladı",
-          "startMs": 10904,
-          "endMs": 11595,
+          "text": "hatırladı.",
+          "startMs": 5665,
+          "endMs": 5985,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "nisan",
+      "voiceRef": "tr-TR-EmelNeural",
       "text": "Yarın dereye de götürürüm.",
       "startMs": 13526,
-      "endMs": 16546,
+      "endMs": 16544,
       "sentences": [
         {
           "text": "Yarın dereye de götürürüm.",
           "startMs": 13526,
-          "endMs": 16546,
+          "endMs": 16544,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Yarın",
-          "startMs": 13632,
-          "endMs": 13994,
+          "startMs": 11468,
+          "endMs": 12008,
           "speaker": "nisan"
         },
         {
           "text": "dereye",
           "startMs": 13994,
-          "endMs": 14457,
+          "endMs": 14456,
           "speaker": "nisan"
         },
         {
           "text": "de",
-          "startMs": 14457,
+          "startMs": 14456,
           "endMs": 14601,
           "speaker": "nisan"
         },
         {
           "text": "götürürüm",
           "startMs": 14601,
-          "endMs": 15281,
+          "endMs": 15280,
           "speaker": "nisan"
         }
       ],
-      "voiceRef": "tr-TR-EmelNeural",
       "role": "girl_child",
       "voiceSettings": {
-        "rate": "-7%",
+        "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 7.57
+        "childSemitones": 6.15
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

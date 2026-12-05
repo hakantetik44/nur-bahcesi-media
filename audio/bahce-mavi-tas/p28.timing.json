@@ -1,171 +1,188 @@
 {
   "pageNumber": 28,
-  "durationMs": 13824,
+  "durationMs": 13848,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "water_pour",
+        "atMs": 300
+      },
+      {
+        "id": "footsteps",
+        "atMs": 4771
+      },
+      {
+        "id": "door_knock",
+        "atMs": 9832
+      },
+      {
+        "id": "page_turn",
+        "atMs": 10732
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
+  "sourceSig": "derekenarındanisanikikucukdalıyanyanakoyduaralarındansusessizcegectibirlikteoluncayolacılıyor||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Dere kenarında Nisan iki küçük dalı yan yana koydu. Aralarından su sessizce geçti.",
-      "startMs": 0,
-      "endMs": 9868,
+      "startMs": 300,
+      "endMs": 5635,
       "sentences": [
         {
           "text": "Dere kenarında Nisan iki küçük dalı yan yana koydu.",
-          "startMs": 0,
-          "endMs": 5064,
-          "kind": "narration"
+          "startMs": 300,
+          "endMs": 3411
         },
         {
           "text": "Aralarından su sessizce geçti.",
-          "startMs": 5884,
-          "endMs": 9868,
-          "kind": "narration"
+          "startMs": 3711,
+          "endMs": 5635
         }
       ],
       "words": [
         {
           "text": "Dere",
-          "startMs": 108,
-          "endMs": 505,
+          "startMs": 300,
+          "endMs": 1120,
           "speaker": "narrator"
         },
         {
           "text": "kenarında",
-          "startMs": 667,
-          "endMs": 1270,
+          "startMs": 1120,
+          "endMs": 1520,
           "speaker": "narrator"
         },
         {
           "text": "Nisan",
-          "startMs": 1270,
-          "endMs": 1785,
+          "startMs": 1520,
+          "endMs": 1900,
           "speaker": "narrator"
         },
         {
           "text": "iki",
-          "startMs": 1800,
-          "endMs": 1991,
+          "startMs": 1900,
+          "endMs": 2100,
           "speaker": "narrator"
         },
         {
           "text": "küçük",
-          "startMs": 1991,
-          "endMs": 2373,
+          "startMs": 2100,
+          "endMs": 2340,
           "speaker": "narrator"
         },
         {
           "text": "dalı",
-          "startMs": 2373,
-          "endMs": 2667,
+          "startMs": 2340,
+          "endMs": 2580,
           "speaker": "narrator"
         },
         {
           "text": "yan",
-          "startMs": 2667,
-          "endMs": 2917,
+          "startMs": 2580,
+          "endMs": 2760,
           "speaker": "narrator"
         },
         {
           "text": "yana",
-          "startMs": 2917,
-          "endMs": 3182,
+          "startMs": 2760,
+          "endMs": 2920,
           "speaker": "narrator"
         },
         {
-          "text": "koydu",
-          "startMs": 3182,
-          "endMs": 3652,
+          "text": "koydu.",
+          "startMs": 2920,
+          "endMs": 3200,
           "speaker": "narrator"
         },
         {
           "text": "Aralarından",
-          "startMs": 5992,
-          "endMs": 7081,
+          "startMs": 3711,
+          "endMs": 4491,
           "speaker": "narrator"
         },
         {
           "text": "su",
-          "startMs": 7081,
-          "endMs": 7286,
+          "startMs": 4491,
+          "endMs": 4771,
           "speaker": "narrator"
         },
         {
           "text": "sessizce",
-          "startMs": 7286,
-          "endMs": 7948,
+          "startMs": 4771,
+          "endMs": 5171,
           "speaker": "narrator"
         },
         {
-          "text": "geçti",
-          "startMs": 7948,
-          "endMs": 8478,
+          "text": "geçti.",
+          "startMs": 5171,
+          "endMs": 5491,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "nisan",
+      "voiceRef": "tr-TR-EmelNeural",
       "text": "Birlikte olunca yol açılıyor.",
-      "startMs": 10418,
-      "endMs": 13772,
+      "startMs": 6055,
+      "endMs": 11833,
       "sentences": [
         {
           "text": "Birlikte olunca yol açılıyor.",
-          "startMs": 10418,
-          "endMs": 13772,
-          "kind": "dialogue"
+          "startMs": 6055,
+          "endMs": 11833
         }
       ],
       "words": [
         {
           "text": "Birlikte",
-          "startMs": 10524,
-          "endMs": 11089,
+          "startMs": 6055,
+          "endMs": 7832,
           "speaker": "nisan"
         },
         {
           "text": "olunca",
-          "startMs": 11104,
-          "endMs": 11610,
+          "startMs": 7832,
+          "endMs": 9166,
           "speaker": "nisan"
         },
         {
           "text": "yol",
-          "startMs": 11610,
-          "endMs": 11885,
+          "startMs": 9166,
+          "endMs": 9832,
           "speaker": "nisan"
         },
         {
-          "text": "açılıyor",
-          "startMs": 11885,
-          "endMs": 12507,
+          "text": "açılıyor.",
+          "startMs": 9832,
+          "endMs": 11833,
           "speaker": "nisan"
         }
       ],
-      "voiceRef": "tr-TR-EmelNeural",
       "role": "girl_child",
       "voiceSettings": {
-        "rate": "-7%",
+        "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 7.57
+        "childSemitones": 6.15
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

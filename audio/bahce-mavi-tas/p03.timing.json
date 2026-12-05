@@ -2,199 +2,188 @@
   "pageNumber": 3,
   "durationMs": 19608,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 2380
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 8968
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
+  "sourceSig": "ogledensonrakarsıkomsununkapısıuckezvuruldunisanannesininyanındankapıyabaktıkavanozumunkapagısıkıstıbireluzatırmısınız||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Öğleden sonra karşı komşunun kapısı üç kez vuruldu. Nisan, annesinin yanından kapıya baktı.",
-      "startMs": 0,
-      "endMs": 12496,
+      "startMs": 300,
+      "endMs": 6228,
       "sentences": [
         {
           "text": "Öğleden sonra karşı komşunun kapısı üç kez vuruldu.",
-          "startMs": 0,
-          "endMs": 5280,
-          "kind": "narration"
+          "startMs": 300,
+          "endMs": 3559
         },
         {
-          "text": "Nisan,",
-          "startMs": 6100,
-          "endMs": 8212,
-          "kind": "narration"
-        },
-        {
-          "text": "annesinin yanından kapıya baktı.",
-          "startMs": 8632,
-          "endMs": 12496,
-          "kind": "narration"
+          "text": "Nisan, annesinin yanından kapıya baktı.",
+          "startMs": 3859,
+          "endMs": 6228
         }
       ],
       "words": [
         {
           "text": "Öğleden",
-          "startMs": 108,
-          "endMs": 873,
+          "startMs": 300,
+          "endMs": 1460,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 873,
-          "endMs": 1329,
+          "startMs": 1460,
+          "endMs": 1680,
           "speaker": "narrator"
         },
         {
           "text": "karşı",
-          "startMs": 1329,
-          "endMs": 1785,
+          "startMs": 1680,
+          "endMs": 2000,
           "speaker": "narrator"
         },
         {
           "text": "komşunun",
-          "startMs": 1785,
-          "endMs": 2373,
+          "startMs": 2000,
+          "endMs": 2380,
           "speaker": "narrator"
         },
         {
           "text": "kapısı",
-          "startMs": 2373,
-          "endMs": 2888,
+          "startMs": 2380,
+          "endMs": 2740,
           "speaker": "narrator"
         },
         {
           "text": "üç",
-          "startMs": 2902,
-          "endMs": 3094,
+          "startMs": 2740,
+          "endMs": 2900,
           "speaker": "narrator"
         },
         {
           "text": "kez",
-          "startMs": 3123,
-          "endMs": 3402,
+          "startMs": 2900,
+          "endMs": 3140,
           "speaker": "narrator"
         },
         {
-          "text": "vuruldu",
-          "startMs": 3402,
-          "endMs": 3873,
+          "text": "vuruldu.",
+          "startMs": 3140,
+          "endMs": 3460,
           "speaker": "narrator"
         },
         {
-          "text": "Nisan",
-          "startMs": 6208,
-          "endMs": 7017,
+          "text": "Nisan,",
+          "startMs": 3859,
+          "endMs": 4599,
           "speaker": "narrator"
         },
         {
           "text": "annesinin",
-          "startMs": 8740,
-          "endMs": 9637,
+          "startMs": 4819,
+          "endMs": 5179,
           "speaker": "narrator"
         },
         {
           "text": "yanından",
-          "startMs": 9637,
-          "endMs": 10211,
+          "startMs": 5179,
+          "endMs": 5479,
           "speaker": "narrator"
         },
         {
           "text": "kapıya",
-          "startMs": 10211,
-          "endMs": 10623,
+          "startMs": 5479,
+          "endMs": 5799,
           "speaker": "narrator"
         },
         {
-          "text": "baktı",
-          "startMs": 10623,
-          "endMs": 11108,
+          "text": "baktı.",
+          "startMs": 5799,
+          "endMs": 6079,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "komsu-teyze",
+      "voiceRef": "anne",
       "text": "Kavanozumun kapağı sıkıştı, bir el uzatır mısınız?",
-      "startMs": 13046,
-      "endMs": 19546,
+      "startMs": 6648,
+      "endMs": 10057,
       "sentences": [
         {
-          "text": "Kavanozumun kapağı sıkıştı,",
-          "startMs": 13046,
-          "endMs": 16190,
-          "kind": "dialogue"
-        },
-        {
-          "text": "bir el uzatır mısınız?",
-          "startMs": 16610,
-          "endMs": 19466,
-          "kind": "dialogue"
+          "text": "Kavanozumun kapağı sıkıştı, bir el uzatır mısınız?",
+          "startMs": 6648,
+          "endMs": 10057
         }
       ],
       "words": [
         {
           "text": "Kavanozumun",
-          "startMs": 13154,
-          "endMs": 13890,
+          "startMs": 6648,
+          "endMs": 7488,
           "speaker": "komsu-teyze"
         },
         {
           "text": "kapağı",
-          "startMs": 13904,
-          "endMs": 14345,
+          "startMs": 7488,
+          "endMs": 7808,
           "speaker": "komsu-teyze"
         },
         {
-          "text": "sıkıştı",
-          "startMs": 14346,
-          "endMs": 14948,
+          "text": "sıkıştı,",
+          "startMs": 7808,
+          "endMs": 8328,
           "speaker": "komsu-teyze"
         },
         {
           "text": "bir",
-          "startMs": 16718,
-          "endMs": 16983,
+          "startMs": 8468,
+          "endMs": 8728,
           "speaker": "komsu-teyze"
         },
         {
           "text": "el",
-          "startMs": 16983,
-          "endMs": 17174,
+          "startMs": 8728,
+          "endMs": 8968,
           "speaker": "komsu-teyze"
         },
         {
           "text": "uzatır",
-          "startMs": 17189,
-          "endMs": 17645,
+          "startMs": 8968,
+          "endMs": 9348,
           "speaker": "komsu-teyze"
         },
         {
-          "text": "mısınız",
-          "startMs": 17645,
-          "endMs": 18277,
+          "text": "mısınız?",
+          "startMs": 9348,
+          "endMs": 9708,
           "speaker": "komsu-teyze"
         }
-      ],
-      "voiceRef": "tr-TR-EmelNeural",
-      "role": "adult_female",
-      "voiceSettings": {
-        "rate": "-12%",
-        "pitch": "+9Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     }
-  ]
+  ],
+  "sfxMixed": true
 }

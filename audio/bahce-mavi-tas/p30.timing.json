@@ -1,171 +1,177 @@
 {
   "pageNumber": 30,
-  "durationMs": 14040,
+  "durationMs": 14064,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "footsteps",
+        "atMs": 4937
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
+  "sourceSig": "nisantasıyerinebırakıpannesininelinituttumutfagadogruikisibirlikteyurudubugunmavitaslayardımettim||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nisan taşı yerine bırakıp annesinin elini tuttu. Mutfağa doğru ikisi birlikte yürüdü.",
-      "startMs": 0,
-      "endMs": 9868,
+      "startMs": 300,
+      "endMs": 5482,
       "sentences": [
         {
           "text": "Nisan taşı yerine bırakıp annesinin elini tuttu.",
-          "startMs": 0,
-          "endMs": 4992,
-          "kind": "narration"
+          "startMs": 300,
+          "endMs": 3257
         },
         {
           "text": "Mutfağa doğru ikisi birlikte yürüdü.",
-          "startMs": 5812,
-          "endMs": 9868,
-          "kind": "narration"
+          "startMs": 3557,
+          "endMs": 5482
         }
       ],
       "words": [
         {
           "text": "Nisan",
-          "startMs": 108,
-          "endMs": 1005,
+          "startMs": 900,
+          "endMs": 1420,
           "speaker": "narrator"
         },
         {
           "text": "taşı",
-          "startMs": 1005,
-          "endMs": 1329,
+          "startMs": 1420,
+          "endMs": 1660,
           "speaker": "narrator"
         },
         {
           "text": "yerine",
-          "startMs": 1329,
-          "endMs": 1726,
+          "startMs": 1660,
+          "endMs": 1880,
           "speaker": "narrator"
         },
         {
           "text": "bırakıp",
-          "startMs": 1726,
-          "endMs": 2182,
+          "startMs": 1880,
+          "endMs": 2200,
           "speaker": "narrator"
         },
         {
           "text": "annesinin",
-          "startMs": 2197,
-          "endMs": 2829,
+          "startMs": 2200,
+          "endMs": 2640,
           "speaker": "narrator"
         },
         {
           "text": "elini",
-          "startMs": 2829,
-          "endMs": 3152,
+          "startMs": 2640,
+          "endMs": 2900,
           "speaker": "narrator"
         },
         {
-          "text": "tuttu",
-          "startMs": 3152,
-          "endMs": 3608,
+          "text": "tuttu.",
+          "startMs": 2900,
+          "endMs": 3160,
           "speaker": "narrator"
         },
         {
           "text": "Mutfağa",
-          "startMs": 5920,
-          "endMs": 6553,
+          "startMs": 3557,
+          "endMs": 4317,
           "speaker": "narrator"
         },
         {
           "text": "doğru",
-          "startMs": 6612,
-          "endMs": 6994,
+          "startMs": 4317,
+          "endMs": 4457,
           "speaker": "narrator"
         },
         {
           "text": "ikisi",
-          "startMs": 6994,
-          "endMs": 7494,
+          "startMs": 4457,
+          "endMs": 4717,
           "speaker": "narrator"
         },
         {
           "text": "birlikte",
-          "startMs": 7494,
-          "endMs": 8038,
+          "startMs": 4717,
+          "endMs": 4937,
           "speaker": "narrator"
         },
         {
-          "text": "yürüdü",
-          "startMs": 8038,
-          "endMs": 8464,
+          "text": "yürüdü.",
+          "startMs": 4937,
+          "endMs": 5337,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "nisan",
+      "voiceRef": "tr-TR-EmelNeural",
       "text": "Bugün mavi taşla yardım ettim.",
       "startMs": 10418,
-      "endMs": 13990,
+      "endMs": 13993,
       "sentences": [
         {
           "text": "Bugün mavi taşla yardım ettim.",
           "startMs": 10418,
-          "endMs": 13990,
+          "endMs": 13993,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Bugün",
-          "startMs": 10524,
+          "startMs": 10525,
           "endMs": 10916,
           "speaker": "nisan"
         },
         {
           "text": "mavi",
           "startMs": 10931,
-          "endMs": 11351,
+          "endMs": 11352,
           "speaker": "nisan"
         },
         {
           "text": "taşla",
-          "startMs": 11365,
-          "endMs": 11800,
+          "startMs": 11366,
+          "endMs": 11801,
           "speaker": "nisan"
         },
         {
           "text": "yardım",
-          "startMs": 11800,
-          "endMs": 12264,
+          "startMs": 11801,
+          "endMs": 12266,
           "speaker": "nisan"
         },
         {
           "text": "ettim",
-          "startMs": 12264,
-          "endMs": 12728,
+          "startMs": 12266,
+          "endMs": 12730,
           "speaker": "nisan"
         }
       ],
-      "voiceRef": "tr-TR-EmelNeural",
       "role": "girl_child",
       "voiceSettings": {
-        "rate": "-7%",
+        "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 7.57
+        "childSemitones": 6.15
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

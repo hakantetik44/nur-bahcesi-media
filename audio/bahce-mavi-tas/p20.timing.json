@@ -2,169 +2,166 @@
   "pageNumber": 20,
   "durationMs": 14232,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "page_turn",
+        "atMs": 2940
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
+  "sourceSig": "aksamannesipencereyiactınisanmavitasıkavanozakoyarkendısarıdakigogebaktıbugunbiriseelverdin||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Akşam annesi pencereyi açtı. Nisan mavi taşı kavanoza koyarken dışarıdaki göğe baktı.",
-      "startMs": 0,
-      "endMs": 10492,
+      "startMs": 300,
+      "endMs": 5933,
       "sentences": [
         {
           "text": "Akşam annesi pencereyi açtı.",
-          "startMs": 0,
-          "endMs": 3888,
-          "kind": "narration"
+          "startMs": 300,
+          "endMs": 2521
         },
         {
           "text": "Nisan mavi taşı kavanoza koyarken dışarıdaki göğe baktı.",
-          "startMs": 4708,
-          "endMs": 10492,
-          "kind": "narration"
+          "startMs": 2821,
+          "endMs": 5933
         }
       ],
       "words": [
         {
           "text": "Akşam",
-          "startMs": 108,
-          "endMs": 917,
+          "startMs": 300,
+          "endMs": 1260,
           "speaker": "narrator"
         },
         {
           "text": "annesi",
-          "startMs": 917,
-          "endMs": 1402,
+          "startMs": 1260,
+          "endMs": 1600,
           "speaker": "narrator"
         },
         {
           "text": "pencereyi",
-          "startMs": 1402,
-          "endMs": 2005,
+          "startMs": 1600,
+          "endMs": 2040,
           "speaker": "narrator"
         },
         {
-          "text": "açtı",
-          "startMs": 2005,
-          "endMs": 2505,
+          "text": "açtı.",
+          "startMs": 2040,
+          "endMs": 2320,
           "speaker": "narrator"
         },
         {
           "text": "Nisan",
-          "startMs": 4816,
-          "endMs": 5684,
+          "startMs": 2821,
+          "endMs": 3641,
           "speaker": "narrator"
         },
         {
           "text": "mavi",
-          "startMs": 5684,
-          "endMs": 6066,
+          "startMs": 3641,
+          "endMs": 3901,
           "speaker": "narrator"
         },
         {
           "text": "taşı",
-          "startMs": 6066,
-          "endMs": 6405,
+          "startMs": 3901,
+          "endMs": 4141,
           "speaker": "narrator"
         },
         {
           "text": "kavanoza",
-          "startMs": 6405,
-          "endMs": 7007,
+          "startMs": 4141,
+          "endMs": 4481,
           "speaker": "narrator"
         },
         {
           "text": "koyarken",
-          "startMs": 7008,
-          "endMs": 7669,
+          "startMs": 4481,
+          "endMs": 4841,
           "speaker": "narrator"
         },
         {
           "text": "dışarıdaki",
-          "startMs": 7669,
-          "endMs": 8331,
+          "startMs": 4841,
+          "endMs": 5341,
           "speaker": "narrator"
         },
         {
           "text": "göğe",
-          "startMs": 8331,
-          "endMs": 8625,
+          "startMs": 5341,
+          "endMs": 5541,
           "speaker": "narrator"
         },
         {
-          "text": "baktı",
-          "startMs": 8625,
-          "endMs": 9125,
+          "text": "baktı.",
+          "startMs": 5541,
+          "endMs": 5801,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "anne",
+      "voiceRef": "anne",
       "text": "Bugün bir işe el verdin.",
-      "startMs": 11042,
-      "endMs": 14162,
+      "startMs": 6353,
+      "endMs": 7980,
       "sentences": [
         {
           "text": "Bugün bir işe el verdin.",
-          "startMs": 11042,
-          "endMs": 14162,
-          "kind": "dialogue"
+          "startMs": 6353,
+          "endMs": 7980
         }
       ],
       "words": [
         {
           "text": "Bugün",
-          "startMs": 11150,
-          "endMs": 11562,
+          "startMs": 6353,
+          "endMs": 6693,
           "speaker": "anne"
         },
         {
           "text": "bir",
-          "startMs": 11577,
-          "endMs": 11812,
+          "startMs": 6693,
+          "endMs": 6933,
           "speaker": "anne"
         },
         {
           "text": "işe",
-          "startMs": 11812,
-          "endMs": 12091,
+          "startMs": 6933,
+          "endMs": 7233,
           "speaker": "anne"
         },
         {
           "text": "el",
-          "startMs": 12092,
-          "endMs": 12371,
+          "startMs": 7233,
+          "endMs": 7433,
           "speaker": "anne"
         },
         {
-          "text": "verdin",
-          "startMs": 12371,
-          "endMs": 13003,
+          "text": "verdin.",
+          "startMs": 7433,
+          "endMs": 7793,
           "speaker": "anne"
         }
-      ],
-      "voiceRef": "tr-TR-EmelNeural",
-      "role": "adult_female",
-      "voiceSettings": {
-        "rate": "-12%",
-        "pitch": "+6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     }
-  ]
+  ],
+  "sfxMixed": true
 }

@@ -2,125 +2,137 @@
   "pageNumber": 12,
   "durationMs": 17640,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "kitchen_clink",
+        "atMs": 960
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 3600
+      },
+      {
+        "id": "door_knock",
+        "atMs": 11491
+      },
+      {
+        "id": "page_turn",
+        "atMs": 12851
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
+  "sourceSig": "nisantabaklaevegirdimavitascebinderecelinkokusuavucundaydıtasımdenizoldusonrakapakactı||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Nisan tabakla eve girdi. Mavi taş cebinde, reçelin kokusu avucundaydı.",
-      "startMs": 0,
-      "endMs": 11416,
+      "startMs": 300,
+      "endMs": 5191,
       "sentences": [
         {
           "text": "Nisan tabakla eve girdi.",
-          "startMs": 0,
-          "endMs": 3600,
-          "kind": "narration"
+          "startMs": 300,
+          "endMs": 1928
         },
         {
-          "text": "Mavi taş cebinde,",
-          "startMs": 4420,
-          "endMs": 7300,
-          "kind": "narration"
-        },
-        {
-          "text": "reçelin kokusu avucundaydı.",
-          "startMs": 7720,
-          "endMs": 11416,
-          "kind": "narration"
+          "text": "Mavi taş cebinde, reçelin kokusu avucundaydı.",
+          "startMs": 2228,
+          "endMs": 5191
         }
       ],
       "words": [
         {
           "text": "Nisan",
-          "startMs": 108,
-          "endMs": 932,
+          "startMs": 300,
+          "endMs": 960,
           "speaker": "narrator"
         },
         {
           "text": "tabakla",
-          "startMs": 947,
-          "endMs": 1491,
+          "startMs": 960,
+          "endMs": 1280,
           "speaker": "narrator"
         },
         {
           "text": "eve",
-          "startMs": 1491,
-          "endMs": 1770,
+          "startMs": 1280,
+          "endMs": 1380,
           "speaker": "narrator"
         },
         {
-          "text": "girdi",
-          "startMs": 1770,
-          "endMs": 2211,
+          "text": "girdi.",
+          "startMs": 1380,
+          "endMs": 1660,
           "speaker": "narrator"
         },
         {
           "text": "Mavi",
-          "startMs": 4528,
-          "endMs": 5146,
+          "startMs": 2228,
+          "endMs": 3088,
           "speaker": "narrator"
         },
         {
           "text": "taş",
-          "startMs": 5146,
-          "endMs": 5469,
+          "startMs": 3088,
+          "endMs": 3268,
           "speaker": "narrator"
         },
         {
-          "text": "cebinde",
-          "startMs": 5470,
-          "endMs": 6043,
+          "text": "cebinde,",
+          "startMs": 3268,
+          "endMs": 3668,
           "speaker": "narrator"
         },
         {
           "text": "reçelin",
-          "startMs": 7828,
-          "endMs": 8622,
+          "startMs": 3928,
+          "endMs": 4188,
           "speaker": "narrator"
         },
         {
           "text": "kokusu",
-          "startMs": 8622,
-          "endMs": 9122,
+          "startMs": 4188,
+          "endMs": 4468,
           "speaker": "narrator"
         },
         {
-          "text": "avucundaydı",
-          "startMs": 9122,
-          "endMs": 10064,
+          "text": "avucundaydı.",
+          "startMs": 4468,
+          "endMs": 5028,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "nisan",
+      "voiceRef": "tr-TR-EmelNeural",
       "text": "Taşım deniz oldu, sonra kapak açtı.",
       "startMs": 11966,
-      "endMs": 17582,
+      "endMs": 17591,
       "sentences": [
         {
           "text": "Taşım deniz oldu,",
           "startMs": 11966,
-          "endMs": 14526,
+          "endMs": 14530,
           "kind": "dialogue"
         },
         {
           "text": "sonra kapak açtı.",
-          "startMs": 14946,
-          "endMs": 17582,
+          "startMs": 14950,
+          "endMs": 17591,
           "kind": "dialogue"
         }
       ],
@@ -128,50 +140,50 @@
         {
           "text": "Taşım",
           "startMs": 12072,
-          "endMs": 12460,
+          "endMs": 12461,
           "speaker": "nisan"
         },
         {
           "text": "deniz",
-          "startMs": 12460,
-          "endMs": 12849,
+          "startMs": 12461,
+          "endMs": 12850,
           "speaker": "nisan"
         },
         {
           "text": "oldu",
-          "startMs": 12849,
-          "endMs": 13267,
+          "startMs": 12850,
+          "endMs": 13269,
           "speaker": "nisan"
         },
         {
           "text": "sonra",
-          "startMs": 15052,
-          "endMs": 15499,
+          "startMs": 15056,
+          "endMs": 15504,
           "speaker": "nisan"
         },
         {
           "text": "kapak",
-          "startMs": 15499,
-          "endMs": 15888,
+          "startMs": 15504,
+          "endMs": 15894,
           "speaker": "nisan"
         },
         {
           "text": "açtı",
-          "startMs": 15903,
-          "endMs": 16379,
+          "startMs": 15909,
+          "endMs": 16385,
           "speaker": "nisan"
         }
       ],
-      "voiceRef": "tr-TR-EmelNeural",
       "role": "girl_child",
       "voiceSettings": {
-        "rate": "-7%",
+        "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 7.57
+        "childSemitones": 6.15
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

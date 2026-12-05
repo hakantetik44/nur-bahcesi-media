@@ -2,143 +2,143 @@
   "pageNumber": 7,
   "durationMs": 16944,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "water_pour",
+        "atMs": 1900
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
+  "sourceSig": "tasıvermekistemeditasladerekenarındaoynayacagınıdusunmustusonrakavanozunkenarındakiinceboslugugordubirdakikatutayım||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Taşı vermek istemedi; taşla dere kenarında oynayacağını düşünmüştü. Sonra kavanozun kenarındaki ince boşluğu gördü.",
-      "startMs": 0,
-      "endMs": 13704,
+      "startMs": 300,
+      "endMs": 6375,
       "sentences": [
         {
-          "text": "Taşı vermek istemedi;",
-          "startMs": 0,
-          "endMs": 3024,
-          "kind": "narration"
-        },
-        {
-          "text": "taşla dere kenarında oynayacağını düşünmüştü.",
-          "startMs": 3524,
-          "endMs": 8108,
-          "kind": "narration"
+          "text": "Taşı vermek istemedi; taşla dere kenarında oynayacağını düşünmüştü.",
+          "startMs": 300,
+          "endMs": 3558
         },
         {
           "text": "Sonra kavanozun kenarındaki ince boşluğu gördü.",
-          "startMs": 8928,
-          "endMs": 13704,
-          "kind": "narration"
+          "startMs": 3858,
+          "endMs": 6375
         }
       ],
       "words": [
         {
           "text": "Taşı",
-          "startMs": 108,
-          "endMs": 520,
+          "startMs": 300,
+          "endMs": 620,
           "speaker": "narrator"
         },
         {
           "text": "vermek",
-          "startMs": 520,
-          "endMs": 976,
+          "startMs": 620,
+          "endMs": 880,
           "speaker": "narrator"
         },
         {
-          "text": "istemedi",
-          "startMs": 976,
-          "endMs": 1682,
+          "text": "istemedi;",
+          "startMs": 880,
+          "endMs": 1240,
           "speaker": "narrator"
         },
         {
           "text": "taşla",
-          "startMs": 3632,
-          "endMs": 4221,
+          "startMs": 1400,
+          "endMs": 1900,
           "speaker": "narrator"
         },
         {
           "text": "dere",
-          "startMs": 4235,
-          "endMs": 4529,
+          "startMs": 1900,
+          "endMs": 2040,
           "speaker": "narrator"
         },
         {
           "text": "kenarında",
-          "startMs": 4529,
-          "endMs": 5147,
+          "startMs": 2040,
+          "endMs": 2440,
           "speaker": "narrator"
         },
         {
           "text": "oynayacağını",
-          "startMs": 5147,
-          "endMs": 5971,
+          "startMs": 2440,
+          "endMs": 2960,
           "speaker": "narrator"
         },
         {
-          "text": "düşünmüştü",
-          "startMs": 5971,
-          "endMs": 6721,
+          "text": "düşünmüştü.",
+          "startMs": 2960,
+          "endMs": 3520,
           "speaker": "narrator"
         },
         {
           "text": "Sonra",
-          "startMs": 9036,
-          "endMs": 9610,
+          "startMs": 3858,
+          "endMs": 4498,
           "speaker": "narrator"
         },
         {
           "text": "kavanozun",
-          "startMs": 9639,
-          "endMs": 10286,
+          "startMs": 4498,
+          "endMs": 4938,
           "speaker": "narrator"
         },
         {
           "text": "kenarındaki",
-          "startMs": 10286,
-          "endMs": 11036,
+          "startMs": 4938,
+          "endMs": 5358,
           "speaker": "narrator"
         },
         {
           "text": "ince",
-          "startMs": 11036,
-          "endMs": 11360,
+          "startMs": 5358,
+          "endMs": 5658,
           "speaker": "narrator"
         },
         {
           "text": "boşluğu",
-          "startMs": 11360,
-          "endMs": 11830,
+          "startMs": 5658,
+          "endMs": 6038,
           "speaker": "narrator"
         },
         {
-          "text": "gördü",
-          "startMs": 11830,
-          "endMs": 12316,
+          "text": "gördü.",
+          "startMs": 6038,
+          "endMs": 6318,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "nisan",
+      "voiceRef": "tr-TR-EmelNeural",
       "text": "Bir dakika tutayım.",
       "startMs": 14254,
-      "endMs": 16890,
+      "endMs": 16895,
       "sentences": [
         {
           "text": "Bir dakika tutayım.",
           "startMs": 14254,
-          "endMs": 16890,
+          "endMs": 16895,
           "kind": "dialogue"
         }
       ],
@@ -146,32 +146,32 @@
         {
           "text": "Bir",
           "startMs": 14360,
-          "endMs": 14605,
+          "endMs": 14606,
           "speaker": "nisan"
         },
         {
           "text": "dakika",
-          "startMs": 14605,
-          "endMs": 15110,
+          "startMs": 14606,
+          "endMs": 15112,
           "speaker": "nisan"
         },
         {
           "text": "tutayım",
-          "startMs": 15110,
-          "endMs": 15644,
+          "startMs": 15112,
+          "endMs": 15646,
           "speaker": "nisan"
         }
       ],
-      "voiceRef": "tr-TR-EmelNeural",
       "role": "girl_child",
       "voiceSettings": {
-        "rate": "-7%",
+        "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 7.57
+        "childSemitones": 6.15
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

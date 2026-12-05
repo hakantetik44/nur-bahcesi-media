@@ -2,143 +2,157 @@
   "pageNumber": 26,
   "durationMs": 14904,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 1880
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 2860
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 6400
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
+  "sourceSig": "sokagacıktıgındakarsıkapınınesigindereceltabagıduruyordutabakbostuamacilekkokusuhalahissediliyordutasımınisibitti||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Sokağa çıktığında karşı kapının eşiğinde reçel tabağı duruyordu. Tabak boştu ama çilek kokusu hâlâ hissediliyordu.",
-      "startMs": 0,
-      "endMs": 11764,
+      "startMs": 300,
+      "endMs": 7119,
       "sentences": [
         {
           "text": "Sokağa çıktığında karşı kapının eşiğinde reçel tabağı duruyordu.",
-          "startMs": 0,
-          "endMs": 5688,
-          "kind": "narration"
+          "startMs": 300,
+          "endMs": 3707
         },
         {
           "text": "Tabak boştu ama çilek kokusu hâlâ hissediliyordu.",
-          "startMs": 6508,
-          "endMs": 11764,
-          "kind": "narration"
+          "startMs": 4007,
+          "endMs": 7119
         }
       ],
       "words": [
         {
           "text": "Sokağa",
-          "startMs": 108,
-          "endMs": 623,
+          "startMs": 300,
+          "endMs": 1200,
           "speaker": "narrator"
         },
         {
           "text": "çıktığında",
-          "startMs": 755,
-          "endMs": 1344,
+          "startMs": 1200,
+          "endMs": 1580,
           "speaker": "narrator"
         },
         {
           "text": "karşı",
-          "startMs": 1344,
-          "endMs": 1814,
+          "startMs": 1580,
+          "endMs": 1880,
           "speaker": "narrator"
         },
         {
           "text": "kapının",
-          "startMs": 1814,
-          "endMs": 2314,
+          "startMs": 1880,
+          "endMs": 2200,
           "speaker": "narrator"
         },
         {
           "text": "eşiğinde",
-          "startMs": 2329,
-          "endMs": 2814,
+          "startMs": 2200,
+          "endMs": 2560,
           "speaker": "narrator"
         },
         {
           "text": "reçel",
-          "startMs": 2814,
-          "endMs": 3226,
+          "startMs": 2560,
+          "endMs": 2860,
           "speaker": "narrator"
         },
         {
           "text": "tabağı",
-          "startMs": 3226,
-          "endMs": 3638,
+          "startMs": 2860,
+          "endMs": 3100,
           "speaker": "narrator"
         },
         {
-          "text": "duruyordu",
-          "startMs": 3638,
-          "endMs": 4255,
+          "text": "duruyordu.",
+          "startMs": 3100,
+          "endMs": 3480,
           "speaker": "narrator"
         },
         {
           "text": "Tabak",
-          "startMs": 6616,
-          "endMs": 7249,
+          "startMs": 4007,
+          "endMs": 4987,
           "speaker": "narrator"
         },
         {
           "text": "boştu",
-          "startMs": 7263,
-          "endMs": 7778,
+          "startMs": 4987,
+          "endMs": 5327,
           "speaker": "narrator"
         },
         {
           "text": "ama",
-          "startMs": 7793,
-          "endMs": 8087,
+          "startMs": 5327,
+          "endMs": 5527,
           "speaker": "narrator"
         },
         {
           "text": "çilek",
-          "startMs": 8087,
-          "endMs": 8469,
+          "startMs": 5527,
+          "endMs": 5867,
           "speaker": "narrator"
         },
         {
           "text": "kokusu",
-          "startMs": 8469,
-          "endMs": 8969,
+          "startMs": 5867,
+          "endMs": 6127,
           "speaker": "narrator"
         },
         {
           "text": "hâlâ",
-          "startMs": 8969,
-          "endMs": 9381,
+          "startMs": 6127,
+          "endMs": 6367,
           "speaker": "narrator"
         },
         {
-          "text": "hissediliyordu",
-          "startMs": 9381,
-          "endMs": 10366,
+          "text": "hissediliyordu.",
+          "startMs": 6367,
+          "endMs": 6987,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "nisan",
+      "voiceRef": "tr-TR-EmelNeural",
       "text": "Taşımın işi bitti.",
       "startMs": 12314,
-      "endMs": 14848,
+      "endMs": 14852,
       "sentences": [
         {
           "text": "Taşımın işi bitti.",
           "startMs": 12314,
-          "endMs": 14848,
+          "endMs": 14852,
           "kind": "dialogue"
         }
       ],
@@ -146,32 +160,32 @@
         {
           "text": "Taşımın",
           "startMs": 12420,
-          "endMs": 12908,
+          "endMs": 12909,
           "speaker": "nisan"
         },
         {
           "text": "işi",
-          "startMs": 12951,
-          "endMs": 13210,
+          "startMs": 12952,
+          "endMs": 13212,
           "speaker": "nisan"
         },
         {
           "text": "bitti",
-          "startMs": 13210,
-          "endMs": 13656,
+          "startMs": 13212,
+          "endMs": 13658,
           "speaker": "nisan"
         }
       ],
-      "voiceRef": "tr-TR-EmelNeural",
       "role": "girl_child",
       "voiceSettings": {
-        "rate": "-7%",
+        "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 7.57
+        "childSemitones": 6.15
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

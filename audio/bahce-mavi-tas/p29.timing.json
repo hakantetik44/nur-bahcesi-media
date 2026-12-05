@@ -2,152 +2,147 @@
   "pageNumber": 29,
   "durationMs": 14496,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": []
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
+  "sourceSig": "evedondugundemaviısıkduvardayoktukavanozdatasaksamıbekliyorduyarınyinebakarız||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Eve döndüğünde mavi ışık duvarda yoktu. Kavanozda taş, akşamı bekliyordu.",
-      "startMs": 0,
-      "endMs": 11152,
+      "startMs": 300,
+      "endMs": 5041,
       "sentences": [
         {
           "text": "Eve döndüğünde mavi ışık duvarda yoktu.",
-          "startMs": 0,
-          "endMs": 4392,
-          "kind": "narration"
+          "startMs": 300,
+          "endMs": 2668
         },
         {
-          "text": "Kavanozda taş,",
-          "startMs": 5212,
-          "endMs": 7708,
-          "kind": "narration"
-        },
-        {
-          "text": "akşamı bekliyordu.",
-          "startMs": 8128,
-          "endMs": 11152,
-          "kind": "narration"
+          "text": "Kavanozda taş, akşamı bekliyordu.",
+          "startMs": 2968,
+          "endMs": 5041
         }
       ],
       "words": [
         {
           "text": "Eve",
-          "startMs": 108,
-          "endMs": 447,
+          "startMs": 300,
+          "endMs": 940,
           "speaker": "narrator"
         },
         {
           "text": "döndüğünde",
-          "startMs": 579,
-          "endMs": 1182,
+          "startMs": 940,
+          "endMs": 1380,
           "speaker": "narrator"
         },
         {
           "text": "mavi",
-          "startMs": 1182,
-          "endMs": 1608,
+          "startMs": 1380,
+          "endMs": 1700,
           "speaker": "narrator"
         },
         {
           "text": "ışık",
-          "startMs": 1608,
-          "endMs": 1961,
+          "startMs": 1700,
+          "endMs": 1900,
           "speaker": "narrator"
         },
         {
           "text": "duvarda",
-          "startMs": 1961,
-          "endMs": 2535,
+          "startMs": 1900,
+          "endMs": 2260,
           "speaker": "narrator"
         },
         {
-          "text": "yoktu",
-          "startMs": 2535,
-          "endMs": 2991,
+          "text": "yoktu.",
+          "startMs": 2260,
+          "endMs": 2520,
           "speaker": "narrator"
         },
         {
           "text": "Kavanozda",
-          "startMs": 5320,
-          "endMs": 6085,
+          "startMs": 2968,
+          "endMs": 3708,
           "speaker": "narrator"
         },
         {
-          "text": "taş",
-          "startMs": 6085,
-          "endMs": 6497,
+          "text": "taş,",
+          "startMs": 3708,
+          "endMs": 3948,
           "speaker": "narrator"
         },
         {
           "text": "akşamı",
-          "startMs": 8236,
-          "endMs": 8972,
+          "startMs": 3948,
+          "endMs": 4388,
           "speaker": "narrator"
         },
         {
-          "text": "bekliyordu",
-          "startMs": 8972,
-          "endMs": 9766,
+          "text": "bekliyordu.",
+          "startMs": 4388,
+          "endMs": 4808,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "nisan",
+      "voiceRef": "tr-TR-EmelNeural",
       "text": "Yarın yine bakarız.",
       "startMs": 11702,
-      "endMs": 14429,
+      "endMs": 14438,
       "sentences": [
         {
           "text": "Yarın yine bakarız.",
           "startMs": 11702,
-          "endMs": 14429,
+          "endMs": 14438,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Yarın",
-          "startMs": 11808,
-          "endMs": 12197,
+          "startMs": 9341,
+          "endMs": 9861,
           "speaker": "nisan"
         },
         {
           "text": "yine",
-          "startMs": 12211,
-          "endMs": 12529,
+          "startMs": 9861,
+          "endMs": 10041,
           "speaker": "nisan"
         },
         {
           "text": "bakarız",
-          "startMs": 12529,
-          "endMs": 13191,
+          "startMs": 12531,
+          "endMs": 13196,
           "speaker": "nisan"
         }
       ],
-      "voiceRef": "tr-TR-EmelNeural",
       "role": "girl_child",
       "voiceSettings": {
-        "rate": "-7%",
+        "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 7.57
+        "childSemitones": 6.15
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

@@ -2,137 +2,147 @@
   "pageNumber": 22,
   "durationMs": 13968,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "horse_neigh",
+        "atMs": 2320
+      },
+      {
+        "id": "door_knock",
+        "atMs": 5611
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
+  "sourceSig": "ertesisabahgunestasınustuneyenidengeldiisıkbukezkavanozunicindenduvaravurduduvaramavibiryolcıktı||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Ertesi sabah güneş taşın üstüne yeniden geldi. Işık bu kez kavanozun içinden duvara vurdu.",
-      "startMs": 0,
-      "endMs": 10228,
+      "startMs": 300,
+      "endMs": 6080,
       "sentences": [
         {
           "text": "Ertesi sabah güneş taşın üstüne yeniden geldi.",
-          "startMs": 0,
-          "endMs": 4944,
-          "kind": "narration"
+          "startMs": 300,
+          "endMs": 3411
         },
         {
           "text": "Işık bu kez kavanozun içinden duvara vurdu.",
-          "startMs": 5764,
-          "endMs": 10228,
-          "kind": "narration"
+          "startMs": 3711,
+          "endMs": 6080
         }
       ],
       "words": [
         {
           "text": "Ertesi",
-          "startMs": 108,
-          "endMs": 932,
+          "startMs": 1060,
+          "endMs": 1560,
           "speaker": "narrator"
         },
         {
           "text": "sabah",
-          "startMs": 932,
-          "endMs": 1402,
+          "startMs": 1560,
+          "endMs": 1800,
           "speaker": "narrator"
         },
         {
           "text": "güneş",
-          "startMs": 1402,
-          "endMs": 1770,
+          "startMs": 1800,
+          "endMs": 2100,
           "speaker": "narrator"
         },
         {
           "text": "taşın",
-          "startMs": 1770,
-          "endMs": 2152,
+          "startMs": 2100,
+          "endMs": 2320,
           "speaker": "narrator"
         },
         {
           "text": "üstüne",
-          "startMs": 2152,
-          "endMs": 2579,
+          "startMs": 2320,
+          "endMs": 2560,
           "speaker": "narrator"
         },
         {
           "text": "yeniden",
-          "startMs": 2579,
-          "endMs": 3108,
+          "startMs": 2560,
+          "endMs": 2900,
           "speaker": "narrator"
         },
         {
-          "text": "geldi",
-          "startMs": 3123,
-          "endMs": 3579,
+          "text": "geldi.",
+          "startMs": 2900,
+          "endMs": 3160,
           "speaker": "narrator"
         },
         {
           "text": "Işık",
-          "startMs": 5872,
-          "endMs": 6372,
+          "startMs": 3711,
+          "endMs": 4331,
           "speaker": "narrator"
         },
         {
           "text": "bu",
-          "startMs": 6372,
-          "endMs": 6578,
+          "startMs": 4331,
+          "endMs": 4451,
           "speaker": "narrator"
         },
         {
           "text": "kez",
-          "startMs": 6593,
-          "endMs": 6916,
+          "startMs": 4451,
+          "endMs": 4631,
           "speaker": "narrator"
         },
         {
           "text": "kavanozun",
-          "startMs": 6931,
-          "endMs": 7563,
+          "startMs": 4631,
+          "endMs": 5051,
           "speaker": "narrator"
         },
         {
           "text": "içinden",
-          "startMs": 7564,
-          "endMs": 8034,
+          "startMs": 5051,
+          "endMs": 5311,
           "speaker": "narrator"
         },
         {
           "text": "duvara",
-          "startMs": 8034,
-          "endMs": 8431,
+          "startMs": 5311,
+          "endMs": 5611,
           "speaker": "narrator"
         },
         {
-          "text": "vurdu",
-          "startMs": 8431,
-          "endMs": 8828,
+          "text": "vurdu.",
+          "startMs": 5611,
+          "endMs": 5871,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "nisan",
+      "voiceRef": "tr-TR-EmelNeural",
       "text": "Duvara mavi bir yol çıktı.",
       "startMs": 10778,
-      "endMs": 13915,
+      "endMs": 13916,
       "sentences": [
         {
           "text": "Duvara mavi bir yol çıktı.",
           "startMs": 10778,
-          "endMs": 13915,
+          "endMs": 13916,
           "kind": "dialogue"
         }
       ],
@@ -152,32 +162,32 @@
         {
           "text": "bir",
           "startMs": 11795,
-          "endMs": 11968,
+          "endMs": 11969,
           "speaker": "nisan"
         },
         {
           "text": "yol",
-          "startMs": 11968,
+          "startMs": 11969,
           "endMs": 12214,
           "speaker": "nisan"
         },
         {
           "text": "çıktı",
           "startMs": 12214,
-          "endMs": 12691,
+          "endMs": 12692,
           "speaker": "nisan"
         }
       ],
-      "voiceRef": "tr-TR-EmelNeural",
       "role": "girl_child",
       "voiceSettings": {
-        "rate": "-7%",
+        "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 7.57
+        "childSemitones": 6.15
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

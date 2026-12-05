@@ -2,181 +2,172 @@
   "pageNumber": 11,
   "durationMs": 15432,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "kitchen_clink",
+        "atMs": 1720
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
+  "sourceSig": "komsuteyzebirkasıkrecelikucukbirtabagakoydunisantabagıikieliylealdıbuyardımedenellere||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Komşu teyze bir kaşık reçeli küçük bir tabağa koydu. Nisan tabağı iki eliyle aldı.",
-      "startMs": 0,
-      "endMs": 9820,
+      "startMs": 300,
+      "endMs": 5337,
       "sentences": [
         {
           "text": "Komşu teyze bir kaşık reçeli küçük bir tabağa koydu.",
-          "startMs": 0,
-          "endMs": 5064,
-          "kind": "narration"
+          "startMs": 300,
+          "endMs": 3410
         },
         {
           "text": "Nisan tabağı iki eliyle aldı.",
-          "startMs": 5884,
-          "endMs": 9820,
-          "kind": "narration"
+          "startMs": 3710,
+          "endMs": 5337
         }
       ],
       "words": [
         {
           "text": "Komşu",
-          "startMs": 108,
-          "endMs": 697,
+          "startMs": 300,
+          "endMs": 1320,
           "speaker": "narrator"
         },
         {
           "text": "teyze",
-          "startMs": 711,
-          "endMs": 1182,
+          "startMs": 1320,
+          "endMs": 1580,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 1182,
-          "endMs": 1373,
+          "startMs": 1580,
+          "endMs": 1720,
           "speaker": "narrator"
         },
         {
           "text": "kaşık",
-          "startMs": 1373,
-          "endMs": 1770,
+          "startMs": 1720,
+          "endMs": 2020,
           "speaker": "narrator"
         },
         {
           "text": "reçeli",
-          "startMs": 1770,
-          "endMs": 2211,
+          "startMs": 2020,
+          "endMs": 2300,
           "speaker": "narrator"
         },
         {
           "text": "küçük",
-          "startMs": 2211,
-          "endMs": 2608,
+          "startMs": 2300,
+          "endMs": 2460,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 2608,
-          "endMs": 2829,
+          "startMs": 2460,
+          "endMs": 2680,
           "speaker": "narrator"
         },
         {
           "text": "tabağa",
-          "startMs": 2829,
-          "endMs": 3211,
+          "startMs": 2680,
+          "endMs": 2980,
           "speaker": "narrator"
         },
         {
-          "text": "koydu",
-          "startMs": 3211,
-          "endMs": 3697,
+          "text": "koydu.",
+          "startMs": 2980,
+          "endMs": 3260,
           "speaker": "narrator"
         },
         {
           "text": "Nisan",
-          "startMs": 5992,
-          "endMs": 6860,
+          "startMs": 3710,
+          "endMs": 4270,
           "speaker": "narrator"
         },
         {
           "text": "tabağı",
-          "startMs": 6860,
-          "endMs": 7331,
+          "startMs": 4270,
+          "endMs": 4530,
           "speaker": "narrator"
         },
         {
           "text": "iki",
-          "startMs": 7345,
-          "endMs": 7625,
+          "startMs": 4530,
+          "endMs": 4730,
           "speaker": "narrator"
         },
         {
           "text": "eliyle",
-          "startMs": 7625,
-          "endMs": 8036,
+          "startMs": 4730,
+          "endMs": 5030,
           "speaker": "narrator"
         },
         {
-          "text": "aldı",
-          "startMs": 8036,
-          "endMs": 8433,
+          "text": "aldı.",
+          "startMs": 5030,
+          "endMs": 5250,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "komsu-teyze",
+      "voiceRef": "anne",
       "text": "Bu, yardım eden ellere.",
-      "startMs": 10370,
-      "endMs": 15374,
+      "startMs": 5757,
+      "endMs": 7391,
       "sentences": [
         {
-          "text": "Bu,",
-          "startMs": 10370,
-          "endMs": 12242,
-          "kind": "dialogue"
-        },
-        {
-          "text": "yardım eden ellere.",
-          "startMs": 12662,
-          "endMs": 15374,
-          "kind": "dialogue"
+          "text": "Bu, yardım eden ellere.",
+          "startMs": 5757,
+          "endMs": 7391
         }
       ],
       "words": [
         {
-          "text": "Bu",
-          "startMs": 10478,
-          "endMs": 10758,
+          "text": "Bu,",
+          "startMs": 5757,
+          "endMs": 6137,
           "speaker": "komsu-teyze"
         },
         {
           "text": "yardım",
-          "startMs": 12770,
-          "endMs": 13300,
+          "startMs": 6137,
+          "endMs": 6597,
           "speaker": "komsu-teyze"
         },
         {
           "text": "eden",
-          "startMs": 13314,
-          "endMs": 13623,
+          "startMs": 6597,
+          "endMs": 6857,
           "speaker": "komsu-teyze"
         },
         {
-          "text": "ellere",
-          "startMs": 13623,
-          "endMs": 14153,
+          "text": "ellere.",
+          "startMs": 6857,
+          "endMs": 7257,
           "speaker": "komsu-teyze"
         }
-      ],
-      "voiceRef": "tr-TR-EmelNeural",
-      "role": "adult_female",
-      "voiceSettings": {
-        "rate": "-12%",
-        "pitch": "+9Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     }
-  ]
+  ],
+  "sfxMixed": true
 }

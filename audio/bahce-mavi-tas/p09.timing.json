@@ -2,151 +2,154 @@
   "pageNumber": 9,
   "durationMs": 13848,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 780
+      },
+      {
+        "id": "footsteps",
+        "atMs": 2480
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 3900
+      },
+      {
+        "id": "page_turn",
+        "atMs": 4868
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
+  "sourceSig": "kapakkucukbirseslegevsedicilekkokusukapınınonuneyayıldıacıldıelinizesaglık||",
+  "pace": {
+    "narratorRef": "narrator_F_t130.wav",
+    "sentGap": 0.3,
+    "lineGap": 0.12,
+    "atempo": 1.08
+  },
+  "aligned": true,
   "cues": [
     {
       "speaker": "narrator",
+      "voiceRef": "narrator",
       "text": "Kapak küçük bir sesle gevşedi. Çilek kokusu kapının önüne yayıldı.",
-      "startMs": 0,
-      "endMs": 8284,
+      "startMs": 300,
+      "endMs": 4448,
       "sentences": [
         {
           "text": "Kapak küçük bir sesle gevşedi.",
-          "startMs": 0,
-          "endMs": 3720,
-          "kind": "narration"
+          "startMs": 300,
+          "endMs": 2372
         },
         {
           "text": "Çilek kokusu kapının önüne yayıldı.",
-          "startMs": 4540,
-          "endMs": 8284,
-          "kind": "narration"
+          "startMs": 2672,
+          "endMs": 4448
         }
       ],
       "words": [
         {
           "text": "Kapak",
-          "startMs": 108,
-          "endMs": 638,
+          "startMs": 780,
+          "endMs": 1240,
           "speaker": "narrator"
         },
         {
           "text": "küçük",
-          "startMs": 638,
-          "endMs": 1050,
+          "startMs": 1240,
+          "endMs": 1400,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 1050,
-          "endMs": 1270,
+          "startMs": 1400,
+          "endMs": 1580,
           "speaker": "narrator"
         },
         {
           "text": "sesle",
-          "startMs": 1270,
-          "endMs": 1726,
+          "startMs": 1580,
+          "endMs": 1860,
           "speaker": "narrator"
         },
         {
-          "text": "gevşedi",
-          "startMs": 1726,
-          "endMs": 2358,
+          "text": "gevşedi.",
+          "startMs": 1860,
+          "endMs": 2220,
           "speaker": "narrator"
         },
         {
           "text": "Çilek",
-          "startMs": 4648,
-          "endMs": 5031,
+          "startMs": 2672,
+          "endMs": 3272,
           "speaker": "narrator"
         },
         {
           "text": "kokusu",
-          "startMs": 5031,
-          "endMs": 5531,
+          "startMs": 3272,
+          "endMs": 3492,
           "speaker": "narrator"
         },
         {
           "text": "kapının",
-          "startMs": 5531,
-          "endMs": 6045,
+          "startMs": 3492,
+          "endMs": 3732,
           "speaker": "narrator"
         },
         {
           "text": "önüne",
-          "startMs": 6045,
-          "endMs": 6398,
+          "startMs": 3732,
+          "endMs": 3992,
           "speaker": "narrator"
         },
         {
-          "text": "yayıldı",
-          "startMs": 6398,
-          "endMs": 6898,
+          "text": "yayıldı.",
+          "startMs": 3992,
+          "endMs": 4352,
           "speaker": "narrator"
         }
-      ],
-      "voiceRef": "tr-TR-AhmetNeural",
-      "role": "narrator",
-      "voiceSettings": {
-        "rate": "-14%",
-        "pitch": "-6Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": null
+      ]
     },
     {
       "speaker": "komsu-teyze",
+      "voiceRef": "anne",
       "text": "Açıldı, elinize sağlık.",
-      "startMs": 8834,
-      "endMs": 13790,
+      "startMs": 4868,
+      "endMs": 6941,
       "sentences": [
         {
-          "text": "Açıldı,",
-          "startMs": 8834,
-          "endMs": 10754,
-          "kind": "dialogue"
-        },
-        {
-          "text": "elinize sağlık.",
-          "startMs": 11174,
-          "endMs": 13790,
-          "kind": "dialogue"
+          "text": "Açıldı, elinize sağlık.",
+          "startMs": 4868,
+          "endMs": 6941
         }
       ],
       "words": [
         {
-          "text": "Açıldı",
-          "startMs": 8942,
-          "endMs": 9531,
+          "text": "Açıldı,",
+          "startMs": 4868,
+          "endMs": 5688,
           "speaker": "komsu-teyze"
         },
         {
           "text": "elinize",
-          "startMs": 11282,
-          "endMs": 11826,
+          "startMs": 5688,
+          "endMs": 6208,
           "speaker": "komsu-teyze"
         },
         {
-          "text": "sağlık",
-          "startMs": 11826,
-          "endMs": 12356,
+          "text": "sağlık.",
+          "startMs": 6208,
+          "endMs": 6708,
           "speaker": "komsu-teyze"
         }
-      ],
-      "voiceRef": "tr-TR-EmelNeural",
-      "role": "adult_female",
-      "voiceSettings": {
-        "rate": "-12%",
-        "pitch": "+9Hz",
-        "volume": "+0%"
-      },
-      "emotion": null,
-      "kind": "dialogue"
+      ]
     }
-  ]
+  ],
+  "sfxMixed": true
 }
