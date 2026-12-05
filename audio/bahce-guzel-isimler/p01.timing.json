@@ -2,10 +2,29 @@
   "pageNumber": 1,
   "durationMs": 107640,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "children_laugh",
+        "atMs": 1417
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 6780
+      },
+      {
+        "id": "water_pour",
+        "atMs": 8945
+      },
+      {
+        "id": "door_knock",
+        "atMs": 25602
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -921,5 +940,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }
