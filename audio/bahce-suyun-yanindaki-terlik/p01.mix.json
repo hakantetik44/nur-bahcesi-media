@@ -1,22 +1,29 @@
 {
   "v": 1,
   "mixRecipeV": 3,
-  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 0.22, \"hits\": [{\"atMs\": 14984, \"id\": \"page_turn\", \"keyword\": \"sayfa\", \"volume\": 0.5}], \"pageNumber\": 1, \"v\": 1}",
+  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 1.0, \"hits\": [{\"atMs\": 16142, \"id\": \"footsteps\", \"keyword\": \"ayak\", \"volume\": 0.5}, {\"atMs\": 19160, \"id\": \"door_knock\", \"keyword\": \"kapı\", \"volume\": 0.5}], \"pageNumber\": 1, \"v\": 1}",
   "report": {
     "pageNumber": 1,
     "bed": null,
-    "durationMs": 27605,
+    "durationMs": 29723,
     "hits": [
       {
-        "id": "page_turn",
-        "atMs": 14984,
-        "atSec": 14.98,
-        "keyword": "sayfa",
+        "id": "footsteps",
+        "atMs": 16142,
+        "atSec": 16.14,
+        "keyword": "ayak",
+        "volume": 0.5
+      },
+      {
+        "id": "door_knock",
+        "atMs": 19160,
+        "atSec": 19.16,
+        "keyword": "kapı",
         "volume": 0.5
       }
     ],
     "mixRecipeV": 3,
-    "voiceLufs": -17.2,
-    "mixedLufs": -17.7
+    "voiceLufs": -17.3,
+    "mixedLufs": -17.8
   }
 }

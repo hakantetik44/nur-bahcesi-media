@@ -1,22 +1,50 @@
 {
   "v": 1,
   "mixRecipeV": 3,
-  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 0.22, \"hits\": [{\"atMs\": 15248, \"id\": \"page_turn\", \"keyword\": \"sayfa\", \"volume\": 0.5}], \"pageNumber\": 11, \"v\": 1}",
+  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 1.0, \"hits\": [{\"atMs\": 1123, \"id\": \"water_pour\", \"keyword\": \"dere\", \"volume\": 0.5}, {\"atMs\": 5973, \"id\": \"door_knock\", \"keyword\": \"kapı\", \"volume\": 0.5}, {\"atMs\": 7346, \"id\": \"page_turn\", \"keyword\": \"kitabı aç\", \"volume\": 0.5}, {\"atMs\": 13036, \"id\": \"bird_song\", \"keyword\": \"şarkı söyl\", \"volume\": 0.5}, {\"atMs\": 28398, \"id\": \"footsteps\", \"keyword\": \"adım\", \"volume\": 0.5}], \"pageNumber\": 11, \"v\": 1}",
   "report": {
     "pageNumber": 11,
     "bed": null,
-    "durationMs": 28210,
+    "durationMs": 34190,
     "hits": [
       {
+        "id": "water_pour",
+        "atMs": 1123,
+        "atSec": 1.12,
+        "keyword": "dere",
+        "volume": 0.5
+      },
+      {
+        "id": "door_knock",
+        "atMs": 5973,
+        "atSec": 5.97,
+        "keyword": "kapı",
+        "volume": 0.5
+      },
+      {
         "id": "page_turn",
-        "atMs": 15248,
-        "atSec": 15.25,
-        "keyword": "sayfa",
+        "atMs": 7346,
+        "atSec": 7.35,
+        "keyword": "kitabı aç",
+        "volume": 0.5
+      },
+      {
+        "id": "bird_song",
+        "atMs": 13036,
+        "atSec": 13.04,
+        "keyword": "şarkı söyl",
+        "volume": 0.5
+      },
+      {
+        "id": "footsteps",
+        "atMs": 28398,
+        "atSec": 28.4,
+        "keyword": "adım",
         "volume": 0.5
       }
     ],
     "mixRecipeV": 3,
-    "voiceLufs": -17.0,
-    "mixedLufs": -17.5
+    "voiceLufs": -17.2,
+    "mixedLufs": -17.6
   }
 }

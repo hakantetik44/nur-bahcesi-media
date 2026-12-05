@@ -1,22 +1,29 @@
 {
   "v": 1,
   "mixRecipeV": 3,
-  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 0.22, \"hits\": [{\"atMs\": 15320, \"id\": \"page_turn\", \"keyword\": \"sayfa\", \"volume\": 0.5}], \"pageNumber\": 19, \"v\": 1}",
+  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 1.0, \"hits\": [{\"atMs\": 1550, \"id\": \"horse_neigh\", \"keyword\": \"at üst\", \"volume\": 0.5}, {\"atMs\": 15276, \"id\": \"water_pour\", \"keyword\": \"kova\", \"volume\": 0.5}], \"pageNumber\": 19, \"v\": 1}",
   "report": {
     "pageNumber": 19,
     "bed": null,
-    "durationMs": 28157,
+    "durationMs": 30066,
     "hits": [
       {
-        "id": "page_turn",
-        "atMs": 15320,
-        "atSec": 15.32,
-        "keyword": "sayfa",
+        "id": "horse_neigh",
+        "atMs": 1550,
+        "atSec": 1.55,
+        "keyword": "at üst",
+        "volume": 0.5
+      },
+      {
+        "id": "water_pour",
+        "atMs": 15276,
+        "atSec": 15.28,
+        "keyword": "kova",
         "volume": 0.5
       }
     ],
     "mixRecipeV": 3,
-    "voiceLufs": -17.3,
-    "mixedLufs": -17.7
+    "voiceLufs": -17.9,
+    "mixedLufs": -18.4
   }
 }

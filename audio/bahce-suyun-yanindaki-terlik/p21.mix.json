@@ -1,22 +1,36 @@
 {
   "v": 1,
   "mixRecipeV": 3,
-  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 0.22, \"hits\": [{\"atMs\": 15296, \"id\": \"page_turn\", \"keyword\": \"sayfa\", \"volume\": 0.5}], \"pageNumber\": 21, \"v\": 1}",
+  "planSig": "{\"_mixRecipeV\": 3, \"bed\": null, \"bedVolume\": 1.0, \"hits\": [{\"atMs\": 9635, \"id\": \"footsteps\", \"keyword\": \"ayak ses\", \"volume\": 0.5}, {\"atMs\": 29083, \"id\": \"bird_song\", \"keyword\": \"şarkı söyl\", \"volume\": 0.5}, {\"atMs\": 31791, \"id\": \"water_pour\", \"keyword\": \"şırıl\", \"volume\": 0.5}], \"pageNumber\": 21, \"v\": 1}",
   "report": {
     "pageNumber": 21,
     "bed": null,
-    "durationMs": 28092,
+    "durationMs": 34325,
     "hits": [
       {
-        "id": "page_turn",
-        "atMs": 15296,
-        "atSec": 15.3,
-        "keyword": "sayfa",
+        "id": "footsteps",
+        "atMs": 9635,
+        "atSec": 9.63,
+        "keyword": "ayak ses",
+        "volume": 0.5
+      },
+      {
+        "id": "bird_song",
+        "atMs": 29083,
+        "atSec": 29.08,
+        "keyword": "şarkı söyl",
+        "volume": 0.5
+      },
+      {
+        "id": "water_pour",
+        "atMs": 31791,
+        "atSec": 31.79,
+        "keyword": "şırıl",
         "volume": 0.5
       }
     ],
     "mixRecipeV": 3,
-    "voiceLufs": -17.2,
-    "mixedLufs": -17.7
+    "voiceLufs": -17.4,
+    "mixedLufs": -17.8
   }
 }
