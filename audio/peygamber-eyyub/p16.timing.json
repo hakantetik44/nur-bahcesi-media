@@ -2,10 +2,29 @@
   "pageNumber": 16,
   "durationMs": 113304,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "horse_neigh",
+        "atMs": 25987
+      },
+      {
+        "id": "footsteps",
+        "atMs": 51180
+      },
+      {
+        "id": "water_pour",
+        "atMs": 65526
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 67996
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -876,5 +895,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }
