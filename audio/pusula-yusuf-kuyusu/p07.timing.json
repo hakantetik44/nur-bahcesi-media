@@ -2,7 +2,22 @@
   "pageNumber": 7,
   "durationMs": 95184,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "page_turn",
+        "atMs": 8040
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 34230
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 79250
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -624,5 +639,7 @@
       "emotion": "question",
       "kind": "tag"
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

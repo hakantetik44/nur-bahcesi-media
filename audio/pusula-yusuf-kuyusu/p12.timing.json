@@ -2,7 +2,22 @@
   "pageNumber": 12,
   "durationMs": 107688,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_song",
+        "atMs": 15963
+      },
+      {
+        "id": "water_pour",
+        "atMs": 56053
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 105347
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -656,5 +671,7 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

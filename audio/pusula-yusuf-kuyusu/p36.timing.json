@@ -2,7 +2,18 @@
   "pageNumber": 36,
   "durationMs": 96528,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "water_pour",
+        "atMs": 6808
+      },
+      {
+        "id": "door_knock",
+        "atMs": 31021
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -664,5 +675,7 @@
       "emotion": null,
       "kind": "tag"
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

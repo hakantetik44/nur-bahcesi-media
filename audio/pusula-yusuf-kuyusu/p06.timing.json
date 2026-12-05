@@ -2,7 +2,26 @@
   "pageNumber": 6,
   "durationMs": 96696,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_song",
+        "atMs": 56500
+      },
+      {
+        "id": "footsteps",
+        "atMs": 69504
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 83980
+      },
+      {
+        "id": "door_knock",
+        "atMs": 85760
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -704,5 +723,7 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

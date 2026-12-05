@@ -2,7 +2,22 @@
   "pageNumber": 14,
   "durationMs": 110376,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_song",
+        "atMs": 5168
+      },
+      {
+        "id": "footsteps",
+        "atMs": 87313
+      },
+      {
+        "id": "water_pour",
+        "atMs": 104972
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -704,5 +719,7 @@
       "emotion": null,
       "kind": "tag"
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }
