@@ -2,10 +2,37 @@
   "pageNumber": 15,
   "durationMs": 104784,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_chirp",
+        "atMs": 6204
+      },
+      {
+        "id": "door_knock",
+        "atMs": 7384
+      },
+      {
+        "id": "bird_song",
+        "atMs": 11290
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 33944
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 45912
+      },
+      {
+        "id": "water_pour",
+        "atMs": 81651
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -884,5 +911,6 @@
       "emotion": "suspense",
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

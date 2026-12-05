@@ -1,11 +1,30 @@
 {
   "pageNumber": 22,
-  "durationMs": 104928,
+  "durationMs": 104952,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 4621
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 56247
+      },
+      {
+        "id": "footsteps",
+        "atMs": 99094
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 102528
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -603,18 +622,18 @@
       "speaker": "can",
       "text": "Bizim evde de okuyacağım, yavaş yavaş;",
       "startMs": 79614,
-      "endMs": 85833,
+      "endMs": 85855,
       "sentences": [
         {
           "text": "Bizim evde de okuyacağım,",
           "startMs": 79614,
-          "endMs": 82912,
+          "endMs": 82925,
           "kind": "dialogue"
         },
         {
           "text": "yavaş yavaş;",
-          "startMs": 83332,
-          "endMs": 85833,
+          "startMs": 83345,
+          "endMs": 85855,
           "kind": "dialogue"
         }
       ],
@@ -622,37 +641,37 @@
         {
           "text": "Bizim",
           "startMs": 79719,
-          "endMs": 80331,
+          "endMs": 80334,
           "speaker": "can"
         },
         {
           "text": "evde",
-          "startMs": 80331,
-          "endMs": 80616,
+          "startMs": 80334,
+          "endMs": 80620,
           "speaker": "can"
         },
         {
           "text": "de",
-          "startMs": 80616,
-          "endMs": 80743,
+          "startMs": 80620,
+          "endMs": 80748,
           "speaker": "can"
         },
         {
           "text": "okuyacağım",
-          "startMs": 80743,
-          "endMs": 81640,
+          "startMs": 80748,
+          "endMs": 81648,
           "speaker": "can"
         },
         {
           "text": "yavaş",
-          "startMs": 83435,
-          "endMs": 84082,
+          "startMs": 83449,
+          "endMs": 84098,
           "speaker": "can"
         },
         {
           "text": "yavaş",
-          "startMs": 84082,
-          "endMs": 84561,
+          "startMs": 84098,
+          "endMs": 84578,
           "speaker": "can"
         }
       ],
@@ -670,75 +689,75 @@
     {
       "speaker": "bulent",
       "text": "Ceren, sen anlatarak okuyorsun; Ben de öyle deneyeceğim;",
-      "startMs": 86383,
-      "endMs": 95367,
+      "startMs": 86405,
+      "endMs": 95389,
       "sentences": [
         {
           "text": "Ceren,",
-          "startMs": 86383,
-          "endMs": 88303,
+          "startMs": 86405,
+          "endMs": 88325,
           "kind": "dialogue"
         },
         {
           "text": "sen anlatarak okuyorsun;",
-          "startMs": 88723,
-          "endMs": 91867,
+          "startMs": 88745,
+          "endMs": 91889,
           "kind": "dialogue"
         },
         {
           "text": "Ben de öyle deneyeceğim;",
-          "startMs": 92367,
-          "endMs": 95367,
+          "startMs": 92389,
+          "endMs": 95389,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Ceren",
-          "startMs": 86492,
-          "endMs": 87102,
+          "startMs": 86514,
+          "endMs": 87124,
           "speaker": "bulent"
         },
         {
           "text": "sen",
-          "startMs": 88832,
-          "endMs": 89145,
+          "startMs": 88854,
+          "endMs": 89167,
           "speaker": "bulent"
         },
         {
           "text": "anlatarak",
-          "startMs": 89145,
-          "endMs": 89770,
+          "startMs": 89167,
+          "endMs": 89792,
           "speaker": "bulent"
         },
         {
           "text": "okuyorsun",
-          "startMs": 89784,
-          "endMs": 90633,
+          "startMs": 89806,
+          "endMs": 90655,
           "speaker": "bulent"
         },
         {
           "text": "Ben",
-          "startMs": 92476,
-          "endMs": 92789,
+          "startMs": 92498,
+          "endMs": 92811,
           "speaker": "bulent"
         },
         {
           "text": "de",
-          "startMs": 92789,
-          "endMs": 92952,
+          "startMs": 92811,
+          "endMs": 92974,
           "speaker": "bulent"
         },
         {
           "text": "öyle",
-          "startMs": 92967,
-          "endMs": 93339,
+          "startMs": 92989,
+          "endMs": 93361,
           "speaker": "bulent"
         },
         {
           "text": "deneyeceğim",
-          "startMs": 93339,
-          "endMs": 94143,
+          "startMs": 93361,
+          "endMs": 94165,
           "speaker": "bulent"
         }
       ],
@@ -755,75 +774,75 @@
     {
       "speaker": "ceren",
       "text": "Dede öyle dedi; Koşarak değil; Allah’ı anlatır gibi.",
-      "startMs": 95917,
-      "endMs": 104873,
+      "startMs": 95939,
+      "endMs": 104895,
       "sentences": [
         {
           "text": "Dede öyle dedi;",
-          "startMs": 95917,
-          "endMs": 98485,
+          "startMs": 95939,
+          "endMs": 98507,
           "kind": "dialogue"
         },
         {
           "text": "Koşarak değil;",
-          "startMs": 98985,
-          "endMs": 101385,
+          "startMs": 99007,
+          "endMs": 101407,
           "kind": "dialogue"
         },
         {
           "text": "Allah’ı anlatır gibi.",
-          "startMs": 101885,
-          "endMs": 104813,
+          "startMs": 101907,
+          "endMs": 104835,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Dede",
-          "startMs": 96026,
-          "endMs": 96383,
+          "startMs": 96048,
+          "endMs": 96405,
           "speaker": "ceren"
         },
         {
           "text": "öyle",
-          "startMs": 96398,
-          "endMs": 96800,
+          "startMs": 96420,
+          "endMs": 96822,
           "speaker": "ceren"
         },
         {
           "text": "dedi",
-          "startMs": 96800,
-          "endMs": 97202,
+          "startMs": 96822,
+          "endMs": 97224,
           "speaker": "ceren"
         },
         {
           "text": "Koşarak",
-          "startMs": 99094,
-          "endMs": 99674,
+          "startMs": 99116,
+          "endMs": 99696,
           "speaker": "ceren"
         },
         {
           "text": "değil",
-          "startMs": 99704,
-          "endMs": 100165,
+          "startMs": 99726,
+          "endMs": 100187,
           "speaker": "ceren"
         },
         {
           "text": "Allah’ı",
-          "startMs": 101997,
-          "endMs": 102528,
+          "startMs": 102019,
+          "endMs": 102550,
           "speaker": "ceren"
         },
         {
           "text": "anlatır",
-          "startMs": 102528,
-          "endMs": 103138,
+          "startMs": 102550,
+          "endMs": 103160,
           "speaker": "ceren"
         },
         {
           "text": "gibi",
-          "startMs": 103138,
-          "endMs": 103544,
+          "startMs": 103160,
+          "endMs": 103566,
           "speaker": "ceren"
         }
       ],
@@ -837,5 +856,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

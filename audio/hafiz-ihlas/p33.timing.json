@@ -2,10 +2,29 @@
   "pageNumber": 33,
   "durationMs": 106680,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "horse_neigh",
+        "atMs": 23360
+      },
+      {
+        "id": "water_pour",
+        "atMs": 27523
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 67451
+      },
+      {
+        "id": "bird_song",
+        "atMs": 88796
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -824,5 +843,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

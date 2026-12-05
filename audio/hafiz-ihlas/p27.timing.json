@@ -2,10 +2,33 @@
   "pageNumber": 27,
   "durationMs": 112992,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "footsteps",
+        "atMs": 2123
+      },
+      {
+        "id": "door_knock",
+        "atMs": 5660
+      },
+      {
+        "id": "water_pour",
+        "atMs": 45116
+      },
+      {
+        "id": "page_turn",
+        "atMs": 54514
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 90990
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -288,18 +311,18 @@
         {
           "text": "Ne güzel.",
           "startMs": 31514,
-          "endMs": 33626,
+          "endMs": 33602,
           "kind": "dialogue"
         },
         {
           "text": "Ben küçükken bu sûreyi “kısa diye kolay” sanırdım.",
-          "startMs": 34446,
-          "endMs": 39222,
+          "startMs": 34422,
+          "endMs": 39198,
           "kind": "dialogue"
         },
         {
           "text": "Sonra anladım ki en kısa,",
-          "startMs": 40042,
+          "startMs": 40018,
           "endMs": 43426,
           "kind": "dialogue"
         },
@@ -361,80 +384,80 @@
         },
         {
           "text": "Ben",
-          "startMs": 34555,
-          "endMs": 34838,
+          "startMs": 34531,
+          "endMs": 34814,
           "speaker": "nine"
         },
         {
           "text": "küçükken",
-          "startMs": 34838,
-          "endMs": 35507,
+          "startMs": 34814,
+          "endMs": 35483,
           "speaker": "nine"
         },
         {
           "text": "bu",
-          "startMs": 35507,
-          "endMs": 35671,
+          "startMs": 35483,
+          "endMs": 35647,
           "speaker": "nine"
         },
         {
           "text": "sûreyi",
-          "startMs": 35671,
-          "endMs": 36162,
+          "startMs": 35647,
+          "endMs": 36138,
           "speaker": "nine"
         },
         {
           "text": "kısa",
-          "startMs": 36266,
-          "endMs": 36549,
+          "startMs": 36242,
+          "endMs": 36525,
           "speaker": "nine"
         },
         {
           "text": "diye",
-          "startMs": 36549,
-          "endMs": 36817,
+          "startMs": 36525,
+          "endMs": 36793,
           "speaker": "nine"
         },
         {
           "text": "kolay",
-          "startMs": 36832,
-          "endMs": 37234,
+          "startMs": 36808,
+          "endMs": 37210,
           "speaker": "nine"
         },
         {
           "text": "sanırdım",
-          "startMs": 37234,
-          "endMs": 37888,
+          "startMs": 37210,
+          "endMs": 37864,
           "speaker": "nine"
         },
         {
           "text": "Sonra",
-          "startMs": 40151,
-          "endMs": 40627,
+          "startMs": 40127,
+          "endMs": 40603,
           "speaker": "nine"
         },
         {
           "text": "anladım",
-          "startMs": 40642,
-          "endMs": 41193,
+          "startMs": 40618,
+          "endMs": 41169,
           "speaker": "nine"
         },
         {
           "text": "ki",
-          "startMs": 41208,
-          "endMs": 41416,
+          "startMs": 41184,
+          "endMs": 41392,
           "speaker": "nine"
         },
         {
           "text": "en",
-          "startMs": 41416,
-          "endMs": 41669,
+          "startMs": 41392,
+          "endMs": 41645,
           "speaker": "nine"
         },
         {
           "text": "kısa",
-          "startMs": 41684,
-          "endMs": 42130,
+          "startMs": 41660,
+          "endMs": 42106,
           "speaker": "nine"
         },
         {
@@ -580,7 +603,7 @@
       "role": "elder_female",
       "voiceSettings": {
         "rate": "-16%",
-        "pitch": "-6Hz",
+        "pitch": "-10Hz",
         "volume": "+0%"
       },
       "emotion": null,
@@ -878,7 +901,7 @@
       "role": "elder_female",
       "voiceSettings": {
         "rate": "-16%",
-        "pitch": "-6Hz",
+        "pitch": "-10Hz",
         "volume": "+0%"
       },
       "emotion": null,
@@ -969,5 +992,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }
