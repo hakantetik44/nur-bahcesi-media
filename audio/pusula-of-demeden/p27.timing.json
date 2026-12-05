@@ -2,10 +2,41 @@
   "pageNumber": 27,
   "durationMs": 63120,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "children_laugh",
+        "atMs": 7552
+      },
+      {
+        "id": "page_turn",
+        "atMs": 11988
+      },
+      {
+        "id": "footsteps",
+        "atMs": 23511
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 24411
+      },
+      {
+        "id": "water_pour",
+        "atMs": 42759
+      },
+      {
+        "id": "door_knock",
+        "atMs": 45744
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 51044
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -501,24 +532,24 @@
       "speaker": "kamil",
       "text": "Bir de abim bana kızmadı. Onu da hatırla, Anne!",
       "startMs": 53920,
-      "endMs": 63050,
+      "endMs": 63031,
       "sentences": [
         {
           "text": "Bir de abim bana kızmadı.",
           "startMs": 53920,
-          "endMs": 57391,
+          "endMs": 57393,
           "kind": "dialogue"
         },
         {
           "text": "Onu da hatırla,",
-          "startMs": 58211,
-          "endMs": 60797,
+          "startMs": 58213,
+          "endMs": 60798,
           "kind": "dialogue"
         },
         {
           "text": "Anne!",
-          "startMs": 61217,
-          "endMs": 63050,
+          "startMs": 61218,
+          "endMs": 63031,
           "kind": "dialogue"
         }
       ],
@@ -538,56 +569,57 @@
         {
           "text": "abim",
           "startMs": 54725,
-          "endMs": 55167,
+          "endMs": 55168,
           "speaker": "kamil"
         },
         {
           "text": "bana",
-          "startMs": 55167,
-          "endMs": 55453,
+          "startMs": 55168,
+          "endMs": 55454,
           "speaker": "kamil"
         },
         {
           "text": "kızmadı",
-          "startMs": 55453,
-          "endMs": 56081,
+          "startMs": 55454,
+          "endMs": 56082,
           "speaker": "kamil"
         },
         {
           "text": "Onu",
-          "startMs": 58315,
-          "endMs": 58711,
+          "startMs": 58317,
+          "endMs": 58713,
           "speaker": "kamil"
         },
         {
           "text": "da",
-          "startMs": 58740,
-          "endMs": 58882,
+          "startMs": 58742,
+          "endMs": 58883,
           "speaker": "kamil"
         },
         {
           "text": "hatırla",
-          "startMs": 58882,
-          "endMs": 59433,
+          "startMs": 58883,
+          "endMs": 59434,
           "speaker": "kamil"
         },
         {
           "text": "Anne",
           "startMs": 61323,
-          "endMs": 61885,
+          "endMs": 61879,
           "speaker": "kamil"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-3%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 16.14
+        "childSemitones": 15.95
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

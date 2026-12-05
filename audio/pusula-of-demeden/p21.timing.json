@@ -2,10 +2,37 @@
   "pageNumber": 21,
   "durationMs": 112704,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 18524
+      },
+      {
+        "id": "page_turn",
+        "atMs": 19627
+      },
+      {
+        "id": "footsteps",
+        "atMs": 24241
+      },
+      {
+        "id": "water_pour",
+        "atMs": 36497
+      },
+      {
+        "id": "bird_song",
+        "atMs": 101348
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 102633
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -682,98 +709,98 @@
       "speaker": "mercan",
       "text": "Baba, bir âyet öğrendik. Öf bile deme. Ben az kalsın diyecektim.",
       "startMs": 86700,
-      "endMs": 98666,
+      "endMs": 98660,
       "sentences": [
         {
           "text": "Baba,",
           "startMs": 86700,
-          "endMs": 88546,
+          "endMs": 88547,
           "kind": "dialogue"
         },
         {
           "text": "bir âyet öğrendik.",
-          "startMs": 88966,
-          "endMs": 91627,
+          "startMs": 88967,
+          "endMs": 91628,
           "kind": "dialogue"
         },
         {
           "text": "Öf bile deme.",
-          "startMs": 92447,
-          "endMs": 94749,
+          "startMs": 92448,
+          "endMs": 94746,
           "kind": "dialogue"
         },
         {
           "text": "Ben az kalsın diyecektim.",
-          "startMs": 95569,
-          "endMs": 98666,
+          "startMs": 95566,
+          "endMs": 98660,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Baba",
-          "startMs": 86806,
+          "startMs": 86807,
           "endMs": 87286,
           "speaker": "mercan"
         },
         {
           "text": "bir",
-          "startMs": 89072,
-          "endMs": 89332,
+          "startMs": 89073,
+          "endMs": 89333,
           "speaker": "mercan"
         },
         {
           "text": "âyet",
-          "startMs": 89332,
-          "endMs": 89592,
+          "startMs": 89333,
+          "endMs": 89593,
           "speaker": "mercan"
         },
         {
           "text": "öğrendik",
-          "startMs": 89606,
-          "endMs": 90270,
+          "startMs": 89607,
+          "endMs": 90271,
           "speaker": "mercan"
         },
         {
           "text": "Öf",
-          "startMs": 92553,
+          "startMs": 92554,
           "endMs": 92740,
           "speaker": "mercan"
         },
         {
           "text": "bile",
-          "startMs": 92797,
-          "endMs": 93115,
+          "startMs": 92798,
+          "endMs": 93114,
           "speaker": "mercan"
         },
         {
           "text": "deme",
-          "startMs": 93115,
-          "endMs": 93518,
+          "startMs": 93114,
+          "endMs": 93517,
           "speaker": "mercan"
         },
         {
           "text": "Ben",
-          "startMs": 95675,
-          "endMs": 95951,
+          "startMs": 95672,
+          "endMs": 95948,
           "speaker": "mercan"
         },
         {
           "text": "az",
-          "startMs": 95951,
-          "endMs": 96197,
+          "startMs": 95948,
+          "endMs": 96194,
           "speaker": "mercan"
         },
         {
           "text": "kalsın",
-          "startMs": 96197,
-          "endMs": 96660,
+          "startMs": 96194,
+          "endMs": 96656,
           "speaker": "mercan"
         },
         {
           "text": "diyecektim",
-          "startMs": 96660,
-          "endMs": 97429,
+          "startMs": 96656,
+          "endMs": 97424,
           "speaker": "mercan"
         }
       ],
@@ -783,7 +810,7 @@
         "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.29
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -791,117 +818,117 @@
     {
       "speaker": "baba",
       "text": "Az kalsın dediğini dürüstçe söylemen de güzel. Âyetteki duayı akşam birlikte okuruz. Şimdi çay içelim.",
-      "startMs": 99216,
-      "endMs": 112640,
+      "startMs": 99210,
+      "endMs": 112634,
       "sentences": [
         {
           "text": "Az kalsın dediğini dürüstçe söylemen de güzel.",
-          "startMs": 99216,
-          "endMs": 103968,
+          "startMs": 99210,
+          "endMs": 103962,
           "kind": "dialogue"
         },
         {
           "text": "Âyetteki duayı akşam birlikte okuruz.",
-          "startMs": 104788,
-          "endMs": 109036,
+          "startMs": 104782,
+          "endMs": 109030,
           "kind": "dialogue"
         },
         {
           "text": "Şimdi çay içelim.",
-          "startMs": 109856,
-          "endMs": 112640,
+          "startMs": 109850,
+          "endMs": 112634,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Az",
-          "startMs": 99324,
-          "endMs": 99633,
+          "startMs": 99318,
+          "endMs": 99627,
           "speaker": "baba"
         },
         {
           "text": "kalsın",
-          "startMs": 99942,
-          "endMs": 100413,
+          "startMs": 99936,
+          "endMs": 100407,
           "speaker": "baba"
         },
         {
           "text": "dediğini",
-          "startMs": 100413,
-          "endMs": 100839,
+          "startMs": 100407,
+          "endMs": 100833,
           "speaker": "baba"
         },
         {
           "text": "dürüstçe",
-          "startMs": 100839,
-          "endMs": 101354,
+          "startMs": 100833,
+          "endMs": 101348,
           "speaker": "baba"
         },
         {
           "text": "söylemen",
-          "startMs": 101354,
-          "endMs": 102030,
+          "startMs": 101348,
+          "endMs": 102024,
           "speaker": "baba"
         },
         {
           "text": "de",
-          "startMs": 102030,
-          "endMs": 102118,
+          "startMs": 102024,
+          "endMs": 102112,
           "speaker": "baba"
         },
         {
           "text": "güzel",
-          "startMs": 102118,
-          "endMs": 102648,
+          "startMs": 102112,
+          "endMs": 102642,
           "speaker": "baba"
         },
         {
           "text": "Âyetteki",
-          "startMs": 104896,
-          "endMs": 105587,
+          "startMs": 104890,
+          "endMs": 105581,
           "speaker": "baba"
         },
         {
           "text": "duayı",
-          "startMs": 105588,
-          "endMs": 106058,
+          "startMs": 105582,
+          "endMs": 106052,
           "speaker": "baba"
         },
         {
           "text": "akşam",
-          "startMs": 106058,
-          "endMs": 106617,
+          "startMs": 106052,
+          "endMs": 106611,
           "speaker": "baba"
         },
         {
           "text": "birlikte",
-          "startMs": 106617,
-          "endMs": 107102,
+          "startMs": 106611,
+          "endMs": 107096,
           "speaker": "baba"
         },
         {
           "text": "okuruz",
-          "startMs": 107102,
-          "endMs": 107735,
+          "startMs": 107096,
+          "endMs": 107729,
           "speaker": "baba"
         },
         {
           "text": "Şimdi",
-          "startMs": 109964,
-          "endMs": 110420,
+          "startMs": 109958,
+          "endMs": 110414,
           "speaker": "baba"
         },
         {
           "text": "çay",
-          "startMs": 110435,
-          "endMs": 110729,
+          "startMs": 110429,
+          "endMs": 110723,
           "speaker": "baba"
         },
         {
           "text": "içelim",
-          "startMs": 110729,
-          "endMs": 111288,
+          "startMs": 110723,
+          "endMs": 111282,
           "speaker": "baba"
         }
       ],
@@ -915,5 +942,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

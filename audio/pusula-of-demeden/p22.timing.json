@@ -2,10 +2,25 @@
   "pageNumber": 22,
   "durationMs": 108912,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "kitchen_clink",
+        "atMs": 4184
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 5600
+      },
+      {
+        "id": "bird_song",
+        "atMs": 93858
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -452,30 +467,30 @@
       "speaker": "mercan",
       "text": "Üç kez anne… Bir kez baba. Baba, sen incinir misin bu sözden?",
       "startMs": 57096,
-      "endMs": 69492,
+      "endMs": 69496,
       "sentences": [
         {
           "text": "Üç kez anne…",
           "startMs": 57096,
-          "endMs": 59398,
+          "endMs": 59394,
           "kind": "dialogue"
         },
         {
           "text": "Bir kez baba.",
-          "startMs": 60698,
+          "startMs": 60694,
           "endMs": 62974,
           "kind": "dialogue"
         },
         {
           "text": "Baba,",
           "startMs": 63794,
-          "endMs": 65640,
+          "endMs": 65642,
           "kind": "dialogue"
         },
         {
           "text": "sen incinir misin bu sözden?",
-          "startMs": 66060,
-          "endMs": 69412,
+          "startMs": 66062,
+          "endMs": 69416,
           "kind": "dialogue"
         }
       ],
@@ -483,73 +498,73 @@
         {
           "text": "Üç",
           "startMs": 57202,
-          "endMs": 57346,
+          "endMs": 57345,
           "speaker": "mercan"
         },
         {
           "text": "kez",
           "startMs": 57446,
-          "endMs": 57749,
+          "endMs": 57748,
           "speaker": "mercan"
         },
         {
           "text": "anne",
-          "startMs": 57764,
-          "endMs": 58195,
+          "startMs": 57762,
+          "endMs": 58193,
           "speaker": "mercan"
         },
         {
           "text": "Bir",
-          "startMs": 60804,
-          "endMs": 61063,
+          "startMs": 60800,
+          "endMs": 61059,
           "speaker": "mercan"
         },
         {
           "text": "kez",
-          "startMs": 61063,
-          "endMs": 61393,
+          "startMs": 61059,
+          "endMs": 61390,
           "speaker": "mercan"
         },
         {
           "text": "baba",
-          "startMs": 61393,
-          "endMs": 61781,
+          "startMs": 61390,
+          "endMs": 61779,
           "speaker": "mercan"
         },
         {
           "text": "Baba",
-          "startMs": 63900,
+          "startMs": 63901,
           "endMs": 64380,
           "speaker": "mercan"
         },
         {
           "text": "sen",
-          "startMs": 66166,
-          "endMs": 66470,
+          "startMs": 66168,
+          "endMs": 66472,
           "speaker": "mercan"
         },
         {
           "text": "incinir",
-          "startMs": 66485,
-          "endMs": 66991,
+          "startMs": 66487,
+          "endMs": 66994,
           "speaker": "mercan"
         },
         {
           "text": "misin",
-          "startMs": 66991,
-          "endMs": 67396,
+          "startMs": 66994,
+          "endMs": 67398,
           "speaker": "mercan"
         },
         {
           "text": "bu",
-          "startMs": 67396,
-          "endMs": 67570,
+          "startMs": 67398,
+          "endMs": 67573,
           "speaker": "mercan"
         },
         {
           "text": "sözden",
-          "startMs": 67570,
-          "endMs": 68264,
+          "startMs": 67573,
+          "endMs": 68267,
           "speaker": "mercan"
         }
       ],
@@ -559,7 +574,7 @@
         "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.29
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -567,195 +582,195 @@
     {
       "speaker": "baba",
       "text": "İncinmem, oğlum. Annen seni taşıdı, doğurdu, gecelerce uykusunu böldü. Benim de hakkım var ama annenin emeği çok büyük. Allah da Resûlü de doğruyu söyler.",
-      "startMs": 70042,
-      "endMs": 95926,
+      "startMs": 70046,
+      "endMs": 95930,
       "sentences": [
         {
           "text": "İncinmem,",
-          "startMs": 70042,
-          "endMs": 72322,
+          "startMs": 70046,
+          "endMs": 72326,
           "kind": "dialogue"
         },
         {
           "text": "oğlum.",
-          "startMs": 72742,
-          "endMs": 74710,
+          "startMs": 72746,
+          "endMs": 74714,
           "kind": "dialogue"
         },
         {
           "text": "Annen seni taşıdı,",
-          "startMs": 75530,
-          "endMs": 78506,
+          "startMs": 75534,
+          "endMs": 78510,
           "kind": "dialogue"
         },
         {
           "text": "doğurdu,",
-          "startMs": 78926,
-          "endMs": 81182,
+          "startMs": 78930,
+          "endMs": 81186,
           "kind": "dialogue"
         },
         {
           "text": "gecelerce uykusunu böldü.",
-          "startMs": 81602,
-          "endMs": 85130,
+          "startMs": 81606,
+          "endMs": 85134,
           "kind": "dialogue"
         },
         {
           "text": "Benim de hakkım var ama annenin emeği çok büyük.",
-          "startMs": 85950,
-          "endMs": 90942,
+          "startMs": 85954,
+          "endMs": 90946,
           "kind": "dialogue"
         },
         {
           "text": "Allah da Resûlü de doğruyu söyler.",
-          "startMs": 91762,
-          "endMs": 95866,
+          "startMs": 91766,
+          "endMs": 95870,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "İncinmem",
-          "startMs": 70150,
-          "endMs": 71077,
+          "startMs": 70154,
+          "endMs": 71081,
           "speaker": "baba"
         },
         {
           "text": "oğlum",
-          "startMs": 72850,
-          "endMs": 73497,
+          "startMs": 72854,
+          "endMs": 73501,
           "speaker": "baba"
         },
         {
           "text": "Annen",
-          "startMs": 75638,
-          "endMs": 76271,
+          "startMs": 75642,
+          "endMs": 76275,
           "speaker": "baba"
         },
         {
           "text": "seni",
-          "startMs": 76271,
-          "endMs": 76594,
+          "startMs": 76275,
+          "endMs": 76598,
           "speaker": "baba"
         },
         {
           "text": "taşıdı",
-          "startMs": 76594,
-          "endMs": 77182,
+          "startMs": 76598,
+          "endMs": 77186,
           "speaker": "baba"
         },
         {
           "text": "doğurdu",
-          "startMs": 79034,
-          "endMs": 79873,
+          "startMs": 79038,
+          "endMs": 79877,
           "speaker": "baba"
         },
         {
           "text": "gecelerce",
-          "startMs": 81710,
-          "endMs": 82696,
+          "startMs": 81714,
+          "endMs": 82700,
           "speaker": "baba"
         },
         {
           "text": "uykusunu",
-          "startMs": 82696,
-          "endMs": 83284,
+          "startMs": 82700,
+          "endMs": 83288,
           "speaker": "baba"
         },
         {
           "text": "böldü",
-          "startMs": 83284,
-          "endMs": 83769,
+          "startMs": 83288,
+          "endMs": 83773,
           "speaker": "baba"
         },
         {
           "text": "Benim",
-          "startMs": 86058,
-          "endMs": 86794,
+          "startMs": 86062,
+          "endMs": 86798,
           "speaker": "baba"
         },
         {
           "text": "de",
-          "startMs": 86794,
-          "endMs": 86926,
+          "startMs": 86798,
+          "endMs": 86930,
           "speaker": "baba"
         },
         {
           "text": "hakkım",
-          "startMs": 86926,
-          "endMs": 87426,
+          "startMs": 86930,
+          "endMs": 87430,
           "speaker": "baba"
         },
         {
           "text": "var",
-          "startMs": 87426,
-          "endMs": 87705,
+          "startMs": 87430,
+          "endMs": 87709,
           "speaker": "baba"
         },
         {
           "text": "ama",
-          "startMs": 87808,
-          "endMs": 88029,
+          "startMs": 87812,
+          "endMs": 88033,
           "speaker": "baba"
         },
         {
           "text": "annenin",
-          "startMs": 88044,
-          "endMs": 88558,
+          "startMs": 88048,
+          "endMs": 88562,
           "speaker": "baba"
         },
         {
           "text": "emeği",
-          "startMs": 88558,
-          "endMs": 88926,
+          "startMs": 88562,
+          "endMs": 88930,
           "speaker": "baba"
         },
         {
           "text": "çok",
-          "startMs": 88926,
-          "endMs": 89220,
+          "startMs": 88930,
+          "endMs": 89224,
           "speaker": "baba"
         },
         {
           "text": "büyük",
-          "startMs": 89220,
-          "endMs": 89588,
+          "startMs": 89224,
+          "endMs": 89592,
           "speaker": "baba"
         },
         {
           "text": "Allah",
-          "startMs": 91872,
-          "endMs": 92619,
+          "startMs": 91876,
+          "endMs": 92623,
           "speaker": "baba"
         },
         {
           "text": "da",
-          "startMs": 92619,
-          "endMs": 92772,
+          "startMs": 92623,
+          "endMs": 92776,
           "speaker": "baba"
         },
         {
           "text": "Resûlü",
-          "startMs": 92772,
-          "endMs": 93244,
+          "startMs": 92776,
+          "endMs": 93248,
           "speaker": "baba"
         },
         {
           "text": "de",
-          "startMs": 93244,
-          "endMs": 93412,
+          "startMs": 93248,
+          "endMs": 93416,
           "speaker": "baba"
         },
         {
           "text": "doğruyu",
-          "startMs": 93412,
-          "endMs": 93854,
+          "startMs": 93416,
+          "endMs": 93858,
           "speaker": "baba"
         },
         {
           "text": "söyler",
-          "startMs": 93854,
-          "endMs": 94494,
+          "startMs": 93858,
+          "endMs": 94498,
           "speaker": "baba"
         }
       ],
@@ -772,99 +787,99 @@
     {
       "speaker": "anne",
       "text": "Bu, gönülden gelen bir paylaşma, oğlum. İkimize de iyilik etmen gerekir.",
-      "startMs": 96476,
-      "endMs": 108840,
+      "startMs": 96480,
+      "endMs": 108844,
       "sentences": [
         {
           "text": "Bu,",
-          "startMs": 96476,
-          "endMs": 98348,
+          "startMs": 96480,
+          "endMs": 98352,
           "kind": "dialogue"
         },
         {
           "text": "gönülden gelen bir paylaşma,",
-          "startMs": 98768,
-          "endMs": 102104,
+          "startMs": 98772,
+          "endMs": 102108,
           "kind": "dialogue"
         },
         {
           "text": "oğlum.",
-          "startMs": 102524,
-          "endMs": 104396,
+          "startMs": 102528,
+          "endMs": 104400,
           "kind": "dialogue"
         },
         {
           "text": "İkimize de iyilik etmen gerekir.",
-          "startMs": 105216,
-          "endMs": 108840,
+          "startMs": 105220,
+          "endMs": 108844,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Bu",
-          "startMs": 96584,
-          "endMs": 96864,
+          "startMs": 96588,
+          "endMs": 96868,
           "speaker": "anne"
         },
         {
           "text": "gönülden",
-          "startMs": 98876,
-          "endMs": 99479,
+          "startMs": 98880,
+          "endMs": 99483,
           "speaker": "anne"
         },
         {
           "text": "gelen",
-          "startMs": 99479,
-          "endMs": 99876,
+          "startMs": 99483,
+          "endMs": 99880,
           "speaker": "anne"
         },
         {
           "text": "bir",
-          "startMs": 99876,
-          "endMs": 100009,
+          "startMs": 99880,
+          "endMs": 100013,
           "speaker": "anne"
         },
         {
           "text": "paylaşma",
-          "startMs": 100038,
-          "endMs": 100803,
+          "startMs": 100042,
+          "endMs": 100807,
           "speaker": "anne"
         },
         {
           "text": "oğlum",
-          "startMs": 102632,
-          "endMs": 103103,
+          "startMs": 102636,
+          "endMs": 103107,
           "speaker": "anne"
         },
         {
           "text": "İkimize",
-          "startMs": 105324,
-          "endMs": 105898,
+          "startMs": 105328,
+          "endMs": 105902,
           "speaker": "anne"
         },
         {
           "text": "de",
-          "startMs": 105898,
-          "endMs": 106074,
+          "startMs": 105902,
+          "endMs": 106078,
           "speaker": "anne"
         },
         {
           "text": "iyilik",
-          "startMs": 106074,
-          "endMs": 106515,
+          "startMs": 106078,
+          "endMs": 106519,
           "speaker": "anne"
         },
         {
           "text": "etmen",
-          "startMs": 106516,
-          "endMs": 106957,
+          "startMs": 106520,
+          "endMs": 106961,
           "speaker": "anne"
         },
         {
           "text": "gerekir",
-          "startMs": 106957,
-          "endMs": 107560,
+          "startMs": 106961,
+          "endMs": 107564,
           "speaker": "anne"
         }
       ],
@@ -878,5 +893,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

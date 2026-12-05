@@ -2,10 +2,33 @@
   "pageNumber": 1,
   "durationMs": 91344,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 13419
+      },
+      {
+        "id": "footsteps",
+        "atMs": 14725
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 18571
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 69239
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 86844
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -368,30 +391,30 @@
       "speaker": "mercan",
       "text": "Geliyorum, Ömer! Bir dakika, çıkıyorum!",
       "startMs": 46008,
-      "endMs": 55728,
+      "endMs": 55732,
       "sentences": [
         {
           "text": "Geliyorum,",
           "startMs": 46008,
-          "endMs": 48045,
+          "endMs": 48046,
           "kind": "dialogue"
         },
         {
           "text": "Ömer!",
-          "startMs": 48465,
-          "endMs": 50327,
+          "startMs": 48466,
+          "endMs": 50326,
           "kind": "dialogue"
         },
         {
           "text": "Bir dakika,",
-          "startMs": 51047,
-          "endMs": 53297,
+          "startMs": 51046,
+          "endMs": 53300,
           "kind": "dialogue"
         },
         {
           "text": "çıkıyorum!",
-          "startMs": 53717,
-          "endMs": 55728,
+          "startMs": 53720,
+          "endMs": 55732,
           "kind": "dialogue"
         }
       ],
@@ -404,7 +427,7 @@
         },
         {
           "text": "Ömer",
-          "startMs": 48572,
+          "startMs": 48573,
           "endMs": 49026,
           "speaker": "mercan"
         },
@@ -417,13 +440,13 @@
         {
           "text": "dakika",
           "startMs": 51411,
-          "endMs": 52043,
+          "endMs": 52044,
           "speaker": "mercan"
         },
         {
           "text": "çıkıyorum",
-          "startMs": 53822,
-          "endMs": 54467,
+          "startMs": 53825,
+          "endMs": 54471,
           "speaker": "mercan"
         }
       ],
@@ -433,7 +456,7 @@
         "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.29
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -441,267 +464,267 @@
     {
       "speaker": "narrator",
       "text": "Mercan'ın sesi koridorda yankılandı. Mutfaktan ise alışık olmadığı bir sessizlik geldi. Annesi her zamanki gibi gülerek dönmedi. Masanın kenarında oturmuş, parmak uçlarını şakaklarına bastırmıştı, gözleri yarı kapalıydı. Kamil'in devirdiği bardaktan masaya ince bir süt ırmağı akıyordu.",
-      "startMs": 56278,
-      "endMs": 91286,
+      "startMs": 56282,
+      "endMs": 91290,
       "sentences": [
         {
           "text": "Mercan'ın sesi koridorda yankılandı.",
-          "startMs": 56278,
-          "endMs": 60430,
+          "startMs": 56282,
+          "endMs": 60434,
           "kind": "narration"
         },
         {
           "text": "Mutfaktan ise alışık olmadığı bir sessizlik geldi.",
-          "startMs": 61250,
-          "endMs": 66410,
+          "startMs": 61254,
+          "endMs": 66414,
           "kind": "narration"
         },
         {
           "text": "Annesi her zamanki gibi gülerek dönmedi.",
-          "startMs": 67230,
-          "endMs": 71646,
+          "startMs": 67234,
+          "endMs": 71650,
           "kind": "narration"
         },
         {
           "text": "Masanın kenarında oturmuş,",
-          "startMs": 72466,
-          "endMs": 75946,
+          "startMs": 72470,
+          "endMs": 75950,
           "kind": "narration"
         },
         {
           "text": "parmak uçlarını şakaklarına bastırmıştı,",
-          "startMs": 76366,
-          "endMs": 80878,
+          "startMs": 76370,
+          "endMs": 80882,
           "kind": "narration"
         },
         {
           "text": "gözleri yarı kapalıydı.",
-          "startMs": 81298,
-          "endMs": 84706,
+          "startMs": 81302,
+          "endMs": 84710,
           "kind": "narration"
         },
         {
           "text": "Kamil'in devirdiği bardaktan masaya ince bir süt ırmağı akıyordu.",
-          "startMs": 85526,
-          "endMs": 91286,
+          "startMs": 85530,
+          "endMs": 91290,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Mercan'ın",
-          "startMs": 56386,
-          "endMs": 57239,
+          "startMs": 56390,
+          "endMs": 57243,
           "speaker": "narrator"
         },
         {
           "text": "sesi",
-          "startMs": 57239,
-          "endMs": 57607,
+          "startMs": 57243,
+          "endMs": 57611,
           "speaker": "narrator"
         },
         {
           "text": "koridorda",
-          "startMs": 57607,
-          "endMs": 58239,
+          "startMs": 57611,
+          "endMs": 58243,
           "speaker": "narrator"
         },
         {
           "text": "yankılandı",
-          "startMs": 58239,
-          "endMs": 59063,
+          "startMs": 58243,
+          "endMs": 59067,
           "speaker": "narrator"
         },
         {
           "text": "Mutfaktan",
-          "startMs": 61358,
-          "endMs": 62373,
+          "startMs": 61362,
+          "endMs": 62377,
           "speaker": "narrator"
         },
         {
           "text": "ise",
-          "startMs": 62373,
-          "endMs": 62667,
+          "startMs": 62377,
+          "endMs": 62671,
           "speaker": "narrator"
         },
         {
           "text": "alışık",
-          "startMs": 62667,
-          "endMs": 63123,
+          "startMs": 62671,
+          "endMs": 63127,
           "speaker": "narrator"
         },
         {
           "text": "olmadığı",
-          "startMs": 63123,
-          "endMs": 63711,
+          "startMs": 63127,
+          "endMs": 63715,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 63711,
-          "endMs": 63917,
+          "startMs": 63715,
+          "endMs": 63921,
           "speaker": "narrator"
         },
         {
           "text": "sessizlik",
-          "startMs": 63917,
-          "endMs": 64564,
+          "startMs": 63921,
+          "endMs": 64568,
           "speaker": "narrator"
         },
         {
           "text": "geldi",
-          "startMs": 64579,
-          "endMs": 65035,
+          "startMs": 64583,
+          "endMs": 65039,
           "speaker": "narrator"
         },
         {
           "text": "Annesi",
-          "startMs": 67338,
-          "endMs": 68162,
+          "startMs": 67342,
+          "endMs": 68166,
           "speaker": "narrator"
         },
         {
           "text": "her",
-          "startMs": 68162,
-          "endMs": 68441,
+          "startMs": 68166,
+          "endMs": 68445,
           "speaker": "narrator"
         },
         {
           "text": "zamanki",
-          "startMs": 68441,
-          "endMs": 68971,
+          "startMs": 68445,
+          "endMs": 68975,
           "speaker": "narrator"
         },
         {
           "text": "gibi",
-          "startMs": 68971,
-          "endMs": 69235,
+          "startMs": 68975,
+          "endMs": 69239,
           "speaker": "narrator"
         },
         {
           "text": "gülerek",
-          "startMs": 69235,
-          "endMs": 69677,
+          "startMs": 69239,
+          "endMs": 69681,
           "speaker": "narrator"
         },
         {
           "text": "dönmedi",
-          "startMs": 69691,
-          "endMs": 70294,
+          "startMs": 69695,
+          "endMs": 70298,
           "speaker": "narrator"
         },
         {
           "text": "Masanın",
-          "startMs": 72574,
-          "endMs": 73177,
+          "startMs": 72578,
+          "endMs": 73181,
           "speaker": "narrator"
         },
         {
           "text": "kenarında",
-          "startMs": 73177,
-          "endMs": 73824,
+          "startMs": 73181,
+          "endMs": 73828,
           "speaker": "narrator"
         },
         {
           "text": "oturmuş",
-          "startMs": 73824,
-          "endMs": 74471,
+          "startMs": 73828,
+          "endMs": 74475,
           "speaker": "narrator"
         },
         {
           "text": "parmak",
-          "startMs": 76474,
-          "endMs": 77136,
+          "startMs": 76478,
+          "endMs": 77140,
           "speaker": "narrator"
         },
         {
           "text": "uçlarını",
-          "startMs": 77151,
-          "endMs": 77724,
+          "startMs": 77155,
+          "endMs": 77728,
           "speaker": "narrator"
         },
         {
           "text": "şakaklarına",
-          "startMs": 77724,
-          "endMs": 78504,
+          "startMs": 77728,
+          "endMs": 78508,
           "speaker": "narrator"
         },
         {
           "text": "bastırmıştı",
-          "startMs": 78504,
-          "endMs": 79416,
+          "startMs": 78508,
+          "endMs": 79420,
           "speaker": "narrator"
         },
         {
           "text": "gözleri",
-          "startMs": 81406,
-          "endMs": 82362,
+          "startMs": 81410,
+          "endMs": 82366,
           "speaker": "narrator"
         },
         {
           "text": "yarı",
-          "startMs": 82362,
-          "endMs": 82583,
+          "startMs": 82366,
+          "endMs": 82587,
           "speaker": "narrator"
         },
         {
           "text": "kapalıydı",
-          "startMs": 82583,
-          "endMs": 83347,
+          "startMs": 82587,
+          "endMs": 83351,
           "speaker": "narrator"
         },
         {
           "text": "Kamil'in",
-          "startMs": 85634,
-          "endMs": 86311,
+          "startMs": 85638,
+          "endMs": 86315,
           "speaker": "narrator"
         },
         {
           "text": "devirdiği",
-          "startMs": 86326,
-          "endMs": 86840,
+          "startMs": 86330,
+          "endMs": 86844,
           "speaker": "narrator"
         },
         {
           "text": "bardaktan",
-          "startMs": 86840,
-          "endMs": 87575,
+          "startMs": 86844,
+          "endMs": 87579,
           "speaker": "narrator"
         },
         {
           "text": "masaya",
-          "startMs": 87576,
-          "endMs": 88031,
+          "startMs": 87580,
+          "endMs": 88035,
           "speaker": "narrator"
         },
         {
           "text": "ince",
-          "startMs": 88031,
-          "endMs": 88384,
+          "startMs": 88035,
+          "endMs": 88388,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 88384,
-          "endMs": 88590,
+          "startMs": 88388,
+          "endMs": 88594,
           "speaker": "narrator"
         },
         {
           "text": "süt",
-          "startMs": 88590,
-          "endMs": 88825,
+          "startMs": 88594,
+          "endMs": 88829,
           "speaker": "narrator"
         },
         {
           "text": "ırmağı",
-          "startMs": 88840,
-          "endMs": 89267,
+          "startMs": 88844,
+          "endMs": 89271,
           "speaker": "narrator"
         },
         {
           "text": "akıyordu",
-          "startMs": 89267,
-          "endMs": 89914,
+          "startMs": 89271,
+          "endMs": 89918,
           "speaker": "narrator"
         }
       ],
@@ -715,5 +738,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

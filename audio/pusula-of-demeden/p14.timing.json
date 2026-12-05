@@ -1,11 +1,38 @@
 {
   "pageNumber": 14,
-  "durationMs": 102696,
+  "durationMs": 102720,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "footsteps",
+        "atMs": 46901
+      },
+      {
+        "id": "door_knock",
+        "atMs": 50519
+      },
+      {
+        "id": "page_turn",
+        "atMs": 55387
+      },
+      {
+        "id": "bird_song",
+        "atMs": 58430
+      },
+      {
+        "id": "fire_crackle",
+        "atMs": 99187
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 100570
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -392,30 +419,30 @@
       "speaker": "kamil",
       "text": "Anne, âyetteki kanadı hikâye gibi anladım. Mercan kapıyı çekince kanat kapanmış. Sonra açılmış.",
       "startMs": 42712,
-      "endMs": 57356,
+      "endMs": 57360,
       "sentences": [
         {
           "text": "Anne,",
           "startMs": 42712,
-          "endMs": 44551,
+          "endMs": 44556,
           "kind": "dialogue"
         },
         {
           "text": "âyetteki kanadı hikâye gibi anladım.",
-          "startMs": 44971,
-          "endMs": 48825,
+          "startMs": 44976,
+          "endMs": 48833,
           "kind": "dialogue"
         },
         {
           "text": "Mercan kapıyı çekince kanat kapanmış.",
-          "startMs": 49645,
-          "endMs": 53908,
+          "startMs": 49653,
+          "endMs": 53912,
           "kind": "dialogue"
         },
         {
           "text": "Sonra açılmış.",
-          "startMs": 54728,
-          "endMs": 57356,
+          "startMs": 54732,
+          "endMs": 57360,
           "kind": "dialogue"
         }
       ],
@@ -423,89 +450,89 @@
         {
           "text": "Anne",
           "startMs": 42817,
-          "endMs": 43388,
+          "endMs": 43390,
           "speaker": "kamil"
         },
         {
           "text": "âyetteki",
-          "startMs": 45076,
-          "endMs": 45706,
+          "startMs": 45081,
+          "endMs": 45711,
           "speaker": "kamil"
         },
         {
           "text": "kanadı",
-          "startMs": 45706,
-          "endMs": 46164,
+          "startMs": 45711,
+          "endMs": 46170,
           "speaker": "kamil"
         },
         {
           "text": "hikâye",
-          "startMs": 46164,
-          "endMs": 46665,
+          "startMs": 46170,
+          "endMs": 46672,
           "speaker": "kamil"
         },
         {
           "text": "gibi",
-          "startMs": 46665,
-          "endMs": 46894,
+          "startMs": 46672,
+          "endMs": 46901,
           "speaker": "kamil"
         },
         {
           "text": "anladım",
-          "startMs": 46894,
-          "endMs": 47524,
+          "startMs": 46901,
+          "endMs": 47531,
           "speaker": "kamil"
         },
         {
           "text": "Mercan",
-          "startMs": 49750,
-          "endMs": 50512,
+          "startMs": 49758,
+          "endMs": 50519,
           "speaker": "kamil"
         },
         {
           "text": "kapıyı",
-          "startMs": 50512,
-          "endMs": 50942,
+          "startMs": 50519,
+          "endMs": 50949,
           "speaker": "kamil"
         },
         {
           "text": "çekince",
-          "startMs": 50942,
-          "endMs": 51458,
+          "startMs": 50949,
+          "endMs": 51465,
           "speaker": "kamil"
         },
         {
           "text": "kanat",
-          "startMs": 51458,
-          "endMs": 51860,
+          "startMs": 51465,
+          "endMs": 51866,
           "speaker": "kamil"
         },
         {
           "text": "kapanmış",
-          "startMs": 51875,
-          "endMs": 52564,
+          "startMs": 51881,
+          "endMs": 52569,
           "speaker": "kamil"
         },
         {
           "text": "Sonra",
-          "startMs": 54832,
-          "endMs": 55383,
+          "startMs": 54836,
+          "endMs": 55387,
           "speaker": "kamil"
         },
         {
           "text": "açılmış",
-          "startMs": 55383,
-          "endMs": 56075,
+          "startMs": 55387,
+          "endMs": 56079,
           "speaker": "kamil"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-3%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 16.14
+        "childSemitones": 15.95
       },
       "emotion": null,
       "kind": "dialogue"
@@ -513,75 +540,75 @@
     {
       "speaker": "anne",
       "text": "Güzel söylemişsin. Kanat kapanınca ev üşür. Açılınca ısınır.",
-      "startMs": 57906,
-      "endMs": 67922,
+      "startMs": 57910,
+      "endMs": 67926,
       "sentences": [
         {
           "text": "Güzel söylemişsin.",
-          "startMs": 57906,
-          "endMs": 60570,
+          "startMs": 57910,
+          "endMs": 60574,
           "kind": "dialogue"
         },
         {
           "text": "Kanat kapanınca ev üşür.",
-          "startMs": 61390,
-          "endMs": 64486,
+          "startMs": 61394,
+          "endMs": 64490,
           "kind": "dialogue"
         },
         {
           "text": "Açılınca ısınır.",
-          "startMs": 65306,
-          "endMs": 67922,
+          "startMs": 65310,
+          "endMs": 67926,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Güzel",
-          "startMs": 58014,
-          "endMs": 58426,
+          "startMs": 58018,
+          "endMs": 58430,
           "speaker": "anne"
         },
         {
           "text": "söylemişsin",
-          "startMs": 58426,
-          "endMs": 59338,
+          "startMs": 58430,
+          "endMs": 59342,
           "speaker": "anne"
         },
         {
           "text": "Kanat",
-          "startMs": 61498,
-          "endMs": 61895,
+          "startMs": 61502,
+          "endMs": 61899,
           "speaker": "anne"
         },
         {
           "text": "kapanınca",
-          "startMs": 61910,
-          "endMs": 62616,
+          "startMs": 61914,
+          "endMs": 62620,
           "speaker": "anne"
         },
         {
           "text": "ev",
-          "startMs": 62631,
-          "endMs": 62881,
+          "startMs": 62635,
+          "endMs": 62885,
           "speaker": "anne"
         },
         {
           "text": "üşür",
-          "startMs": 62881,
-          "endMs": 63278,
+          "startMs": 62885,
+          "endMs": 63282,
           "speaker": "anne"
         },
         {
           "text": "Açılınca",
-          "startMs": 65414,
-          "endMs": 66061,
+          "startMs": 65418,
+          "endMs": 66065,
           "speaker": "anne"
         },
         {
           "text": "ısınır",
-          "startMs": 66076,
-          "endMs": 66679,
+          "startMs": 66080,
+          "endMs": 66683,
           "speaker": "anne"
         }
       ],
@@ -598,57 +625,57 @@
     {
       "speaker": "mercan",
       "text": "Ben bir daha, başın ağrısa da, ‘öf’ü dilimin ucunda bırakmayacağım. İçimden geçerse, dua edeceğim.",
-      "startMs": 68472,
-      "endMs": 84069,
+      "startMs": 68476,
+      "endMs": 84061,
       "sentences": [
         {
           "text": "Ben bir daha,",
-          "startMs": 68472,
+          "startMs": 68476,
           "endMs": 70774,
           "kind": "dialogue"
         },
         {
           "text": "başın ağrısa da,",
           "startMs": 71194,
-          "endMs": 73735,
+          "endMs": 73734,
           "kind": "dialogue"
         },
         {
           "text": "‘öf’ü dilimin ucunda bırakmayacağım.",
-          "startMs": 74155,
-          "endMs": 77730,
+          "startMs": 74154,
+          "endMs": 77724,
           "kind": "dialogue"
         },
         {
           "text": "İçimden geçerse,",
-          "startMs": 78550,
-          "endMs": 81236,
+          "startMs": 78544,
+          "endMs": 81231,
           "kind": "dialogue"
         },
         {
           "text": "dua edeceğim.",
-          "startMs": 81656,
-          "endMs": 84009,
+          "startMs": 81651,
+          "endMs": 84001,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 68578,
-          "endMs": 68880,
+          "startMs": 68582,
+          "endMs": 68883,
           "speaker": "mercan"
         },
         {
           "text": "bir",
-          "startMs": 68880,
-          "endMs": 69096,
+          "startMs": 68883,
+          "endMs": 69099,
           "speaker": "mercan"
         },
         {
           "text": "daha",
-          "startMs": 69096,
-          "endMs": 69513,
+          "startMs": 69099,
+          "endMs": 69516,
           "speaker": "mercan"
         },
         {
@@ -666,55 +693,55 @@
         {
           "text": "da",
           "startMs": 72237,
-          "endMs": 72454,
+          "endMs": 72453,
           "speaker": "mercan"
         },
         {
           "text": "öf’ü",
-          "startMs": 74262,
-          "endMs": 74538,
+          "startMs": 74260,
+          "endMs": 74536,
           "speaker": "mercan"
         },
         {
           "text": "dilimin",
-          "startMs": 74538,
-          "endMs": 75016,
+          "startMs": 74536,
+          "endMs": 75014,
           "speaker": "mercan"
         },
         {
           "text": "ucunda",
-          "startMs": 75031,
-          "endMs": 75481,
+          "startMs": 75029,
+          "endMs": 75478,
           "speaker": "mercan"
         },
         {
           "text": "bırakmayacağım",
-          "startMs": 75481,
-          "endMs": 76424,
+          "startMs": 75478,
+          "endMs": 76420,
           "speaker": "mercan"
         },
         {
           "text": "İçimden",
-          "startMs": 78656,
-          "endMs": 79234,
+          "startMs": 78650,
+          "endMs": 79229,
           "speaker": "mercan"
         },
         {
           "text": "geçerse",
-          "startMs": 79248,
-          "endMs": 79971,
+          "startMs": 79242,
+          "endMs": 79965,
           "speaker": "mercan"
         },
         {
           "text": "dua",
-          "startMs": 81762,
-          "endMs": 82137,
+          "startMs": 81757,
+          "endMs": 82132,
           "speaker": "mercan"
         },
         {
           "text": "edeceğim",
-          "startMs": 82195,
-          "endMs": 82800,
+          "startMs": 82190,
+          "endMs": 82794,
           "speaker": "mercan"
         }
       ],
@@ -724,7 +751,7 @@
         "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.29
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -732,147 +759,147 @@
     {
       "speaker": "narrator",
       "text": "Annesi elini oğlunun elinin üstüne koydu. Eli serin ve inceydi. Mercan bu elin yıllarca alnını yokladığını, ateşini ölçtüğünü hatırladı.",
-      "startMs": 84619,
-      "endMs": 102639,
+      "startMs": 84611,
+      "endMs": 102631,
       "sentences": [
         {
           "text": "Annesi elini oğlunun elinin üstüne koydu.",
-          "startMs": 84619,
-          "endMs": 89131,
+          "startMs": 84611,
+          "endMs": 89123,
           "kind": "narration"
         },
         {
           "text": "Eli serin ve inceydi.",
-          "startMs": 89951,
-          "endMs": 93143,
+          "startMs": 89943,
+          "endMs": 93135,
           "kind": "narration"
         },
         {
           "text": "Mercan bu elin yıllarca alnını yokladığını,",
-          "startMs": 93963,
-          "endMs": 98667,
+          "startMs": 93955,
+          "endMs": 98659,
           "kind": "narration"
         },
         {
           "text": "ateşini ölçtüğünü hatırladı.",
-          "startMs": 99087,
-          "endMs": 102639,
+          "startMs": 99079,
+          "endMs": 102631,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Annesi",
-          "startMs": 84727,
-          "endMs": 85536,
+          "startMs": 84719,
+          "endMs": 85528,
           "speaker": "narrator"
         },
         {
           "text": "elini",
-          "startMs": 85536,
-          "endMs": 85874,
+          "startMs": 85528,
+          "endMs": 85866,
           "speaker": "narrator"
         },
         {
           "text": "oğlunun",
-          "startMs": 85874,
-          "endMs": 86404,
+          "startMs": 85866,
+          "endMs": 86396,
           "speaker": "narrator"
         },
         {
           "text": "elinin",
-          "startMs": 86419,
-          "endMs": 86830,
+          "startMs": 86411,
+          "endMs": 86822,
           "speaker": "narrator"
         },
         {
           "text": "üstüne",
-          "startMs": 86830,
-          "endMs": 87257,
+          "startMs": 86822,
+          "endMs": 87249,
           "speaker": "narrator"
         },
         {
           "text": "koydu",
-          "startMs": 87257,
-          "endMs": 87727,
+          "startMs": 87249,
+          "endMs": 87719,
           "speaker": "narrator"
         },
         {
           "text": "Eli",
-          "startMs": 90059,
-          "endMs": 90412,
+          "startMs": 90051,
+          "endMs": 90404,
           "speaker": "narrator"
         },
         {
           "text": "serin",
-          "startMs": 90530,
-          "endMs": 90956,
+          "startMs": 90522,
+          "endMs": 90948,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 90956,
-          "endMs": 91103,
+          "startMs": 90948,
+          "endMs": 91095,
           "speaker": "narrator"
         },
         {
           "text": "inceydi",
-          "startMs": 91103,
-          "endMs": 91765,
+          "startMs": 91095,
+          "endMs": 91757,
           "speaker": "narrator"
         },
         {
           "text": "Mercan",
-          "startMs": 94071,
-          "endMs": 94895,
+          "startMs": 94063,
+          "endMs": 94887,
           "speaker": "narrator"
         },
         {
           "text": "bu",
-          "startMs": 94895,
-          "endMs": 95101,
+          "startMs": 94887,
+          "endMs": 95093,
           "speaker": "narrator"
         },
         {
           "text": "elin",
-          "startMs": 95101,
-          "endMs": 95395,
+          "startMs": 95093,
+          "endMs": 95387,
           "speaker": "narrator"
         },
         {
           "text": "yıllarca",
-          "startMs": 95395,
-          "endMs": 95968,
+          "startMs": 95387,
+          "endMs": 95960,
           "speaker": "narrator"
         },
         {
           "text": "alnını",
-          "startMs": 95968,
-          "endMs": 96439,
+          "startMs": 95960,
+          "endMs": 96431,
           "speaker": "narrator"
         },
         {
           "text": "yokladığını",
-          "startMs": 96439,
-          "endMs": 97204,
+          "startMs": 96431,
+          "endMs": 97196,
           "speaker": "narrator"
         },
         {
           "text": "ateşini",
-          "startMs": 99195,
-          "endMs": 99989,
+          "startMs": 99187,
+          "endMs": 99981,
           "speaker": "narrator"
         },
         {
           "text": "ölçtüğünü",
-          "startMs": 99989,
-          "endMs": 100578,
+          "startMs": 99981,
+          "endMs": 100570,
           "speaker": "narrator"
         },
         {
           "text": "hatırladı",
-          "startMs": 100578,
-          "endMs": 101269,
+          "startMs": 100570,
+          "endMs": 101261,
           "speaker": "narrator"
         }
       ],
@@ -886,5 +913,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

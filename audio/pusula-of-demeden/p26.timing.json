@@ -2,10 +2,33 @@
   "pageNumber": 26,
   "durationMs": 62808,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "fire_crackle",
+        "atMs": 8747
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 12548
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 16761
+      },
+      {
+        "id": "footsteps",
+        "atMs": 31674
+      },
+      {
+        "id": "door_knock",
+        "atMs": 58279
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -181,24 +204,24 @@
       "speaker": "mercan",
       "text": "Ömer, kuş evini yarına bırakabilir miyiz? Bugün Annemin yanında kalmam gerekti.",
       "startMs": 19650,
-      "endMs": 30126,
+      "endMs": 30133,
       "sentences": [
         {
           "text": "Ömer,",
           "startMs": 19650,
-          "endMs": 21502,
+          "endMs": 21508,
           "kind": "dialogue"
         },
         {
           "text": "kuş evini yarına bırakabilir miyiz?",
-          "startMs": 21922,
-          "endMs": 25446,
+          "startMs": 21928,
+          "endMs": 25455,
           "kind": "dialogue"
         },
         {
           "text": "Bugün Annemin yanında kalmam gerekti.",
-          "startMs": 26286,
-          "endMs": 30126,
+          "startMs": 26295,
+          "endMs": 30133,
           "kind": "dialogue"
         }
       ],
@@ -206,67 +229,67 @@
         {
           "text": "Ömer",
           "startMs": 19757,
-          "endMs": 20252,
+          "endMs": 20253,
           "speaker": "mercan"
         },
         {
           "text": "kuş",
-          "startMs": 22028,
-          "endMs": 22318,
+          "startMs": 22035,
+          "endMs": 22324,
           "speaker": "mercan"
         },
         {
           "text": "evini",
-          "startMs": 22318,
-          "endMs": 22709,
+          "startMs": 22324,
+          "endMs": 22716,
           "speaker": "mercan"
         },
         {
           "text": "yarına",
-          "startMs": 22710,
-          "endMs": 23087,
+          "startMs": 22717,
+          "endMs": 23094,
           "speaker": "mercan"
         },
         {
           "text": "bırakabilir",
-          "startMs": 23087,
-          "endMs": 23768,
+          "startMs": 23094,
+          "endMs": 23775,
           "speaker": "mercan"
         },
         {
           "text": "miyiz",
-          "startMs": 23768,
-          "endMs": 24246,
+          "startMs": 23775,
+          "endMs": 24254,
           "speaker": "mercan"
         },
         {
           "text": "Bugün",
-          "startMs": 26393,
-          "endMs": 26771,
+          "startMs": 26402,
+          "endMs": 26780,
           "speaker": "mercan"
         },
         {
           "text": "Annemin",
-          "startMs": 26785,
-          "endMs": 27337,
+          "startMs": 26794,
+          "endMs": 27345,
           "speaker": "mercan"
         },
         {
           "text": "yanında",
-          "startMs": 27337,
-          "endMs": 27772,
+          "startMs": 27345,
+          "endMs": 27781,
           "speaker": "mercan"
         },
         {
           "text": "kalmam",
-          "startMs": 27772,
-          "endMs": 28238,
+          "startMs": 27781,
+          "endMs": 28246,
           "speaker": "mercan"
         },
         {
           "text": "gerekti",
-          "startMs": 28252,
-          "endMs": 28862,
+          "startMs": 28260,
+          "endMs": 28869,
           "speaker": "mercan"
         }
       ],
@@ -276,7 +299,7 @@
         "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.29
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -284,115 +307,115 @@
     {
       "speaker": "mimoza",
       "text": "Ben de çatıyı çakmadım zaten. Çivileri ayırdım, tahtayı kenara koydum. Seni bekledim.",
-      "startMs": 30676,
-      "endMs": 43853,
+      "startMs": 30683,
+      "endMs": 43873,
       "sentences": [
         {
           "text": "Ben de çatıyı çakmadım zaten.",
-          "startMs": 30676,
-          "endMs": 34104,
+          "startMs": 30683,
+          "endMs": 34115,
           "kind": "dialogue"
         },
         {
           "text": "Çivileri ayırdım,",
-          "startMs": 34924,
-          "endMs": 37461,
+          "startMs": 34935,
+          "endMs": 37475,
           "kind": "dialogue"
         },
         {
           "text": "tahtayı kenara koydum.",
-          "startMs": 37881,
-          "endMs": 40778,
+          "startMs": 37895,
+          "endMs": 40799,
           "kind": "dialogue"
         },
         {
           "text": "Seni bekledim.",
-          "startMs": 41598,
-          "endMs": 43853,
+          "startMs": 41619,
+          "endMs": 43873,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 30782,
-          "endMs": 31058,
+          "startMs": 30790,
+          "endMs": 31066,
           "speaker": "mimoza"
         },
         {
           "text": "de",
-          "startMs": 31072,
-          "endMs": 31217,
+          "startMs": 31079,
+          "endMs": 31224,
           "speaker": "mimoza"
         },
         {
           "text": "çatıyı",
-          "startMs": 31218,
-          "endMs": 31652,
+          "startMs": 31225,
+          "endMs": 31660,
           "speaker": "mimoza"
         },
         {
           "text": "çakmadım",
-          "startMs": 31666,
-          "endMs": 32275,
+          "startMs": 31674,
+          "endMs": 32284,
           "speaker": "mimoza"
         },
         {
           "text": "zaten",
-          "startMs": 32290,
-          "endMs": 32927,
+          "startMs": 32298,
+          "endMs": 32936,
           "speaker": "mimoza"
         },
         {
           "text": "Çivileri",
-          "startMs": 35030,
-          "endMs": 35620,
+          "startMs": 35041,
+          "endMs": 35632,
           "speaker": "mimoza"
         },
         {
           "text": "ayırdım",
-          "startMs": 35620,
-          "endMs": 36283,
+          "startMs": 35632,
+          "endMs": 36295,
           "speaker": "mimoza"
         },
         {
           "text": "tahtayı",
-          "startMs": 37987,
-          "endMs": 38536,
+          "startMs": 38001,
+          "endMs": 38551,
           "speaker": "mimoza"
         },
         {
           "text": "kenara",
-          "startMs": 38550,
-          "endMs": 38983,
+          "startMs": 38566,
+          "endMs": 39000,
           "speaker": "mimoza"
         },
         {
           "text": "koydum",
-          "startMs": 38998,
-          "endMs": 39502,
+          "startMs": 39014,
+          "endMs": 39520,
           "speaker": "mimoza"
         },
         {
           "text": "Seni",
-          "startMs": 41704,
-          "endMs": 42035,
+          "startMs": 41725,
+          "endMs": 42056,
           "speaker": "mimoza"
         },
         {
           "text": "bekledim",
-          "startMs": 42035,
-          "endMs": 42654,
+          "startMs": 42056,
+          "endMs": 42675,
           "speaker": "mimoza"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
       "role": "girl_child",
       "voiceSettings": {
-        "rate": "-7%",
+        "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.17
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -400,75 +423,75 @@
     {
       "speaker": "mercan",
       "text": "Beklediğin için teşekkür ederim. Yarın sabah ilk iş geliyorum.",
-      "startMs": 44403,
-      "endMs": 51791,
+      "startMs": 44423,
+      "endMs": 51811,
       "sentences": [
         {
           "text": "Beklediğin için teşekkür ederim.",
-          "startMs": 44403,
-          "endMs": 47687,
+          "startMs": 44423,
+          "endMs": 47707,
           "kind": "dialogue"
         },
         {
           "text": "Yarın sabah ilk iş geliyorum.",
-          "startMs": 48507,
-          "endMs": 51791,
+          "startMs": 48527,
+          "endMs": 51811,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Beklediğin",
-          "startMs": 44509,
-          "endMs": 45118,
+          "startMs": 44529,
+          "endMs": 45138,
           "speaker": "mercan"
         },
         {
           "text": "için",
-          "startMs": 45118,
-          "endMs": 45422,
+          "startMs": 45138,
+          "endMs": 45442,
           "speaker": "mercan"
         },
         {
           "text": "teşekkür",
-          "startMs": 45422,
-          "endMs": 46015,
+          "startMs": 45442,
+          "endMs": 46035,
           "speaker": "mercan"
         },
         {
           "text": "ederim",
-          "startMs": 46015,
-          "endMs": 46435,
+          "startMs": 46035,
+          "endMs": 46455,
           "speaker": "mercan"
         },
         {
           "text": "Yarın",
-          "startMs": 48613,
-          "endMs": 48976,
+          "startMs": 48633,
+          "endMs": 48996,
           "speaker": "mercan"
         },
         {
           "text": "sabah",
-          "startMs": 48976,
-          "endMs": 49395,
+          "startMs": 48996,
+          "endMs": 49415,
           "speaker": "mercan"
         },
         {
           "text": "ilk",
-          "startMs": 49439,
-          "endMs": 49671,
+          "startMs": 49459,
+          "endMs": 49691,
           "speaker": "mercan"
         },
         {
           "text": "iş",
-          "startMs": 49699,
-          "endMs": 49917,
+          "startMs": 49719,
+          "endMs": 49937,
           "speaker": "mercan"
         },
         {
           "text": "geliyorum",
-          "startMs": 49931,
-          "endMs": 50496,
+          "startMs": 49951,
+          "endMs": 50516,
           "speaker": "mercan"
         }
       ],
@@ -478,7 +501,7 @@
         "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.29
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -486,99 +509,99 @@
     {
       "speaker": "narrator",
       "text": "Ömer çivi kutusunu duvarın üstüne koydu. Kutunun kapağında Mercan'ın adı kurşun kalemle yazılıydı.",
-      "startMs": 52341,
-      "endMs": 62737,
+      "startMs": 52361,
+      "endMs": 62757,
       "sentences": [
         {
           "text": "Ömer çivi kutusunu duvarın üstüne koydu.",
-          "startMs": 52341,
-          "endMs": 56757,
+          "startMs": 52361,
+          "endMs": 56777,
           "kind": "narration"
         },
         {
           "text": "Kutunun kapağında Mercan'ın adı kurşun kalemle yazılıydı.",
-          "startMs": 57577,
-          "endMs": 62737,
+          "startMs": 57597,
+          "endMs": 62757,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Ömer",
-          "startMs": 52449,
-          "endMs": 53140,
+          "startMs": 52469,
+          "endMs": 53160,
           "speaker": "narrator"
         },
         {
           "text": "çivi",
-          "startMs": 53155,
-          "endMs": 53449,
+          "startMs": 53175,
+          "endMs": 53469,
           "speaker": "narrator"
         },
         {
           "text": "kutusunu",
-          "startMs": 53449,
-          "endMs": 54008,
+          "startMs": 53469,
+          "endMs": 54028,
           "speaker": "narrator"
         },
         {
           "text": "duvarın",
-          "startMs": 54008,
-          "endMs": 54464,
+          "startMs": 54028,
+          "endMs": 54484,
           "speaker": "narrator"
         },
         {
           "text": "üstüne",
-          "startMs": 54464,
-          "endMs": 54876,
+          "startMs": 54484,
+          "endMs": 54896,
           "speaker": "narrator"
         },
         {
           "text": "koydu",
-          "startMs": 54876,
-          "endMs": 55346,
+          "startMs": 54896,
+          "endMs": 55366,
           "speaker": "narrator"
         },
         {
           "text": "Kutunun",
-          "startMs": 57685,
-          "endMs": 58259,
+          "startMs": 57705,
+          "endMs": 58279,
           "speaker": "narrator"
         },
         {
           "text": "kapağında",
-          "startMs": 58259,
-          "endMs": 58935,
+          "startMs": 58279,
+          "endMs": 58955,
           "speaker": "narrator"
         },
         {
           "text": "Mercan'ın",
-          "startMs": 58935,
-          "endMs": 59568,
+          "startMs": 58955,
+          "endMs": 59588,
           "speaker": "narrator"
         },
         {
           "text": "adı",
-          "startMs": 59568,
-          "endMs": 59774,
+          "startMs": 59588,
+          "endMs": 59794,
           "speaker": "narrator"
         },
         {
           "text": "kurşun",
-          "startMs": 59774,
-          "endMs": 60215,
+          "startMs": 59794,
+          "endMs": 60235,
           "speaker": "narrator"
         },
         {
           "text": "kalemle",
-          "startMs": 60215,
-          "endMs": 60729,
+          "startMs": 60235,
+          "endMs": 60749,
           "speaker": "narrator"
         },
         {
           "text": "yazılıydı",
-          "startMs": 60729,
-          "endMs": 61376,
+          "startMs": 60749,
+          "endMs": 61396,
           "speaker": "narrator"
         }
       ],
@@ -592,5 +615,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

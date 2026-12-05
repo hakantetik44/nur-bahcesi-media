@@ -1,11 +1,22 @@
 {
   "pageNumber": 12,
-  "durationMs": 134544,
+  "durationMs": 134568,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 6314
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 29094
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -675,7 +686,7 @@
       "speaker": "mercan",
       "text": "Rabbim, onlar beni küçükken nasıl yetiştirdilerse Sen de onlara öyle merhamet et.",
       "startMs": 89380,
-      "endMs": 98351,
+      "endMs": 98359,
       "sentences": [
         {
           "text": "Rabbim,",
@@ -686,7 +697,7 @@
         {
           "text": "onlar beni küçükken nasıl yetiştirdilerse Sen de onlara öyle merhamet et.",
           "startMs": 91769,
-          "endMs": 98291,
+          "endMs": 98299,
           "kind": "dialogue"
         }
       ],
@@ -700,67 +711,67 @@
         {
           "text": "onlar",
           "startMs": 91876,
-          "endMs": 92313,
+          "endMs": 92314,
           "speaker": "mercan"
         },
         {
           "text": "beni",
-          "startMs": 92314,
-          "endMs": 92548,
+          "startMs": 92315,
+          "endMs": 92549,
           "speaker": "mercan"
         },
         {
           "text": "küçükken",
-          "startMs": 92548,
-          "endMs": 93189,
+          "startMs": 92549,
+          "endMs": 93191,
           "speaker": "mercan"
         },
         {
           "text": "nasıl",
-          "startMs": 93189,
-          "endMs": 93568,
+          "startMs": 93191,
+          "endMs": 93570,
           "speaker": "mercan"
         },
         {
           "text": "yetiştirdilerse",
-          "startMs": 93568,
-          "endMs": 94735,
+          "startMs": 93570,
+          "endMs": 94739,
           "speaker": "mercan"
         },
         {
           "text": "Sen",
-          "startMs": 94794,
-          "endMs": 95143,
+          "startMs": 94798,
+          "endMs": 95147,
           "speaker": "mercan"
         },
         {
           "text": "de",
-          "startMs": 95143,
-          "endMs": 95289,
+          "startMs": 95147,
+          "endMs": 95293,
           "speaker": "mercan"
         },
         {
           "text": "onlara",
-          "startMs": 95319,
-          "endMs": 95785,
+          "startMs": 95323,
+          "endMs": 95790,
           "speaker": "mercan"
         },
         {
           "text": "öyle",
-          "startMs": 95786,
-          "endMs": 96121,
+          "startMs": 95791,
+          "endMs": 96126,
           "speaker": "mercan"
         },
         {
           "text": "merhamet",
-          "startMs": 96121,
-          "endMs": 96646,
+          "startMs": 96126,
+          "endMs": 96652,
           "speaker": "mercan"
         },
         {
           "text": "et",
-          "startMs": 96646,
-          "endMs": 96894,
+          "startMs": 96652,
+          "endMs": 96900,
           "speaker": "mercan"
         }
       ],
@@ -770,7 +781,7 @@
         "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.29
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -778,55 +789,55 @@
     {
       "speaker": "kamil",
       "text": "Rabbim, onlara merhamet et…",
-      "startMs": 98901,
-      "endMs": 104600,
+      "startMs": 98909,
+      "endMs": 104606,
       "sentences": [
         {
           "text": "Rabbim,",
-          "startMs": 98901,
-          "endMs": 100908,
+          "startMs": 98909,
+          "endMs": 100914,
           "kind": "dialogue"
         },
         {
           "text": "onlara merhamet et…",
-          "startMs": 101328,
-          "endMs": 104340,
+          "startMs": 101334,
+          "endMs": 104346,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Rabbim",
-          "startMs": 99004,
-          "endMs": 99675,
+          "startMs": 99012,
+          "endMs": 99682,
           "speaker": "kamil"
         },
         {
           "text": "onlara",
-          "startMs": 101432,
-          "endMs": 102156,
+          "startMs": 101438,
+          "endMs": 102162,
           "speaker": "kamil"
         },
         {
           "text": "merhamet",
-          "startMs": 102156,
-          "endMs": 102738,
+          "startMs": 102162,
+          "endMs": 102744,
           "speaker": "kamil"
         },
         {
           "text": "et",
-          "startMs": 102781,
-          "endMs": 102966,
+          "startMs": 102787,
+          "endMs": 102972,
           "speaker": "kamil"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-3%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 16.14
+        "childSemitones": 15.95
       },
       "emotion": null,
       "kind": "dialogue"
@@ -834,105 +845,105 @@
     {
       "speaker": "mercan",
       "text": "Annemin başı ağrırken ben acele ettim. Şimdi bu duayı onun için de okumak istiyorum.",
-      "startMs": 105150,
-      "endMs": 114461,
+      "startMs": 105156,
+      "endMs": 114475,
       "sentences": [
         {
           "text": "Annemin başı ağrırken ben acele ettim.",
-          "startMs": 105150,
-          "endMs": 109229,
+          "startMs": 105156,
+          "endMs": 109237,
           "kind": "dialogue"
         },
         {
           "text": "Şimdi bu duayı onun için de okumak istiyorum.",
-          "startMs": 110049,
-          "endMs": 114461,
+          "startMs": 110057,
+          "endMs": 114475,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Annemin",
-          "startMs": 105257,
-          "endMs": 105751,
+          "startMs": 105263,
+          "endMs": 105757,
           "speaker": "mercan"
         },
         {
           "text": "başı",
-          "startMs": 105751,
-          "endMs": 106071,
+          "startMs": 105757,
+          "endMs": 106077,
           "speaker": "mercan"
         },
         {
           "text": "ağrırken",
-          "startMs": 106071,
-          "endMs": 106769,
+          "startMs": 106077,
+          "endMs": 106775,
           "speaker": "mercan"
         },
         {
           "text": "ben",
-          "startMs": 106769,
-          "endMs": 107001,
+          "startMs": 106775,
+          "endMs": 107008,
           "speaker": "mercan"
         },
         {
           "text": "acele",
-          "startMs": 107001,
-          "endMs": 107378,
+          "startMs": 107008,
+          "endMs": 107385,
           "speaker": "mercan"
         },
         {
           "text": "ettim",
-          "startMs": 107378,
-          "endMs": 107858,
+          "startMs": 107385,
+          "endMs": 107866,
           "speaker": "mercan"
         },
         {
           "text": "Şimdi",
-          "startMs": 110156,
-          "endMs": 110606,
+          "startMs": 110164,
+          "endMs": 110615,
           "speaker": "mercan"
         },
         {
           "text": "bu",
-          "startMs": 110606,
-          "endMs": 110767,
+          "startMs": 110615,
+          "endMs": 110776,
           "speaker": "mercan"
         },
         {
           "text": "duayı",
-          "startMs": 110767,
-          "endMs": 111261,
+          "startMs": 110776,
+          "endMs": 111270,
           "speaker": "mercan"
         },
         {
           "text": "onun",
-          "startMs": 111276,
-          "endMs": 111610,
+          "startMs": 111285,
+          "endMs": 111620,
           "speaker": "mercan"
         },
         {
           "text": "için",
-          "startMs": 111610,
-          "endMs": 111915,
+          "startMs": 111620,
+          "endMs": 111926,
           "speaker": "mercan"
         },
         {
           "text": "de",
-          "startMs": 111915,
-          "endMs": 112060,
+          "startMs": 111926,
+          "endMs": 112071,
           "speaker": "mercan"
         },
         {
           "text": "okumak",
-          "startMs": 112060,
-          "endMs": 112511,
+          "startMs": 112071,
+          "endMs": 112522,
           "speaker": "mercan"
         },
         {
           "text": "istiyorum",
-          "startMs": 112525,
-          "endMs": 113179,
+          "startMs": 112536,
+          "endMs": 113191,
           "speaker": "mercan"
         }
       ],
@@ -942,7 +953,7 @@
         "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.29
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -950,39 +961,39 @@
     {
       "speaker": "narrator",
       "text": "Rabbi’rhamhümâ kemâ rabbeyânî sagîrâ.",
-      "startMs": 115661,
-      "endMs": 119909,
+      "startMs": 115675,
+      "endMs": 119923,
       "sentences": [
         {
           "text": "Rabbi’rhamhümâ kemâ rabbeyânî sagîrâ.",
-          "startMs": 115661,
-          "endMs": 119909,
+          "startMs": 115675,
+          "endMs": 119923,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Rabbi’rhamhümâ",
-          "startMs": 115773,
-          "endMs": 116914,
+          "startMs": 115787,
+          "endMs": 116928,
           "speaker": "narrator"
         },
         {
           "text": "kemâ",
-          "startMs": 116929,
-          "endMs": 117257,
+          "startMs": 116943,
+          "endMs": 117271,
           "speaker": "narrator"
         },
         {
           "text": "rabbeyânî",
-          "startMs": 117273,
-          "endMs": 117898,
+          "startMs": 117287,
+          "endMs": 117912,
           "speaker": "narrator"
         },
         {
           "text": "sagîrâ",
-          "startMs": 117898,
-          "endMs": 118476,
+          "startMs": 117912,
+          "endMs": 118490,
           "speaker": "narrator"
         }
       ],
@@ -999,99 +1010,99 @@
     {
       "speaker": "narrator",
       "text": "Rabbim! Onlar küçüklüğümde beni nasıl merhametle yetiştirdilerse, Sen de onlara merhamet et.",
-      "startMs": 121109,
-      "endMs": 134477,
+      "startMs": 121123,
+      "endMs": 134491,
       "sentences": [
         {
           "text": "Rabbim!",
-          "startMs": 121109,
-          "endMs": 123317,
+          "startMs": 121123,
+          "endMs": 123331,
           "kind": "narration"
         },
         {
           "text": "Onlar küçüklüğümde beni nasıl merhametle yetiştirdilerse,",
-          "startMs": 124037,
-          "endMs": 130157,
+          "startMs": 124051,
+          "endMs": 130171,
           "kind": "narration"
         },
         {
           "text": "Sen de onlara merhamet et.",
-          "startMs": 130577,
-          "endMs": 134417,
+          "startMs": 130591,
+          "endMs": 134431,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Rabbim",
-          "startMs": 121221,
-          "endMs": 122002,
+          "startMs": 121235,
+          "endMs": 122016,
           "speaker": "narrator"
         },
         {
           "text": "Onlar",
-          "startMs": 124149,
-          "endMs": 124993,
+          "startMs": 124163,
+          "endMs": 125007,
           "speaker": "narrator"
         },
         {
           "text": "küçüklüğümde",
-          "startMs": 124993,
-          "endMs": 125852,
+          "startMs": 125007,
+          "endMs": 125866,
           "speaker": "narrator"
         },
         {
           "text": "beni",
-          "startMs": 125852,
-          "endMs": 126180,
+          "startMs": 125866,
+          "endMs": 126194,
           "speaker": "narrator"
         },
         {
           "text": "nasıl",
-          "startMs": 126180,
-          "endMs": 126665,
+          "startMs": 126194,
+          "endMs": 126679,
           "speaker": "narrator"
         },
         {
           "text": "merhametle",
-          "startMs": 126665,
-          "endMs": 127446,
+          "startMs": 126679,
+          "endMs": 127460,
           "speaker": "narrator"
         },
         {
           "text": "yetiştirdilerse",
-          "startMs": 127446,
-          "endMs": 128696,
+          "startMs": 127460,
+          "endMs": 128710,
           "speaker": "narrator"
         },
         {
           "text": "Sen",
-          "startMs": 130692,
-          "endMs": 131087,
+          "startMs": 130706,
+          "endMs": 131101,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 131252,
-          "endMs": 131350,
+          "startMs": 131266,
+          "endMs": 131364,
           "speaker": "narrator"
         },
         {
           "text": "onlara",
-          "startMs": 131400,
-          "endMs": 131975,
+          "startMs": 131414,
+          "endMs": 131989,
           "speaker": "narrator"
         },
         {
           "text": "merhamet",
-          "startMs": 131975,
-          "endMs": 132633,
+          "startMs": 131989,
+          "endMs": 132647,
           "speaker": "narrator"
         },
         {
           "text": "et",
-          "startMs": 132666,
-          "endMs": 132880,
+          "startMs": 132680,
+          "endMs": 132894,
           "speaker": "narrator"
         }
       ],
@@ -1105,5 +1116,6 @@
       "emotion": null,
       "kind": "dua_meaning"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

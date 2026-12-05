@@ -1,11 +1,30 @@
 {
   "pageNumber": 10,
-  "durationMs": 130464,
+  "durationMs": 130488,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "kitchen_clink",
+        "atMs": 11930
+      },
+      {
+        "id": "door_knock",
+        "atMs": 48648
+      },
+      {
+        "id": "water_pour",
+        "atMs": 58793
+      },
+      {
+        "id": "footsteps",
+        "atMs": 106832
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -512,36 +531,36 @@
       "speaker": "mercan",
       "text": "Ben Annemi incitmek istemedim. Acele ettim. Acele, incitmenin kapısını çalıyor mu, Dede?",
       "startMs": 67132,
-      "endMs": 82264,
+      "endMs": 82278,
       "sentences": [
         {
           "text": "Ben Annemi incitmek istemedim.",
           "startMs": 67132,
-          "endMs": 70484,
+          "endMs": 70486,
           "kind": "dialogue"
         },
         {
           "text": "Acele ettim.",
-          "startMs": 71304,
-          "endMs": 73529,
+          "startMs": 71306,
+          "endMs": 73534,
           "kind": "dialogue"
         },
         {
           "text": "Acele,",
-          "startMs": 74349,
-          "endMs": 76188,
+          "startMs": 74354,
+          "endMs": 76201,
           "kind": "dialogue"
         },
         {
           "text": "incitmenin kapısını çalıyor mu,",
-          "startMs": 76608,
-          "endMs": 79918,
+          "startMs": 76621,
+          "endMs": 79931,
           "kind": "dialogue"
         },
         {
           "text": "Dede?",
-          "startMs": 80338,
-          "endMs": 82184,
+          "startMs": 80351,
+          "endMs": 82198,
           "kind": "dialogue"
         }
       ],
@@ -561,61 +580,61 @@
         {
           "text": "incitmek",
           "startMs": 67976,
-          "endMs": 68526,
+          "endMs": 68527,
           "speaker": "mercan"
         },
         {
           "text": "istemedim",
-          "startMs": 68540,
-          "endMs": 69235,
+          "startMs": 68541,
+          "endMs": 69236,
           "speaker": "mercan"
         },
         {
           "text": "Acele",
-          "startMs": 71409,
-          "endMs": 71854,
+          "startMs": 71412,
+          "endMs": 71857,
           "speaker": "mercan"
         },
         {
           "text": "ettim",
-          "startMs": 71854,
-          "endMs": 72328,
+          "startMs": 71857,
+          "endMs": 72331,
           "speaker": "mercan"
         },
         {
           "text": "Acele",
-          "startMs": 74455,
-          "endMs": 74990,
+          "startMs": 74461,
+          "endMs": 74997,
           "speaker": "mercan"
         },
         {
           "text": "incitmenin",
-          "startMs": 76714,
-          "endMs": 77381,
+          "startMs": 76727,
+          "endMs": 77394,
           "speaker": "mercan"
         },
         {
           "text": "kapısını",
-          "startMs": 77381,
-          "endMs": 77932,
+          "startMs": 77394,
+          "endMs": 77945,
           "speaker": "mercan"
         },
         {
           "text": "çalıyor",
-          "startMs": 77932,
-          "endMs": 78468,
+          "startMs": 77945,
+          "endMs": 78481,
           "speaker": "mercan"
         },
         {
           "text": "mu",
-          "startMs": 78468,
-          "endMs": 78699,
+          "startMs": 78481,
+          "endMs": 78712,
           "speaker": "mercan"
         },
         {
           "text": "Dede",
-          "startMs": 80444,
-          "endMs": 80836,
+          "startMs": 80458,
+          "endMs": 80849,
           "speaker": "mercan"
         }
       ],
@@ -625,7 +644,7 @@
         "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.29
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -633,237 +652,237 @@
     {
       "speaker": "dede",
       "text": "Çalabiliyor. Acele, ‘benim işim önce’ der. Merhamet ise, ‘onun yorgunluğu önce’ der. İkisinin arasında ince bir eşik vardır. O eşiğin adı, ihsandır. İhsan, iyiliğin güzelce, özenle yapılmasıdır.",
-      "startMs": 82814,
-      "endMs": 121114,
+      "startMs": 82828,
+      "endMs": 121128,
       "sentences": [
         {
           "text": "Çalabiliyor.",
-          "startMs": 82814,
-          "endMs": 85214,
+          "startMs": 82828,
+          "endMs": 85228,
           "kind": "dialogue"
         },
         {
           "text": "Acele,",
-          "startMs": 86034,
-          "endMs": 88146,
+          "startMs": 86048,
+          "endMs": 88160,
           "kind": "dialogue"
         },
         {
           "text": "‘benim işim önce’ der.",
-          "startMs": 88566,
-          "endMs": 91926,
+          "startMs": 88580,
+          "endMs": 91940,
           "kind": "dialogue"
         },
         {
           "text": "Merhamet ise,",
-          "startMs": 92746,
-          "endMs": 95650,
+          "startMs": 92760,
+          "endMs": 95664,
           "kind": "dialogue"
         },
         {
           "text": "‘onun yorgunluğu önce’ der.",
-          "startMs": 96130,
-          "endMs": 99826,
+          "startMs": 96144,
+          "endMs": 99840,
           "kind": "dialogue"
         },
         {
           "text": "İkisinin arasında ince bir eşik vardır.",
-          "startMs": 100646,
-          "endMs": 105110,
+          "startMs": 100660,
+          "endMs": 105124,
           "kind": "dialogue"
         },
         {
           "text": "O eşiğin adı,",
-          "startMs": 105930,
-          "endMs": 108498,
+          "startMs": 105944,
+          "endMs": 108512,
           "kind": "dialogue"
         },
         {
           "text": "ihsandır.",
-          "startMs": 108918,
-          "endMs": 111294,
+          "startMs": 108932,
+          "endMs": 111308,
           "kind": "dialogue"
         },
         {
           "text": "İhsan,",
-          "startMs": 112114,
-          "endMs": 114226,
+          "startMs": 112128,
+          "endMs": 114240,
           "kind": "dialogue"
         },
         {
           "text": "iyiliğin güzelce,",
-          "startMs": 114646,
-          "endMs": 117454,
+          "startMs": 114660,
+          "endMs": 117468,
           "kind": "dialogue"
         },
         {
           "text": "özenle yapılmasıdır.",
-          "startMs": 117874,
-          "endMs": 121114,
+          "startMs": 117888,
+          "endMs": 121128,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Çalabiliyor",
-          "startMs": 82924,
-          "endMs": 83763,
+          "startMs": 82938,
+          "endMs": 83777,
           "speaker": "dede"
         },
         {
           "text": "Acele",
-          "startMs": 86144,
-          "endMs": 86876,
+          "startMs": 86158,
+          "endMs": 86890,
           "speaker": "dede"
         },
         {
           "text": "benim",
-          "startMs": 88676,
-          "endMs": 89378,
+          "startMs": 88690,
+          "endMs": 89392,
           "speaker": "dede"
         },
         {
           "text": "işim",
-          "startMs": 89378,
-          "endMs": 89744,
+          "startMs": 89392,
+          "endMs": 89758,
           "speaker": "dede"
         },
         {
           "text": "önce",
-          "startMs": 89744,
-          "endMs": 90140,
+          "startMs": 89758,
+          "endMs": 90154,
           "speaker": "dede"
         },
         {
           "text": "der",
-          "startMs": 90201,
-          "endMs": 90536,
+          "startMs": 90215,
+          "endMs": 90550,
           "speaker": "dede"
         },
         {
           "text": "Merhamet",
-          "startMs": 92860,
-          "endMs": 93741,
+          "startMs": 92874,
+          "endMs": 93755,
           "speaker": "dede"
         },
         {
           "text": "ise",
-          "startMs": 93757,
-          "endMs": 94190,
+          "startMs": 93771,
+          "endMs": 94204,
           "speaker": "dede"
         },
         {
           "text": "onun",
-          "startMs": 96240,
-          "endMs": 96820,
+          "startMs": 96254,
+          "endMs": 96834,
           "speaker": "dede"
         },
         {
           "text": "yorgunluğu",
-          "startMs": 96820,
-          "endMs": 97567,
+          "startMs": 96834,
+          "endMs": 97581,
           "speaker": "dede"
         },
         {
           "text": "önce",
-          "startMs": 97567,
-          "endMs": 98009,
+          "startMs": 97581,
+          "endMs": 98023,
           "speaker": "dede"
         },
         {
           "text": "der",
-          "startMs": 98070,
-          "endMs": 98405,
+          "startMs": 98084,
+          "endMs": 98419,
           "speaker": "dede"
         },
         {
           "text": "İkisinin",
-          "startMs": 100756,
-          "endMs": 101625,
+          "startMs": 100770,
+          "endMs": 101639,
           "speaker": "dede"
         },
         {
           "text": "arasında",
-          "startMs": 101625,
-          "endMs": 102220,
+          "startMs": 101639,
+          "endMs": 102234,
           "speaker": "dede"
         },
         {
           "text": "ince",
-          "startMs": 102220,
-          "endMs": 102601,
+          "startMs": 102234,
+          "endMs": 102615,
           "speaker": "dede"
         },
         {
           "text": "bir",
-          "startMs": 102601,
-          "endMs": 102769,
+          "startMs": 102615,
+          "endMs": 102783,
           "speaker": "dede"
         },
         {
           "text": "eşik",
-          "startMs": 102769,
-          "endMs": 103074,
+          "startMs": 102783,
+          "endMs": 103088,
           "speaker": "dede"
         },
         {
           "text": "vardır",
-          "startMs": 103074,
-          "endMs": 103683,
+          "startMs": 103088,
+          "endMs": 103697,
           "speaker": "dede"
         },
         {
           "text": "O",
-          "startMs": 106040,
-          "endMs": 106178,
+          "startMs": 106054,
+          "endMs": 106192,
           "speaker": "dede"
         },
         {
           "text": "eşiğin",
-          "startMs": 106345,
-          "endMs": 106818,
+          "startMs": 106359,
+          "endMs": 106832,
           "speaker": "dede"
         },
         {
           "text": "adı",
-          "startMs": 106818,
-          "endMs": 107153,
+          "startMs": 106832,
+          "endMs": 107167,
           "speaker": "dede"
         },
         {
           "text": "ihsandır",
-          "startMs": 109028,
-          "endMs": 109913,
+          "startMs": 109042,
+          "endMs": 109927,
           "speaker": "dede"
         },
         {
           "text": "İhsan",
-          "startMs": 112224,
-          "endMs": 112956,
+          "startMs": 112238,
+          "endMs": 112970,
           "speaker": "dede"
         },
         {
           "text": "iyiliğin",
-          "startMs": 114756,
-          "endMs": 115320,
+          "startMs": 114770,
+          "endMs": 115334,
           "speaker": "dede"
         },
         {
           "text": "güzelce",
-          "startMs": 115336,
-          "endMs": 116113,
+          "startMs": 115350,
+          "endMs": 116127,
           "speaker": "dede"
         },
         {
           "text": "özenle",
-          "startMs": 117984,
-          "endMs": 118808,
+          "startMs": 117998,
+          "endMs": 118822,
           "speaker": "dede"
         },
         {
           "text": "yapılmasıdır",
-          "startMs": 118808,
-          "endMs": 119707,
+          "startMs": 118822,
+          "endMs": 119721,
           "speaker": "dede"
         }
       ],
@@ -880,81 +899,81 @@
     {
       "speaker": "narrator",
       "text": "İncirden bir yaprak düştü. Mercan onu ezmeden alıp kenara koydu.",
-      "startMs": 121664,
-      "endMs": 130404,
+      "startMs": 121678,
+      "endMs": 130418,
       "sentences": [
         {
           "text": "İncirden bir yaprak düştü.",
-          "startMs": 121664,
-          "endMs": 125264,
+          "startMs": 121678,
+          "endMs": 125278,
           "kind": "narration"
         },
         {
           "text": "Mercan onu ezmeden alıp kenara koydu.",
-          "startMs": 126084,
-          "endMs": 130404,
+          "startMs": 126098,
+          "endMs": 130418,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "İncirden",
-          "startMs": 121772,
-          "endMs": 122699,
+          "startMs": 121786,
+          "endMs": 122713,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 122728,
-          "endMs": 122905,
+          "startMs": 122742,
+          "endMs": 122919,
           "speaker": "narrator"
         },
         {
           "text": "yaprak",
-          "startMs": 122905,
-          "endMs": 123405,
+          "startMs": 122919,
+          "endMs": 123419,
           "speaker": "narrator"
         },
         {
           "text": "düştü",
-          "startMs": 123419,
-          "endMs": 123890,
+          "startMs": 123433,
+          "endMs": 123904,
           "speaker": "narrator"
         },
         {
           "text": "Mercan",
-          "startMs": 126192,
-          "endMs": 126986,
+          "startMs": 126206,
+          "endMs": 127000,
           "speaker": "narrator"
         },
         {
           "text": "onu",
-          "startMs": 126986,
-          "endMs": 127236,
+          "startMs": 127000,
+          "endMs": 127250,
           "speaker": "narrator"
         },
         {
           "text": "ezmeden",
-          "startMs": 127236,
-          "endMs": 127825,
+          "startMs": 127250,
+          "endMs": 127839,
           "speaker": "narrator"
         },
         {
           "text": "alıp",
-          "startMs": 127825,
-          "endMs": 128104,
+          "startMs": 127839,
+          "endMs": 128118,
           "speaker": "narrator"
         },
         {
           "text": "kenara",
-          "startMs": 128148,
-          "endMs": 128545,
+          "startMs": 128162,
+          "endMs": 128559,
           "speaker": "narrator"
         },
         {
           "text": "koydu",
-          "startMs": 128545,
-          "endMs": 129001,
+          "startMs": 128559,
+          "endMs": 129015,
           "speaker": "narrator"
         }
       ],
@@ -968,5 +987,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

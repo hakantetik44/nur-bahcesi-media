@@ -1,11 +1,26 @@
 {
   "pageNumber": 11,
-  "durationMs": 123864,
+  "durationMs": 123888,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_chirp",
+        "atMs": 55282
+      },
+      {
+        "id": "footsteps",
+        "atMs": 64245
+      },
+      {
+        "id": "door_knock",
+        "atMs": 96581
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -459,72 +474,72 @@
       "speaker": "kamil",
       "text": "Kanat mı, Dede? Kuş gibi mi?",
       "startMs": 50078,
-      "endMs": 57418,
+      "endMs": 57417,
       "sentences": [
         {
           "text": "Kanat mı,",
           "startMs": 50078,
-          "endMs": 52102,
+          "endMs": 52108,
           "kind": "dialogue"
         },
         {
           "text": "Dede?",
-          "startMs": 52522,
-          "endMs": 54346,
+          "startMs": 52528,
+          "endMs": 54339,
           "kind": "dialogue"
         },
         {
           "text": "Kuş gibi mi?",
-          "startMs": 55186,
-          "endMs": 57338,
+          "startMs": 55179,
+          "endMs": 57337,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Kanat",
-          "startMs": 50180,
-          "endMs": 50654,
+          "startMs": 50181,
+          "endMs": 50656,
           "speaker": "kamil"
         },
         {
           "text": "mı",
-          "startMs": 50696,
-          "endMs": 50891,
+          "startMs": 50698,
+          "endMs": 50893,
           "speaker": "kamil"
         },
         {
           "text": "Dede",
-          "startMs": 52627,
-          "endMs": 53144,
+          "startMs": 52632,
+          "endMs": 53145,
           "speaker": "kamil"
         },
         {
           "text": "Kuş",
-          "startMs": 55289,
-          "endMs": 55682,
+          "startMs": 55282,
+          "endMs": 55676,
           "speaker": "kamil"
         },
         {
           "text": "gibi",
-          "startMs": 55711,
-          "endMs": 55977,
+          "startMs": 55705,
+          "endMs": 55972,
           "speaker": "kamil"
         },
         {
           "text": "mi",
-          "startMs": 55977,
-          "endMs": 56159,
+          "startMs": 55972,
+          "endMs": 56155,
           "speaker": "kamil"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-3%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 16.14
+        "childSemitones": 15.95
       },
       "emotion": null,
       "kind": "dialogue"
@@ -532,183 +547,183 @@
     {
       "speaker": "dede",
       "text": "Kuşun kanadı, yavruyu örter, evladım. Sert esmez, ezmez. Anne-babaya kanat germek, sesini yumuşatmak, onları üşütmemek, yalnız bırakmamaktır. Yüz çevirmemektir.",
-      "startMs": 57968,
-      "endMs": 91796,
+      "startMs": 57967,
+      "endMs": 91795,
       "sentences": [
         {
           "text": "Kuşun kanadı,",
-          "startMs": 57968,
-          "endMs": 60488,
+          "startMs": 57967,
+          "endMs": 60487,
           "kind": "dialogue"
         },
         {
           "text": "yavruyu örter,",
-          "startMs": 60908,
-          "endMs": 63716,
+          "startMs": 60907,
+          "endMs": 63715,
           "kind": "dialogue"
         },
         {
           "text": "evladım.",
-          "startMs": 64136,
-          "endMs": 66512,
+          "startMs": 64135,
+          "endMs": 66511,
           "kind": "dialogue"
         },
         {
           "text": "Sert esmez,",
-          "startMs": 67332,
-          "endMs": 69948,
+          "startMs": 67331,
+          "endMs": 69947,
           "kind": "dialogue"
         },
         {
           "text": "ezmez.",
-          "startMs": 70368,
-          "endMs": 72504,
+          "startMs": 70367,
+          "endMs": 72503,
           "kind": "dialogue"
         },
         {
           "text": "Anne-babaya kanat germek,",
-          "startMs": 73324,
-          "endMs": 77068,
+          "startMs": 73323,
+          "endMs": 77067,
           "kind": "dialogue"
         },
         {
           "text": "sesini yumuşatmak,",
-          "startMs": 77488,
-          "endMs": 80512,
+          "startMs": 77487,
+          "endMs": 80511,
           "kind": "dialogue"
         },
         {
           "text": "onları üşütmemek,",
-          "startMs": 80932,
-          "endMs": 84100,
+          "startMs": 80931,
+          "endMs": 84099,
           "kind": "dialogue"
         },
         {
           "text": "yalnız bırakmamaktır.",
-          "startMs": 84520,
-          "endMs": 87904,
+          "startMs": 84519,
+          "endMs": 87903,
           "kind": "dialogue"
         },
         {
           "text": "Yüz çevirmemektir.",
-          "startMs": 88724,
-          "endMs": 91796,
+          "startMs": 88723,
+          "endMs": 91795,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Kuşun",
-          "startMs": 58078,
-          "endMs": 58536,
+          "startMs": 58077,
+          "endMs": 58535,
           "speaker": "dede"
         },
         {
           "text": "kanadı",
-          "startMs": 58536,
-          "endMs": 59115,
+          "startMs": 58535,
+          "endMs": 59114,
           "speaker": "dede"
         },
         {
           "text": "yavruyu",
-          "startMs": 61018,
-          "endMs": 61781,
+          "startMs": 61017,
+          "endMs": 61780,
           "speaker": "dede"
         },
         {
           "text": "örter",
-          "startMs": 61781,
-          "endMs": 62345,
+          "startMs": 61780,
+          "endMs": 62344,
           "speaker": "dede"
         },
         {
           "text": "evladım",
-          "startMs": 64246,
-          "endMs": 65176,
+          "startMs": 64245,
+          "endMs": 65175,
           "speaker": "dede"
         },
         {
           "text": "Sert",
-          "startMs": 67442,
-          "endMs": 67945,
+          "startMs": 67441,
+          "endMs": 67944,
           "speaker": "dede"
         },
         {
           "text": "esmez",
-          "startMs": 67961,
-          "endMs": 68540,
+          "startMs": 67960,
+          "endMs": 68539,
           "speaker": "dede"
         },
         {
           "text": "ezmez",
-          "startMs": 70478,
-          "endMs": 71286,
+          "startMs": 70477,
+          "endMs": 71285,
           "speaker": "dede"
         },
         {
           "text": "Anne-babaya",
-          "startMs": 73434,
-          "endMs": 74593,
+          "startMs": 73433,
+          "endMs": 74592,
           "speaker": "dede"
         },
         {
           "text": "kanat",
-          "startMs": 74593,
-          "endMs": 75050,
+          "startMs": 74592,
+          "endMs": 75049,
           "speaker": "dede"
         },
         {
           "text": "germek",
-          "startMs": 75066,
-          "endMs": 75584,
+          "startMs": 75065,
+          "endMs": 75583,
           "speaker": "dede"
         },
         {
           "text": "sesini",
-          "startMs": 77598,
-          "endMs": 78208,
+          "startMs": 77597,
+          "endMs": 78207,
           "speaker": "dede"
         },
         {
           "text": "yumuşatmak",
-          "startMs": 78208,
-          "endMs": 79092,
+          "startMs": 78207,
+          "endMs": 79091,
           "speaker": "dede"
         },
         {
           "text": "onları",
-          "startMs": 81042,
-          "endMs": 81759,
+          "startMs": 81041,
+          "endMs": 81758,
           "speaker": "dede"
         },
         {
           "text": "üşütmemek",
-          "startMs": 81759,
-          "endMs": 82628,
+          "startMs": 81758,
+          "endMs": 82627,
           "speaker": "dede"
         },
         {
           "text": "yalnız",
-          "startMs": 84630,
-          "endMs": 85423,
+          "startMs": 84629,
+          "endMs": 85422,
           "speaker": "dede"
         },
         {
           "text": "bırakmamaktır",
-          "startMs": 85423,
-          "endMs": 86475,
+          "startMs": 85422,
+          "endMs": 86474,
           "speaker": "dede"
         },
         {
           "text": "Yüz",
-          "startMs": 88834,
-          "endMs": 89231,
+          "startMs": 88833,
+          "endMs": 89230,
           "speaker": "dede"
         },
         {
           "text": "çevirmemektir",
-          "startMs": 89322,
-          "endMs": 90405,
+          "startMs": 89321,
+          "endMs": 90404,
           "speaker": "dede"
         }
       ],
@@ -725,63 +740,63 @@
     {
       "speaker": "mercan",
       "text": "Ben bu sabah kanat germedim. Kapıyı çektim.",
-      "startMs": 92346,
-      "endMs": 98778,
+      "startMs": 92345,
+      "endMs": 98773,
       "sentences": [
         {
           "text": "Ben bu sabah kanat germedim.",
-          "startMs": 92346,
-          "endMs": 95656,
+          "startMs": 92345,
+          "endMs": 95655,
           "kind": "dialogue"
         },
         {
           "text": "Kapıyı çektim.",
-          "startMs": 96476,
-          "endMs": 98778,
+          "startMs": 96475,
+          "endMs": 98773,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Ben",
-          "startMs": 92452,
-          "endMs": 92772,
+          "startMs": 92451,
+          "endMs": 92771,
           "speaker": "mercan"
         },
         {
           "text": "bu",
-          "startMs": 92786,
-          "endMs": 92931,
+          "startMs": 92785,
+          "endMs": 92930,
           "speaker": "mercan"
         },
         {
           "text": "sabah",
-          "startMs": 92931,
-          "endMs": 93351,
+          "startMs": 92930,
+          "endMs": 93350,
           "speaker": "mercan"
         },
         {
           "text": "kanat",
-          "startMs": 93366,
-          "endMs": 93742,
+          "startMs": 93365,
+          "endMs": 93741,
           "speaker": "mercan"
         },
         {
           "text": "germedim",
-          "startMs": 93757,
-          "endMs": 94394,
+          "startMs": 93756,
+          "endMs": 94393,
           "speaker": "mercan"
         },
         {
           "text": "Kapıyı",
-          "startMs": 96582,
-          "endMs": 97028,
+          "startMs": 96581,
+          "endMs": 97026,
           "speaker": "mercan"
         },
         {
           "text": "çektim",
-          "startMs": 97028,
-          "endMs": 97575,
+          "startMs": 97026,
+          "endMs": 97572,
           "speaker": "mercan"
         }
       ],
@@ -791,7 +806,7 @@
         "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.29
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -799,141 +814,141 @@
     {
       "speaker": "dede",
       "text": "Şimdi öğrendin. Öğrenilen kanat, yarın tekrar gerilir. Dua da bunun içinde. Gelin, o duayı yavaşça öğrenelim.",
-      "startMs": 99328,
-      "endMs": 123808,
+      "startMs": 99323,
+      "endMs": 123803,
       "sentences": [
         {
           "text": "Şimdi öğrendin.",
-          "startMs": 99328,
-          "endMs": 102256,
+          "startMs": 99323,
+          "endMs": 102251,
           "kind": "dialogue"
         },
         {
           "text": "Öğrenilen kanat,",
-          "startMs": 103296,
-          "endMs": 106584,
+          "startMs": 103291,
+          "endMs": 106579,
           "kind": "dialogue"
         },
         {
           "text": "yarın tekrar gerilir.",
-          "startMs": 107224,
-          "endMs": 110824,
+          "startMs": 107219,
+          "endMs": 110819,
           "kind": "dialogue"
         },
         {
           "text": "Dua da bunun içinde.",
-          "startMs": 111864,
-          "endMs": 115368,
+          "startMs": 111859,
+          "endMs": 115363,
           "kind": "dialogue"
         },
         {
           "text": "Gelin,",
-          "startMs": 116468,
-          "endMs": 118868,
+          "startMs": 116463,
+          "endMs": 118863,
           "kind": "dialogue"
         },
         {
           "text": "o duayı yavaşça öğrenelim.",
-          "startMs": 119508,
-          "endMs": 123588,
+          "startMs": 119503,
+          "endMs": 123583,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Şimdi",
-          "startMs": 99445,
-          "endMs": 99969,
+          "startMs": 99440,
+          "endMs": 99964,
           "speaker": "dede"
         },
         {
           "text": "öğrendin",
-          "startMs": 99969,
-          "endMs": 100763,
+          "startMs": 99964,
+          "endMs": 100758,
           "speaker": "dede"
         },
         {
           "text": "Öğrenilen",
-          "startMs": 103413,
-          "endMs": 104427,
+          "startMs": 103408,
+          "endMs": 104422,
           "speaker": "dede"
         },
         {
           "text": "kanat",
-          "startMs": 104427,
-          "endMs": 104933,
+          "startMs": 104422,
+          "endMs": 104928,
           "speaker": "dede"
         },
         {
           "text": "yarın",
-          "startMs": 107341,
-          "endMs": 107983,
+          "startMs": 107336,
+          "endMs": 107978,
           "speaker": "dede"
         },
         {
           "text": "tekrar",
-          "startMs": 108000,
-          "endMs": 108608,
+          "startMs": 107995,
+          "endMs": 108603,
           "speaker": "dede"
         },
         {
           "text": "gerilir",
-          "startMs": 108608,
-          "endMs": 109267,
+          "startMs": 108603,
+          "endMs": 109262,
           "speaker": "dede"
         },
         {
           "text": "Dua",
-          "startMs": 111985,
-          "endMs": 112556,
+          "startMs": 111980,
+          "endMs": 112551,
           "speaker": "dede"
         },
         {
           "text": "da",
-          "startMs": 112610,
-          "endMs": 112771,
+          "startMs": 112605,
+          "endMs": 112766,
           "speaker": "dede"
         },
         {
           "text": "bunun",
-          "startMs": 112771,
-          "endMs": 113164,
+          "startMs": 112766,
+          "endMs": 113159,
           "speaker": "dede"
         },
         {
           "text": "içinde",
-          "startMs": 113164,
-          "endMs": 113771,
+          "startMs": 113159,
+          "endMs": 113766,
           "speaker": "dede"
         },
         {
           "text": "Gelin",
-          "startMs": 116585,
-          "endMs": 117396,
+          "startMs": 116580,
+          "endMs": 117391,
           "speaker": "dede"
         },
         {
           "text": "o",
-          "startMs": 119625,
-          "endMs": 119760,
+          "startMs": 119620,
+          "endMs": 119755,
           "speaker": "dede"
         },
         {
           "text": "duayı",
-          "startMs": 120064,
-          "endMs": 120672,
+          "startMs": 120059,
+          "endMs": 120667,
           "speaker": "dede"
         },
         {
           "text": "yavaşça",
-          "startMs": 120672,
-          "endMs": 121331,
+          "startMs": 120667,
+          "endMs": 121326,
           "speaker": "dede"
         },
         {
           "text": "öğrenelim",
-          "startMs": 121331,
-          "endMs": 122074,
+          "startMs": 121326,
+          "endMs": 122069,
           "speaker": "dede"
         }
       ],
@@ -947,5 +962,6 @@
       "emotion": "whisper",
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

@@ -2,10 +2,29 @@
   "pageNumber": 17,
   "durationMs": 74664,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "kitchen_clink",
+        "atMs": 4936
+      },
+      {
+        "id": "footsteps",
+        "atMs": 16478
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 29282
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 35455
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -373,18 +392,18 @@
         {
           "text": "Abi…",
           "startMs": 41570,
-          "endMs": 43403,
+          "endMs": 43410,
           "kind": "dialogue"
         },
         {
           "text": "ben…",
-          "startMs": 44703,
-          "endMs": 46526,
+          "startMs": 44710,
+          "endMs": 46527,
           "kind": "dialogue"
         },
         {
           "text": "yanlışlıkla.",
-          "startMs": 47826,
+          "startMs": 47827,
           "endMs": 50216,
           "kind": "dialogue"
         }
@@ -393,18 +412,18 @@
         {
           "text": "Abi",
           "startMs": 41676,
-          "endMs": 42252,
+          "endMs": 42255,
           "speaker": "kamil"
         },
         {
           "text": "ben",
-          "startMs": 44808,
-          "endMs": 45209,
+          "startMs": 44815,
+          "endMs": 45215,
           "speaker": "kamil"
         },
         {
           "text": "yanlışlıkla",
-          "startMs": 47929,
+          "startMs": 47930,
           "endMs": 48916,
           "speaker": "kamil"
         }
@@ -412,10 +431,10 @@
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-3%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 16.14
+        "childSemitones": 15.95
       },
       "emotion": null,
       "kind": "dialogue"
@@ -619,5 +638,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

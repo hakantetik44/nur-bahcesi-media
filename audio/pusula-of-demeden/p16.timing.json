@@ -2,10 +2,25 @@
   "pageNumber": 16,
   "durationMs": 64272,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 2300
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 13709
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 62116
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -338,24 +353,24 @@
       "speaker": "kamil",
       "text": "Abi, üzgün müsün? Ben seninle oynarım istersen.",
       "startMs": 32686,
-      "endMs": 41833,
+      "endMs": 41844,
       "sentences": [
         {
           "text": "Abi,",
           "startMs": 32686,
-          "endMs": 34516,
+          "endMs": 34526,
           "kind": "dialogue"
         },
         {
           "text": "üzgün müsün?",
-          "startMs": 34936,
-          "endMs": 37232,
+          "startMs": 34946,
+          "endMs": 37241,
           "kind": "dialogue"
         },
         {
           "text": "Ben seninle oynarım istersen.",
-          "startMs": 38072,
-          "endMs": 41833,
+          "startMs": 38081,
+          "endMs": 41844,
           "kind": "dialogue"
         }
       ],
@@ -363,53 +378,53 @@
         {
           "text": "Abi",
           "startMs": 32792,
-          "endMs": 33338,
+          "endMs": 33342,
           "speaker": "kamil"
         },
         {
           "text": "üzgün",
-          "startMs": 35039,
-          "endMs": 35574,
+          "startMs": 35049,
+          "endMs": 35584,
           "speaker": "kamil"
         },
         {
           "text": "müsün",
-          "startMs": 35574,
-          "endMs": 36081,
+          "startMs": 35584,
+          "endMs": 36091,
           "speaker": "kamil"
         },
         {
           "text": "Ben",
-          "startMs": 38177,
-          "endMs": 38535,
+          "startMs": 38186,
+          "endMs": 38545,
           "speaker": "kamil"
         },
         {
           "text": "seninle",
-          "startMs": 38793,
-          "endMs": 39265,
+          "startMs": 38803,
+          "endMs": 39275,
           "speaker": "kamil"
         },
         {
           "text": "oynarım",
-          "startMs": 39265,
-          "endMs": 39767,
+          "startMs": 39275,
+          "endMs": 39776,
           "speaker": "kamil"
         },
         {
           "text": "istersen",
-          "startMs": 39767,
-          "endMs": 40553,
+          "startMs": 39776,
+          "endMs": 40563,
           "speaker": "kamil"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-3%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 16.14
+        "childSemitones": 15.95
       },
       "emotion": null,
       "kind": "dialogue"
@@ -417,105 +432,105 @@
     {
       "speaker": "mercan",
       "text": "Biraz üzgünüm. Ama içim sabahki gibi değil, rahat. Hem çivileri bana bıraktı.",
-      "startMs": 42383,
-      "endMs": 54914,
+      "startMs": 42394,
+      "endMs": 54932,
       "sentences": [
         {
           "text": "Biraz üzgünüm.",
-          "startMs": 42383,
-          "endMs": 44779,
+          "startMs": 42394,
+          "endMs": 44795,
           "kind": "dialogue"
         },
         {
           "text": "Ama içim sabahki gibi değil,",
-          "startMs": 45599,
-          "endMs": 48712,
+          "startMs": 45615,
+          "endMs": 48735,
           "kind": "dialogue"
         },
         {
           "text": "rahat.",
-          "startMs": 49132,
-          "endMs": 50997,
+          "startMs": 49155,
+          "endMs": 51018,
           "kind": "dialogue"
         },
         {
           "text": "Hem çivileri bana bıraktı.",
-          "startMs": 51817,
-          "endMs": 54914,
+          "startMs": 51838,
+          "endMs": 54932,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Biraz",
-          "startMs": 42489,
-          "endMs": 42978,
+          "startMs": 42500,
+          "endMs": 42990,
           "speaker": "mercan"
         },
         {
           "text": "üzgünüm",
-          "startMs": 42978,
-          "endMs": 43555,
+          "startMs": 42990,
+          "endMs": 43568,
           "speaker": "mercan"
         },
         {
           "text": "Ama",
-          "startMs": 45705,
-          "endMs": 45937,
+          "startMs": 45721,
+          "endMs": 45954,
           "speaker": "mercan"
         },
         {
           "text": "içim",
-          "startMs": 45937,
-          "endMs": 46254,
+          "startMs": 45954,
+          "endMs": 46272,
           "speaker": "mercan"
         },
         {
           "text": "sabahki",
-          "startMs": 46254,
-          "endMs": 46804,
+          "startMs": 46272,
+          "endMs": 46822,
           "speaker": "mercan"
         },
         {
           "text": "gibi",
-          "startMs": 46818,
-          "endMs": 47078,
+          "startMs": 46837,
+          "endMs": 47097,
           "speaker": "mercan"
         },
         {
           "text": "değil",
-          "startMs": 47078,
-          "endMs": 47526,
+          "startMs": 47097,
+          "endMs": 47546,
           "speaker": "mercan"
         },
         {
           "text": "rahat",
-          "startMs": 49238,
-          "endMs": 49730,
+          "startMs": 49261,
+          "endMs": 49752,
           "speaker": "mercan"
         },
         {
           "text": "Hem",
-          "startMs": 51923,
-          "endMs": 52156,
+          "startMs": 51944,
+          "endMs": 52177,
           "speaker": "mercan"
         },
         {
           "text": "çivileri",
-          "startMs": 52199,
-          "endMs": 52793,
+          "startMs": 52220,
+          "endMs": 52813,
           "speaker": "mercan"
         },
         {
           "text": "bana",
-          "startMs": 52793,
-          "endMs": 53083,
+          "startMs": 52813,
+          "endMs": 53103,
           "speaker": "mercan"
         },
         {
           "text": "bıraktı",
-          "startMs": 53083,
-          "endMs": 53662,
+          "startMs": 53103,
+          "endMs": 53681,
           "speaker": "mercan"
         }
       ],
@@ -525,7 +540,7 @@
         "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.29
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -533,93 +548,93 @@
     {
       "speaker": "narrator",
       "text": "Dalda Mavi bir kez öttü. Mercan bu sefer onu duydu ve gülümsedi.",
-      "startMs": 55464,
-      "endMs": 64204,
+      "startMs": 55482,
+      "endMs": 64222,
       "sentences": [
         {
           "text": "Dalda Mavi bir kez öttü.",
-          "startMs": 55464,
-          "endMs": 58920,
+          "startMs": 55482,
+          "endMs": 58938,
           "kind": "narration"
         },
         {
           "text": "Mercan bu sefer onu duydu ve gülümsedi.",
-          "startMs": 59740,
-          "endMs": 64204,
+          "startMs": 59758,
+          "endMs": 64222,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Dalda",
-          "startMs": 55572,
-          "endMs": 56219,
+          "startMs": 55590,
+          "endMs": 56237,
           "speaker": "narrator"
         },
         {
           "text": "Mavi",
-          "startMs": 56234,
-          "endMs": 56646,
+          "startMs": 56252,
+          "endMs": 56664,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 56646,
-          "endMs": 56837,
+          "startMs": 56664,
+          "endMs": 56855,
           "speaker": "narrator"
         },
         {
           "text": "kez",
-          "startMs": 56837,
-          "endMs": 57175,
+          "startMs": 56855,
+          "endMs": 57193,
           "speaker": "narrator"
         },
         {
           "text": "öttü",
-          "startMs": 57175,
-          "endMs": 57558,
+          "startMs": 57193,
+          "endMs": 57576,
           "speaker": "narrator"
         },
         {
           "text": "Mercan",
-          "startMs": 59848,
-          "endMs": 60672,
+          "startMs": 59866,
+          "endMs": 60690,
           "speaker": "narrator"
         },
         {
           "text": "bu",
-          "startMs": 60672,
-          "endMs": 60863,
+          "startMs": 60690,
+          "endMs": 60881,
           "speaker": "narrator"
         },
         {
           "text": "sefer",
-          "startMs": 60863,
-          "endMs": 61334,
+          "startMs": 60881,
+          "endMs": 61352,
           "speaker": "narrator"
         },
         {
           "text": "onu",
-          "startMs": 61334,
-          "endMs": 61554,
+          "startMs": 61352,
+          "endMs": 61572,
           "speaker": "narrator"
         },
         {
           "text": "duydu",
-          "startMs": 61554,
-          "endMs": 61937,
+          "startMs": 61572,
+          "endMs": 61955,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 61937,
-          "endMs": 62098,
+          "startMs": 61955,
+          "endMs": 62116,
           "speaker": "narrator"
         },
         {
           "text": "gülümsedi",
-          "startMs": 62098,
-          "endMs": 62848,
+          "startMs": 62116,
+          "endMs": 62866,
           "speaker": "narrator"
         }
       ],
@@ -633,5 +648,6 @@
       "emotion": "happy",
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

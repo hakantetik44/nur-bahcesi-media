@@ -2,10 +2,29 @@
   "pageNumber": 9,
   "durationMs": 127800,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "water_pour",
+        "atMs": 18308
+      },
+      {
+        "id": "bird_song",
+        "atMs": 32545
+      },
+      {
+        "id": "door_knock",
+        "atMs": 84445
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 103816
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -524,18 +543,18 @@
       "speaker": "mercan",
       "text": "Öf bile… Demek ki en küçük söz bile sayılıyor.",
       "startMs": 67356,
-      "endMs": 74371,
+      "endMs": 74367,
       "sentences": [
         {
           "text": "Öf bile…",
           "startMs": 67356,
-          "endMs": 69257,
+          "endMs": 69255,
           "kind": "dialogue"
         },
         {
           "text": "Demek ki en küçük söz bile sayılıyor.",
-          "startMs": 70557,
-          "endMs": 74371,
+          "startMs": 70555,
+          "endMs": 74367,
           "kind": "dialogue"
         }
       ],
@@ -549,49 +568,49 @@
         {
           "text": "bile",
           "startMs": 67692,
-          "endMs": 68109,
+          "endMs": 68108,
           "speaker": "mercan"
         },
         {
           "text": "Demek",
-          "startMs": 70664,
-          "endMs": 71055,
+          "startMs": 70662,
+          "endMs": 71053,
           "speaker": "mercan"
         },
         {
           "text": "ki",
-          "startMs": 71070,
-          "endMs": 71259,
+          "startMs": 71068,
+          "endMs": 71256,
           "speaker": "mercan"
         },
         {
           "text": "en",
-          "startMs": 71259,
-          "endMs": 71506,
+          "startMs": 71256,
+          "endMs": 71503,
           "speaker": "mercan"
         },
         {
           "text": "küçük",
-          "startMs": 71506,
-          "endMs": 71884,
+          "startMs": 71503,
+          "endMs": 71881,
           "speaker": "mercan"
         },
         {
           "text": "söz",
-          "startMs": 71884,
-          "endMs": 72202,
+          "startMs": 71881,
+          "endMs": 72200,
           "speaker": "mercan"
         },
         {
           "text": "bile",
-          "startMs": 72202,
-          "endMs": 72449,
+          "startMs": 72200,
+          "endMs": 72446,
           "speaker": "mercan"
         },
         {
           "text": "sayılıyor",
-          "startMs": 72449,
-          "endMs": 73131,
+          "startMs": 72446,
+          "endMs": 73128,
           "speaker": "mercan"
         }
       ],
@@ -601,7 +620,7 @@
         "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.29
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -609,147 +628,147 @@
     {
       "speaker": "dede",
       "text": "Evet. Kur'an büyük bağırışları beklemez. En küçük sertliği daha kapının eşiğinde durdurur. Çünkü o küçük söz de kalbi kırar.",
-      "startMs": 74921,
-      "endMs": 92381,
+      "startMs": 74917,
+      "endMs": 92377,
       "sentences": [
         {
           "text": "Evet.",
-          "startMs": 74921,
-          "endMs": 76937,
+          "startMs": 74917,
+          "endMs": 76933,
           "kind": "dialogue"
         },
         {
           "text": "Kur'an büyük bağırışları beklemez.",
-          "startMs": 77757,
-          "endMs": 81765,
+          "startMs": 77753,
+          "endMs": 81761,
           "kind": "dialogue"
         },
         {
           "text": "En küçük sertliği daha kapının eşiğinde durdurur.",
-          "startMs": 82585,
-          "endMs": 87577,
+          "startMs": 82581,
+          "endMs": 87573,
           "kind": "dialogue"
         },
         {
           "text": "Çünkü o küçük söz de kalbi kırar.",
-          "startMs": 88397,
-          "endMs": 92381,
+          "startMs": 88393,
+          "endMs": 92377,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Evet",
-          "startMs": 75031,
-          "endMs": 75626,
+          "startMs": 75027,
+          "endMs": 75622,
           "speaker": "dede"
         },
         {
           "text": "Kur'an",
-          "startMs": 77867,
-          "endMs": 78508,
+          "startMs": 77863,
+          "endMs": 78504,
           "speaker": "dede"
         },
         {
           "text": "büyük",
-          "startMs": 78508,
-          "endMs": 78828,
+          "startMs": 78504,
+          "endMs": 78824,
           "speaker": "dede"
         },
         {
           "text": "bağırışları",
-          "startMs": 78828,
-          "endMs": 79575,
+          "startMs": 78824,
+          "endMs": 79571,
           "speaker": "dede"
         },
         {
           "text": "beklemez",
-          "startMs": 79575,
-          "endMs": 80367,
+          "startMs": 79571,
+          "endMs": 80363,
           "speaker": "dede"
         },
         {
           "text": "En",
-          "startMs": 82695,
-          "endMs": 82848,
+          "startMs": 82691,
+          "endMs": 82844,
           "speaker": "dede"
         },
         {
           "text": "küçük",
-          "startMs": 83122,
-          "endMs": 83534,
+          "startMs": 83118,
+          "endMs": 83530,
           "speaker": "dede"
         },
         {
           "text": "sertliği",
-          "startMs": 83534,
-          "endMs": 84113,
+          "startMs": 83530,
+          "endMs": 84109,
           "speaker": "dede"
         },
         {
           "text": "daha",
-          "startMs": 84128,
-          "endMs": 84449,
+          "startMs": 84124,
+          "endMs": 84445,
           "speaker": "dede"
         },
         {
           "text": "kapının",
-          "startMs": 84449,
-          "endMs": 84967,
+          "startMs": 84445,
+          "endMs": 84963,
           "speaker": "dede"
         },
         {
           "text": "eşiğinde",
-          "startMs": 84982,
-          "endMs": 85485,
+          "startMs": 84978,
+          "endMs": 85481,
           "speaker": "dede"
         },
         {
           "text": "durdurur",
-          "startMs": 85485,
-          "endMs": 86125,
+          "startMs": 85481,
+          "endMs": 86121,
           "speaker": "dede"
         },
         {
           "text": "Çünkü",
-          "startMs": 88507,
-          "endMs": 88980,
+          "startMs": 88503,
+          "endMs": 88976,
           "speaker": "dede"
         },
         {
           "text": "o",
-          "startMs": 88980,
-          "endMs": 89163,
+          "startMs": 88976,
+          "endMs": 89159,
           "speaker": "dede"
         },
         {
           "text": "küçük",
-          "startMs": 89163,
-          "endMs": 89590,
+          "startMs": 89159,
+          "endMs": 89586,
           "speaker": "dede"
         },
         {
           "text": "söz",
-          "startMs": 89590,
-          "endMs": 89925,
+          "startMs": 89586,
+          "endMs": 89921,
           "speaker": "dede"
         },
         {
           "text": "de",
-          "startMs": 89925,
-          "endMs": 90062,
+          "startMs": 89921,
+          "endMs": 90058,
           "speaker": "dede"
         },
         {
           "text": "kalbi",
-          "startMs": 90062,
-          "endMs": 90489,
+          "startMs": 90058,
+          "endMs": 90485,
           "speaker": "dede"
         },
         {
           "text": "kırar",
-          "startMs": 90489,
-          "endMs": 90992,
+          "startMs": 90485,
+          "endMs": 90988,
           "speaker": "dede"
         }
       ],
@@ -766,117 +785,117 @@
     {
       "speaker": "narrator",
       "text": "Mercan âyeti içinden bir daha söyledi. Öf bile deme. Üç kelimeydi ama bütün sabahını aydınlatıyordu.",
-      "startMs": 92931,
-      "endMs": 106259,
+      "startMs": 92927,
+      "endMs": 106255,
       "sentences": [
         {
           "text": "Mercan âyeti içinden bir daha söyledi.",
-          "startMs": 92931,
-          "endMs": 97131,
+          "startMs": 92927,
+          "endMs": 97127,
           "kind": "narration"
         },
         {
           "text": "Öf bile deme.",
-          "startMs": 97951,
-          "endMs": 100495,
+          "startMs": 97947,
+          "endMs": 100491,
           "kind": "narration"
         },
         {
           "text": "Üç kelimeydi ama bütün sabahını aydınlatıyordu.",
-          "startMs": 101315,
-          "endMs": 106259,
+          "startMs": 101311,
+          "endMs": 106255,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Mercan",
-          "startMs": 93039,
-          "endMs": 93863,
+          "startMs": 93035,
+          "endMs": 93859,
           "speaker": "narrator"
         },
         {
           "text": "âyeti",
-          "startMs": 93863,
-          "endMs": 94201,
+          "startMs": 93859,
+          "endMs": 94197,
           "speaker": "narrator"
         },
         {
           "text": "içinden",
-          "startMs": 94201,
-          "endMs": 94730,
+          "startMs": 94197,
+          "endMs": 94726,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 94745,
-          "endMs": 94907,
+          "startMs": 94741,
+          "endMs": 94903,
           "speaker": "narrator"
         },
         {
           "text": "daha",
-          "startMs": 94907,
-          "endMs": 95186,
+          "startMs": 94903,
+          "endMs": 95182,
           "speaker": "narrator"
         },
         {
           "text": "söyledi",
-          "startMs": 95186,
-          "endMs": 95789,
+          "startMs": 95182,
+          "endMs": 95785,
           "speaker": "narrator"
         },
         {
           "text": "Öf",
-          "startMs": 98059,
-          "endMs": 98295,
+          "startMs": 98055,
+          "endMs": 98291,
           "speaker": "narrator"
         },
         {
           "text": "bile",
-          "startMs": 98530,
-          "endMs": 98824,
+          "startMs": 98526,
+          "endMs": 98820,
           "speaker": "narrator"
         },
         {
           "text": "deme",
-          "startMs": 98824,
-          "endMs": 99206,
+          "startMs": 98820,
+          "endMs": 99202,
           "speaker": "narrator"
         },
         {
           "text": "Üç",
-          "startMs": 101423,
-          "endMs": 101556,
+          "startMs": 101419,
+          "endMs": 101552,
           "speaker": "narrator"
         },
         {
           "text": "kelimeydi",
-          "startMs": 101865,
-          "endMs": 102570,
+          "startMs": 101861,
+          "endMs": 102566,
           "speaker": "narrator"
         },
         {
           "text": "ama",
-          "startMs": 102600,
-          "endMs": 102909,
+          "startMs": 102596,
+          "endMs": 102905,
           "speaker": "narrator"
         },
         {
           "text": "bütün",
-          "startMs": 102909,
-          "endMs": 103276,
+          "startMs": 102905,
+          "endMs": 103272,
           "speaker": "narrator"
         },
         {
           "text": "sabahını",
-          "startMs": 103276,
-          "endMs": 103820,
+          "startMs": 103272,
+          "endMs": 103816,
           "speaker": "narrator"
         },
         {
           "text": "aydınlatıyordu",
-          "startMs": 103820,
-          "endMs": 104865,
+          "startMs": 103816,
+          "endMs": 104861,
           "speaker": "narrator"
         }
       ],
@@ -893,87 +912,87 @@
     {
       "speaker": "narrator",
       "text": "Felâ tekul lehümâ uffin ve lâ tenherhümâ ve kul lehümâ kavlen kerîmâ.",
-      "startMs": 107459,
-      "endMs": 114107,
+      "startMs": 107455,
+      "endMs": 114103,
       "sentences": [
         {
           "text": "Felâ tekul lehümâ uffin ve lâ tenherhümâ ve kul lehümâ kavlen kerîmâ.",
-          "startMs": 107459,
-          "endMs": 114107,
+          "startMs": 107455,
+          "endMs": 114103,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Felâ",
-          "startMs": 107571,
-          "endMs": 107962,
+          "startMs": 107567,
+          "endMs": 107958,
           "speaker": "narrator"
         },
         {
           "text": "tekul",
-          "startMs": 108118,
-          "endMs": 108587,
+          "startMs": 108114,
+          "endMs": 108583,
           "speaker": "narrator"
         },
         {
           "text": "lehümâ",
-          "startMs": 108587,
-          "endMs": 108993,
+          "startMs": 108583,
+          "endMs": 108989,
           "speaker": "narrator"
         },
         {
           "text": "uffin",
-          "startMs": 108993,
-          "endMs": 109524,
+          "startMs": 108989,
+          "endMs": 109520,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 109555,
-          "endMs": 109743,
+          "startMs": 109551,
+          "endMs": 109739,
           "speaker": "narrator"
         },
         {
           "text": "lâ",
-          "startMs": 109743,
-          "endMs": 109962,
+          "startMs": 109739,
+          "endMs": 109958,
           "speaker": "narrator"
         },
         {
           "text": "tenherhümâ",
-          "startMs": 109977,
-          "endMs": 110774,
+          "startMs": 109973,
+          "endMs": 110770,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 110805,
-          "endMs": 110946,
+          "startMs": 110801,
+          "endMs": 110942,
           "speaker": "narrator"
         },
         {
           "text": "kul",
-          "startMs": 110946,
-          "endMs": 111259,
+          "startMs": 110942,
+          "endMs": 111255,
           "speaker": "narrator"
         },
         {
           "text": "lehümâ",
-          "startMs": 111259,
-          "endMs": 111634,
+          "startMs": 111255,
+          "endMs": 111630,
           "speaker": "narrator"
         },
         {
           "text": "kavlen",
-          "startMs": 111634,
-          "endMs": 112227,
+          "startMs": 111630,
+          "endMs": 112223,
           "speaker": "narrator"
         },
         {
           "text": "kerîmâ",
-          "startMs": 112243,
-          "endMs": 112712,
+          "startMs": 112239,
+          "endMs": 112708,
           "speaker": "narrator"
         }
       ],
@@ -990,111 +1009,111 @@
     {
       "speaker": "narrator",
       "text": "Onlara ‘öf’ bile deme, onları azarlama; ikisine de güzel ve gönül alıcı söz söyle.",
-      "startMs": 115307,
-      "endMs": 127747,
+      "startMs": 115303,
+      "endMs": 127743,
       "sentences": [
         {
           "text": "Onlara ‘öf’ bile deme,",
-          "startMs": 115307,
-          "endMs": 118907,
+          "startMs": 115303,
+          "endMs": 118903,
           "kind": "narration"
         },
         {
           "text": "onları azarlama;",
-          "startMs": 119327,
-          "endMs": 122447,
+          "startMs": 119323,
+          "endMs": 122443,
           "kind": "narration"
         },
         {
           "text": "ikisine de güzel ve gönül alıcı söz söyle.",
-          "startMs": 122947,
-          "endMs": 127747,
+          "startMs": 122943,
+          "endMs": 127743,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Onlara",
-          "startMs": 115419,
-          "endMs": 116263,
+          "startMs": 115415,
+          "endMs": 116259,
           "speaker": "narrator"
         },
         {
           "text": "öf",
-          "startMs": 116388,
-          "endMs": 116638,
+          "startMs": 116384,
+          "endMs": 116634,
           "speaker": "narrator"
         },
         {
           "text": "bile",
-          "startMs": 116763,
-          "endMs": 117044,
+          "startMs": 116759,
+          "endMs": 117040,
           "speaker": "narrator"
         },
         {
           "text": "deme",
-          "startMs": 117044,
-          "endMs": 117466,
+          "startMs": 117040,
+          "endMs": 117462,
           "speaker": "narrator"
         },
         {
           "text": "onları",
-          "startMs": 119439,
-          "endMs": 120173,
+          "startMs": 119435,
+          "endMs": 120169,
           "speaker": "narrator"
         },
         {
           "text": "azarlama",
-          "startMs": 120173,
-          "endMs": 120970,
+          "startMs": 120169,
+          "endMs": 120966,
           "speaker": "narrator"
         },
         {
           "text": "ikisine",
-          "startMs": 123059,
-          "endMs": 123856,
+          "startMs": 123055,
+          "endMs": 123852,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 123856,
-          "endMs": 124012,
+          "startMs": 123852,
+          "endMs": 124008,
           "speaker": "narrator"
         },
         {
           "text": "güzel",
-          "startMs": 124012,
-          "endMs": 124543,
+          "startMs": 124008,
+          "endMs": 124539,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 124543,
-          "endMs": 124684,
+          "startMs": 124539,
+          "endMs": 124680,
           "speaker": "narrator"
         },
         {
           "text": "gönül",
-          "startMs": 124684,
-          "endMs": 125090,
+          "startMs": 124680,
+          "endMs": 125086,
           "speaker": "narrator"
         },
         {
           "text": "alıcı",
-          "startMs": 125090,
-          "endMs": 125465,
+          "startMs": 125086,
+          "endMs": 125461,
           "speaker": "narrator"
         },
         {
           "text": "söz",
-          "startMs": 125465,
-          "endMs": 125778,
+          "startMs": 125461,
+          "endMs": 125774,
           "speaker": "narrator"
         },
         {
           "text": "söyle",
-          "startMs": 125778,
-          "endMs": 126293,
+          "startMs": 125774,
+          "endMs": 126289,
           "speaker": "narrator"
         }
       ],
@@ -1108,5 +1127,6 @@
       "emotion": null,
       "kind": "dua_meaning"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

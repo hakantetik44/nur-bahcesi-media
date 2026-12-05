@@ -1,11 +1,30 @@
 {
   "pageNumber": 3,
-  "durationMs": 93792,
+  "durationMs": 93816,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 947
+      },
+      {
+        "id": "footsteps",
+        "atMs": 38910
+      },
+      {
+        "id": "bird_song",
+        "atMs": 48479
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 91268
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -283,42 +302,42 @@
       "speaker": "kamil",
       "text": "Abi… kapı.",
       "startMs": 32810,
-      "endMs": 37758,
+      "endMs": 37764,
       "sentences": [
         {
           "text": "Abi…",
           "startMs": 32810,
-          "endMs": 34639,
+          "endMs": 34636,
           "kind": "dialogue"
         },
         {
           "text": "kapı.",
-          "startMs": 35939,
-          "endMs": 37758,
+          "startMs": 35936,
+          "endMs": 37764,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Abi",
-          "startMs": 32916,
-          "endMs": 33491,
+          "startMs": 32915,
+          "endMs": 33490,
           "speaker": "kamil"
         },
         {
           "text": "kapı",
-          "startMs": 36044,
-          "endMs": 36459,
+          "startMs": 36041,
+          "endMs": 36458,
           "speaker": "kamil"
         }
       ],
       "voiceRef": "tr-TR-AhmetNeural",
       "role": "boy_child",
       "voiceSettings": {
-        "rate": "-3%",
-        "pitch": "+0Hz",
+        "rate": "+1%",
+        "pitch": "+16Hz",
         "volume": "+0%",
-        "childSemitones": 16.14
+        "childSemitones": 15.95
       },
       "emotion": null,
       "kind": "dialogue"
@@ -326,51 +345,51 @@
     {
       "speaker": "mercan",
       "text": "Yavaş kapadım. Yani… biraz.",
-      "startMs": 38308,
-      "endMs": 46572,
+      "startMs": 38314,
+      "endMs": 46585,
       "sentences": [
         {
           "text": "Yavaş kapadım.",
-          "startMs": 38308,
-          "endMs": 40704,
+          "startMs": 38314,
+          "endMs": 40715,
           "kind": "dialogue"
         },
         {
           "text": "Yani…",
-          "startMs": 41524,
-          "endMs": 43409,
+          "startMs": 41535,
+          "endMs": 43425,
           "kind": "dialogue"
         },
         {
           "text": "biraz.",
-          "startMs": 44709,
-          "endMs": 46572,
+          "startMs": 44725,
+          "endMs": 46585,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Yavaş",
-          "startMs": 38414,
-          "endMs": 38903,
+          "startMs": 38420,
+          "endMs": 38910,
           "speaker": "mercan"
         },
         {
           "text": "kapadım",
-          "startMs": 38903,
-          "endMs": 39465,
+          "startMs": 38910,
+          "endMs": 39473,
           "speaker": "mercan"
         },
         {
           "text": "Yani",
-          "startMs": 41630,
-          "endMs": 42179,
+          "startMs": 41641,
+          "endMs": 42192,
           "speaker": "mercan"
         },
         {
           "text": "biraz",
-          "startMs": 44815,
-          "endMs": 45466,
+          "startMs": 44831,
+          "endMs": 45480,
           "speaker": "mercan"
         }
       ],
@@ -380,7 +399,7 @@
         "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.29
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
@@ -388,297 +407,297 @@
     {
       "speaker": "narrator",
       "text": "Annesi bir şey söylemedi, yalnızca gözlerini kapadı. Bu sessizlik Mercan'a bir azardan daha ağır geldi. Merdivenleri inip bahçe kapısına yürüdü. Bağcıkları sımsıkı bağlıydı ama içi buruktu. Taş duvarın yanında Ömer ona el salladı. Mercan da el salladı; içi hâlâ ağırdı.",
-      "startMs": 47122,
-      "endMs": 84254,
+      "startMs": 47135,
+      "endMs": 84267,
       "sentences": [
         {
           "text": "Annesi bir şey söylemedi,",
-          "startMs": 47122,
-          "endMs": 50602,
+          "startMs": 47135,
+          "endMs": 50615,
           "kind": "narration"
         },
         {
           "text": "yalnızca gözlerini kapadı.",
-          "startMs": 51022,
-          "endMs": 54622,
+          "startMs": 51035,
+          "endMs": 54635,
           "kind": "narration"
         },
         {
           "text": "Bu sessizlik Mercan'a bir azardan daha ağır geldi.",
-          "startMs": 55442,
-          "endMs": 60602,
+          "startMs": 55455,
+          "endMs": 60615,
           "kind": "narration"
         },
         {
           "text": "Merdivenleri inip bahçe kapısına yürüdü.",
-          "startMs": 61422,
-          "endMs": 65790,
+          "startMs": 61435,
+          "endMs": 65803,
           "kind": "narration"
         },
         {
           "text": "Bağcıkları sımsıkı bağlıydı ama içi buruktu.",
-          "startMs": 66610,
-          "endMs": 71506,
+          "startMs": 66623,
+          "endMs": 71519,
           "kind": "narration"
         },
         {
           "text": "Taş duvarın yanında Ömer ona el salladı.",
-          "startMs": 72326,
-          "endMs": 76670,
+          "startMs": 72339,
+          "endMs": 76683,
           "kind": "narration"
         },
         {
           "text": "Mercan da el salladı;",
-          "startMs": 77490,
-          "endMs": 80802,
+          "startMs": 77503,
+          "endMs": 80815,
           "kind": "narration"
         },
         {
           "text": "içi hâlâ ağırdı.",
-          "startMs": 81302,
-          "endMs": 84254,
+          "startMs": 81315,
+          "endMs": 84267,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Annesi",
-          "startMs": 47230,
-          "endMs": 47995,
+          "startMs": 47243,
+          "endMs": 48008,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 47995,
-          "endMs": 48186,
+          "startMs": 48008,
+          "endMs": 48199,
           "speaker": "narrator"
         },
         {
           "text": "şey",
-          "startMs": 48186,
-          "endMs": 48466,
+          "startMs": 48199,
+          "endMs": 48479,
           "speaker": "narrator"
         },
         {
           "text": "söylemedi",
-          "startMs": 48466,
-          "endMs": 49260,
+          "startMs": 48479,
+          "endMs": 49273,
           "speaker": "narrator"
         },
         {
           "text": "yalnızca",
-          "startMs": 51130,
-          "endMs": 52086,
+          "startMs": 51143,
+          "endMs": 52099,
           "speaker": "narrator"
         },
         {
           "text": "gözlerini",
-          "startMs": 52086,
-          "endMs": 52689,
+          "startMs": 52099,
+          "endMs": 52702,
           "speaker": "narrator"
         },
         {
           "text": "kapadı",
-          "startMs": 52689,
-          "endMs": 53233,
+          "startMs": 52702,
+          "endMs": 53246,
           "speaker": "narrator"
         },
         {
           "text": "Bu",
-          "startMs": 55550,
-          "endMs": 55844,
+          "startMs": 55563,
+          "endMs": 55857,
           "speaker": "narrator"
         },
         {
           "text": "sessizlik",
-          "startMs": 56036,
-          "endMs": 56771,
+          "startMs": 56049,
+          "endMs": 56784,
           "speaker": "narrator"
         },
         {
           "text": "Mercan'a",
-          "startMs": 56786,
-          "endMs": 57374,
+          "startMs": 56799,
+          "endMs": 57387,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 57389,
-          "endMs": 57580,
+          "startMs": 57402,
+          "endMs": 57593,
           "speaker": "narrator"
         },
         {
           "text": "azardan",
-          "startMs": 57580,
-          "endMs": 58183,
+          "startMs": 57593,
+          "endMs": 58196,
           "speaker": "narrator"
         },
         {
           "text": "daha",
-          "startMs": 58183,
-          "endMs": 58462,
+          "startMs": 58196,
+          "endMs": 58475,
           "speaker": "narrator"
         },
         {
           "text": "ağır",
-          "startMs": 58462,
-          "endMs": 58741,
+          "startMs": 58475,
+          "endMs": 58754,
           "speaker": "narrator"
         },
         {
           "text": "geldi",
-          "startMs": 58742,
-          "endMs": 59227,
+          "startMs": 58755,
+          "endMs": 59240,
           "speaker": "narrator"
         },
         {
           "text": "Merdivenleri",
-          "startMs": 61530,
-          "endMs": 62677,
+          "startMs": 61543,
+          "endMs": 62690,
           "speaker": "narrator"
         },
         {
           "text": "inip",
-          "startMs": 62677,
-          "endMs": 62986,
+          "startMs": 62690,
+          "endMs": 62999,
           "speaker": "narrator"
         },
         {
           "text": "bahçe",
-          "startMs": 63001,
-          "endMs": 63398,
+          "startMs": 63014,
+          "endMs": 63411,
           "speaker": "narrator"
         },
         {
           "text": "kapısına",
-          "startMs": 63398,
-          "endMs": 63957,
+          "startMs": 63411,
+          "endMs": 63970,
           "speaker": "narrator"
         },
         {
           "text": "yürüdü",
-          "startMs": 63957,
-          "endMs": 64398,
+          "startMs": 63970,
+          "endMs": 64411,
           "speaker": "narrator"
         },
         {
           "text": "Bağcıkları",
-          "startMs": 66718,
-          "endMs": 67821,
+          "startMs": 66731,
+          "endMs": 67834,
           "speaker": "narrator"
         },
         {
           "text": "sımsıkı",
-          "startMs": 67821,
-          "endMs": 68380,
+          "startMs": 67834,
+          "endMs": 68393,
           "speaker": "narrator"
         },
         {
           "text": "bağlıydı",
-          "startMs": 68380,
-          "endMs": 68998,
+          "startMs": 68393,
+          "endMs": 69011,
           "speaker": "narrator"
         },
         {
           "text": "ama",
-          "startMs": 69012,
-          "endMs": 69292,
+          "startMs": 69025,
+          "endMs": 69305,
           "speaker": "narrator"
         },
         {
           "text": "içi",
-          "startMs": 69292,
-          "endMs": 69542,
+          "startMs": 69305,
+          "endMs": 69555,
           "speaker": "narrator"
         },
         {
           "text": "buruktu",
-          "startMs": 69542,
-          "endMs": 70086,
+          "startMs": 69555,
+          "endMs": 70099,
           "speaker": "narrator"
         },
         {
           "text": "Taş",
-          "startMs": 72434,
-          "endMs": 72714,
+          "startMs": 72447,
+          "endMs": 72727,
           "speaker": "narrator"
         },
         {
           "text": "duvarın",
-          "startMs": 72890,
-          "endMs": 73346,
+          "startMs": 72903,
+          "endMs": 73359,
           "speaker": "narrator"
         },
         {
           "text": "yanında",
-          "startMs": 73346,
-          "endMs": 73831,
+          "startMs": 73359,
+          "endMs": 73844,
           "speaker": "narrator"
         },
         {
           "text": "Ömer",
-          "startMs": 73846,
-          "endMs": 74214,
+          "startMs": 73859,
+          "endMs": 74227,
           "speaker": "narrator"
         },
         {
           "text": "ona",
-          "startMs": 74214,
-          "endMs": 74434,
+          "startMs": 74227,
+          "endMs": 74447,
           "speaker": "narrator"
         },
         {
           "text": "el",
-          "startMs": 74434,
-          "endMs": 74640,
+          "startMs": 74447,
+          "endMs": 74653,
           "speaker": "narrator"
         },
         {
           "text": "salladı",
-          "startMs": 74640,
-          "endMs": 75273,
+          "startMs": 74653,
+          "endMs": 75286,
           "speaker": "narrator"
         },
         {
           "text": "Mercan",
-          "startMs": 77598,
-          "endMs": 78348,
+          "startMs": 77611,
+          "endMs": 78361,
           "speaker": "narrator"
         },
         {
           "text": "da",
-          "startMs": 78348,
-          "endMs": 78481,
+          "startMs": 78361,
+          "endMs": 78494,
           "speaker": "narrator"
         },
         {
           "text": "el",
-          "startMs": 78481,
-          "endMs": 78731,
+          "startMs": 78494,
+          "endMs": 78744,
           "speaker": "narrator"
         },
         {
           "text": "salladı",
-          "startMs": 78731,
-          "endMs": 79392,
+          "startMs": 78744,
+          "endMs": 79405,
           "speaker": "narrator"
         },
         {
           "text": "içi",
-          "startMs": 81410,
-          "endMs": 81690,
+          "startMs": 81423,
+          "endMs": 81703,
           "speaker": "narrator"
         },
         {
           "text": "hâlâ",
-          "startMs": 81896,
-          "endMs": 82366,
+          "startMs": 81909,
+          "endMs": 82379,
           "speaker": "narrator"
         },
         {
           "text": "ağırdı",
-          "startMs": 82366,
-          "endMs": 82896,
+          "startMs": 82379,
+          "endMs": 82909,
           "speaker": "narrator"
         }
       ],
@@ -695,76 +714,77 @@
     {
       "speaker": "mimoza",
       "text": "Gel! Çivileri ayırdım. Bugün çatısını kapatırız.",
-      "startMs": 84804,
-      "endMs": 93723,
+      "startMs": 84817,
+      "endMs": 93745,
       "sentences": [
         {
           "text": "Gel!",
-          "startMs": 84804,
-          "endMs": 86646,
+          "startMs": 84817,
+          "endMs": 86666,
           "kind": "dialogue"
         },
         {
           "text": "Çivileri ayırdım.",
-          "startMs": 87366,
-          "endMs": 89929,
+          "startMs": 87386,
+          "endMs": 89952,
           "kind": "dialogue"
         },
         {
           "text": "Bugün çatısını kapatırız.",
-          "startMs": 90749,
-          "endMs": 93723,
+          "startMs": 90772,
+          "endMs": 93745,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Gel",
-          "startMs": 84910,
-          "endMs": 85301,
+          "startMs": 84924,
+          "endMs": 85316,
           "speaker": "mimoza"
         },
         {
           "text": "Çivileri",
-          "startMs": 87472,
-          "endMs": 88049,
+          "startMs": 87492,
+          "endMs": 88070,
           "speaker": "mimoza"
         },
         {
           "text": "ayırdım",
-          "startMs": 88049,
-          "endMs": 88683,
+          "startMs": 88070,
+          "endMs": 88704,
           "speaker": "mimoza"
         },
         {
           "text": "Bugün",
-          "startMs": 90855,
-          "endMs": 91246,
+          "startMs": 90878,
+          "endMs": 91268,
           "speaker": "mimoza"
         },
         {
           "text": "çatısını",
-          "startMs": 91246,
-          "endMs": 91795,
+          "startMs": 91268,
+          "endMs": 91818,
           "speaker": "mimoza"
         },
         {
           "text": "kapatırız",
-          "startMs": 91795,
-          "endMs": 92548,
+          "startMs": 91818,
+          "endMs": 92570,
           "speaker": "mimoza"
         }
       ],
       "voiceRef": "tr-TR-EmelNeural",
       "role": "girl_child",
       "voiceSettings": {
-        "rate": "-7%",
+        "rate": "-6%",
         "pitch": "+0Hz",
         "volume": "+0%",
-        "childSemitones": 6.17
+        "childSemitones": 5.5
       },
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }
