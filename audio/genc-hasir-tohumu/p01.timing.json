@@ -2,10 +2,25 @@
   "pageNumber": 1,
   "durationMs": 86184,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "page_turn",
+        "atMs": 20426
+      },
+      {
+        "id": "door_knock",
+        "atMs": 63141
+      },
+      {
+        "id": "water_pour",
+        "atMs": 75523
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -702,5 +717,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }
