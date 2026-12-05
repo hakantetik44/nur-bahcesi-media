@@ -1,9 +1,15 @@
 {
   "v": 1,
   "pageNumber": 1,
-  "bed": "night",
+  "bed": "garden",
   "bedVolume": 0.22,
   "hits": [
+    {
+      "id": "bird_chirp",
+      "atMs": 1400,
+      "volume": 0.45,
+      "keyword": "kuş"
+    },
     {
       "id": "door_knock",
       "atMs": 5062,
@@ -23,10 +29,16 @@
       "keyword": "güld"
     },
     {
-      "id": "page_turn",
-      "atMs": 50799,
+      "id": "footsteps",
+      "atMs": 51902,
       "volume": 0.5,
-      "keyword": "defteri"
+      "keyword": "bastı"
+    },
+    {
+      "id": "page_turn",
+      "atMs": 62675,
+      "volume": 0.5,
+      "keyword": "kitabı aç"
     }
   ]
 }

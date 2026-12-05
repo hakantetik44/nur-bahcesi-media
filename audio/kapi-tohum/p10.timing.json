@@ -2,10 +2,25 @@
   "pageNumber": 10,
   "durationMs": 60744,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_chirp",
+        "atMs": 3200
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 7128
+      },
+      {
+        "id": "page_turn",
+        "atMs": 43454
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -594,5 +609,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }
