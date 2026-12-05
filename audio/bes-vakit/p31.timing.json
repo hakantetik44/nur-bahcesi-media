@@ -2,10 +2,33 @@
   "pageNumber": 31,
   "durationMs": 59232,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "page_turn",
+        "atMs": 1873
+      },
+      {
+        "id": "door_knock",
+        "atMs": 13681
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 18302
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 21044
+      },
+      {
+        "id": "water_pour",
+        "atMs": 22488
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -553,5 +576,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }
