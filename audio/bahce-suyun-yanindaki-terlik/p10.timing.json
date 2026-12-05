@@ -2,10 +2,17 @@
   "pageNumber": 10,
   "durationMs": 28032,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "page_turn",
+        "atMs": 14912
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -223,12 +230,12 @@
       "speaker": "neslihan",
       "text": "Birlikte olunca kolaylaşıyor.",
       "startMs": 24590,
-      "endMs": 27963,
+      "endMs": 27966,
       "sentences": [
         {
           "text": "Birlikte olunca kolaylaşıyor.",
           "startMs": 24590,
-          "endMs": 27963,
+          "endMs": 27966,
           "kind": "dialogue"
         }
       ],
@@ -236,19 +243,19 @@
         {
           "text": "Birlikte",
           "startMs": 24696,
-          "endMs": 25260,
+          "endMs": 25261,
           "speaker": "neslihan"
         },
         {
           "text": "olunca",
-          "startMs": 25275,
-          "endMs": 25752,
+          "startMs": 25276,
+          "endMs": 25753,
           "speaker": "neslihan"
         },
         {
           "text": "kolaylaşıyor",
-          "startMs": 25752,
-          "endMs": 26720,
+          "startMs": 25753,
+          "endMs": 26722,
           "speaker": "neslihan"
         }
       ],
@@ -263,5 +270,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

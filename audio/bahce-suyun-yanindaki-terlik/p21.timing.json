@@ -2,10 +2,17 @@
   "pageNumber": 21,
   "durationMs": 28152,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "page_turn",
+        "atMs": 15296
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -217,12 +224,12 @@
       "speaker": "neslihan",
       "text": "Bugün bunu dikkatle yapacağım.",
       "startMs": 24758,
-      "endMs": 28084,
+      "endMs": 28093,
       "sentences": [
         {
           "text": "Bugün bunu dikkatle yapacağım.",
           "startMs": 24758,
-          "endMs": 28084,
+          "endMs": 28093,
           "kind": "dialogue"
         }
       ],
@@ -230,25 +237,25 @@
         {
           "text": "Bugün",
           "startMs": 24864,
-          "endMs": 25284,
+          "endMs": 25285,
           "speaker": "neslihan"
         },
         {
           "text": "bunu",
-          "startMs": 25299,
-          "endMs": 25601,
+          "startMs": 25300,
+          "endMs": 25604,
           "speaker": "neslihan"
         },
         {
           "text": "dikkatle",
-          "startMs": 25601,
-          "endMs": 26151,
+          "startMs": 25604,
+          "endMs": 26154,
           "speaker": "neslihan"
         },
         {
           "text": "yapacağım",
-          "startMs": 26151,
-          "endMs": 26772,
+          "startMs": 26154,
+          "endMs": 26777,
           "speaker": "neslihan"
         }
       ],
@@ -263,5 +270,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }

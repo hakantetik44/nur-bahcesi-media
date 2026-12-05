@@ -2,10 +2,21 @@
   "pageNumber": 29,
   "durationMs": 28200,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "children_laugh",
+        "atMs": 16253
+      },
+      {
+        "id": "page_turn",
+        "atMs": 17288
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -217,12 +228,12 @@
       "speaker": "neslihan",
       "text": "Yarın da özen göstereceğim.",
       "startMs": 24854,
-      "endMs": 28133,
+      "endMs": 28138,
       "sentences": [
         {
           "text": "Yarın da özen göstereceğim.",
           "startMs": 24854,
-          "endMs": 28133,
+          "endMs": 28138,
           "kind": "dialogue"
         }
       ],
@@ -230,25 +241,25 @@
         {
           "text": "Yarın",
           "startMs": 24960,
-          "endMs": 25322,
+          "endMs": 25323,
           "speaker": "neslihan"
         },
         {
           "text": "da",
-          "startMs": 25322,
-          "endMs": 25495,
+          "startMs": 25323,
+          "endMs": 25496,
           "speaker": "neslihan"
         },
         {
           "text": "özen",
-          "startMs": 25510,
-          "endMs": 25943,
+          "startMs": 25511,
+          "endMs": 25945,
           "speaker": "neslihan"
         },
         {
           "text": "göstereceğim",
-          "startMs": 25943,
-          "endMs": 26868,
+          "startMs": 25945,
+          "endMs": 26871,
           "speaker": "neslihan"
         }
       ],
@@ -263,5 +274,6 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "sfxMixed": true
 }
