@@ -2,7 +2,14 @@
   "pageNumber": 24,
   "durationMs": 12336,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "children_laugh",
+        "atMs": 6493
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -110,5 +117,7 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }
