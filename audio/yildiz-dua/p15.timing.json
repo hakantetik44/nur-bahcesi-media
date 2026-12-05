@@ -2,10 +2,21 @@
   "pageNumber": 15,
   "durationMs": 73392,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_song",
+        "atMs": 19403
+      },
+      {
+        "id": "footsteps",
+        "atMs": 67795
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -637,5 +648,6 @@
       "emotion": null,
       "kind": "dua_meaning"
     }
-  ]
+  ],
+  "sfxMixed": true
 }
