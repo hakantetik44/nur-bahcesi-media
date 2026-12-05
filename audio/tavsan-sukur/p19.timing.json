@@ -2,7 +2,30 @@
   "pageNumber": 19,
   "durationMs": 71856,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "water_pour",
+        "atMs": 8112
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 42696
+      },
+      {
+        "id": "door_knock",
+        "atMs": 50361
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 53281
+      },
+      {
+        "id": "page_turn",
+        "atMs": 58478
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -500,5 +523,7 @@
       "emotion": null,
       "kind": "tag"
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

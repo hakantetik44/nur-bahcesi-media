@@ -2,7 +2,22 @@
   "pageNumber": 27,
   "durationMs": 48456,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "water_pour",
+        "atMs": 1152
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 3314
+      },
+      {
+        "id": "door_knock",
+        "atMs": 23698
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -320,5 +335,7 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

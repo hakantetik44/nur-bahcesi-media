@@ -2,7 +2,22 @@
   "pageNumber": 23,
   "durationMs": 39696,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "horse_neigh",
+        "atMs": 991
+      },
+      {
+        "id": "dog_bark",
+        "atMs": 16363
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 26594
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -300,5 +315,7 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

@@ -2,7 +2,22 @@
   "pageNumber": 24,
   "durationMs": 58752,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "horse_neigh",
+        "atMs": 2241
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 40270
+      },
+      {
+        "id": "bird_song",
+        "atMs": 56819
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -324,5 +339,7 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

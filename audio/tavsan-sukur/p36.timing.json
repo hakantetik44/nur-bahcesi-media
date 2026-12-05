@@ -2,7 +2,22 @@
   "pageNumber": 36,
   "durationMs": 41664,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "horse_neigh",
+        "atMs": 7316
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 9300
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 39547
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -348,5 +363,7 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

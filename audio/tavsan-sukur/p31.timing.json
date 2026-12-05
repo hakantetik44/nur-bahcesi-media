@@ -2,7 +2,22 @@
   "pageNumber": 31,
   "durationMs": 52392,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 402
+      },
+      {
+        "id": "footsteps",
+        "atMs": 6739
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 8300
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -332,5 +347,7 @@
       "emotion": null,
       "kind": "dua_meaning"
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }
