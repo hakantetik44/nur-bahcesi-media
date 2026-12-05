@@ -2,7 +2,22 @@
   "pageNumber": 26,
   "durationMs": 64560,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 20528
+      },
+      {
+        "id": "page_turn",
+        "atMs": 21766
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 38177
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -558,5 +573,7 @@
       "emotion": null,
       "kind": "tag"
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

@@ -2,7 +2,30 @@
   "pageNumber": 32,
   "durationMs": 59760,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "cat_meow",
+        "atMs": 6346
+      },
+      {
+        "id": "water_pour",
+        "atMs": 13178
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 14663
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 43357
+      },
+      {
+        "id": "page_turn",
+        "atMs": 48801
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -446,5 +469,7 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

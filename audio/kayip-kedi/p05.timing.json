@@ -2,7 +2,26 @@
   "pageNumber": 5,
   "durationMs": 75240,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 976
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 2200
+      },
+      {
+        "id": "cat_meow",
+        "atMs": 50472
+      },
+      {
+        "id": "footsteps",
+        "atMs": 72472
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -470,5 +489,7 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

@@ -2,7 +2,22 @@
   "pageNumber": 39,
   "durationMs": 73536,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "footsteps",
+        "atMs": 12779
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 13705
+      },
+      {
+        "id": "bird_song",
+        "atMs": 34997
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -492,5 +507,7 @@
       "emotion": null,
       "kind": "dua_meaning"
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

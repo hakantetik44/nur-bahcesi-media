@@ -2,7 +2,18 @@
   "pageNumber": 22,
   "durationMs": 58752,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "cat_meow",
+        "atMs": 27603
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 35435
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -416,5 +427,7 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

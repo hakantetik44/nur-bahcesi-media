@@ -2,7 +2,22 @@
   "pageNumber": 24,
   "durationMs": 64080,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "horse_neigh",
+        "atMs": 12861
+      },
+      {
+        "id": "cat_meow",
+        "atMs": 33183
+      },
+      {
+        "id": "door_knock",
+        "atMs": 57114
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -444,5 +459,7 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

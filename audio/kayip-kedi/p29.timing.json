@@ -2,7 +2,22 @@
   "pageNumber": 29,
   "durationMs": 58152,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "footsteps",
+        "atMs": 1520
+      },
+      {
+        "id": "cat_meow",
+        "atMs": 43016
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 44149
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -406,5 +421,7 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

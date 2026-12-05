@@ -2,7 +2,30 @@
   "pageNumber": 21,
   "durationMs": 74760,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "cat_meow",
+        "atMs": 7126
+      },
+      {
+        "id": "door_knock",
+        "atMs": 18859
+      },
+      {
+        "id": "water_pour",
+        "atMs": 43167
+      },
+      {
+        "id": "footsteps",
+        "atMs": 63544
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 64853
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -490,5 +513,7 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

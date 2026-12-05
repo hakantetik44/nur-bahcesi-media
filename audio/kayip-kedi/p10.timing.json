@@ -2,7 +2,22 @@
   "pageNumber": 10,
   "durationMs": 84720,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_chirp",
+        "atMs": 28171
+      },
+      {
+        "id": "cat_meow",
+        "atMs": 31686
+      },
+      {
+        "id": "footsteps",
+        "atMs": 35866
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -554,5 +569,7 @@
       "emotion": null,
       "kind": "dialogue"
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

@@ -2,7 +2,22 @@
   "pageNumber": 34,
   "durationMs": 75504,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "horse_neigh",
+        "atMs": 10677
+      },
+      {
+        "id": "door_knock",
+        "atMs": 37097
+      },
+      {
+        "id": "footsteps",
+        "atMs": 43462
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -528,5 +543,7 @@
       "emotion": null,
       "kind": "dua_meaning"
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

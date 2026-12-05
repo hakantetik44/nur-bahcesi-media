@@ -2,7 +2,22 @@
   "pageNumber": 14,
   "durationMs": 79032,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "footsteps",
+        "atMs": 44158
+      },
+      {
+        "id": "water_pour",
+        "atMs": 62483
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 76067
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -512,5 +527,7 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }

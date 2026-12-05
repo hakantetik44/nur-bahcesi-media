@@ -2,7 +2,22 @@
   "pageNumber": 28,
   "durationMs": 81768,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "door_knock",
+        "atMs": 24460
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 30851
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 68057
+      }
+    ]
+  },
   "style": "masal-v3",
   "narrationRule": "per-character-v1",
   "cues": [
@@ -546,5 +561,7 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "voiceStemOnly": false,
+  "sfxMixed": true
 }
