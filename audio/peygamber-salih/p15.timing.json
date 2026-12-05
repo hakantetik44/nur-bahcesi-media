@@ -2,10 +2,33 @@
   "pageNumber": 15,
   "durationMs": 101664,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_chirp",
+        "atMs": 108
+      },
+      {
+        "id": "water_pour",
+        "atMs": 32527
+      },
+      {
+        "id": "footsteps",
+        "atMs": 51420
+      },
+      {
+        "id": "page_turn",
+        "atMs": 91857
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 99625
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -301,24 +324,24 @@
       "speaker": "izel",
       "text": "Çatlak… Jale, su gidiyor!",
       "startMs": 34358,
-      "endMs": 41920,
+      "endMs": 41919,
       "sentences": [
         {
           "text": "Çatlak…",
           "startMs": 34358,
-          "endMs": 36239,
+          "endMs": 36238,
           "kind": "dialogue"
         },
         {
           "text": "Jale,",
-          "startMs": 37539,
-          "endMs": 39393,
+          "startMs": 37538,
+          "endMs": 39392,
           "kind": "dialogue"
         },
         {
           "text": "su gidiyor!",
-          "startMs": 39813,
-          "endMs": 41920,
+          "startMs": 39812,
+          "endMs": 41919,
           "kind": "dialogue"
         }
       ],
@@ -326,25 +349,25 @@
         {
           "text": "Çatlak",
           "startMs": 34465,
-          "endMs": 35035,
+          "endMs": 35034,
           "speaker": "izel"
         },
         {
           "text": "Jale",
-          "startMs": 37646,
-          "endMs": 38214,
+          "startMs": 37645,
+          "endMs": 38213,
           "speaker": "izel"
         },
         {
           "text": "su",
-          "startMs": 39918,
-          "endMs": 40105,
+          "startMs": 39917,
+          "endMs": 40104,
           "speaker": "izel"
         },
         {
           "text": "gidiyor",
-          "startMs": 40134,
-          "endMs": 40722,
+          "startMs": 40133,
+          "endMs": 40721,
           "speaker": "izel"
         }
       ],
@@ -362,69 +385,69 @@
     {
       "speaker": "jale",
       "text": "Dökme hepsini. Kovaya aktar, hafiflesin. Yürürüz.",
-      "startMs": 42470,
-      "endMs": 53233,
+      "startMs": 42469,
+      "endMs": 53232,
       "sentences": [
         {
           "text": "Dökme hepsini.",
-          "startMs": 42470,
-          "endMs": 44895,
+          "startMs": 42469,
+          "endMs": 44894,
           "kind": "dialogue"
         },
         {
           "text": "Kovaya aktar,",
-          "startMs": 45715,
-          "endMs": 47994,
+          "startMs": 45714,
+          "endMs": 47993,
           "kind": "dialogue"
         },
         {
           "text": "hafiflesin.",
-          "startMs": 48414,
-          "endMs": 50495,
+          "startMs": 48413,
+          "endMs": 50494,
           "kind": "dialogue"
         },
         {
           "text": "Yürürüz.",
-          "startMs": 51315,
-          "endMs": 53233,
+          "startMs": 51314,
+          "endMs": 53232,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Dökme",
-          "startMs": 42576,
-          "endMs": 43066,
+          "startMs": 42575,
+          "endMs": 43065,
           "speaker": "jale"
         },
         {
           "text": "hepsini",
-          "startMs": 43066,
-          "endMs": 43701,
+          "startMs": 43065,
+          "endMs": 43700,
           "speaker": "jale"
         },
         {
           "text": "Kovaya",
-          "startMs": 45821,
-          "endMs": 46282,
+          "startMs": 45820,
+          "endMs": 46281,
           "speaker": "jale"
         },
         {
           "text": "aktar",
-          "startMs": 46310,
-          "endMs": 46843,
+          "startMs": 46309,
+          "endMs": 46842,
           "speaker": "jale"
         },
         {
           "text": "hafiflesin",
-          "startMs": 48519,
-          "endMs": 49350,
+          "startMs": 48518,
+          "endMs": 49349,
           "speaker": "jale"
         },
         {
           "text": "Yürürüz",
-          "startMs": 51420,
-          "endMs": 52108,
+          "startMs": 51419,
+          "endMs": 52107,
           "speaker": "jale"
         }
       ],
@@ -442,375 +465,375 @@
     {
       "speaker": "narrator",
       "text": "İzel diz çöküp testiden kovaya biraz su aktardı, sızıntı yavaşladı. Çatlağın kenarı parmağına serin ve keskin geldi. Bahçe için taşıdığı suyun bir kısmı yola gitmişti. Dudaklarını ısırdı, sonra ayağa kalktı. Jale kovayı yüklenince yokuşu ikisi paylaştı. Ayaklarının dibinden bir kertenkele fırlayıp taşların arasına kaçtı. İkisi de irkildi, sonra ister istemez güldüler.",
-      "startMs": 53783,
-      "endMs": 101603,
+      "startMs": 53782,
+      "endMs": 101602,
       "sentences": [
         {
           "text": "İzel diz çöküp testiden kovaya biraz su aktardı,",
-          "startMs": 53783,
-          "endMs": 58991,
+          "startMs": 53782,
+          "endMs": 58990,
           "kind": "narration"
         },
         {
           "text": "sızıntı yavaşladı.",
-          "startMs": 59411,
-          "endMs": 62267,
+          "startMs": 59410,
+          "endMs": 62266,
           "kind": "narration"
         },
         {
           "text": "Çatlağın kenarı parmağına serin ve keskin geldi.",
-          "startMs": 63087,
-          "endMs": 67887,
+          "startMs": 63086,
+          "endMs": 67886,
           "kind": "narration"
         },
         {
           "text": "Bahçe için taşıdığı suyun bir kısmı yola gitmişti.",
-          "startMs": 68707,
-          "endMs": 73651,
+          "startMs": 68706,
+          "endMs": 73650,
           "kind": "narration"
         },
         {
           "text": "Dudaklarını ısırdı,",
-          "startMs": 74471,
-          "endMs": 77591,
+          "startMs": 74470,
+          "endMs": 77590,
           "kind": "narration"
         },
         {
           "text": "sonra ayağa kalktı.",
-          "startMs": 78011,
-          "endMs": 81011,
+          "startMs": 78010,
+          "endMs": 81010,
           "kind": "narration"
         },
         {
           "text": "Jale kovayı yüklenince yokuşu ikisi paylaştı.",
-          "startMs": 81831,
-          "endMs": 86679,
+          "startMs": 81830,
+          "endMs": 86678,
           "kind": "narration"
         },
         {
           "text": "Ayaklarının dibinden bir kertenkele fırlayıp taşların arasına kaçtı.",
-          "startMs": 87499,
-          "endMs": 93787,
+          "startMs": 87498,
+          "endMs": 93786,
           "kind": "narration"
         },
         {
           "text": "İkisi de irkildi,",
-          "startMs": 94607,
-          "endMs": 97391,
+          "startMs": 94606,
+          "endMs": 97390,
           "kind": "narration"
         },
         {
           "text": "sonra ister istemez güldüler.",
-          "startMs": 97811,
-          "endMs": 101603,
+          "startMs": 97810,
+          "endMs": 101602,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "İzel",
-          "startMs": 53891,
-          "endMs": 54612,
+          "startMs": 53890,
+          "endMs": 54611,
           "speaker": "narrator"
         },
         {
           "text": "diz",
-          "startMs": 54612,
-          "endMs": 54803,
+          "startMs": 54611,
+          "endMs": 54802,
           "speaker": "narrator"
         },
         {
           "text": "çöküp",
-          "startMs": 54803,
-          "endMs": 55200,
+          "startMs": 54802,
+          "endMs": 55199,
           "speaker": "narrator"
         },
         {
           "text": "testiden",
-          "startMs": 55230,
-          "endMs": 55832,
+          "startMs": 55229,
+          "endMs": 55831,
           "speaker": "narrator"
         },
         {
           "text": "kovaya",
-          "startMs": 55833,
-          "endMs": 56274,
+          "startMs": 55832,
+          "endMs": 56273,
           "speaker": "narrator"
         },
         {
           "text": "biraz",
-          "startMs": 56288,
-          "endMs": 56685,
+          "startMs": 56287,
+          "endMs": 56684,
           "speaker": "narrator"
         },
         {
           "text": "su",
-          "startMs": 56685,
-          "endMs": 56847,
+          "startMs": 56684,
+          "endMs": 56846,
           "speaker": "narrator"
         },
         {
           "text": "aktardı",
-          "startMs": 56847,
-          "endMs": 57524,
+          "startMs": 56846,
+          "endMs": 57523,
           "speaker": "narrator"
         },
         {
           "text": "sızıntı",
-          "startMs": 59519,
-          "endMs": 60152,
+          "startMs": 59518,
+          "endMs": 60151,
           "speaker": "narrator"
         },
         {
           "text": "yavaşladı",
-          "startMs": 60152,
-          "endMs": 60916,
+          "startMs": 60151,
+          "endMs": 60915,
           "speaker": "narrator"
         },
         {
           "text": "Çatlağın",
-          "startMs": 63195,
-          "endMs": 63886,
+          "startMs": 63194,
+          "endMs": 63885,
           "speaker": "narrator"
         },
         {
           "text": "kenarı",
-          "startMs": 63887,
-          "endMs": 64357,
+          "startMs": 63886,
+          "endMs": 64356,
           "speaker": "narrator"
         },
         {
           "text": "parmağına",
-          "startMs": 64372,
-          "endMs": 65004,
+          "startMs": 64371,
+          "endMs": 65003,
           "speaker": "narrator"
         },
         {
           "text": "serin",
-          "startMs": 65004,
-          "endMs": 65416,
+          "startMs": 65003,
+          "endMs": 65415,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 65416,
-          "endMs": 65548,
+          "startMs": 65415,
+          "endMs": 65547,
           "speaker": "narrator"
         },
         {
           "text": "keskin",
-          "startMs": 65548,
-          "endMs": 66034,
+          "startMs": 65547,
+          "endMs": 66033,
           "speaker": "narrator"
         },
         {
           "text": "geldi",
-          "startMs": 66078,
-          "endMs": 66534,
+          "startMs": 66077,
+          "endMs": 66533,
           "speaker": "narrator"
         },
         {
           "text": "Bahçe",
-          "startMs": 68815,
-          "endMs": 69506,
+          "startMs": 68814,
+          "endMs": 69505,
           "speaker": "narrator"
         },
         {
           "text": "için",
-          "startMs": 69521,
-          "endMs": 69830,
+          "startMs": 69520,
+          "endMs": 69829,
           "speaker": "narrator"
         },
         {
           "text": "taşıdığı",
-          "startMs": 69830,
-          "endMs": 70374,
+          "startMs": 69829,
+          "endMs": 70373,
           "speaker": "narrator"
         },
         {
           "text": "suyun",
-          "startMs": 70374,
-          "endMs": 70771,
+          "startMs": 70373,
+          "endMs": 70770,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 70786,
-          "endMs": 70977,
+          "startMs": 70785,
+          "endMs": 70976,
           "speaker": "narrator"
         },
         {
           "text": "kısmı",
-          "startMs": 70977,
-          "endMs": 71389,
+          "startMs": 70976,
+          "endMs": 71388,
           "speaker": "narrator"
         },
         {
           "text": "yola",
-          "startMs": 71389,
-          "endMs": 71639,
+          "startMs": 71388,
+          "endMs": 71638,
           "speaker": "narrator"
         },
         {
           "text": "gitmişti",
-          "startMs": 71639,
-          "endMs": 72301,
+          "startMs": 71638,
+          "endMs": 72300,
           "speaker": "narrator"
         },
         {
           "text": "Dudaklarını",
-          "startMs": 74579,
-          "endMs": 75638,
+          "startMs": 74578,
+          "endMs": 75637,
           "speaker": "narrator"
         },
         {
           "text": "ısırdı",
-          "startMs": 75638,
-          "endMs": 76197,
+          "startMs": 75637,
+          "endMs": 76196,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 78119,
-          "endMs": 78708,
+          "startMs": 78118,
+          "endMs": 78707,
           "speaker": "narrator"
         },
         {
           "text": "ayağa",
-          "startMs": 78708,
-          "endMs": 79016,
+          "startMs": 78707,
+          "endMs": 79015,
           "speaker": "narrator"
         },
         {
           "text": "kalktı",
-          "startMs": 79031,
-          "endMs": 79619,
+          "startMs": 79030,
+          "endMs": 79618,
           "speaker": "narrator"
         },
         {
           "text": "Jale",
-          "startMs": 81939,
-          "endMs": 82498,
+          "startMs": 81938,
+          "endMs": 82497,
           "speaker": "narrator"
         },
         {
           "text": "kovayı",
-          "startMs": 82528,
-          "endMs": 82998,
+          "startMs": 82527,
+          "endMs": 82997,
           "speaker": "narrator"
         },
         {
           "text": "yüklenince",
-          "startMs": 82998,
-          "endMs": 83675,
+          "startMs": 82997,
+          "endMs": 83674,
           "speaker": "narrator"
         },
         {
           "text": "yokuşu",
-          "startMs": 83675,
-          "endMs": 84086,
+          "startMs": 83674,
+          "endMs": 84085,
           "speaker": "narrator"
         },
         {
           "text": "ikisi",
-          "startMs": 84086,
-          "endMs": 84513,
+          "startMs": 84085,
+          "endMs": 84512,
           "speaker": "narrator"
         },
         {
           "text": "paylaştı",
-          "startMs": 84513,
-          "endMs": 85278,
+          "startMs": 84512,
+          "endMs": 85277,
           "speaker": "narrator"
         },
         {
           "text": "Ayaklarının",
-          "startMs": 87607,
-          "endMs": 88666,
+          "startMs": 87606,
+          "endMs": 88665,
           "speaker": "narrator"
         },
         {
           "text": "dibinden",
-          "startMs": 88681,
-          "endMs": 89269,
+          "startMs": 88680,
+          "endMs": 89268,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 89284,
-          "endMs": 89475,
+          "startMs": 89283,
+          "endMs": 89474,
           "speaker": "narrator"
         },
         {
           "text": "kertenkele",
-          "startMs": 89475,
-          "endMs": 90298,
+          "startMs": 89474,
+          "endMs": 90297,
           "speaker": "narrator"
         },
         {
           "text": "fırlayıp",
-          "startMs": 90299,
-          "endMs": 90799,
+          "startMs": 90298,
+          "endMs": 90798,
           "speaker": "narrator"
         },
         {
           "text": "taşların",
-          "startMs": 90828,
-          "endMs": 91401,
+          "startMs": 90827,
+          "endMs": 91400,
           "speaker": "narrator"
         },
         {
           "text": "arasına",
-          "startMs": 91401,
-          "endMs": 91857,
+          "startMs": 91400,
+          "endMs": 91856,
           "speaker": "narrator"
         },
         {
           "text": "kaçtı",
-          "startMs": 91857,
-          "endMs": 92401,
+          "startMs": 91856,
+          "endMs": 92400,
           "speaker": "narrator"
         },
         {
           "text": "İkisi",
-          "startMs": 94715,
-          "endMs": 95259,
+          "startMs": 94714,
+          "endMs": 95258,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 95259,
-          "endMs": 95421,
+          "startMs": 95258,
+          "endMs": 95420,
           "speaker": "narrator"
         },
         {
           "text": "irkildi",
-          "startMs": 95421,
-          "endMs": 96068,
+          "startMs": 95420,
+          "endMs": 96067,
           "speaker": "narrator"
         },
         {
           "text": "sonra",
-          "startMs": 97919,
-          "endMs": 98522,
+          "startMs": 97918,
+          "endMs": 98521,
           "speaker": "narrator"
         },
         {
           "text": "ister",
-          "startMs": 98537,
-          "endMs": 99008,
+          "startMs": 98536,
+          "endMs": 99007,
           "speaker": "narrator"
         },
         {
           "text": "istemez",
-          "startMs": 99008,
-          "endMs": 99625,
+          "startMs": 99007,
+          "endMs": 99624,
           "speaker": "narrator"
         },
         {
           "text": "güldüler",
-          "startMs": 99625,
-          "endMs": 100243,
+          "startMs": 99624,
+          "endMs": 100242,
           "speaker": "narrator"
         }
       ],
@@ -824,5 +847,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

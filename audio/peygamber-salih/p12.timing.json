@@ -1,11 +1,30 @@
 {
   "pageNumber": 12,
-  "durationMs": 72504,
+  "durationMs": 72528,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "footsteps",
+        "atMs": 3064
+      },
+      {
+        "id": "water_pour",
+        "atMs": 8837
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 10161
+      },
+      {
+        "id": "horse_neigh",
+        "atMs": 60008
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -223,7 +242,7 @@
       "speaker": "izel",
       "text": "Bu kadar insan… su yeter mi, Jale?",
       "startMs": 23094,
-      "endMs": 31594,
+      "endMs": 31598,
       "sentences": [
         {
           "text": "Bu kadar insan…",
@@ -240,7 +259,7 @@
         {
           "text": "Jale?",
           "startMs": 29654,
-          "endMs": 31514,
+          "endMs": 31518,
           "kind": "dialogue"
         }
       ],
@@ -283,8 +302,8 @@
         },
         {
           "text": "Jale",
-          "startMs": 29761,
-          "endMs": 30288,
+          "startMs": 29762,
+          "endMs": 30289,
           "speaker": "izel"
         }
       ],
@@ -302,69 +321,69 @@
     {
       "speaker": "jale",
       "text": "Yeter, sıra tutulursa. Sen de tutuyorsun işte.",
-      "startMs": 32144,
-      "endMs": 40675,
+      "startMs": 32148,
+      "endMs": 40680,
       "sentences": [
         {
           "text": "Yeter,",
-          "startMs": 32144,
-          "endMs": 33993,
+          "startMs": 32148,
+          "endMs": 33998,
           "kind": "dialogue"
         },
         {
           "text": "sıra tutulursa.",
-          "startMs": 34413,
-          "endMs": 36838,
+          "startMs": 34418,
+          "endMs": 36843,
           "kind": "dialogue"
         },
         {
           "text": "Sen de tutuyorsun işte.",
-          "startMs": 37658,
-          "endMs": 40675,
+          "startMs": 37663,
+          "endMs": 40680,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Yeter",
-          "startMs": 32251,
-          "endMs": 32818,
+          "startMs": 32255,
+          "endMs": 32822,
           "speaker": "jale"
         },
         {
           "text": "sıra",
-          "startMs": 34519,
-          "endMs": 34895,
+          "startMs": 34524,
+          "endMs": 34900,
           "speaker": "jale"
         },
         {
           "text": "tutulursa",
-          "startMs": 34895,
-          "endMs": 35644,
+          "startMs": 34900,
+          "endMs": 35649,
           "speaker": "jale"
         },
         {
           "text": "Sen",
-          "startMs": 37764,
-          "endMs": 38097,
+          "startMs": 37769,
+          "endMs": 38102,
           "speaker": "jale"
         },
         {
           "text": "de",
-          "startMs": 38125,
-          "endMs": 38270,
+          "startMs": 38130,
+          "endMs": 38275,
           "speaker": "jale"
         },
         {
           "text": "tutuyorsun",
-          "startMs": 38270,
-          "endMs": 39021,
+          "startMs": 38275,
+          "endMs": 39026,
           "speaker": "jale"
         },
         {
           "text": "işte",
-          "startMs": 39035,
-          "endMs": 39483,
+          "startMs": 39040,
+          "endMs": 39488,
           "speaker": "jale"
         }
       ],
@@ -382,279 +401,279 @@
     {
       "speaker": "narrator",
       "text": "İzel başını salladı. Kalabalığın sesi bir süre çeşmenin şırıltısını bastırdı. Ak sakallı bir amca kâseyi iki eliyle yıkayıp zincire astı. Testinin kulpu İzel’in avucuna batınca onu öbür eline aldı. Kalabalık önünden akıp giderken o, ikinci kovası için sabırla bekledi.",
-      "startMs": 41225,
-      "endMs": 72453,
+      "startMs": 41230,
+      "endMs": 72458,
       "sentences": [
         {
           "text": "İzel başını salladı.",
-          "startMs": 41225,
-          "endMs": 44417,
+          "startMs": 41230,
+          "endMs": 44422,
           "kind": "narration"
         },
         {
           "text": "Kalabalığın sesi bir süre çeşmenin şırıltısını bastırdı.",
-          "startMs": 45237,
-          "endMs": 50397,
+          "startMs": 45242,
+          "endMs": 50402,
           "kind": "narration"
         },
         {
           "text": "Ak sakallı bir amca kâseyi iki eliyle yıkayıp zincire astı.",
-          "startMs": 51217,
-          "endMs": 56977,
+          "startMs": 51222,
+          "endMs": 56982,
           "kind": "narration"
         },
         {
           "text": "Testinin kulpu İzel’in avucuna batınca onu öbür eline aldı.",
-          "startMs": 57797,
-          "endMs": 63317,
+          "startMs": 57802,
+          "endMs": 63322,
           "kind": "narration"
         },
         {
           "text": "Kalabalık önünden akıp giderken o,",
-          "startMs": 64137,
-          "endMs": 68097,
+          "startMs": 64142,
+          "endMs": 68102,
           "kind": "narration"
         },
         {
           "text": "ikinci kovası için sabırla bekledi.",
-          "startMs": 68517,
-          "endMs": 72453,
+          "startMs": 68522,
+          "endMs": 72458,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "İzel",
-          "startMs": 41333,
-          "endMs": 42010,
+          "startMs": 41338,
+          "endMs": 42015,
           "speaker": "narrator"
         },
         {
           "text": "başını",
-          "startMs": 42010,
-          "endMs": 42422,
+          "startMs": 42015,
+          "endMs": 42427,
           "speaker": "narrator"
         },
         {
           "text": "salladı",
-          "startMs": 42422,
-          "endMs": 43054,
+          "startMs": 42427,
+          "endMs": 43059,
           "speaker": "narrator"
         },
         {
           "text": "Kalabalığın",
-          "startMs": 45345,
-          "endMs": 46154,
+          "startMs": 45350,
+          "endMs": 46159,
           "speaker": "narrator"
         },
         {
           "text": "sesi",
-          "startMs": 46154,
-          "endMs": 46536,
+          "startMs": 46159,
+          "endMs": 46541,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 46537,
-          "endMs": 46713,
+          "startMs": 46542,
+          "endMs": 46718,
           "speaker": "narrator"
         },
         {
           "text": "süre",
-          "startMs": 46713,
-          "endMs": 47036,
+          "startMs": 46718,
+          "endMs": 47041,
           "speaker": "narrator"
         },
         {
           "text": "çeşmenin",
-          "startMs": 47037,
-          "endMs": 47639,
+          "startMs": 47042,
+          "endMs": 47644,
           "speaker": "narrator"
         },
         {
           "text": "şırıltısını",
-          "startMs": 47639,
-          "endMs": 48331,
+          "startMs": 47644,
+          "endMs": 48336,
           "speaker": "narrator"
         },
         {
           "text": "bastırdı",
-          "startMs": 48331,
-          "endMs": 49037,
+          "startMs": 48336,
+          "endMs": 49042,
           "speaker": "narrator"
         },
         {
           "text": "Ak",
-          "startMs": 51325,
-          "endMs": 51516,
+          "startMs": 51330,
+          "endMs": 51521,
           "speaker": "narrator"
         },
         {
           "text": "sakallı",
-          "startMs": 51722,
-          "endMs": 52384,
+          "startMs": 51727,
+          "endMs": 52389,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 52384,
-          "endMs": 52561,
+          "startMs": 52389,
+          "endMs": 52566,
           "speaker": "narrator"
         },
         {
           "text": "amca",
-          "startMs": 52561,
-          "endMs": 52914,
+          "startMs": 52566,
+          "endMs": 52919,
           "speaker": "narrator"
         },
         {
           "text": "kâseyi",
-          "startMs": 52914,
-          "endMs": 53546,
+          "startMs": 52919,
+          "endMs": 53551,
           "speaker": "narrator"
         },
         {
           "text": "iki",
-          "startMs": 53561,
-          "endMs": 53825,
+          "startMs": 53566,
+          "endMs": 53830,
           "speaker": "narrator"
         },
         {
           "text": "eliyle",
-          "startMs": 53825,
-          "endMs": 54222,
+          "startMs": 53830,
+          "endMs": 54227,
           "speaker": "narrator"
         },
         {
           "text": "yıkayıp",
-          "startMs": 54222,
-          "endMs": 54649,
+          "startMs": 54227,
+          "endMs": 54654,
           "speaker": "narrator"
         },
         {
           "text": "zincire",
-          "startMs": 54678,
-          "endMs": 55149,
+          "startMs": 54683,
+          "endMs": 55154,
           "speaker": "narrator"
         },
         {
           "text": "astı",
-          "startMs": 55149,
-          "endMs": 55605,
+          "startMs": 55154,
+          "endMs": 55610,
           "speaker": "narrator"
         },
         {
           "text": "Testinin",
-          "startMs": 57905,
-          "endMs": 58582,
+          "startMs": 57910,
+          "endMs": 58587,
           "speaker": "narrator"
         },
         {
           "text": "kulpu",
-          "startMs": 58582,
-          "endMs": 59023,
+          "startMs": 58587,
+          "endMs": 59028,
           "speaker": "narrator"
         },
         {
           "text": "İzel’in",
-          "startMs": 59023,
-          "endMs": 59508,
+          "startMs": 59028,
+          "endMs": 59513,
           "speaker": "narrator"
         },
         {
           "text": "avucuna",
-          "startMs": 59508,
-          "endMs": 60008,
+          "startMs": 59513,
+          "endMs": 60013,
           "speaker": "narrator"
         },
         {
           "text": "batınca",
-          "startMs": 60008,
-          "endMs": 60538,
+          "startMs": 60013,
+          "endMs": 60543,
           "speaker": "narrator"
         },
         {
           "text": "onu",
-          "startMs": 60552,
-          "endMs": 60861,
+          "startMs": 60557,
+          "endMs": 60866,
           "speaker": "narrator"
         },
         {
           "text": "öbür",
-          "startMs": 60861,
-          "endMs": 61214,
+          "startMs": 60866,
+          "endMs": 61219,
           "speaker": "narrator"
         },
         {
           "text": "eline",
-          "startMs": 61214,
-          "endMs": 61538,
+          "startMs": 61219,
+          "endMs": 61543,
           "speaker": "narrator"
         },
         {
           "text": "aldı",
-          "startMs": 61538,
-          "endMs": 61935,
+          "startMs": 61543,
+          "endMs": 61940,
           "speaker": "narrator"
         },
         {
           "text": "Kalabalık",
-          "startMs": 64245,
-          "endMs": 64936,
+          "startMs": 64250,
+          "endMs": 64941,
           "speaker": "narrator"
         },
         {
           "text": "önünden",
-          "startMs": 64937,
-          "endMs": 65466,
+          "startMs": 64942,
+          "endMs": 65471,
           "speaker": "narrator"
         },
         {
           "text": "akıp",
-          "startMs": 65466,
-          "endMs": 65775,
+          "startMs": 65471,
+          "endMs": 65780,
           "speaker": "narrator"
         },
         {
           "text": "giderken",
-          "startMs": 65819,
-          "endMs": 66495,
+          "startMs": 65824,
+          "endMs": 66500,
           "speaker": "narrator"
         },
         {
           "text": "o",
-          "startMs": 66495,
-          "endMs": 66701,
+          "startMs": 66500,
+          "endMs": 66706,
           "speaker": "narrator"
         },
         {
           "text": "ikinci",
-          "startMs": 68625,
-          "endMs": 69214,
+          "startMs": 68630,
+          "endMs": 69219,
           "speaker": "narrator"
         },
         {
           "text": "kovası",
-          "startMs": 69214,
-          "endMs": 69699,
+          "startMs": 69219,
+          "endMs": 69704,
           "speaker": "narrator"
         },
         {
           "text": "için",
-          "startMs": 69699,
-          "endMs": 70022,
+          "startMs": 69704,
+          "endMs": 70027,
           "speaker": "narrator"
         },
         {
           "text": "sabırla",
-          "startMs": 70022,
-          "endMs": 70552,
+          "startMs": 70027,
+          "endMs": 70557,
           "speaker": "narrator"
         },
         {
           "text": "bekledi",
-          "startMs": 70552,
-          "endMs": 71111,
+          "startMs": 70557,
+          "endMs": 71116,
           "speaker": "narrator"
         }
       ],
@@ -668,5 +687,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

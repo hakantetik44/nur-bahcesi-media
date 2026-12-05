@@ -2,10 +2,25 @@
   "pageNumber": 8,
   "durationMs": 124104,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "water_pour",
+        "atMs": 13734
+      },
+      {
+        "id": "footsteps",
+        "atMs": 99398
+      },
+      {
+        "id": "kitchen_clink",
+        "atMs": 106001
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -982,5 +997,6 @@
       "emotion": "suspense",
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

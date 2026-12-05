@@ -2,10 +2,37 @@
   "pageNumber": 29,
   "durationMs": 80160,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "kitchen_clink",
+        "atMs": 5902
+      },
+      {
+        "id": "water_pour",
+        "atMs": 31198
+      },
+      {
+        "id": "page_turn",
+        "atMs": 32865
+      },
+      {
+        "id": "door_knock",
+        "atMs": 50263
+      },
+      {
+        "id": "footsteps",
+        "atMs": 53213
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 65980
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -265,7 +292,7 @@
       "speaker": "izel",
       "text": "Tut şöyle, evet. Musluğu ben açmayayım, sen aç, ben destek olurum.",
       "startMs": 25986,
-      "endMs": 39438,
+      "endMs": 39437,
       "sentences": [
         {
           "text": "Tut şöyle,",
@@ -276,25 +303,25 @@
         {
           "text": "evet.",
           "startMs": 28419,
-          "endMs": 30272,
+          "endMs": 30271,
           "kind": "dialogue"
         },
         {
           "text": "Musluğu ben açmayayım,",
-          "startMs": 31092,
-          "endMs": 33972,
+          "startMs": 31091,
+          "endMs": 33971,
           "kind": "dialogue"
         },
         {
           "text": "sen aç,",
-          "startMs": 34392,
-          "endMs": 36456,
+          "startMs": 34391,
+          "endMs": 36455,
           "kind": "dialogue"
         },
         {
           "text": "ben destek olurum.",
-          "startMs": 36876,
-          "endMs": 39438,
+          "startMs": 36875,
+          "endMs": 39437,
           "kind": "dialogue"
         }
       ],
@@ -319,50 +346,50 @@
         },
         {
           "text": "Musluğu",
-          "startMs": 31198,
-          "endMs": 31690,
+          "startMs": 31197,
+          "endMs": 31689,
           "speaker": "izel"
         },
         {
           "text": "ben",
-          "startMs": 31690,
-          "endMs": 31951,
+          "startMs": 31689,
+          "endMs": 31950,
           "speaker": "izel"
         },
         {
           "text": "açmayayım",
-          "startMs": 31965,
-          "endMs": 32703,
+          "startMs": 31964,
+          "endMs": 32702,
           "speaker": "izel"
         },
         {
           "text": "sen",
-          "startMs": 34498,
-          "endMs": 34829,
+          "startMs": 34497,
+          "endMs": 34828,
           "speaker": "izel"
         },
         {
           "text": "aç",
-          "startMs": 34857,
-          "endMs": 35144,
+          "startMs": 34856,
+          "endMs": 35143,
           "speaker": "izel"
         },
         {
           "text": "ben",
-          "startMs": 36982,
-          "endMs": 37270,
+          "startMs": 36981,
+          "endMs": 37269,
           "speaker": "izel"
         },
         {
           "text": "destek",
-          "startMs": 37270,
-          "endMs": 37731,
+          "startMs": 37269,
+          "endMs": 37730,
           "speaker": "izel"
         },
         {
           "text": "olurum",
-          "startMs": 37731,
-          "endMs": 38163,
+          "startMs": 37730,
+          "endMs": 38162,
           "speaker": "izel"
         }
       ],
@@ -380,45 +407,45 @@
     {
       "speaker": "jale",
       "text": "Güzel tuttu. Gidelim mi?",
-      "startMs": 39988,
-      "endMs": 45136,
+      "startMs": 39987,
+      "endMs": 45135,
       "sentences": [
         {
           "text": "Güzel tuttu.",
-          "startMs": 39988,
-          "endMs": 42172,
+          "startMs": 39987,
+          "endMs": 42171,
           "kind": "dialogue"
         },
         {
           "text": "Gidelim mi?",
-          "startMs": 42992,
-          "endMs": 45056,
+          "startMs": 42991,
+          "endMs": 45055,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Güzel",
-          "startMs": 40094,
-          "endMs": 40540,
+          "startMs": 40093,
+          "endMs": 40539,
           "speaker": "jale"
         },
         {
           "text": "tuttu",
-          "startMs": 40540,
-          "endMs": 41029,
+          "startMs": 40539,
+          "endMs": 41028,
           "speaker": "jale"
         },
         {
           "text": "Gidelim",
-          "startMs": 43098,
-          "endMs": 43586,
+          "startMs": 43097,
+          "endMs": 43585,
           "speaker": "jale"
         },
         {
           "text": "mi",
-          "startMs": 43586,
-          "endMs": 43830,
+          "startMs": 43585,
+          "endMs": 43829,
           "speaker": "jale"
         }
       ],
@@ -436,285 +463,285 @@
     {
       "speaker": "narrator",
       "text": "Çocuk musluğu kısa açtı, kabı dolunca kapattı, su ayaklarına bile sıçramadı. İzel zinciri onun eline bıraktı ve omzuna hafifçe dokundu. Çocuğun yüzüne kocaman bir gülüş yayıldı. Eve dönerken İzel, bugün ben de birine sırayı öğrettim, diye düşünüp gülümsedi.",
-      "startMs": 45686,
-      "endMs": 80090,
+      "startMs": 45685,
+      "endMs": 80089,
       "sentences": [
         {
           "text": "Çocuk musluğu kısa açtı,",
-          "startMs": 45686,
-          "endMs": 48926,
+          "startMs": 45685,
+          "endMs": 48925,
           "kind": "narration"
         },
         {
           "text": "kabı dolunca kapattı,",
-          "startMs": 49346,
-          "endMs": 52346,
+          "startMs": 49345,
+          "endMs": 52345,
           "kind": "narration"
         },
         {
           "text": "su ayaklarına bile sıçramadı.",
-          "startMs": 52766,
-          "endMs": 56438,
+          "startMs": 52765,
+          "endMs": 56437,
           "kind": "narration"
         },
         {
           "text": "İzel zinciri onun eline bıraktı ve omzuna hafifçe dokundu.",
-          "startMs": 57258,
-          "endMs": 63258,
+          "startMs": 57257,
+          "endMs": 63257,
           "kind": "narration"
         },
         {
           "text": "Çocuğun yüzüne kocaman bir gülüş yayıldı.",
-          "startMs": 64078,
-          "endMs": 68278,
+          "startMs": 64077,
+          "endMs": 68277,
           "kind": "narration"
         },
         {
           "text": "Eve dönerken İzel,",
-          "startMs": 69098,
-          "endMs": 72050,
+          "startMs": 69097,
+          "endMs": 72049,
           "kind": "narration"
         },
         {
           "text": "bugün ben de birine sırayı öğrettim,",
-          "startMs": 72470,
-          "endMs": 76550,
+          "startMs": 72469,
+          "endMs": 76549,
           "kind": "narration"
         },
         {
           "text": "diye düşünüp gülümsedi.",
-          "startMs": 76970,
-          "endMs": 80090,
+          "startMs": 76969,
+          "endMs": 80089,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "Çocuk",
-          "startMs": 45794,
-          "endMs": 46206,
+          "startMs": 45793,
+          "endMs": 46205,
           "speaker": "narrator"
         },
         {
           "text": "musluğu",
-          "startMs": 46206,
-          "endMs": 46647,
+          "startMs": 46205,
+          "endMs": 46646,
           "speaker": "narrator"
         },
         {
           "text": "kısa",
-          "startMs": 46647,
-          "endMs": 47015,
+          "startMs": 46646,
+          "endMs": 47014,
           "speaker": "narrator"
         },
         {
           "text": "açtı",
-          "startMs": 47015,
-          "endMs": 47515,
+          "startMs": 47014,
+          "endMs": 47514,
           "speaker": "narrator"
         },
         {
           "text": "kabı",
-          "startMs": 49454,
-          "endMs": 49793,
+          "startMs": 49453,
+          "endMs": 49792,
           "speaker": "narrator"
         },
         {
           "text": "dolunca",
-          "startMs": 49793,
-          "endMs": 50263,
+          "startMs": 49792,
+          "endMs": 50262,
           "speaker": "narrator"
         },
         {
           "text": "kapattı",
-          "startMs": 50263,
-          "endMs": 50954,
+          "startMs": 50262,
+          "endMs": 50953,
           "speaker": "narrator"
         },
         {
           "text": "su",
-          "startMs": 52874,
-          "endMs": 53110,
+          "startMs": 52873,
+          "endMs": 53109,
           "speaker": "narrator"
         },
         {
           "text": "ayaklarına",
-          "startMs": 53213,
-          "endMs": 54007,
+          "startMs": 53212,
+          "endMs": 54006,
           "speaker": "narrator"
         },
         {
           "text": "bile",
-          "startMs": 54007,
-          "endMs": 54271,
+          "startMs": 54006,
+          "endMs": 54270,
           "speaker": "narrator"
         },
         {
           "text": "sıçramadı",
-          "startMs": 54271,
-          "endMs": 55066,
+          "startMs": 54270,
+          "endMs": 55065,
           "speaker": "narrator"
         },
         {
           "text": "İzel",
-          "startMs": 57366,
-          "endMs": 58102,
+          "startMs": 57365,
+          "endMs": 58101,
           "speaker": "narrator"
         },
         {
           "text": "zinciri",
-          "startMs": 58102,
-          "endMs": 58616,
+          "startMs": 58101,
+          "endMs": 58615,
           "speaker": "narrator"
         },
         {
           "text": "onun",
-          "startMs": 58631,
-          "endMs": 59043,
+          "startMs": 58630,
+          "endMs": 59042,
           "speaker": "narrator"
         },
         {
           "text": "eline",
-          "startMs": 59043,
-          "endMs": 59366,
+          "startMs": 59042,
+          "endMs": 59365,
           "speaker": "narrator"
         },
         {
           "text": "bıraktı",
-          "startMs": 59366,
-          "endMs": 59969,
+          "startMs": 59365,
+          "endMs": 59968,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 60160,
-          "endMs": 60307,
+          "startMs": 60159,
+          "endMs": 60306,
           "speaker": "narrator"
         },
         {
           "text": "omzuna",
-          "startMs": 60308,
-          "endMs": 60837,
+          "startMs": 60307,
+          "endMs": 60836,
           "speaker": "narrator"
         },
         {
           "text": "hafifçe",
-          "startMs": 60837,
-          "endMs": 61307,
+          "startMs": 60836,
+          "endMs": 61306,
           "speaker": "narrator"
         },
         {
           "text": "dokundu",
-          "startMs": 61308,
-          "endMs": 61852,
+          "startMs": 61307,
+          "endMs": 61851,
           "speaker": "narrator"
         },
         {
           "text": "Çocuğun",
-          "startMs": 64186,
-          "endMs": 64716,
+          "startMs": 64185,
+          "endMs": 64715,
           "speaker": "narrator"
         },
         {
           "text": "yüzüne",
-          "startMs": 64716,
-          "endMs": 65142,
+          "startMs": 64715,
+          "endMs": 65141,
           "speaker": "narrator"
         },
         {
           "text": "kocaman",
-          "startMs": 65142,
-          "endMs": 65760,
+          "startMs": 65141,
+          "endMs": 65759,
           "speaker": "narrator"
         },
         {
           "text": "bir",
-          "startMs": 65775,
-          "endMs": 65980,
+          "startMs": 65774,
+          "endMs": 65979,
           "speaker": "narrator"
         },
         {
           "text": "gülüş",
-          "startMs": 65980,
-          "endMs": 66392,
+          "startMs": 65979,
+          "endMs": 66391,
           "speaker": "narrator"
         },
         {
           "text": "yayıldı",
-          "startMs": 66392,
-          "endMs": 66877,
+          "startMs": 66391,
+          "endMs": 66876,
           "speaker": "narrator"
         },
         {
           "text": "Eve",
-          "startMs": 69206,
-          "endMs": 69618,
+          "startMs": 69205,
+          "endMs": 69617,
           "speaker": "narrator"
         },
         {
           "text": "dönerken",
-          "startMs": 69648,
-          "endMs": 70280,
+          "startMs": 69647,
+          "endMs": 70279,
           "speaker": "narrator"
         },
         {
           "text": "İzel",
-          "startMs": 70280,
-          "endMs": 70736,
+          "startMs": 70279,
+          "endMs": 70735,
           "speaker": "narrator"
         },
         {
           "text": "bugün",
-          "startMs": 72578,
-          "endMs": 73284,
+          "startMs": 72577,
+          "endMs": 73283,
           "speaker": "narrator"
         },
         {
           "text": "ben",
-          "startMs": 73328,
-          "endMs": 73593,
+          "startMs": 73327,
+          "endMs": 73592,
           "speaker": "narrator"
         },
         {
           "text": "de",
-          "startMs": 73622,
-          "endMs": 73725,
+          "startMs": 73621,
+          "endMs": 73724,
           "speaker": "narrator"
         },
         {
           "text": "birine",
-          "startMs": 73740,
-          "endMs": 74108,
+          "startMs": 73739,
+          "endMs": 74107,
           "speaker": "narrator"
         },
         {
           "text": "sırayı",
-          "startMs": 74108,
-          "endMs": 74520,
+          "startMs": 74107,
+          "endMs": 74519,
           "speaker": "narrator"
         },
         {
           "text": "öğrettim",
-          "startMs": 74520,
-          "endMs": 75167,
+          "startMs": 74519,
+          "endMs": 75166,
           "speaker": "narrator"
         },
         {
           "text": "diye",
-          "startMs": 77078,
-          "endMs": 77519,
+          "startMs": 77077,
+          "endMs": 77518,
           "speaker": "narrator"
         },
         {
           "text": "düşünüp",
-          "startMs": 77564,
-          "endMs": 78034,
+          "startMs": 77563,
+          "endMs": 78033,
           "speaker": "narrator"
         },
         {
           "text": "gülümsedi",
-          "startMs": 78064,
-          "endMs": 78740,
+          "startMs": 78063,
+          "endMs": 78739,
           "speaker": "narrator"
         }
       ],
@@ -728,5 +755,6 @@
       "emotion": "happy",
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }

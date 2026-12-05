@@ -2,10 +2,29 @@
   "pageNumber": 23,
   "durationMs": 82584,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "kitchen_clink",
+        "atMs": 13123
+      },
+      {
+        "id": "water_pour",
+        "atMs": 20884
+      },
+      {
+        "id": "bird_chirp",
+        "atMs": 39348
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 65407
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -387,7 +406,7 @@
       "speaker": "izel",
       "text": "Babam zamkladı, tuttu. Bugün taşırmam. Sen önce doldur, istersen.",
       "startMs": 41754,
-      "endMs": 55737,
+      "endMs": 55738,
       "sentences": [
         {
           "text": "Babam zamkladı,",
@@ -398,25 +417,25 @@
         {
           "text": "tuttu.",
           "startMs": 44642,
-          "endMs": 46488,
+          "endMs": 46489,
           "kind": "dialogue"
         },
         {
           "text": "Bugün taşırmam.",
-          "startMs": 47308,
-          "endMs": 49750,
+          "startMs": 47309,
+          "endMs": 49751,
           "kind": "dialogue"
         },
         {
           "text": "Sen önce doldur,",
-          "startMs": 50570,
-          "endMs": 53184,
+          "startMs": 50571,
+          "endMs": 53185,
           "kind": "dialogue"
         },
         {
           "text": "istersen.",
-          "startMs": 53604,
-          "endMs": 55737,
+          "startMs": 53605,
+          "endMs": 55738,
           "kind": "dialogue"
         }
       ],
@@ -435,44 +454,44 @@
         },
         {
           "text": "tuttu",
-          "startMs": 44748,
+          "startMs": 44749,
           "endMs": 45228,
           "speaker": "izel"
         },
         {
           "text": "Bugün",
-          "startMs": 47414,
-          "endMs": 47831,
+          "startMs": 47415,
+          "endMs": 47832,
           "speaker": "izel"
         },
         {
           "text": "taşırmam",
-          "startMs": 47831,
-          "endMs": 48507,
+          "startMs": 47832,
+          "endMs": 48508,
           "speaker": "izel"
         },
         {
           "text": "Sen",
-          "startMs": 50676,
-          "endMs": 50994,
+          "startMs": 50677,
+          "endMs": 50995,
           "speaker": "izel"
         },
         {
           "text": "önce",
-          "startMs": 51009,
-          "endMs": 51354,
+          "startMs": 51010,
+          "endMs": 51355,
           "speaker": "izel"
         },
         {
           "text": "doldur",
-          "startMs": 51355,
-          "endMs": 51932,
+          "startMs": 51356,
+          "endMs": 51933,
           "speaker": "izel"
         },
         {
           "text": "istersen",
-          "startMs": 53709,
-          "endMs": 54572,
+          "startMs": 53710,
+          "endMs": 54573,
           "speaker": "izel"
         }
       ],
@@ -490,69 +509,69 @@
     {
       "speaker": "kardelen",
       "text": "Sen de sıradasın. Bir sen, bir ben.",
-      "startMs": 56287,
-      "endMs": 64072,
+      "startMs": 56288,
+      "endMs": 64073,
       "sentences": [
         {
           "text": "Sen de sıradasın.",
-          "startMs": 56287,
-          "endMs": 58875,
+          "startMs": 56288,
+          "endMs": 58876,
           "kind": "dialogue"
         },
         {
           "text": "Bir sen,",
-          "startMs": 59695,
-          "endMs": 61708,
+          "startMs": 59696,
+          "endMs": 61709,
           "kind": "dialogue"
         },
         {
           "text": "bir ben.",
-          "startMs": 62128,
-          "endMs": 64072,
+          "startMs": 62129,
+          "endMs": 64073,
           "kind": "dialogue"
         }
       ],
       "words": [
         {
           "text": "Sen",
-          "startMs": 56393,
-          "endMs": 56725,
+          "startMs": 56394,
+          "endMs": 56726,
           "speaker": "kardelen"
         },
         {
           "text": "de",
-          "startMs": 56739,
-          "endMs": 56898,
+          "startMs": 56740,
+          "endMs": 56899,
           "speaker": "kardelen"
         },
         {
           "text": "sıradasın",
-          "startMs": 56898,
-          "endMs": 57661,
+          "startMs": 56899,
+          "endMs": 57662,
           "speaker": "kardelen"
         },
         {
           "text": "Bir",
-          "startMs": 59800,
-          "endMs": 60102,
+          "startMs": 59801,
+          "endMs": 60103,
           "speaker": "kardelen"
         },
         {
           "text": "sen",
-          "startMs": 60102,
-          "endMs": 60532,
+          "startMs": 60103,
+          "endMs": 60533,
           "speaker": "kardelen"
         },
         {
           "text": "bir",
-          "startMs": 62233,
-          "endMs": 62520,
+          "startMs": 62234,
+          "endMs": 62521,
           "speaker": "kardelen"
         },
         {
           "text": "ben",
-          "startMs": 62520,
-          "endMs": 62908,
+          "startMs": 62521,
+          "endMs": 62909,
           "speaker": "kardelen"
         }
       ],
@@ -570,153 +589,153 @@
     {
       "speaker": "narrator",
       "text": "İzel gülümseyip başını salladı. Zincirli kâse ikisinin arasında elden ele geçti. Güneş henüz yakmıyordu ve çeşmenin taşı gecenin serinliğini avuçlarına bırakıyordu.",
-      "startMs": 64622,
-      "endMs": 82534,
+      "startMs": 64623,
+      "endMs": 82535,
       "sentences": [
         {
           "text": "İzel gülümseyip başını salladı.",
-          "startMs": 64622,
-          "endMs": 68510,
+          "startMs": 64623,
+          "endMs": 68511,
           "kind": "narration"
         },
         {
           "text": "Zincirli kâse ikisinin arasında elden ele geçti.",
-          "startMs": 69330,
-          "endMs": 74586,
+          "startMs": 69331,
+          "endMs": 74587,
           "kind": "narration"
         },
         {
           "text": "Güneş henüz yakmıyordu ve çeşmenin taşı gecenin serinliğini avuçlarına bırakıyordu.",
-          "startMs": 75406,
-          "endMs": 82534,
+          "startMs": 75407,
+          "endMs": 82535,
           "kind": "narration"
         }
       ],
       "words": [
         {
           "text": "İzel",
-          "startMs": 64730,
-          "endMs": 65407,
+          "startMs": 64731,
+          "endMs": 65408,
           "speaker": "narrator"
         },
         {
           "text": "gülümseyip",
-          "startMs": 65407,
-          "endMs": 66054,
+          "startMs": 65408,
+          "endMs": 66055,
           "speaker": "narrator"
         },
         {
           "text": "başını",
-          "startMs": 66069,
-          "endMs": 66495,
+          "startMs": 66070,
+          "endMs": 66496,
           "speaker": "narrator"
         },
         {
           "text": "salladı",
-          "startMs": 66495,
-          "endMs": 67127,
+          "startMs": 66496,
+          "endMs": 67128,
           "speaker": "narrator"
         },
         {
           "text": "Zincirli",
-          "startMs": 69438,
-          "endMs": 70335,
+          "startMs": 69439,
+          "endMs": 70336,
           "speaker": "narrator"
         },
         {
           "text": "kâse",
-          "startMs": 70335,
-          "endMs": 70835,
+          "startMs": 70336,
+          "endMs": 70836,
           "speaker": "narrator"
         },
         {
           "text": "ikisinin",
-          "startMs": 70850,
-          "endMs": 71453,
+          "startMs": 70851,
+          "endMs": 71454,
           "speaker": "narrator"
         },
         {
           "text": "arasında",
-          "startMs": 71453,
-          "endMs": 72012,
+          "startMs": 71454,
+          "endMs": 72013,
           "speaker": "narrator"
         },
         {
           "text": "elden",
-          "startMs": 72012,
-          "endMs": 72468,
+          "startMs": 72013,
+          "endMs": 72469,
           "speaker": "narrator"
         },
         {
           "text": "ele",
-          "startMs": 72468,
-          "endMs": 72674,
+          "startMs": 72469,
+          "endMs": 72675,
           "speaker": "narrator"
         },
         {
           "text": "geçti",
-          "startMs": 72674,
-          "endMs": 73218,
+          "startMs": 72675,
+          "endMs": 73219,
           "speaker": "narrator"
         },
         {
           "text": "Güneş",
-          "startMs": 75514,
-          "endMs": 76235,
+          "startMs": 75515,
+          "endMs": 76236,
           "speaker": "narrator"
         },
         {
           "text": "henüz",
-          "startMs": 76235,
-          "endMs": 76603,
+          "startMs": 76236,
+          "endMs": 76604,
           "speaker": "narrator"
         },
         {
           "text": "yakmıyordu",
-          "startMs": 76603,
-          "endMs": 77426,
+          "startMs": 76604,
+          "endMs": 77427,
           "speaker": "narrator"
         },
         {
           "text": "ve",
-          "startMs": 77470,
-          "endMs": 77632,
+          "startMs": 77471,
+          "endMs": 77633,
           "speaker": "narrator"
         },
         {
           "text": "çeşmenin",
-          "startMs": 77632,
-          "endMs": 78264,
+          "startMs": 77633,
+          "endMs": 78265,
           "speaker": "narrator"
         },
         {
           "text": "taşı",
-          "startMs": 78264,
-          "endMs": 78603,
+          "startMs": 78265,
+          "endMs": 78604,
           "speaker": "narrator"
         },
         {
           "text": "gecenin",
-          "startMs": 78603,
-          "endMs": 79088,
+          "startMs": 78604,
+          "endMs": 79089,
           "speaker": "narrator"
         },
         {
           "text": "serinliğini",
-          "startMs": 79088,
-          "endMs": 79661,
+          "startMs": 79089,
+          "endMs": 79662,
           "speaker": "narrator"
         },
         {
           "text": "avuçlarına",
-          "startMs": 79661,
-          "endMs": 80353,
+          "startMs": 79662,
+          "endMs": 80354,
           "speaker": "narrator"
         },
         {
           "text": "bırakıyordu",
-          "startMs": 80353,
-          "endMs": 81132,
+          "startMs": 80354,
+          "endMs": 81133,
           "speaker": "narrator"
         }
       ],
@@ -730,5 +749,6 @@
       "emotion": null,
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }
