@@ -1,16 +1,22 @@
 {
   "pageNumber": 9,
-  "durationMs": 11424,
+  "durationMs": 21932,
   "bed": null,
   "sfx": {
     "hits": [
       {
         "id": "footsteps",
         "atMs": 8803
+      },
+      {
+        "id": "water_pour",
+        "atMs": 16991
       }
     ]
   },
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -18,6 +24,26 @@
       "text": "Kurs odasında seccadeyi serdi. Köşesini eliyle düzeltti, sonra sessizce bekledi.",
       "startMs": 0,
       "endMs": 11368,
+      "sentences": [
+        {
+          "text": "Kurs odasında seccadeyi serdi.",
+          "startMs": 0,
+          "endMs": 3792,
+          "kind": "narration"
+        },
+        {
+          "text": "Köşesini eliyle düzeltti,",
+          "startMs": 4612,
+          "endMs": 7804,
+          "kind": "narration"
+        },
+        {
+          "text": "sonra sessizce bekledi.",
+          "startMs": 8224,
+          "endMs": 11368,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Kurs",
@@ -80,10 +106,125 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
+      "emotion": null,
+      "kind": null
+    },
+    {
+      "speaker": "narrator",
+      "text": "Seccadenin kenarı artık dümdüzdü. Poyraz derin bir nefes aldı ve kalbinin yavaşladığını hissetti.",
+      "startMs": 11608,
+      "endMs": 21932,
+      "sentences": [
+        {
+          "text": "Seccadenin kenarı artık dümdüzdü.",
+          "startMs": 11608,
+          "endMs": 15592,
+          "kind": "narration"
+        },
+        {
+          "text": "Poyraz derin bir nefes aldı ve kalbinin yavaşladığını hissetti.",
+          "startMs": 16412,
+          "endMs": 21932,
+          "kind": "narration"
+        }
+      ],
+      "words": [
+        {
+          "text": "Seccadenin",
+          "startMs": 11716,
+          "endMs": 12613,
+          "speaker": "narrator"
+        },
+        {
+          "text": "kenarı",
+          "startMs": 12613,
+          "endMs": 13113,
+          "speaker": "narrator"
+        },
+        {
+          "text": "artık",
+          "startMs": 13128,
+          "endMs": 13599,
+          "speaker": "narrator"
+        },
+        {
+          "text": "dümdüzdü",
+          "startMs": 13628,
+          "endMs": 14378,
+          "speaker": "narrator"
+        },
+        {
+          "text": "Poyraz",
+          "startMs": 16520,
+          "endMs": 16991,
+          "speaker": "narrator"
+        },
+        {
+          "text": "derin",
+          "startMs": 16991,
+          "endMs": 17344,
+          "speaker": "narrator"
+        },
+        {
+          "text": "bir",
+          "startMs": 17344,
+          "endMs": 17520,
+          "speaker": "narrator"
+        },
+        {
+          "text": "nefes",
+          "startMs": 17520,
+          "endMs": 17903,
+          "speaker": "narrator"
+        },
+        {
+          "text": "aldı",
+          "startMs": 17903,
+          "endMs": 18314,
+          "speaker": "narrator"
+        },
+        {
+          "text": "ve",
+          "startMs": 18329,
+          "endMs": 18506,
+          "speaker": "narrator"
+        },
+        {
+          "text": "kalbinin",
+          "startMs": 18520,
+          "endMs": 19123,
+          "speaker": "narrator"
+        },
+        {
+          "text": "yavaşladığını",
+          "startMs": 19123,
+          "endMs": 19947,
+          "speaker": "narrator"
+        },
+        {
+          "text": "hissetti",
+          "startMs": 19947,
+          "endMs": 20667,
+          "speaker": "narrator"
+        }
+      ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }
   ],
-  "voiceStemOnly": false,
   "sfxMixed": true
 }

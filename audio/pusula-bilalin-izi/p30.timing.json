@@ -1,16 +1,22 @@
 {
   "pageNumber": 30,
-  "durationMs": 10560,
+  "durationMs": 23756,
   "bed": null,
   "sfx": {
     "hits": [
       {
         "id": "footsteps",
         "atMs": 6386
+      },
+      {
+        "id": "children_laugh",
+        "atMs": 16486
       }
     ]
   },
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -18,6 +24,20 @@
       "text": "Çıkışta iki arkadaş topu aralarına alıp yola koyuldu. Poyraz adımlarının bu kez sakin olduğunu fark etti.",
       "startMs": 0,
       "endMs": 10492,
+      "sentences": [
+        {
+          "text": "Çıkışta iki arkadaş topu aralarına alıp yola koyuldu.",
+          "startMs": 0,
+          "endMs": 5016,
+          "kind": "narration"
+        },
+        {
+          "text": "Poyraz adımlarının bu kez sakin olduğunu fark etti.",
+          "startMs": 5836,
+          "endMs": 10492,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Çıkışta",
@@ -116,10 +136,137 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
+      "emotion": null,
+      "kind": null
+    },
+    {
+      "speaker": "narrator",
+      "text": "Acele etmeden yürüyor, yolun kenarındaki su birikintilerine gülümseyerek bakıyordu. Ömer de onun adımlarına uydu.",
+      "startMs": 10732,
+      "endMs": 23756,
+      "sentences": [
+        {
+          "text": "Acele etmeden yürüyor,",
+          "startMs": 10732,
+          "endMs": 13708,
+          "kind": "narration"
+        },
+        {
+          "text": "yolun kenarındaki su birikintilerine gülümseyerek bakıyordu.",
+          "startMs": 14128,
+          "endMs": 19504,
+          "kind": "narration"
+        },
+        {
+          "text": "Ömer de onun adımlarına uydu.",
+          "startMs": 20324,
+          "endMs": 23756,
+          "kind": "narration"
+        }
+      ],
+      "words": [
+        {
+          "text": "Acele",
+          "startMs": 10840,
+          "endMs": 11267,
+          "speaker": "narrator"
+        },
+        {
+          "text": "etmeden",
+          "startMs": 11267,
+          "endMs": 11870,
+          "speaker": "narrator"
+        },
+        {
+          "text": "yürüyor",
+          "startMs": 11870,
+          "endMs": 12443,
+          "speaker": "narrator"
+        },
+        {
+          "text": "yolun",
+          "startMs": 14236,
+          "endMs": 14589,
+          "speaker": "narrator"
+        },
+        {
+          "text": "kenarındaki",
+          "startMs": 14589,
+          "endMs": 15354,
+          "speaker": "narrator"
+        },
+        {
+          "text": "su",
+          "startMs": 15354,
+          "endMs": 15589,
+          "speaker": "narrator"
+        },
+        {
+          "text": "birikintilerine",
+          "startMs": 15589,
+          "endMs": 16486,
+          "speaker": "narrator"
+        },
+        {
+          "text": "gülümseyerek",
+          "startMs": 16486,
+          "endMs": 17177,
+          "speaker": "narrator"
+        },
+        {
+          "text": "bakıyordu",
+          "startMs": 17178,
+          "endMs": 17972,
+          "speaker": "narrator"
+        },
+        {
+          "text": "Ömer",
+          "startMs": 20432,
+          "endMs": 20844,
+          "speaker": "narrator"
+        },
+        {
+          "text": "de",
+          "startMs": 20844,
+          "endMs": 21021,
+          "speaker": "narrator"
+        },
+        {
+          "text": "onun",
+          "startMs": 21065,
+          "endMs": 21418,
+          "speaker": "narrator"
+        },
+        {
+          "text": "adımlarına",
+          "startMs": 21432,
+          "endMs": 22050,
+          "speaker": "narrator"
+        },
+        {
+          "text": "uydu",
+          "startMs": 22050,
+          "endMs": 22476,
+          "speaker": "narrator"
+        }
+      ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }
   ],
-  "voiceStemOnly": false,
   "sfxMixed": true
 }

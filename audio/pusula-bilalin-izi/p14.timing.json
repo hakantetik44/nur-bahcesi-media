@@ -1,6 +1,6 @@
 {
   "pageNumber": 14,
-  "durationMs": 11712,
+  "durationMs": 22316,
   "bed": null,
   "sfx": {
     "hits": [
@@ -15,6 +15,8 @@
     ]
   },
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -22,6 +24,26 @@
       "text": "Ertesi gün yağmur yağdı. Poyraz kursa erken geldi, ayakkabılarının ucundaki suyu sildi.",
       "startMs": 0,
       "endMs": 11656,
+      "sentences": [
+        {
+          "text": "Ertesi gün yağmur yağdı.",
+          "startMs": 0,
+          "endMs": 3264,
+          "kind": "narration"
+        },
+        {
+          "text": "Poyraz kursa erken geldi,",
+          "startMs": 4084,
+          "endMs": 7516,
+          "kind": "narration"
+        },
+        {
+          "text": "ayakkabılarının ucundaki suyu sildi.",
+          "startMs": 7936,
+          "endMs": 11656,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ertesi",
@@ -96,10 +118,131 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
+      "emotion": null,
+      "kind": null
+    },
+    {
+      "speaker": "narrator",
+      "text": "Kurs odasına girdiğinde ilk iş seccadesini serdi. Yağmurun sesi pencerede yumuşak bir ritim tutuyordu.",
+      "startMs": 11896,
+      "endMs": 22316,
+      "sentences": [
+        {
+          "text": "Kurs odasına girdiğinde ilk iş seccadesini serdi.",
+          "startMs": 11896,
+          "endMs": 16816,
+          "kind": "narration"
+        },
+        {
+          "text": "Yağmurun sesi pencerede yumuşak bir ritim tutuyordu.",
+          "startMs": 17636,
+          "endMs": 22316,
+          "kind": "narration"
+        }
+      ],
+      "words": [
+        {
+          "text": "Kurs",
+          "startMs": 12004,
+          "endMs": 12343,
+          "speaker": "narrator"
+        },
+        {
+          "text": "odasına",
+          "startMs": 12357,
+          "endMs": 12872,
+          "speaker": "narrator"
+        },
+        {
+          "text": "girdiğinde",
+          "startMs": 12872,
+          "endMs": 13593,
+          "speaker": "narrator"
+        },
+        {
+          "text": "ilk",
+          "startMs": 13607,
+          "endMs": 13901,
+          "speaker": "narrator"
+        },
+        {
+          "text": "iş",
+          "startMs": 13946,
+          "endMs": 14093,
+          "speaker": "narrator"
+        },
+        {
+          "text": "seccadesini",
+          "startMs": 14093,
+          "endMs": 14960,
+          "speaker": "narrator"
+        },
+        {
+          "text": "serdi",
+          "startMs": 14960,
+          "endMs": 15548,
+          "speaker": "narrator"
+        },
+        {
+          "text": "Yağmurun",
+          "startMs": 17744,
+          "endMs": 18333,
+          "speaker": "narrator"
+        },
+        {
+          "text": "sesi",
+          "startMs": 18333,
+          "endMs": 18700,
+          "speaker": "narrator"
+        },
+        {
+          "text": "pencerede",
+          "startMs": 18700,
+          "endMs": 19333,
+          "speaker": "narrator"
+        },
+        {
+          "text": "yumuşak",
+          "startMs": 19333,
+          "endMs": 19847,
+          "speaker": "narrator"
+        },
+        {
+          "text": "bir",
+          "startMs": 19847,
+          "endMs": 20009,
+          "speaker": "narrator"
+        },
+        {
+          "text": "ritim",
+          "startMs": 20009,
+          "endMs": 20333,
+          "speaker": "narrator"
+        },
+        {
+          "text": "tutuyordu",
+          "startMs": 20333,
+          "endMs": 21097,
+          "speaker": "narrator"
+        }
+      ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }
   ],
-  "voiceStemOnly": false,
   "sfxMixed": true
 }

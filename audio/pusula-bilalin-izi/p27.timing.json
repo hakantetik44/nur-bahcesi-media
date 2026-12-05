@@ -1,16 +1,22 @@
 {
   "pageNumber": 27,
-  "durationMs": 10320,
+  "durationMs": 19808,
   "bed": null,
   "sfx": {
     "hits": [
       {
         "id": "water_pour",
         "atMs": 5440
+      },
+      {
+        "id": "door_knock",
+        "atMs": 17884
       }
     ]
   },
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -18,6 +24,20 @@
       "text": "Ertesi sabah çantasına küçük bir mendil koydu. Musluk başında su damlalarını silmek için kullanacaktı.",
       "startMs": 0,
       "endMs": 10252,
+      "sentences": [
+        {
+          "text": "Ertesi sabah çantasına küçük bir mendil koydu.",
+          "startMs": 0,
+          "endMs": 4512,
+          "kind": "narration"
+        },
+        {
+          "text": "Musluk başında su damlalarını silmek için kullanacaktı.",
+          "startMs": 5332,
+          "endMs": 10252,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Ertesi",
@@ -104,10 +124,107 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
+      "emotion": null,
+      "kind": null
+    },
+    {
+      "speaker": "narrator",
+      "text": "Mendili katlayıp ön cebe yerleştirdi. Sonra çantasının fermuarını özenle kapattı.",
+      "startMs": 10492,
+      "endMs": 19808,
+      "sentences": [
+        {
+          "text": "Mendili katlayıp ön cebe yerleştirdi.",
+          "startMs": 10492,
+          "endMs": 14500,
+          "kind": "narration"
+        },
+        {
+          "text": "Sonra çantasının fermuarını özenle kapattı.",
+          "startMs": 15320,
+          "endMs": 19808,
+          "kind": "narration"
+        }
+      ],
+      "words": [
+        {
+          "text": "Mendili",
+          "startMs": 10600,
+          "endMs": 11041,
+          "speaker": "narrator"
+        },
+        {
+          "text": "katlayıp",
+          "startMs": 11042,
+          "endMs": 11630,
+          "speaker": "narrator"
+        },
+        {
+          "text": "ön",
+          "startMs": 11689,
+          "endMs": 11924,
+          "speaker": "narrator"
+        },
+        {
+          "text": "cebe",
+          "startMs": 11939,
+          "endMs": 12233,
+          "speaker": "narrator"
+        },
+        {
+          "text": "yerleştirdi",
+          "startMs": 12233,
+          "endMs": 13262,
+          "speaker": "narrator"
+        },
+        {
+          "text": "Sonra",
+          "startMs": 15428,
+          "endMs": 15855,
+          "speaker": "narrator"
+        },
+        {
+          "text": "çantasının",
+          "startMs": 15855,
+          "endMs": 16590,
+          "speaker": "narrator"
+        },
+        {
+          "text": "fermuarını",
+          "startMs": 16590,
+          "endMs": 17369,
+          "speaker": "narrator"
+        },
+        {
+          "text": "özenle",
+          "startMs": 17370,
+          "endMs": 17884,
+          "speaker": "narrator"
+        },
+        {
+          "text": "kapattı",
+          "startMs": 17884,
+          "endMs": 18531,
+          "speaker": "narrator"
+        }
+      ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }
   ],
-  "voiceStemOnly": false,
   "sfxMixed": true
 }

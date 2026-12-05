@@ -1,6 +1,6 @@
 {
   "pageNumber": 23,
-  "durationMs": 8640,
+  "durationMs": 17696,
   "bed": null,
   "sfx": {
     "hits": [
@@ -11,6 +11,8 @@
     ]
   },
   "style": "masal-v3",
+  "voiceEngine": "edge-tts-masal-v3",
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -18,6 +20,20 @@
       "text": "Top duvara çarpıp geri döndü. Poyraz yakalayınca gülerek Ömer’e pas verdi.",
       "startMs": 0,
       "endMs": 8572,
+      "sentences": [
+        {
+          "text": "Top duvara çarpıp geri döndü.",
+          "startMs": 0,
+          "endMs": 3288,
+          "kind": "narration"
+        },
+        {
+          "text": "Poyraz yakalayınca gülerek Ömer’e pas verdi.",
+          "startMs": 4108,
+          "endMs": 8572,
+          "kind": "narration"
+        }
+      ],
       "words": [
         {
           "text": "Top",
@@ -86,10 +102,131 @@
           "speaker": "narrator"
         }
       ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
+      "emotion": null,
+      "kind": null
+    },
+    {
+      "speaker": "narrator",
+      "text": "Top bir o yana bir bu yana gitti. Islak taşlarda güneş parıltıları dans ediyordu.",
+      "startMs": 8812,
+      "endMs": 17696,
+      "sentences": [
+        {
+          "text": "Top bir o yana bir bu yana gitti.",
+          "startMs": 8812,
+          "endMs": 12364,
+          "kind": "narration"
+        },
+        {
+          "text": "Islak taşlarda güneş parıltıları dans ediyordu.",
+          "startMs": 13184,
+          "endMs": 17696,
+          "kind": "narration"
+        }
+      ],
+      "words": [
+        {
+          "text": "Top",
+          "startMs": 8920,
+          "endMs": 9156,
+          "speaker": "narrator"
+        },
+        {
+          "text": "bir",
+          "startMs": 9185,
+          "endMs": 9406,
+          "speaker": "narrator"
+        },
+        {
+          "text": "o",
+          "startMs": 9420,
+          "endMs": 9611,
+          "speaker": "narrator"
+        },
+        {
+          "text": "yana",
+          "startMs": 9626,
+          "endMs": 9935,
+          "speaker": "narrator"
+        },
+        {
+          "text": "bir",
+          "startMs": 9935,
+          "endMs": 10141,
+          "speaker": "narrator"
+        },
+        {
+          "text": "bu",
+          "startMs": 10141,
+          "endMs": 10303,
+          "speaker": "narrator"
+        },
+        {
+          "text": "yana",
+          "startMs": 10303,
+          "endMs": 10597,
+          "speaker": "narrator"
+        },
+        {
+          "text": "gitti",
+          "startMs": 10597,
+          "endMs": 11097,
+          "speaker": "narrator"
+        },
+        {
+          "text": "Islak",
+          "startMs": 13292,
+          "endMs": 13704,
+          "speaker": "narrator"
+        },
+        {
+          "text": "taşlarda",
+          "startMs": 13734,
+          "endMs": 14366,
+          "speaker": "narrator"
+        },
+        {
+          "text": "güneş",
+          "startMs": 14366,
+          "endMs": 14778,
+          "speaker": "narrator"
+        },
+        {
+          "text": "parıltıları",
+          "startMs": 14792,
+          "endMs": 15425,
+          "speaker": "narrator"
+        },
+        {
+          "text": "dans",
+          "startMs": 15425,
+          "endMs": 15807,
+          "speaker": "narrator"
+        },
+        {
+          "text": "ediyordu",
+          "startMs": 15807,
+          "endMs": 16469,
+          "speaker": "narrator"
+        }
+      ],
+      "voiceRef": "tr-TR-EmelNeural",
+      "role": "narrator",
+      "voiceSettings": {
+        "rate": "-14%",
+        "pitch": "-6Hz",
+        "volume": "+0%"
+      },
       "emotion": null,
       "kind": null
     }
   ],
-  "voiceStemOnly": false,
   "sfxMixed": true
 }
