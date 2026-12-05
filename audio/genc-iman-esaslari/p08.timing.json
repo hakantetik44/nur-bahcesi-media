@@ -2,10 +2,29 @@
   "pageNumber": 8,
   "durationMs": 78144,
   "bed": null,
-  "sfx": null,
+  "sfx": {
+    "hits": [
+      {
+        "id": "bird_song",
+        "atMs": 17684
+      },
+      {
+        "id": "footsteps",
+        "atMs": 19131
+      },
+      {
+        "id": "page_turn",
+        "atMs": 54364
+      },
+      {
+        "id": "door_knock",
+        "atMs": 60034
+      }
+    ]
+  },
   "style": "masal-v3",
   "voiceEngine": "edge-tts-masal-v3",
-  "voiceStemOnly": true,
+  "voiceStemOnly": false,
   "narrationRule": "per-character-v1",
   "cues": [
     {
@@ -561,5 +580,6 @@
       "emotion": "question",
       "kind": null
     }
-  ]
+  ],
+  "sfxMixed": true
 }
